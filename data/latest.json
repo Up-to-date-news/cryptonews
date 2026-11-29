@@ -1,115 +1,350 @@
 [
   {
-    "id": "5afdfd86ee41f560",
-    "title": "Binance Research reports 7.5x surge in AI inference demand at crypto-native providers",
-    "summary": "The surge in AI inference demand at crypto-native providers highlights the growing role of decentralized infrastructure in AI processing.\nThe post Binance Research reports 7.5x surge in AI inference demand at crypto-native providers appeared first on Crypto Briefing.",
-    "hasSummary": true,
-    "link": "https://cryptobriefing.com/binance-research-ai-inference-demand-surge/",
+    "id": "46c3c7d7ab56e978",
+    "slug": "kraken-accounts-reportedly-targeted-by-threat-actor-using-stolen-email-sessions",
+    "title": "Kraken accounts reportedly targeted by threat actor using stolen email sessions",
+    "tags": [
+      "Kraken"
+    ],
     "source": "CryptoBriefing",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-11-29T17:57:07.000Z"
+  },
+  {
+    "id": "a3b14ed07e8df812",
+    "slug": "microstrategy-faces-1-billion-sell-off-but-saylor-eyes-more-bitcoin",
+    "title": "MicroStrategy Faces $1 Billion Sell-Off, But Saylor Eyes More Bitcoin",
+    "tags": [
+      "Bitcoin",
+      "MicroStrategy",
+      "Michael Saylor",
+      "MSCI"
+    ],
+    "source": "BeInCrypto",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-11-29T17:17:02.000Z"
+  },
+  {
+    "id": "08b980a6dfd17d88",
+    "slug": "this-bitcoin-treasury-sold-7-23-btc-and-still-raised-its-bitcoin-per-share",
+    "title": "This Bitcoin treasury sold 7.23 BTC and still raised its Bitcoin per share",
+    "tags": [
+      "Bitcoin"
+    ],
+    "source": "CryptoSlate",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-11-29T17:10:09.000Z"
+  },
+  {
+    "id": "edeee63dc6f07aae",
+    "slug": "amazon-outpaces-google-with-4-6gw-data-center-projects-for-ai-expansion",
+    "title": "Amazon outpaces Google with 4.6GW data center projects for AI expansion",
+    "tags": [
+      "Amazon",
+      "Google"
+    ],
+    "source": "CryptoBriefing",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-11-29T17:02:04.000Z"
+  },
+  {
+    "id": "aa3627fd0f07358e",
+    "slug": "trader-tops-aster-competition-leaderboard-without-placing-a-single-trade",
+    "title": "Trader tops Aster competition leaderboard without placing a single trade",
+    "tags": [
+      "Aster"
+    ],
+    "source": "CryptoBriefing",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-11-29T16:22:10.000Z"
+  },
+  {
+    "id": "a54dddcf9a91ece5",
+    "slug": "retail-investors-pour-4b-into-nvidia-anthropic-shares-in-november",
+    "title": "Retail investors pour $4B into Nvidia, Anthropic shares in November",
+    "tags": [
+      "Nvidia",
+      "Anthropic"
+    ],
+    "source": "CryptoBriefing",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-11-29T16:22:00.000Z"
+  },
+  {
+    "id": "c45ef459d1263d01",
+    "slug": "s-p-cuts-france-s-credit-outlook-what-bitcoin-traders-should-watch-monday",
+    "title": "S&P cuts France’s credit outlook. What Bitcoin traders should watch Monday",
+    "tags": [
+      "France",
+      "Bitcoin",
+      "S&P"
+    ],
+    "source": "CryptoSlate",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-11-29T16:10:46.000Z"
+  },
+  {
+    "id": "5aff29f85025e398",
+    "slug": "alibaba-s-qwen-overtakes-meta-s-llama-as-developers-go-to-open-ai-model",
+    "title": "Alibaba’s Qwen overtakes Meta’s Llama as developers’ go-to open AI model",
+    "tags": [
+      "Alibaba",
+      "Meta",
+      "Qwen",
+      "Llama",
+      "China"
+    ],
+    "source": "CryptoBriefing",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-11-29T16:05:46.000Z"
+  },
+  {
+    "id": "f155e44514cb10e4",
+    "slug": "what-is-qwen-a-guide-to-alibaba-s-ai-model-family",
+    "title": "What Is Qwen? A Guide to Alibaba’s AI Model Family",
+    "tags": [
+      "Alibaba",
+      "Qwen",
+      "Meta"
+    ],
+    "source": "Decrypt",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-11-29T16:01:02.000Z"
+  },
+  {
+    "id": "e085a4ed9b297938",
+    "slug": "ai-generated-proofs-claim-vp-vnp-pending-review",
+    "title": "AI-generated proofs claim VP ≠ VNP, pending review",
+    "tags": [
+      "VP",
+      "VNP",
+      "AI"
+    ],
+    "source": "CryptoBriefing",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-11-29T15:54:58.000Z"
+  },
+  {
+    "id": "0a463d1677003df1",
+    "slug": "uniswap-hits-500-million-in-volume-on-elysium-per-x-post",
+    "title": "Uniswap hits $500 million in volume on Elysium, per X post",
+    "tags": [
+      "Uniswap",
+      "Elysium"
+    ],
+    "source": "CryptoBriefing",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-11-29T15:43:17.000Z"
+  },
+  {
+    "id": "8d793629299c9d3d",
+    "slug": "hyperliquid-expands-market-offerings-with-hip-3-initiative",
+    "title": "Hyperliquid expands market offerings with HIP-3 initiative",
+    "tags": [
+      "Hyperliquid"
+    ],
+    "source": "CryptoBriefing",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-11-29T15:42:18.000Z"
+  },
+  {
+    "id": "01b47208b65f91a4",
+    "slug": "shaz-perpetual-open-interest-on-trade-xyz-jumps-252-after-leaked-investor-letter",
+    "title": "SHAZ perpetual open interest on trade.xyz jumps 252% after leaked investor letter",
+    "tags": [
+      "SHAZ",
+      "trade.xyz"
+    ],
+    "source": "CryptoBriefing",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-11-29T15:27:55.000Z"
+  },
+  {
+    "id": "46b69b3def2fc3cf",
+    "slug": "shiba-inu-shib-december-dilemma-hold-at-2021-lows-or-cut-losses",
+    "title": "Shiba Inu (SHIB) December Dilemma: Hold at 2021 Lows or Cut Losses?",
+    "tags": [
+      "Shiba Inu"
+    ],
+    "source": "U.Today",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-11-29T15:15:35.000Z"
+  },
+  {
+    "id": "9f73b1f3f187461c",
+    "slug": "senate-democrats-blocked-plan-to-protect-bitcoin-from-quantum-attacks",
+    "title": "Senate Democrats Blocked Plan to Protect Bitcoin From Quantum Attacks",
+    "tags": [
+      "Bitcoin",
+      "United States Senate"
+    ],
+    "source": "BeInCrypto",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-11-29T15:13:58.000Z"
+  },
+  {
+    "id": "7c6ff7fc609752d7",
+    "slug": "bitcoin-price-257-million-in-short-liquidations-at-risk-above-59-900",
+    "title": "Bitcoin Price: $257 Million in Short Liquidations at Risk Above $59,900",
+    "tags": [
+      "Bitcoin",
+      "Ironflow",
+      "Hyperliquid"
+    ],
+    "source": "NewsBTC",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-11-29T15:13:17.000Z"
+  },
+  {
+    "id": "ca94ad994cb6dbd4",
+    "slug": "kalshi-traders-assign-64-chance-of-openai-announcing-agi-before-2030",
+    "title": "Kalshi traders assign 64% chance of OpenAI announcing AGI before 2030",
+    "tags": [
+      "Kalshi",
+      "OpenAI"
+    ],
+    "source": "CryptoBriefing",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-11-29T15:11:52.000Z"
+  },
+  {
+    "id": "1bfc233a7096e3b8",
+    "slug": "riot-s-bitcoin-mine-could-lose-access-to-power-even-when-texas-has-electricity-to-spare",
+    "title": "Riot’s Bitcoin mine could lose access to power even when Texas has electricity to spare",
+    "tags": [
+      "Riot Platforms",
+      "Bitcoin",
+      "Texas",
+      "Corsicana"
+    ],
+    "source": "CryptoSlate",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-11-29T15:10:36.000Z"
+  },
+  {
+    "id": "78aaf7ac83cf57fa",
+    "slug": "nice-beats-q3-2026-estimates-with-790-7-million-in-revenue-cuts-about-5-of-staff",
+    "title": "NICE beats Q3 2026 estimates with $790.7 million in revenue, cuts about 5% of staff",
+    "tags": [
+      "NICE"
+    ],
+    "source": "CryptoBriefing",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-11-29T15:09:08.000Z"
+  },
+  {
+    "id": "e4ec7f2321c88c5d",
+    "title": "Nvidia’s CEO return fails to resolve AI market challenges: Canaccord",
+    "summary": "Nvidia's unresolved AI market challenges under Huang's leadership may lead to increased scrutiny and potential strategic shifts.\nThe post Nvidia’s CEO return fails to resolve AI market challenges: Canaccord appeared first on Crypto Briefing.",
+    "hasSummary": true,
+    "link": "https://cryptobriefing.com/nvidias-ceo-return-fails-to-resolve-ai-market-challenges-canaccord/",
+    "source": "CryptoBriefing",
+    "tags": [
+      "Nvidia",
+      "Canaccord"
+    ],
+    "origin": "rss",
+    "pubDate": "2026-11-29T15:07:29.000Z",
+    "fetchedAt": "2026-11-29T18:01:27.405Z",
+    "isDuplicateOf": null,
+    "content": "Analyst firm Canaccord reports that Nvidia’s leadership under CEO Jensen Huang has not yet resolved ongoing challenges within the artificial intelligence market. Despite the return and guidance of the CEO, the company continues to face complex industry hurdles. Observers suggest this situation could prompt heightened scrutiny and potential strategic shifts for Nvidia moving forward as the competitive AI landscape evolves.",
+    "content_ta": "Nvidia நிறுவனத்தின் CEO Jensen Huang-ன் தலைமையின் கீழ் செயற்கை நுண்ணறிவு சந்தை சவால்கள் இன்னும் தீர்க்கப்படவில்லை என்று Canaccord ஆய்வகம் தெரிவித்துள்ளது. CEO-வின் வழிகாட்டுதல் இருந்தபோதிலும், நிறுவனம் தொடர்ச்சியான தொழில்துறை தடைகளை எதிர்கொள்கிறது. வளர்ந்து வரும் AI சந்தையில் நிறுவனத்திற்கு இது கூடுதல் கண்காணிப்பு மற்றும் சாத்தியமான மூலோபாய மாற்றங்களுக்கு வழிவகுக்கும் என்று பார்வையாளர்கள் கூறுகின்றனர்.",
+    "slug": "nvidia-s-ceo-return-fails-to-resolve-ai-market-challenges-canaccord"
+  },
+  {
+    "id": "5afdfd86ee41f560",
+    "slug": "binance-research-reports-7-5x-surge-in-ai-inference-demand-at-crypto-native-providers",
+    "title": "Binance Research reports 7.5x surge in AI inference demand at crypto-native providers",
     "tags": [
       "Binance",
       "Binance Research"
     ],
+    "source": "CryptoBriefing",
     "origin": "rss",
-    "pubDate": "2026-11-29T14:34:22.000Z",
-    "fetchedAt": "2026-11-29T15:01:44.510Z",
-    "isDuplicateOf": null,
-    "content": "Binance Research has reported a significant 7.5x increase in demand for AI inference at crypto-native providers. This notable surge underscores the expanding adoption and increasing importance of decentralized infrastructure in handling modern artificial intelligence processing tasks within the broader digital asset ecosystem.",
-    "content_ta": "Crypto-native providers-ൽ AI inference தேவையில் 7.5 மடங்கு பெரும் வளர்ச்சியை Binance Research அறிவித்துள்ளது. இந்த குறிப்பிடத்தக்க வளர்ச்சி, பரவலாக்கப்பட்ட உள்கட்டமைப்பு (decentralized infrastructure) செயற்கை நுண்ணறிவு செயலாக்க பணிகளில் அதிகளவில் பயன்படுத்தப்படுவதை வெளிப்படுத்துகிறது.",
-    "slug": "binance-research-reports-7-5x-surge-in-ai-inference-demand-at-crypto-native-providers"
+    "hasContent": true,
+    "pubDate": "2026-11-29T14:34:22.000Z"
   },
   {
     "id": "619a0240e4553029",
+    "slug": "a-mirrored-tabletop-left-two-ai-robot-controllers-unable-to-stack-blocks",
     "title": "A mirrored tabletop left two AI robot controllers unable to stack blocks",
-    "summary": "Two AI controllers each stacked blocks eight times in ten attempts without a mirror. Both went zero for ten on the mirrored surface.\nRead the full story on CryptoSlate\nUnderstand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
-    "hasSummary": true,
-    "link": "https://cryptoslate.com/a-mirrored-tabletop-left-two-ai-robot-controllers-unable-to-stack-blocks/",
-    "source": "CryptoSlate",
     "tags": [
       "CryptoSlate"
     ],
+    "source": "CryptoSlate",
     "origin": "rss",
-    "pubDate": "2026-11-29T14:10:41.000Z",
-    "fetchedAt": "2026-11-29T15:01:44.510Z",
-    "isDuplicateOf": null,
-    "content": "A recent test revealed that two AI robot controllers successfully stacked blocks most of the time under normal conditions. However, when placed on a mirrored tabletop, their performance dropped completely to zero successful attempts out of ten. This highlights how reflective surfaces can disrupt artificial intelligence spatial awareness and physical manipulation tasks.",
-    "content_ta": "சமீபத்திய சோதனையில், இரண்டு AI ரோபோ கன்ட்ரோலர்கள் சாதாரண சூழ்நிலைகளில் வெற்றிகரமாக பிளாக்குகளை அடுக்கின. ஆனால், பிரதிபலிக்கும் கண்ணாடி மேற்பரப்பில் வைக்கப்பட்டபோது, அவற்றின் செயல்திறன் முற்றிலும் குறைந்து தோல்வியடைந்தது. இது செயற்கை நுண்ணறிவின் இடஞ்சார்ந்த விழிப்புணர்வை பிரதிபலிப்பு பரப்புகள் எவ்வாறு பாதிக்கின்றன என்பதை வெளிப்படுத்துகிறது.",
-    "slug": "a-mirrored-tabletop-left-two-ai-robot-controllers-unable-to-stack-blocks"
+    "hasContent": true,
+    "pubDate": "2026-11-29T14:10:41.000Z"
   },
   {
     "id": "554db81ba97b9f55",
+    "slug": "fed-rate-hike-uncertainty-weighs-on-s-p-500-nasdaq-amid-market-declines",
     "title": "Fed rate hike uncertainty weighs on S&P 500, NASDAQ amid market declines",
-    "summary": "Market volatility may persist as Fed rate hike uncertainty impacts investor confidence, potentially hindering recovery in tech and broader equities.\nThe post Fed rate hike uncertainty weighs on S&P 500, NASDAQ amid market declines appeared first on Crypto Briefing.",
-    "hasSummary": true,
-    "link": "https://cryptobriefing.com/fed-rate-hike-uncertainty-weighs-on-sp-500-nasdaq-amid-market-declines/",
-    "source": "CryptoBriefing",
     "tags": [
       "Federal Reserve",
       "S&P 500",
       "NASDAQ"
     ],
+    "source": "CryptoBriefing",
     "origin": "rss",
-    "pubDate": "2026-11-29T14:02:30.000Z",
-    "fetchedAt": "2026-11-29T15:01:44.510Z",
-    "isDuplicateOf": null,
-    "content": "Uncertainty surrounding potential Federal Reserve rate hikes weighed heavily on the S&P 500 and NASDAQ, contributing to broader market declines. Investor confidence remains impacted by ongoing economic volatility, which could potentially hinder the recovery of tech stocks and the wider equity markets as traders navigate shifting monetary policy expectations.",
-    "content_ta": "பெடரல் ரிசர்வ் வட்டி விகித உயர்வு குறித்த நிச்சயமற்ற தன்மை S&P 500 மற்றும் NASDAQ குறியீடுகளை கடுமையாக பாதித்துள்ளது, இதனால் சந்தையில் சரிவு ஏற்பட்டுள்ளது. தொடரும் பொருளாதார நிலையற்ற தன்மை காரணமாக முதலீட்டாளர்களின் நம்பிக்கை பாதிக்கப்பட்டுள்ளது, இது தொழில்நுட்பப் பங்குகள் மற்றும் பரந்த பங்குச் சந்தைகளின் மீட்சியை தாமதப்படுத்தலாம்.",
-    "slug": "fed-rate-hike-uncertainty-weighs-on-s-p-500-nasdaq-amid-market-declines"
+    "hasContent": true,
+    "pubDate": "2026-11-29T14:02:30.000Z"
   },
   {
     "id": "2fb6169e37d77c37",
+    "slug": "gta-vi-s-snapmatic-app-offers-entertainment-and-unlocks-game-content",
     "title": "GTA VI’s Snapmatic app offers entertainment and unlocks game content",
-    "summary": "Snapmatic's integration in GTA VI enhances player engagement, potentially boosting its Game of the Year odds and market success.\nThe post GTA VI’s Snapmatic app offers entertainment and unlocks game content appeared first on Crypto Briefing.",
-    "hasSummary": true,
-    "link": "https://cryptobriefing.com/gta-vis-snapmatic-app-offers-entertainment-and-unlocks-game-content/",
-    "source": "CryptoBriefing",
     "tags": [
       "GTA VI"
     ],
+    "source": "CryptoBriefing",
     "origin": "rss",
-    "pubDate": "2026-11-29T14:02:25.000Z",
-    "fetchedAt": "2026-11-29T15:01:44.510Z",
-    "isDuplicateOf": null,
-    "content": "GTA VI features a revamped Snapmatic app that provides players with in-game entertainment and helps unlock various content. This social and photography feature enhances overall player engagement, potentially strengthening the highly anticipated title's market success and industry recognition upon release.",
-    "content_ta": "GTA VI-ல் உள்ள புதிய Snapmatic ஆப் வீரர்களுக்கு விளையாட்டிற்குள் பொழுதுபோக்கினை வழங்குவதோடு பல்வேறு உள்ளடக்கங்களையும் திறக்க உதவுகிறது. இந்த அம்சம் வீரர்களின் ஈடுதலை அதிகரித்து, விளையாட்டின் சந்தை வெற்றியை வலுப்படுத்தக் கூடும்.",
-    "slug": "gta-vi-s-snapmatic-app-offers-entertainment-and-unlocks-game-content"
+    "hasContent": true,
+    "pubDate": "2026-11-29T14:02:25.000Z"
   },
   {
     "id": "430a815449702620",
+    "slug": "uk-banking-customers-want-fca-oversight-of-ai-research-finds",
     "title": "UK Banking Customers Want FCA Oversight of AI, Research Finds",
-    "summary": "A survey of 1,027 UK banking customers finds 83% want FCA oversight of AI, while 40% think banks are adopting it too quickly.\nThe post UK Banking Customers Want FCA Oversight of AI, Research Finds appeared first on The Fintech Times.",
-    "hasSummary": true,
-    "link": "https://thefintechtimes.com/uk-banking-customers-want-fca-oversight-of-ai-research-finds/",
-    "source": "The Fintech Times",
     "tags": [
       "UK",
       "FCA"
     ],
+    "source": "The Fintech Times",
     "origin": "rss",
-    "pubDate": "2026-11-29T14:00:35.000Z",
-    "fetchedAt": "2026-11-29T15:01:44.510Z",
-    "isDuplicateOf": null,
-    "content": "A recent survey of UK banking customers reveals that a significant majority want regulatory oversight of artificial intelligence in the banking sector. The research shows that many consumers believe financial institutions are adopting new technologies too quickly. The findings highlight growing public demand for clear rules and protection as banks increasingly integrate artificial intelligence into their operations.",
-    "content_ta": "UK-ஐச் சேர்ந்த வங்கி வாடிக்கையாளர்களிடையே நடத்தப்பட்ட சமீபடுத்தப்பட்ட ஆய்வில், வங்கித்துறையில் பயன்படுத்தப்படும் artificial intelligence தொழில்நுட்பத்தின் மீது முறைசார்ந்த கண்காணிப்பு இருக்க வேண்டும் என்று பெரும்பான்மையானோர் விரும்புவது தெரியவந்துள்ளது. நிதி நிறுவனங்கள் புதிய தொழில்நுட்பங்களை மிகவும் வேகமாக நடைமுறைப்படுத்துவதாக பல நுகர்வோர் கருதுவதாகவும் அந்த ஆய்வின் முடிவுகள் காட்டுகின்றன.",
-    "slug": "uk-banking-customers-want-fca-oversight-of-ai-research-finds"
+    "hasContent": true,
+    "pubDate": "2026-11-29T14:00:35.000Z"
   },
   {
     "id": "ee70e48dd10cc13f",
+    "slug": "shiba-inu-dev-dispels-ryoshi-rumors-says-more-beyond-exit",
     "title": "Shiba Inu Dev Dispels Ryoshi Rumors, Says More Beyond Exit",
-    "summary": "Shiba Inu community figure argues that the story about Ryoshi was not being told accurately.",
-    "hasSummary": true,
-    "link": "https://u.today/shiba-inu-dev-dispels-ryoshi-rumors-says-more-beyond-exit",
-    "source": "U.Today",
     "tags": [
       "Shiba Inu"
     ],
+    "source": "U.Today",
     "origin": "rss",
-    "pubDate": "2026-11-29T14:00:34.000Z",
-    "fetchedAt": "2026-11-29T15:01:44.510Z",
-    "isDuplicateOf": null,
-    "content": "A prominent Shiba Inu community figure has recently spoken out to clarify rumors surrounding the mysterious founder, Ryoshi. The representative argued that the ongoing narrative about Ryoshi was not being told accurately to the public. Additionally, the update emphasized that there is much more happening beyond previous departures within the ecosystem, aiming to reassure the community and address the circulating speculation directly.",
-    "content_ta": "Shiba Inu-வின் முக்கிய சமூக நபர் ஒருவர், அதன் மர்மமான நிறுவனரான Ryoshi குறித்த வதந்திகளை தெளிவுபடுத்தியுள்ளார். Ryoshi பற்றிய தற்போதைய தகவல்கள் பொதுமக்களுக்கு சரியாகத் தெரிவிக்கப்படவில்லை என்று அவர் வாதிட்டார். மேலும், சமூகத்திற்கு உறுதியளிக்கும் வகையிலும் நிலவும் ஊகங்களுக்கு பதிலளிக்கும் வகையிலும், சுற்றுச்சூழல் அமைப்பில் கடந்த கால வெளியேற்றங்களுக்கு அப்பால் பல விஷயங்கள் நடந்து வருவதாக அந்த அறிவிப்பு வலியுறுத்தியது.",
-    "slug": "shiba-inu-dev-dispels-ryoshi-rumors-says-more-beyond-exit"
+    "hasContent": true,
+    "pubDate": "2026-11-29T14:00:34.000Z"
   },
   {
     "id": "2333cb8067c18c68",
@@ -563,268 +798,5 @@
     "origin": "rss",
     "hasContent": true,
     "pubDate": "2026-11-29T08:44:03.000Z"
-  },
-  {
-    "id": "251c2bc3481ff2f1",
-    "slug": "staking-ethereum-etfs-can-earn-investors-extra-income-but-getting-out-could-come-at-a-hidden-cost",
-    "title": "Staking Ethereum ETFs can earn investors extra income but getting out could come at a hidden cost",
-    "tags": [
-      "Ethereum"
-    ],
-    "source": "CryptoSlate",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-11-29T08:30:14.000Z"
-  },
-  {
-    "id": "d4bfb5ce04c64896",
-    "slug": "kioxia-partners-with-nvidia-to-challenge-south-korea-s-ai-memory-dominance",
-    "title": "Kioxia partners with Nvidia to challenge South Korea’s AI memory dominance",
-    "tags": [
-      "Kioxia",
-      "Nvidia",
-      "South Korea"
-    ],
-    "source": "CryptoBriefing",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-11-29T08:09:37.000Z"
-  },
-  {
-    "id": "5ee6b10622d4dbaf",
-    "slug": "binance-blockchain-week-panel-debates-whether-ai-agents-can-run-trading",
-    "title": "Binance Blockchain Week panel debates whether AI agents can run trading",
-    "tags": [
-      "Binance"
-    ],
-    "source": "CryptoBriefing",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-11-29T08:07:08.000Z"
-  },
-  {
-    "id": "499084c78913d2de",
-    "slug": "take-two-ceo-says-generative-ai-had-zero-part-in-building-gta-vi",
-    "title": "Take-Two CEO says generative AI had zero part in building GTA VI",
-    "tags": [
-      "Take-Two",
-      "GTA VI"
-    ],
-    "source": "CryptoBriefing",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-11-29T08:05:13.000Z"
-  },
-  {
-    "id": "0f54fc91cd3897f5",
-    "slug": "spacex-becomes-nvidia-s-top-customer-as-ai-spending-deepens",
-    "title": "SpaceX becomes Nvidia’s top customer as AI spending deepens",
-    "tags": [
-      "SpaceX",
-      "Nvidia"
-    ],
-    "source": "CryptoBriefing",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-11-29T07:35:23.000Z"
-  },
-  {
-    "id": "5ee53729e230d4d7",
-    "slug": "pakistan-sends-troops-to-saudi-arabia-amid-regional-security-concerns",
-    "title": "Pakistan sends troops to Saudi Arabia amid regional security concerns",
-    "tags": [
-      "Pakistan",
-      "Saudi Arabia"
-    ],
-    "source": "CryptoBriefing",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-11-29T06:57:34.000Z"
-  },
-  {
-    "id": "ef464b80aceaba61",
-    "slug": "liquid-hackers-break-80-day-silence-send-10-btc-through-coinjoin",
-    "title": "Liquid Hackers Break 80-Day Silence, Send 10 BTC Through CoinJoin",
-    "tags": [
-      "Liquid Network",
-      "Bitcoin",
-      "Galaxy Digital"
-    ],
-    "source": "U.Today",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-11-29T06:56:54.000Z"
-  },
-  {
-    "id": "b6d9451aab84d6ed",
-    "slug": "galaxy-research-head-questions-crypto-com-s-reserve-transparency",
-    "title": "Galaxy Research head questions Crypto.com’s reserve transparency",
-    "tags": [
-      "Galaxy Research",
-      "Crypto.com"
-    ],
-    "source": "CryptoBriefing",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-11-29T06:46:52.000Z"
-  },
-  {
-    "id": "d464f48fcf5e31d7",
-    "slug": "did-ai-crack-bitcoin-researcher-reveals-how-rumor-went-viral",
-    "title": "Did AI Crack Bitcoin? Researcher Reveals How Rumor Went Viral",
-    "tags": [
-      "Galaxy Digital",
-      "Alex Thorn",
-      "Bitcoin"
-    ],
-    "source": "U.Today",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-11-29T06:04:05.000Z"
-  },
-  {
-    "id": "426d73c8a619c209",
-    "slug": "us-bitcoin-cpi-falls-5-98-month-on-month-in-october",
-    "title": "US Bitcoin CPI falls 5.98% month-on-month in October",
-    "tags": [
-      "United States",
-      "Bitcoin"
-    ],
-    "source": "CryptoBriefing",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-11-29T05:33:28.000Z"
-  },
-  {
-    "id": "ab973ab338131f8c",
-    "slug": "ai-disruption-puts-private-equity-s-law-firm-deals-on-hold",
-    "title": "AI disruption puts private equity’s law firm deals on hold",
-    "tags": [],
-    "source": "CryptoBriefing",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-11-29T05:32:00.000Z"
-  },
-  {
-    "id": "50193eadcf0b0803",
-    "slug": "which-crypto-will-perform-best-in-december-3-ais-weigh-in",
-    "title": "Which Crypto Will Perform Best in December: 3 AIs Weigh In",
-    "tags": [
-      "Gemini",
-      "Perplexity"
-    ],
-    "source": "CryptoPotato",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-11-29T04:55:26.000Z"
-  },
-  {
-    "id": "ae3ad9814bf65e5e",
-    "slug": "wus-printed-circuit-targets-50-ai-revenue-share-by-2027",
-    "title": "WUS Printed Circuit targets 50% AI revenue share by 2027",
-    "tags": [
-      "WUS Printed Circuit"
-    ],
-    "source": "CryptoBriefing",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-11-29T04:41:39.000Z"
-  },
-  {
-    "id": "34d787fc3eef6b6d",
-    "slug": "tsmc-s-fifth-phoenix-expansion-phase-adds-a-south-campus-to-its-arizona-chip-site",
-    "title": "TSMC’s fifth Phoenix expansion phase adds a south campus to its Arizona chip site",
-    "tags": [
-      "TSMC",
-      "United States",
-      "Arizona",
-      "Phoenix"
-    ],
-    "source": "CryptoBriefing",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-11-29T04:10:27.000Z"
-  },
-  {
-    "id": "510168c68e9275a7",
-    "slug": "yi-he-posts-support-for-jensen-huang-amid-nvidia-stock-slide",
-    "title": "Yi He posts support for Jensen Huang amid Nvidia stock slide",
-    "tags": [
-      "Yi He",
-      "Jensen Huang",
-      "Nvidia"
-    ],
-    "source": "CryptoBriefing",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-11-29T04:04:45.000Z"
-  },
-  {
-    "id": "042cd8916ac56695",
-    "slug": "samsung-readies-its-first-humanoid-robot-for-a-ces-debut",
-    "title": "Samsung readies its first humanoid robot for a CES debut",
-    "tags": [
-      "Samsung",
-      "Consumer Electronics Show"
-    ],
-    "source": "CryptoBriefing",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-11-29T03:54:13.000Z"
-  },
-  {
-    "id": "5a628cc4eab236c2",
-    "slug": "house-gop-report-warns-us-firms-are-leaning-on-chinese-ai-models",
-    "title": "House GOP report warns US firms are leaning on Chinese AI models",
-    "tags": [
-      "United States",
-      "China"
-    ],
-    "source": "CryptoBriefing",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-11-29T03:05:39.000Z"
-  },
-  {
-    "id": "f29f0a2139e18f8f",
-    "slug": "injective-goes-live-on-o1-exchange-putting-inj-in-front-of-400-000-beta-users",
-    "title": "Injective goes live on o1 Exchange, putting INJ in front of 400,000 beta users",
-    "tags": [
-      "Injective",
-      "o1 Exchange",
-      "INJ"
-    ],
-    "source": "CryptoBriefing",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-11-29T02:35:22.000Z"
-  },
-  {
-    "id": "5128da6aac40881a",
-    "slug": "huawei-partners-with-phlexing-technology-to-build-homegrown-chip-design-tools",
-    "title": "Huawei partners with Phlexing Technology to build homegrown chip design tools",
-    "tags": [
-      "Huawei",
-      "Phlexing Technology",
-      "China"
-    ],
-    "source": "CryptoBriefing",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-11-29T02:11:50.000Z"
-  },
-  {
-    "id": "a64935181b9b8400",
-    "slug": "nomura-cuts-nvidia-s-2026-rubin-chip-forecast-raises-2027-outlook-on-spacex-demand",
-    "title": "Nomura cuts Nvidia’s 2026 Rubin chip forecast, raises 2027 outlook on SpaceX demand",
-    "tags": [
-      "Nomura",
-      "Nvidia",
-      "SpaceX"
-    ],
-    "source": "CryptoBriefing",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-11-29T01:50:54.000Z"
   }
 ]
