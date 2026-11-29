@@ -1,11 +1,198 @@
 [
   {
-    "id": "9eb6734db6d32ac3",
-    "title": "Hackers Drain $5.7 Million From POTS Money, Sending IBS Token to Near Zero",
-    "summary": "Key takeaways An exploit at BNB Chain protocol POTS Money drained about $5.7 million in USDT from the IBS/USDT liquidity pool on PancakeSwap. Blockaid says a privileged governance account minted one billion new IBS tokens, which were then sold into the pool. IBS, designed to hold a minimum value of $1, fell to roughly $0.00000008 within an hour. Locked liquidity did not help: it stops LP withdrawals, not trades against the pool with newly minted tokens. How the account was accessed is unclear, and no verified reimbursement plan has been published. The POTS Money exploit has drained approximately $5.7 million in USDT from a liquidity pool on BNB Chain, sending the protocol’s IBS token plunging to near zero. Blockchain security firm Blockaid flagged the incident early Sunday, November 29, after identifying unusual token issuance involving an account with elevated governance permissions. The newly created tokens were exchanged for USDT held in the protocol’s liquidity pool. The incident follows the recent Kava Lend exploit, which exposed a separate vulnerability in DeFi collateral accounting. For IBS holders, the collapse raises an uncomfortable question about a token that was designed to maintain a minimum value of $1: what happens when the system responsible for managing its supply becomes the source of the problem? One Billion New Tokens and Millions in Missing Liquidity Blockaid identified the incident at 04:59 UTC, reporting that a “privileged governance account” had been used to create one billion IBS tokens. On-chain monitoring platform Lookonchain subsequently reported approximately $5.71 million in USDT proceeds, linking the activity to a transaction on BscScan. The damage was concentrated in the IBS/USDT market on PancakeSwap. Rather than simply stealing existing IBS from investors’ wallets, the reported exploit involved creating new supply and exchanging it for stablecoins already held in the pool. The distinction matters because the value lost is not limited to the tokens created during the incident. Existing holders were left with an asset whose main source of trading liquidity had been severely depleted. IBS was trading at approximately $0.00000008 at 05:48 UTC on Sunday. Time What happened 04:59 UTC Blockaid flags a privileged governance account minting one billion IBS tokens Shortly after New IBS is sold into the IBS/USDT pool on PancakeSwap for about $5.71M in USDT 05:48 UTC IBS trades at roughly $0.00000008 Timeline of the POTS Money exploit on Sunday, November 29, based on early reports. Data: Blockaid, Lookonchain, CoinGecko. Visualization: NewsBTC. Why Locked Liquidity Couldn’t Protect IBS POTS Money describes itself as a decentralized bond issuance protocol. IBS, its algorithmic token, was designed around collateral reserves and a mechanism intended to support a minimum price. The incident exposes a limitation that is easy to overlook when assessing DeFi projects. Locking liquidity can prevent the owner of liquidity provider tokens from directly withdrawing the underlying reserves. It does not, however, prevent those reserves from being exchanged through normal trading activity. When a token’s supply expands dramatically without corresponding economic backing, the price support that investors thought they had can disappear. A token can have millions of dollars in locked liquidity and still be vulnerable if the rules governing its issuance are not adequately protected. The strength of the liquidity lock is only part of the security equation. NewsBTC covered a related risk earlier this month when the Fusionist ACE bridge exploit involved the issuance of unbacked tokens. While the underlying systems differ, both incidents illustrate the financial consequences of excessive minting privileges. Security Audit Flagged Minting Risks Months Before the Exploit A historical record from blockchain security auditor CertiK listed an audit of POTS Money as being in progress, with findings undergoing remediation. More importantly, the risks associated with privileged accounts had been identified months before Sunday’s incident. A security audit by ScaleBit dated March 23 flagged centralization concerns, including unlimited minting permissions, and recommended introducing multisignature controls and a timelock. The finding was marked as partially fixed. ScaleBit identified partially resolved centralization risks involving privileged accounts and token minting permissions. Source: ScaleBit, March 2026. An audit may cover the implementation of a smart contract without eliminating every risk associated with the accounts authorized to operate it. Private key security, governance controls and restrictions on token issuance remain important even when the underlying code has been reviewed. Whether the same permissions flagged by ScaleBit were involved in Sunday’s exploit remains unconfirmed. It is also unclear how the privileged account was accessed or whether another failure within the protocol was responsible. Can IBS Holders Recover Their Funds? Security researchers have reportedly identified a wallet associated with the extracted USDT, but identifying funds on a blockchain is not the same as recovering them. A credible recovery plan would need to establish how much collateral remains available, whether the affected minting permissions have been disabled and how legitimate IBS balances will be treated. The full financial impact on individual investors also remains unknown. The amount removed from a liquidity pool should not automatically be treated as the sum of all customer losses. No verified reimbursement plan was available in the sources reviewed for this report. For IBS holders, the immediate priority is to avoid unofficial compensation and recovery links while awaiting authenticated information from the project. Restoring a token’s quoted market price may be possible. Restoring confidence in the rules governing its supply is likely to be a considerably harder task.",
+    "id": "2333cb8067c18c68",
+    "slug": "high-voter-turnout-expected-in-spanish-election-amid-hyperpolitics-era",
+    "title": "High voter turnout expected in Spanish election amid “hyperpolitics” era",
+    "tags": [
+      "Spain"
+    ],
+    "source": "CryptoBriefing",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-11-29T13:24:21.000Z"
+  },
+  {
+    "id": "d2482351533c9b66",
+    "slug": "bitcoin-lightning-fix-targets-funds-routing-nodes-could-lose-after-a-crash",
+    "title": "Bitcoin Lightning fix targets funds routing nodes could lose after a crash",
+    "tags": [
+      "Bitcoin",
+      "Lightning Network",
+      "CryptoSlate"
+    ],
+    "source": "CryptoSlate",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-11-29T13:20:06.000Z"
+  },
+  {
+    "id": "2292f2998a156f74",
+    "slug": "crypto-atm-kiosks-face-potential-january-deadline-in-massachusetts-report",
+    "title": "Crypto ATM kiosks face potential January deadline in Massachusetts: Report",
+    "tags": [
+      "Massachusetts"
+    ],
+    "source": "Cointelegraph",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-11-29T13:18:00.000Z"
+  },
+  {
+    "id": "8378abd05103994e",
+    "slug": "tether-holds-132-billion-in-us-debt-a-russian-investor-owns-a-stake",
+    "title": "Tether Holds $132 Billion in US Debt. A Russian Investor Owns a Stake",
+    "tags": [
+      "Tether",
+      "United States"
+    ],
+    "source": "BeInCrypto",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-11-29T13:15:50.000Z"
+  },
+  {
+    "id": "c79201088fec600b",
+    "slug": "cooling-memory-prices-could-ease-costs-for-taiwan-s-ai-server-giants",
+    "title": "Cooling memory prices could ease costs for Taiwan’s AI server giants",
+    "tags": [
+      "Taiwan"
+    ],
+    "source": "CryptoBriefing",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-11-29T12:50:56.000Z"
+  },
+  {
+    "id": "75f3dd063f58dcd3",
+    "slug": "tsmc-says-its-dresden-fab-is-on-track-for-mass-production-by-end-of-2027",
+    "title": "TSMC says its Dresden fab is on track for mass production by end of 2027",
+    "tags": [
+      "TSMC",
+      "Dresden",
+      "Europe"
+    ],
+    "source": "CryptoBriefing",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-11-29T12:49:16.000Z"
+  },
+  {
+    "id": "24eac00c1c1abf2d",
+    "slug": "bitcoin-wallet-wakes-up-after-16-years-fueling-quantum-attack-fears",
+    "title": "Bitcoin Wallet Wakes Up After 16 Years, Fueling Quantum Attack Fears",
+    "tags": [
+      "Bitcoin"
+    ],
+    "source": "BeInCrypto",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-11-29T12:48:54.000Z"
+  },
+  {
+    "id": "3953a5ea1aa6db5d",
+    "title": "Apple tipped as TSMC’s first A14 customer for 2028 production",
+    "summary": "Apple's early adoption of TSMC's A14 node could enhance its competitive edge in performance and efficiency, impacting industry dynamics.\nThe post Apple tipped as TSMC’s first A14 customer for 2028 production appeared first on Crypto Briefing.",
     "hasSummary": true,
-    "link": "https://www.newsbtc.com/crypto-news/bnb-chain-exploit-pots-money-ibs-token/",
-    "source": "NewsBTC",
+    "link": "https://cryptobriefing.com/tsmc-a14-chips-apple-2028-production/",
+    "source": "CryptoBriefing",
+    "tags": [
+      "Apple",
+      "TSMC"
+    ],
+    "origin": "rss",
+    "pubDate": "2026-11-29T12:48:47.000Z",
+    "fetchedAt": "2026-11-29T13:51:30.896Z",
+    "isDuplicateOf": null,
+    "content": "Apple is reportedly positioned to become the first customer for TSMC's upcoming A14 production node, slated for 2028. This early adoption could significantly boost Apple's competitive advantage in device performance and energy efficiency, potentially reshaping industry standards and market dynamics for semiconductor manufacturing.",
+    "content_ta": "2028-ல் தொடங்கும் TSMC-யின் வரவிருக்கும் A14 உற்பத்தித் திட்டத்திற்கு Apple நிறுவனம்தான் முதல் வாடிக்கையாளராக இருக்கும் என்று கூறப்பட்டுள்ளது. இந்த முந்தைய தத்தெடுப்பு சாதனம் செயல்திறன் மற்றும் ஆற்றல் திறனில் Apple-ன் போட்டி நன்மையை கணிசமாக உயர்த்தக்கூடும்.",
+    "slug": "apple-tipped-as-tsmc-s-first-a14-customer-for-2028-production"
+  },
+  {
+    "id": "0e37d9444ddf97a8",
+    "slug": "binance-founder-cz-blasts-outrageously-false-netflix-ftx-show-the-altruists",
+    "title": "Binance founder CZ blasts ‘outrageously false’ Netflix FTX show ‘The Altruists’",
+    "tags": [
+      "Binance",
+      "Changpeng Zhao",
+      "Netflix",
+      "Bangkok"
+    ],
+    "source": "CoinDesk",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-11-29T12:43:57.000Z"
+  },
+  {
+    "id": "544ecbd70243be59",
+    "title": "Grayscale’s Hyperliquid Staking ETF marks HYPE’s second birthday as the largest fund of its kind",
+    "summary": "Grayscale's dominance in Hyperliquid ETFs highlights growing institutional interest in blockchain staking, influencing future fund strategies.\nThe post Grayscale’s Hyperliquid Staking ETF marks HYPE’s second birthday as the largest fund of its kind appeared first on Crypto Briefing.",
+    "hasSummary": true,
+    "link": "https://cryptobriefing.com/grayscale-hyperliquid-staking-etf-largest-fund/",
+    "source": "CryptoBriefing",
+    "tags": [
+      "Grayscale",
+      "Hyperliquid"
+    ],
+    "origin": "rss",
+    "pubDate": "2026-11-29T12:35:14.000Z",
+    "fetchedAt": "2026-11-29T13:51:30.896Z",
+    "isDuplicateOf": null,
+    "content": "Grayscale has launched its Hyperliquid Staking ETF, coinciding with HYPE's second birthday. The fund has quickly become the largest of its kind, reflecting a strong shift in institutional interest toward blockchain staking. This milestone underscores growing institutional adoption and is expected to shape future investment strategies within the cryptocurrency sector.",
+    "content_ta": "Grayscale நிறுவனம் தனது Hyperliquid Staking ETF-ஐ அறிமுகப்படுத்தியுள்ளது. HYPE இன் இரண்டாவது பிறந்தநாளைக் குறிக்கும் வகையில் தொடங்கப்பட்டுள்ள இந்த நிதி, இந்த வகையில் மிகப்பெரிய நிதியாக உருவெடுத்துள்ளது. பிளாக்சைன் ஸ்டேக்கிங் மீதான நிறுவனங்களின் வளர்ந்து வரும் ஆர்வத்தை இது பிரதிபலிக்கிறது.",
+    "slug": "grayscale-s-hyperliquid-staking-etf-marks-hype-s-second-birthday-as-the-largest-fund-of-its-kind"
+  },
+  {
+    "id": "b34c767462ce7515",
+    "title": "Bitcoin trades at a discount on Coinbase for 50 of 57 weeks, CryptoQuant data shows",
+    "summary": "US investors' cautious stance on Bitcoin, reflected in sustained discounts, signals potential shifts in global crypto market dynamics.\nThe post Bitcoin trades at a discount on Coinbase for 50 of 57 weeks, CryptoQuant data shows appeared first on Crypto Briefing.",
+    "hasSummary": true,
+    "link": "https://cryptobriefing.com/bitcoin-coinbase-discount-50-of-57-weeks/",
+    "source": "CryptoBriefing",
+    "tags": [
+      "Bitcoin",
+      "Coinbase",
+      "CryptoQuant",
+      "United States"
+    ],
+    "origin": "rss",
+    "pubDate": "2026-11-29T12:34:03.000Z",
+    "fetchedAt": "2026-11-29T13:51:30.896Z",
+    "isDuplicateOf": null,
+    "content": "Data from CryptoQuant reveals that Bitcoin has traded at a price discount on the Coinbase exchange for 50 out of 57 weeks. This prolonged trend highlights a cautious stance among US investors toward the leading cryptocurrency. Observers note that such sustained discount patterns can reflect broader shifts in sentiment and liquidity across the global crypto market.",
+    "content_ta": "CryptoQuant-ன் தரவுகளின்படி, Coinbase எக்ஸ்சேஞ்சில் Bitcoin கடந்த 57 வாரங்களில் 50 வாரங்கள் தள்ளுபடி விலையிலேயே வர்த்தகம் செய்யப்பட்டுள்ளது. US முதலீட்டாளர்களின் இந்த எச்சரிக்கையான போக்கு உலகளாவிய crypto சந்தை இயக்கத்தில் சாத்தியமான மாற்றங்களைக் குறிக்கிறது.",
+    "slug": "bitcoin-trades-at-a-discount-on-coinbase-for-50-of-57-weeks-cryptoquant-data-shows"
+  },
+  {
+    "id": "6a301ffb22c7e716",
+    "slug": "very-important-48-hours-for-bitcoin-analysts-map-the-make-or-break-levels",
+    "title": "‘Very Important 48 Hours’ for Bitcoin: Analysts Map the Make-or-Break Levels",
+    "tags": [
+      "Bitcoin"
+    ],
+    "source": "CryptoPotato",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-11-29T12:30:54.000Z"
+  },
+  {
+    "id": "21909d6ae9559259",
+    "slug": "how-will-nvidia-stock-react-as-jensen-huang-faces-congress-this-week",
+    "title": "How Will Nvidia Stock React as Jensen Huang Faces Congress This Week?",
+    "tags": [
+      "Nvidia",
+      "Jensen Huang",
+      "China",
+      "United States"
+    ],
+    "source": "BeInCrypto",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-11-29T12:09:33.000Z"
+  },
+  {
+    "id": "9eb6734db6d32ac3",
+    "slug": "hackers-drain-5-7-million-from-pots-money-sending-ibs-token-to-near-zero",
+    "title": "Hackers Drain $5.7 Million From POTS Money, Sending IBS Token to Near Zero",
     "tags": [
       "BNB Chain",
       "POTS Money",
@@ -15,69 +202,48 @@
       "ScaleBit",
       "CertiK"
     ],
+    "source": "NewsBTC",
     "origin": "rss",
-    "pubDate": "2026-11-29T11:53:54.000Z",
-    "fetchedAt": "2026-11-29T12:01:50.634Z",
-    "isDuplicateOf": null,
-    "content": "An exploit at BNB Chain protocol POTS Money drained about $5.7 million in USDT from a PancakeSwap liquidity pool. Security firm Blockaid reported that a privileged governance account minted one billion new IBS tokens, which were then sold into the pool. This unexpected supply surge caused the IBS token to crash to nearly zero. The incident highlights ongoing security risks regarding privileged minting permissions in DeFi protocols.",
-    "content_ta": "BNB Chain ப்ரோட்டோகால் ஆன POTS Money-ல் ஏற்பட்ட ஒரு பாதுகாப்பு குறைபாடு காரணமாக, PancakeSwap-ல் உள்ள ஒரு லிக்யூடிட்டி பூலில் இருந்து சுமார் $5.7 மில்லியன் மதிப்பிலான USDT திருடப்பட்டது. ஒரு சிறப்பு கவர்னன்ஸ் கணக்கு மூலம் ஒரு பில்லியன் புதிய IBS டோக்கன்கள் உருவாக்கப்பட்டு, அவை பூலில் விற்கப்பட்டதாக செக்யூரிட்டி நிறுவனமான Blockaid தெரிவித்துள்ளது. இந்த எதிர்பாராத டோக்கன் வெளியீட்டால் IBS டோக்கன் மதிப்பு சுழியத்திற்கு அருகில் சரிந்தது. DeFi ப்ரோட்டோகால்களில் உள்ள பாதுகாப்பு அபாயங்களை இந்தச் சம்பவம் வெளிச்சம் போட்டுக் காட்டுகிறது.",
-    "slug": "hackers-drain-5-7-million-from-pots-money-sending-ibs-token-to-near-zero"
+    "hasContent": true,
+    "pubDate": "2026-11-29T11:53:54.000Z"
   },
   {
     "id": "99d49fa3373a87ef",
+    "slug": "why-bitcoin-core-users-need-a-fresh-backup-after-first-time-wallet-encryption",
     "title": "Why Bitcoin Core users need a fresh backup after first-time wallet encryption",
-    "summary": "The development-branch change highlights why wallets encrypted after creation need a fresh backup to recover funds at newly derived addresses.\nRead the full story on CryptoSlate\nUnderstand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
-    "hasSummary": true,
-    "link": "https://cryptoslate.com/why-bitcoin-core-users-need-a-fresh-backup-after-first-time-wallet-encryption/",
-    "source": "CryptoSlate",
     "tags": [
       "Bitcoin Core",
       "Bitcoin"
     ],
+    "source": "CryptoSlate",
     "origin": "rss",
-    "pubDate": "2026-11-29T11:20:25.000Z",
-    "fetchedAt": "2026-11-29T12:01:50.634Z",
-    "isDuplicateOf": null,
-    "content": "Bitcoin Core users who encrypt their wallet for the first time need to create a fresh backup. A recent development-branch change highlights that wallets encrypted after creation require this new backup to properly recover funds located at newly derived addresses. This ensures users do not lose access to their cryptocurrency assets.",
-    "content_ta": "முதல்முறையாக தங்கள் வாலட்டை என்கிரிப்ட் செய்யும் Bitcoin Core பயனர்கள் புதிய பேக்கப் ஒன்றை உருவாக்க வேண்டும். உருவாக்கப்பட்ட பிறகு என்கிரிப்ட் செய்யப்படும் வாலட்டுகளில் புதிய முகவரிகளில் உள்ள ஃபண்டுகளை மீட்க இந்த புதிய பேக்கப் அவசியமானது என்பதை சமீபத்திய டெவலப்மென்ட்-பிராஞ்ச் மாற்றம் காட்டுகிறது.",
-    "slug": "why-bitcoin-core-users-need-a-fresh-backup-after-first-time-wallet-encryption"
+    "hasContent": true,
+    "pubDate": "2026-11-29T11:20:25.000Z"
   },
   {
     "id": "319bd317ceea6d1e",
+    "slug": "solana-s-yakovenko-bets-endgame-on-public-key-ai-can-t-fake",
     "title": "Solana's Yakovenko Bets Endgame on Public Key 'AI Can't Fake'",
-    "summary": "As AI threatens traditional bank identity checks, Solana's co-founder pitches cheap block space and cryptographic keys for global finance.",
-    "hasSummary": true,
-    "link": "https://u.today/solanas-yakovenko-bets-endgame-on-public-key-ai-cant-fake",
-    "source": "U.Today",
     "tags": [
       "Solana"
     ],
+    "source": "U.Today",
     "origin": "rss",
-    "pubDate": "2026-11-29T11:00:45.000Z",
-    "fetchedAt": "2026-11-29T12:01:50.634Z",
-    "isDuplicateOf": null,
-    "content": "As artificial intelligence advances and threatens traditional banking identity verification methods, Solana co-founder Yakovenko has proposed a new approach. He advocates using cheap blockchain block space and cryptographic public keys to secure global finance, presenting a reliable solution against sophisticated AI fraud that modern identity checks cannot easily fake.",
-    "content_ta": "செயற்கை நுண்ணறிவு வளர்ச்சியடைந்து பாரம்பரிய வங்கி அடையாள சரிபார்ப்பு முறைகளுக்கு அச்சுறுத்தலாக மாறிவரும் நிலையில், Solana இணை நிறுவனர் Yakovenko ஒரு புதிய தீர்வை முன்மொழிந்துள்ளார். நவீன அடையாள சோதனைகளால் எளிதில் ஏமாற்ற முடியாத அதிநவீன AI மோசடிகளுக்கு எதிராக, மலிவான பிளாக்செயின் பிளாக் இடத்தையும் கிரிப்டோகிராஃபிக் பப்ளிக் கீகளையும் பயன்படுத்தி உலகளாவிய நிதியைப் பாதுகாக்க அவர் வாதிடுகிறார்.",
-    "slug": "solana-s-yakovenko-bets-endgame-on-public-key-ai-can-t-fake"
+    "hasContent": true,
+    "pubDate": "2026-11-29T11:00:45.000Z"
   },
   {
     "id": "be0c2cfa625d3328",
+    "slug": "fei-fei-li-says-keeping-ai-out-of-warfare-is-not-realistic",
     "title": "Fei-Fei Li says keeping AI out of warfare is not realistic",
-    "summary": "AI's inevitable role in warfare underscores the urgent need for ethical frameworks to guide its military applications and mitigate risks.\nThe post Fei-Fei Li says keeping AI out of warfare is not realistic appeared first on Crypto Briefing.",
-    "hasSummary": true,
-    "link": "https://cryptobriefing.com/fei-fei-li-ai-warfare-inevitable/",
-    "source": "CryptoBriefing",
     "tags": [
       "Fei-Fei Li",
       "Crypto Briefing"
     ],
+    "source": "CryptoBriefing",
     "origin": "rss",
-    "pubDate": "2026-11-29T10:53:43.000Z",
-    "fetchedAt": "2026-11-29T12:01:50.634Z",
-    "isDuplicateOf": null,
-    "content": "Prominent expert Fei-Fei Li stated that keeping artificial intelligence out of warfare is not realistic. This inevitable integration of AI in military applications highlights the urgent necessity to establish strong ethical frameworks to manage risks and guide its use responsibly.",
-    "content_ta": "Fei-Fei Li, AI-யை போர்க்களத்திலிருந்து முழுமையாக விலக்கி வைப்பது நடைமுறை சாத்தியமற்றது என்று தெரிவித்துள்ளார். ராணுவ பயன்பாடுகளில் AI-ன் தவிர்க்க முடியாத பங்கைச் சுட்டிக்காட்டியுள்ள அவர், ஆபங்களைக் குறைக்க முறையான நெறிமுறை கட்டமைப்புகளை உருவாக்குவது அவசியமானது என்றும் குறிப்பிட்டுள்ளார்.",
-    "slug": "fei-fei-li-says-keeping-ai-out-of-warfare-is-not-realistic"
+    "hasContent": true,
+    "pubDate": "2026-11-29T10:53:43.000Z"
   },
   {
     "id": "e55886b6fb0e68d8",
@@ -642,181 +808,5 @@
     "origin": "rss",
     "hasContent": true,
     "pubDate": "2026-11-29T00:30:10.000Z"
-  },
-  {
-    "id": "c5667e23c452d33f",
-    "slug": "world-liberty-financial-sells-eth-and-meth-to-repay-debt-cuts-wlfi-liquidation-risk",
-    "title": "World Liberty Financial sells ETH and mETH to repay debt, cuts WLFI liquidation risk",
-    "tags": [
-      "World Liberty Financial",
-      "ETH",
-      "mETH",
-      "WLFI"
-    ],
-    "source": "CryptoBriefing",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-11-29T00:05:14.000Z"
-  },
-  {
-    "id": "2bc090e8e0f05694",
-    "slug": "gamers-use-claude-to-port-leaked-gta-vi-to-pc-amid-take-two-crackdown",
-    "title": "Gamers use Claude to port leaked GTA VI to PC amid Take-Two crackdown",
-    "tags": [
-      "Claude",
-      "GTA VI",
-      "Take-Two"
-    ],
-    "source": "CryptoBriefing",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-11-28T22:52:05.000Z"
-  },
-  {
-    "id": "3e80b30383f28f1c",
-    "slug": "spain-holds-early-general-election-as-right-wing-coalition-eyes-majority",
-    "title": "Spain holds early general election as right-wing coalition eyes majority",
-    "tags": [
-      "Spain",
-      "European Union"
-    ],
-    "source": "CryptoBriefing",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-11-28T22:42:23.000Z"
-  },
-  {
-    "id": "90b2d1c08382568c",
-    "slug": "new-york-bans-ai-toys-that-form-emotional-relationships-with-children",
-    "title": "New York bans AI toys that form emotional relationships with children",
-    "tags": [
-      "New York"
-    ],
-    "source": "CryptoSlate",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-11-28T22:30:17.000Z"
-  },
-  {
-    "id": "979c35aa3883f3dc",
-    "slug": "russian-venture-capitalist-revealed-as-multibillion-dollar-stakeholder-in-tether-ft",
-    "title": "Russian venture capitalist revealed as multibillion-dollar stakeholder in Tether: FT",
-    "tags": [
-      "Tether",
-      "Kaspersky Lab",
-      "Russia"
-    ],
-    "source": "The Block",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-11-28T22:09:15.000Z"
-  },
-  {
-    "id": "1a64ed978e73ae49",
-    "slug": "teaching-an-ai-to-translate-into-lao-broke-its-thai-translations",
-    "title": "Teaching an AI to translate into Lao broke its Thai translations",
-    "tags": [
-      "Together AI",
-      "Laos",
-      "Thailand"
-    ],
-    "source": "CryptoSlate",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-11-28T21:30:09.000Z"
-  },
-  {
-    "id": "044e9f7791b8fad5",
-    "slug": "claude-ai-could-be-censoring-and-sabotaging-your-work",
-    "title": "Claude AI Could Be Censoring and Sabotaging Your Work",
-    "tags": [
-      "Cardano",
-      "Charles Hoskinson",
-      "Claude AI",
-      "Anthropic"
-    ],
-    "source": "BeInCrypto",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-11-28T21:19:39.000Z"
-  },
-  {
-    "id": "fc4a6bfbe66317f5",
-    "slug": "singapore-regulator-speeds-up-approval-of-non-traditional-retail-funds",
-    "title": "Singapore Regulator Speeds Up Approval of Non-Traditional Retail Funds",
-    "tags": [
-      "Singapore",
-      "Monetary Authority of Singapore"
-    ],
-    "source": "Crowdfund Insider",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-11-28T20:57:10.000Z"
-  },
-  {
-    "id": "1b52592ab23ecfaa",
-    "slug": "ibm-targets-2029-for-fault-tolerant-quantum-computing-with-starling",
-    "title": "IBM targets 2029 for fault-tolerant quantum computing with Starling",
-    "tags": [
-      "IBM"
-    ],
-    "source": "CryptoBriefing",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-11-28T20:56:20.000Z"
-  },
-  {
-    "id": "f65c756bb204e99b",
-    "slug": "binance-hackers-have-moved-600m-through-thorchain-report",
-    "title": "Binance Hackers Have Moved $600M Through THORChain: Report",
-    "tags": [
-      "Binance",
-      "THORChain",
-      "Chad Barraford"
-    ],
-    "source": "CryptoPotato",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-11-28T20:37:23.000Z"
-  },
-  {
-    "id": "ecd923890f589a8d",
-    "slug": "wlfi-plunges-to-record-low-as-trump-backed-project-props-up-loan-on-protocol-co-founded-by-its-cto",
-    "title": "WLFI plunges to record low as Trump-backed project props up loan on protocol co-founded by its CTO",
-    "tags": [
-      "WLFI",
-      "Binance",
-      "USD1",
-      "Donald Trump"
-    ],
-    "source": "The Block",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-11-28T20:33:47.000Z"
-  },
-  {
-    "id": "4ef090746c76a986",
-    "slug": "trump-media-s-bitcoin-counts-for-just-53-cents-on-the-dollar-under-its-debt-agreement",
-    "title": "Trump Media’s Bitcoin counts for just 53 cents on the dollar under its debt agreement",
-    "tags": [
-      "Trump Media & Technology Group",
-      "Bitcoin"
-    ],
-    "source": "CryptoSlate",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-11-28T20:30:43.000Z"
-  },
-  {
-    "id": "95e582affa0fdd04",
-    "slug": "credit-risk-in-software-sector-surges-as-loan-yields-hit-13",
-    "title": "Credit risk in software sector surges as loan yields hit 13%",
-    "tags": [
-      "Crypto Briefing"
-    ],
-    "source": "CryptoBriefing",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-11-28T20:20:26.000Z"
   }
 ]
