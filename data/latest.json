@@ -1,22 +1,449 @@
 [
   {
-    "id": "ba4e29ca024f5cca",
-    "title": "Multipolitan Raises $2m Pre-Seed to Launch Local Mobility App",
-    "summary": "The ADGM-incorporated startup closed the EmergentX-led round at a $25m pre-money valuation ahead of a December consumer app launch.\nThe post Multipolitan Raises $2m Pre-Seed to Launch Local Mobility App appeared first on The Fintech Times.",
+    "id": "084813e392a80d6f",
+    "title": "Sumsub and Sphinx Bring Audit-Ready AI Investigations to Compliance Teams",
+    "summary": "Sumsub, the first AI-powered trust infrastructure platform, today announced a partnership with Sphinx, the company building browser-native compliance agents for financial institutions, to connect frontline onboarding and risk detection with back-end resolution. The end-to-end integration pairs Sumsub’s verification and screening technology with Sphinx’s AI compliance agents covering the full compliance lifecycle, from identity screening at onboarding to audit-ready alert resolution.\nCompliance screening at banks and fintechs requires teams to review large volumes of alerts, investigate potential risks, and document their findings. As these workloads grow, institutions often need to expand their analyst teams or outsource reviews to third-party providers. The partnership lets institutions handle growing alert volumes without either. Sumsub provides identity verification, onboarding and AML screening, while Sphinx's AI compliance agents investigate alerts, resolve false positives, and escalate potential risks for further review.\nSphinx's browser-native agents operate directly within the systems compliance teams already use, navigating interfaces and carrying out investigative tasks much like a human analyst. They gather information from internal records and external sources, including media and watchlists, and document their actions and findings in an audit trail. When a case needs to be escalated, they draft the Suspicious Activity Report (SAR) with the evidence attached and, once an analyst signs off, file it with the relevant regulator in dozens of jurisdictions.\n“For years, the industry has focused on getting better at detecting risk, and detection has improved dramatically. The harder problem now is what comes after: every alert has to be investigated, decided and defended to a regulator,” said Christian Nunez, Senior Partnerships Manager at Sumsub. “That’s where compliance programs slow down and growth stalls. By connecting our verification and screening with Sphinx’s investigative agents, we’re closing that gap, so our clients can scale onboarding knowing each alert will be resolved quickly and consistently, with a clear audit trail behind it.”\n“Most AI in compliance stops at a risk score. A score doesn’t close a case, and it doesn’t hold up in front of an examiner,” said Alexandre Berkovic, CEO of Sphinx. “Our agents pick up every alert Sumsub raises, investigate it the way a senior analyst would, and return a decision with every step and every piece of evidence on the record. That’s what lets compliance teams keep up with growth without hiring in step with it.”\nThe solution is live for joint customers and is deployed in production across 10 countries. Customers typically go live in a week or less, with no engineering work on their side. It is designed for banks, fintechs, crypto platforms and credit unions seeking to streamline compliance operations, including onboarding reviews, AML investigations and ongoing monitoring.\nThrough its proprietary Interpretable Agentic Framework, Sphinx documents investigative steps and the evidence behind its decisions, allowing compliance teams and examiners to review each outcome. The framework was built from the outset to meet model risk management expectations under SR 11-7, and Sphinx’s KYC, KYB and transaction monitoring agents have been independently validated by Sia Partners.\nNoYesArtificial Intelligence01 Dec, 2026",
     "hasSummary": true,
-    "link": "https://thefintechtimes.com/multipolitan-raises-2m-pre-seed-to-launch-lobal-mobility-app/",
+    "link": "https://financialit.net/news/artificial-intelligence/sumsub-and-sphinx-bring-audit-ready-ai-investigations-compliance-teams",
+    "source": "Financial IT",
+    "tags": [
+      "Sumsub",
+      "Sphinx",
+      "Sia Partners"
+    ],
+    "origin": "rss",
+    "pubDate": "2026-12-01T08:45:31.000Z",
+    "fetchedAt": "2026-12-01T09:01:39.645Z",
+    "isDuplicateOf": null,
+    "content": "Sumsub has partnered with Sphinx to integrate its verification and screening technology with Sphinx's AI compliance agents. The collaboration aims to help financial institutions handle growing alert volumes, investigate potential risks, and streamline audit-ready investigations from onboarding to resolution without expanding analyst teams.",
+    "content_ta": "Sumsub மற்றும் Sphinx நிறுவனங்கள் இணைந்து, Sumsub-ன் சரிபார்ப்பு தொழில்நுட்பத்தை Sphinx-ன் AI இணக்க முகவர்களுடன் (compliance agents) ஒருங்கிணைத்துள்ளன. நிதி நிறுவனங்கள் வளர்ந்து வரும் எச்சரிக்கை அளவுகளைக் கையாளவும், சாத்தியமான ஆபத்துகளை ஆராயவும், ஆன்-போர்டிங் முதல் தீர்வு வரை தணிக்கைக்குத் தயாரான விசாரணைகளை நெறிப்படுத்தவும் இந்தக் கூட்டு உதவுகிறது.",
+    "slug": "sumsub-and-sphinx-bring-audit-ready-ai-investigations-to-compliance-teams"
+  },
+  {
+    "id": "784667b157208c5a",
+    "title": "When AI Takes Over Routine FinCrime Work, How Do Analysts Learn to Make the Hard Decisions?",
+    "summary": "The case for automating routine FinCrime work is straightforward. Technology can process large volumes of information, identify patterns, prioritise cases and reduce the amount of repetitive activity handled manually. \nBut there is a consequence firms need to think about alongside the efficiency gains. \nRoutine work has historically been part of how FinCrime analysts learn. \nJunior analysts do not become experienced investigators simply by completing training and reading policy. They build judgement over time by working through cases, recognising recurring patterns, seeing exceptions, making decisions and learning where their initial interpretation was wrong. \nAs more straightforward work moves into automated systems, some of that development pathway may begin to disappear. \nNexus AML recently surveyed 100 senior FinCrime professionals about analyst development, automation and training. 81% said they were concerned about a future shortage of experienced operational judgement if junior development opportunities continue to narrow. \nThat creates an important question for financial institutions. If analysts spend less time on the routine cases that once helped build their experience, how do firms prepare them for the harder decisions that remain? \nAutomation changes the work left for humans \nAI does not remove the need for human judgement in FinCrime. In many cases, it changes where that judgement is required. \nAI and automation in FinCrime can help identify unusual activity, organise information or recommend an outcome. The analyst may then need to decide whether that recommendation makes sense when viewed against customer behaviour, ownership, source of funds, jurisdictional exposure or other available evidence. \nThese are not necessarily simple decisions. \nA transaction pattern can look suspicious in isolation but may become understandable once the wider customer context is considered. Equally, an apparently reasonable automated recommendation can overlook an important piece of evidence or give too much weight to the wrong indicator. \nThe human role increasingly becomes one of interpretation, challenge and accountability. \nThat makes experience more important, not less. \nYet 71% of respondents to our survey said junior analysts do not receive sufficiently broad exposure to different customers, structures and risks. Automation could make that exposure even less predictable if routine activity increasingly disappears from the analyst queue. \nFirms need to design experience rather than wait for it \nTraditionally, development has depended heavily on whatever work happens to arrive. \nThat means two analysts can spend the same amount of time in a role while building very different levels of experience. One may encounter complex ownership structures, difficult escalations and unusual transaction behaviour. Another may spend much of the same period working through relatively similar cases. \nThe problem becomes more significant when rare but important scenarios are involved. Waiting for the right case to appear in production is not an effective training strategy. \nSimulation training offers firms a way to take greater control.\nInstead of relying on live queues to provide the right experience at the right time, organisations can deliberately expose analysts to the situations they need to practise. \n90% of respondents said development should become more deliberately sequenced or responsive to areas where analysts need additional experience. \nA simulation programme can start with common cases, introduce exceptions and competing indicators, and progressively move towards more difficult investigations. Rare or high-risk scenarios can be included intentionally rather than left to chance. \nAnalysts can investigate information, decide what evidence matters, apply policy, make a decision and document their rationale before being responsible for the equivalent decision in production. \nTraining for an AI-enabled FinCrime function \nSimulation can also prepare analysts for a task that is likely to become increasingly important: challenging AI. \nAn analyst can be presented with the underlying case information alongside an automated recommendation. Sometimes the recommendation should be correct. In other cases, it should contain a weak assumption, overlook evidence or reach the wrong conclusion. \nThe objective is to test whether the analyst independently understands the case rather than simply accepting the system output. \nThis is fundamentally different from testing whether someone remembers a rule. \nIt assesses whether they can investigate, interpret uncertainty, identify missing information and defend the decision they ultimately make. \nIt also gives firms a more useful measure of readiness. Instead of assuming experience from time served or training completed, performance can be assessed across decision quality, investigation, evidence use, rationale and escalation. \nAs FinCrime operations become more automated, firms should not try to preserve manual work simply because it once provided analysts with experience. \nThey need to replace its developmental value. \nThe opportunity is to move from experience acquired largely by chance to experience built deliberately, preparing analysts not for the work technology is taking away, but for the harder decisions it leaves behind. \n \nYes#financialcrimeRob CutlerManaging Director NexusAML01 Dec, 2026Bill Makes Cents",
+    "hasSummary": true,
+    "link": "https://financialit.net/blog/financialcrime/when-ai-takes-over-routine-fincrime-work-how-do-analysts-learn-make-hard",
+    "source": "Financial IT",
+    "tags": [
+      "Nexus AML"
+    ],
+    "origin": "rss",
+    "pubDate": "2026-12-01T08:29:41.000Z",
+    "fetchedAt": "2026-12-01T09:01:39.645Z",
+    "isDuplicateOf": null,
+    "content": "As artificial intelligence automates routine financial crime tasks, industry professionals worry about a growing shortage of experienced analysts. While technology handles repetitive work, junior analysts lose essential learning opportunities. A recent Nexus AML survey shows widespread concern over future operational judgment. Financial institutions are urged to adopt deliberate training methods, such as simulations, to prepare analysts for complex investigations and to critically evaluate automated recommendations.",
+    "content_ta": "செயற்கை நுண்ணறிவு மூலம் வழக்கமான நிதி முறைகேடு தடுப்பு பணிகள் தானியங்கு மயமாக்கப்பட்டு வருவதால், அனுபவம் வாய்ந்த ஆய்வாளர்களின் பற்றாக்குறை குறித்து நிபுணர்கள் கவலை தெரிவித்துள்ளனர். தொழில்நுட்பம் எளிய பணிகளை கையாள்வதால், ஜூனியர் ஆய்வாளர்களுக்கு கற்றல் வாய்ப்புகள் குறைகின்றன. Nexus AML நடத்திய சமீபத்திய ஆய்வு இந்த கவலையை வெளிப்படுத்தியுள்ளது. சிக்கலான விசாரணைகளுக்காக ஆய்வாளர்களைத் தயார்படுத்தவும், தானியங்கு பரிந்துரைகளை மதிப்பிடவும் சிமுலேஷன் போன்ற முறையான பயிற்சித் திட்டங்களை நிறுவனங்கள் செயல்படுத்த வேண்டும்.",
+    "slug": "when-ai-takes-over-routine-fincrime-work-how-do-analysts-learn-to-make-the-hard-decisions"
+  },
+  {
+    "id": "9277f3169817b048",
+    "slug": "google-resets-gemini-usage-quota-on-antigravity-and-trims-its-model-menu",
+    "title": "Google resets Gemini usage quota on Antigravity and trims its model menu",
+    "tags": [
+      "Google",
+      "Gemini",
+      "Antigravity"
+    ],
+    "source": "CryptoBriefing",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-01T08:25:40.000Z"
+  },
+  {
+    "id": "135863e610bad0d5",
+    "slug": "trump-media-borrows-450m-against-bitcoin-to-repay-convertible-debt",
+    "title": "Trump Media borrows $450M against Bitcoin to repay convertible debt",
+    "tags": [
+      "Trump Media",
+      "Bitcoin"
+    ],
+    "source": "Cointelegraph",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-01T08:25:07.000Z"
+  },
+  {
+    "id": "75261395a46155f5",
+    "title": "‘Big Short’ Investor Michael Burry Shorts Apple, Costco and JPMorgan Among 10 Stocks He Calls the ‘Generals’",
+    "summary": "The investor who famously called the 2008 housing crash has shorted 10 widely held stocks he says Wall Street treats as too safe to fail, including Apple, Costco and JPMorgan Chase. Michael Burry laid out the trades in a November 30th post on his Cassandra Unchained Substack. The short positions are in Costco Wholesale (COST), […]\nThe post ‘Big Short’ Investor Michael Burry Shorts Apple, Costco and JPMorgan Among 10 Stocks He Calls the ‘Generals’ appeared first on The Daily Hodl.",
+    "hasSummary": true,
+    "link": "https://dailyhodl.com/2026/12/01/big-short-investor-michael-burry-shorts-apple-costco-and-jpmorgan-among-10-stocks-he-calls-the-generals/",
+    "source": "The Daily Hodl",
+    "tags": [
+      "Michael Burry",
+      "Apple",
+      "Costco",
+      "JPMorgan Chase"
+    ],
+    "origin": "rss",
+    "pubDate": "2026-12-01T08:24:26.000Z",
+    "fetchedAt": "2026-12-01T09:01:39.645Z",
+    "isDuplicateOf": null,
+    "content": "Famous 'Big Short' investor Michael Burry has taken short positions against 10 widely held stocks, including Apple, Costco, and JPMorgan Chase. Burry revealed these trades in a November post on his Substack. He described these targeted companies as 'Generals' that Wall Street treats as too safe to fail.",
+    "content_ta": "புகழ்பெற்ற 'Big Short' முதலீட்டாளர் Michael Burry, Apple, Costco மற்றும் JPMorgan Chase உள்ளிட்ட 10 முன்னணி பங்குகளுக்கு எதிராக குறுகிய நிலைப்பாடுகளை (short positions) எடுத்துள்ளார். நவம்பர் மாதம் தனது Substack தளத்தில் இந்த வர்த்தகங்களை அவர் வெளிப்படுத்தினார். வால் ஸ்ட்ரீட் ஒருபோதும் தோற்கடிக்க முடியாதவை என நம்பும் இந்த நிறுவனங்களை அவர் 'Generals' என்று வர்ணித்துள்ளார்.",
+    "slug": "big-short-investor-michael-burry-shorts-apple-costco-and-jpmorgan-among-10-stocks-he-calls-the"
+  },
+  {
+    "id": "51505ba77f16676e",
+    "slug": "bitcoin-just-had-its-worst-month-since-june-2022-after-23-november-plunge",
+    "title": "Bitcoin Just Had Its Worst Month Since June 2022 After 23% November Plunge",
+    "tags": [
+      "Bitcoin",
+      "CoinGlass"
+    ],
+    "source": "CryptoPotato",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-01T08:22:13.000Z"
+  },
+  {
+    "id": "b1344c09cebcc43b",
+    "title": "USDA Cyberattack Disrupts Farmer Payment Systems for More Than Two Weeks: Report",
+    "summary": "The U.S. Department of Agriculture has taken numerous applications offline after a cybersecurity incident, disrupting financial tools used to pay farmers. The department’s Cybersecurity and Privacy Operations Center uncovered the incident, which required its Information Services Division to reset all database passwords across environments and caused the application outages, reports Nextgov/FCW. Employees have reported outages […]\nThe post USDA Cyberattack Disrupts Farmer Payment Systems for More Than Two Weeks: Report appeared first on The Daily Hodl.",
+    "hasSummary": true,
+    "link": "https://dailyhodl.com/2026/12/01/usda-cyberattack-disrupts-farmer-payment-systems-for-more-than-two-weeks-report/",
+    "source": "The Daily Hodl",
+    "tags": [
+      "USDA",
+      "United States"
+    ],
+    "origin": "rss",
+    "pubDate": "2026-12-01T08:21:13.000Z",
+    "fetchedAt": "2026-12-01T09:01:39.645Z",
+    "isDuplicateOf": null,
+    "content": "A recent cyberattack on the USDA has disrupted key farmer payment systems and financial applications for over two weeks. The cybersecurity incident was uncovered by the department's Cybersecurity and Privacy Operations Center, prompting the Information Services Division to reset database passwords across environments and take multiple critical applications offline.",
+    "content_ta": "USDA-ல் ஏற்பட்ட ஒரு சமீபத்திய சைபர் தாக்குதல், விவசாயிகளுக்கான கட்டண முறைகள் மற்றும் நிதி பயன்பாடுகளை இரண்டு வாரங்களுக்கும் மேலாக முடக்கியுள்ளது. இந்த சைபர் பாதுகாப்பு சம்பவத்தை Cybersecurity and Privacy Operations Center கண்டறிந்தது, இதன் காரணமாக Information Services Division அனைத்து தரவுத்தள கடவுச்சொற்களையும் மீட்டமைக்க வேண்டிய கட்டாயம் ஏற்பட்டது மற்றும் பல பயன்பாடுகள் துண்டிக்கப்பட்டன.",
+    "slug": "usda-cyberattack-disrupts-farmer-payment-systems-for-more-than-two-weeks-report"
+  },
+  {
+    "id": "969aa2b4be2802a5",
+    "slug": "malaysia-s-first-bitcoin-etf-lets-investors-trade-100-units-but-direct-redemptions-require-50-000",
+    "title": "Malaysia’s first Bitcoin ETF lets investors trade 100 units but direct redemptions require 50,000",
+    "tags": [
+      "Malaysia",
+      "Bitcoin",
+      "Halogen"
+    ],
+    "source": "CryptoSlate",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-01T08:20:14.000Z"
+  },
+  {
+    "id": "7dad735a9a582607",
+    "slug": "alibaba-linked-apex-and-aivres-tied-to-more-than-10-billion-in-ai-hardware-deals",
+    "title": "Alibaba-linked Apex and Aivres tied to more than $10 billion in AI hardware deals",
+    "tags": [
+      "Alibaba",
+      "Apex",
+      "Aivres",
+      "United States"
+    ],
+    "source": "CryptoBriefing",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-01T08:18:34.000Z"
+  },
+  {
+    "id": "c1b0cb2a748cf7f0",
+    "slug": "megaspeed-approves-about-13-billion-in-ai-equipment-and-data-center-contracts",
+    "title": "Megaspeed approves about $13 billion in AI equipment and data center contracts",
+    "tags": [
+      "Megaspeed",
+      "United States"
+    ],
+    "source": "CryptoBriefing",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-01T08:09:18.000Z"
+  },
+  {
+    "id": "5bbcd3c442efee75",
+    "slug": "general-catalyst-puts-500-million-behind-aries-global-s-buy-and-hold-software-strategy",
+    "title": "General Catalyst puts $500 million behind Aries Global’s buy-and-hold software strategy",
+    "tags": [
+      "General Catalyst",
+      "Aries Global"
+    ],
+    "source": "CryptoBriefing",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-01T08:08:12.000Z"
+  },
+  {
+    "id": "6a4e4400413c475c",
+    "slug": "bitcoin-etfs-lost-a-record-6-2-billion-which-two-altcoins-escaped",
+    "title": "Bitcoin ETFs Lost a Record $6.2 Billion: Which Two Altcoins Escaped?",
+    "tags": [
+      "Bitcoin",
+      "NEAR Protocol",
+      "Hedera"
+    ],
+    "source": "BeInCrypto",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-01T07:38:36.000Z"
+  },
+  {
+    "id": "1c2768b035fe3cee",
+    "slug": "morgan-stanley-says-the-s-p-500-correction-is-over-and-lifts-its-12-month-target-to-8-700",
+    "title": "Morgan Stanley says the S&P 500 correction is over and lifts its 12-month target to 8,700",
+    "tags": [
+      "Morgan Stanley",
+      "S&P 500",
+      "Crypto Briefing"
+    ],
+    "source": "CryptoBriefing",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-01T07:37:02.000Z"
+  },
+  {
+    "id": "b71cd26e2b9dc322",
+    "title": "Ethereum Adds Nearly 200K Addresses in a Day as Wallets Hit 215M: Can ETH Price Catch Up?",
+    "summary": "The post Ethereum Adds Nearly 200K Addresses in a Day as Wallets Hit 215M: Can ETH Price Catch Up? appeared first on Coinpedia Fintech News\nEthereum’s network is expanding even as its token struggles to regain momentum. The blockchain crossed 215 million non-empty wallets on November 27, while nearly 200,000 new addresses appeared in a single day just two days earlier. The growth marks a notable acceleration in network participation during a period of weaker prices. For ETH investors, however, …",
+    "hasSummary": true,
+    "link": "https://coinpedia.org/price-analysis/ethereum-adds-nearly-200k-addresses-in-a-day-as-wallets-hit-215m-can-eth-price-catch-up/",
+    "source": "Coinpedia",
+    "tags": [
+      "Ethereum"
+    ],
+    "origin": "rss",
+    "pubDate": "2026-12-01T07:36:37.000Z",
+    "fetchedAt": "2026-12-01T09:01:39.645Z",
+    "isDuplicateOf": null,
+    "content": "Ethereum network growth has accelerated significantly, with total non-empty wallets crossing 215 million. The blockchain recently added nearly 200,000 new addresses in a single day. This surge in network participation and user adoption comes even as the ETH token struggles to regain upward price momentum, leaving investors wondering if the price will eventually catch up to the network's expansion.",
+    "content_ta": "Ethereum நெட்வொர்க் வளர்ச்சி கணிசமாக வேகமெடுத்துள்ளது, மொத்த நான்-எம்டி வாலட்டுகள் 215 மில்லியனைக் கடந்துள்ளன. பிளாக்செயின் சமீபத்தில் ஒரே நாளில் கிட்டத்தட்ட 200,000 புதிய அட்ரஸ்களைச் சேர்த்தது. ETH டோக்கன் விலை உயர்வை மீட்டெடுக்கப் போராடும் நிலையிலும், நெட்வொர்க்கில் இந்த பயனர் ஈடுபாடு அதிகரித்துள்ளது முதலீட்டாளர்களின் கவனத்தை ஈர்த்துள்ளது.",
+    "slug": "ethereum-adds-nearly-200k-addresses-in-a-day-as-wallets-hit-215m-can-eth-price-catch-up"
+  },
+  {
+    "id": "48e07cdb3a5b329e",
+    "slug": "why-bitcoin-s-recovery-is-being-capped-by-recent-buyers-analyst",
+    "title": "Why Bitcoin’s Recovery Is Being Capped by Recent Buyers: Analyst",
+    "tags": [
+      "Bitcoin"
+    ],
+    "source": "CryptoPotato",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-01T07:32:21.000Z"
+  },
+  {
+    "id": "66effb405886d7ab",
+    "slug": "south-african-crypto-investors-remain-locked-out-five-days-after-easycrypto-security-breach",
+    "title": "South African crypto investors remain locked out five days after EasyCrypto security breach",
+    "tags": [
+      "EasyCrypto",
+      "EasyEquities",
+      "South Africa"
+    ],
+    "source": "CryptoSlate",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-01T07:30:46.000Z"
+  },
+  {
+    "id": "5421137eebb37b22",
+    "slug": "wsts-raises-2026-chip-market-forecast-to-1-8-trillion-as-memory-sales-surge",
+    "title": "WSTS raises 2026 chip market forecast to $1.8 trillion as memory sales surge",
+    "tags": [
+      "World Semiconductor Trade Statistics"
+    ],
+    "source": "CryptoBriefing",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-01T07:21:59.000Z"
+  },
+  {
+    "id": "f2de230c4f80f30a",
+    "slug": "us-10-year-bond-yield-could-by-early-2027",
+    "title": "US 10-year bond yield could by early 2027",
+    "tags": [
+      "United States"
+    ],
+    "source": "CryptoBriefing",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-01T07:00:40.000Z"
+  },
+  {
+    "id": "7288625ae8df53a5",
+    "title": "UK Cyber Guidance: Specialists Point to Identity and Cryptography",
+    "summary": "The Bank of England, PRA and FCA have proposed new cyber resilience guidance. Specialists who responded say prevention, identity and cryptography matter most.\nThe post UK Cyber Guidance: Specialists Point to Identity and Cryptography appeared first on The Fintech Times.",
+    "hasSummary": true,
+    "link": "https://thefintechtimes.com/uk-cyber-guidance-specialists-point-to-identity-and-cryptography/",
     "source": "The Fintech Times",
+    "tags": [
+      "Bank of England",
+      "PRA",
+      "FCA",
+      "United Kingdom"
+    ],
+    "origin": "rss",
+    "pubDate": "2026-12-01T07:00:28.000Z",
+    "fetchedAt": "2026-12-01T09:01:39.645Z",
+    "isDuplicateOf": null,
+    "content": "The Bank of England, PRA, and FCA have proposed new cyber resilience guidance for the financial sector. Industry specialists responding to the consultation highlighted prevention, identity management, and cryptography as the most critical focus areas for ensuring long-term digital security and operational stability across the United Kingdom.",
+    "content_ta": "Bank of England, PRA மற்றும் FCA ஆகியவை புதிய cyber resilience guidance-ஐ முன்மொழிந்துள்ளன. இந்த ஆலோசனைக் கூட்டத்திற்கு பதிலளித்த நிபுணர்கள், டிஜிட்டல் பாதுகாப்பு மற்றும் செயல்பாட்டு ஸ்திரத்தன்மையை உறுதி செய்வதில் prevention, identity management மற்றும் cryptography ஆகியவை மிகவும் முக்கியமான கவனம் செலுத்த வேண்டிய பகுதிகள் என்று சுட்டிக்காட்டினர்.",
+    "slug": "uk-cyber-guidance-specialists-point-to-identity-and-cryptography"
+  },
+  {
+    "id": "e81a21b1ce208919",
+    "slug": "south-korean-gaming-giant-netmarble-teams-up-with-kakao-to-build-stablecoin-payment-ecosystem-for",
+    "title": "South Korean gaming giant Netmarble teams up with Kakao to build stablecoin payment ecosystem for games",
+    "tags": [
+      "Netmarble",
+      "Kakao",
+      "South Korea"
+    ],
+    "source": "The Block",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-01T06:53:44.000Z"
+  },
+  {
+    "id": "58de13be77e6f36c",
+    "slug": "micron-readies-35-16-billion-buyback-as-chips-act-limits-expire-dec-9",
+    "title": "Micron readies $35.16 billion buyback as CHIPS Act limits expire Dec. 9",
+    "tags": [
+      "Micron"
+    ],
+    "source": "CryptoBriefing",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-01T06:37:19.000Z"
+  },
+  {
+    "id": "247a532d05ce7c46",
+    "slug": "two-us-data-center-sites-set-to-outgun-all-of-europe-on-ai-compute-by-end-of-2026",
+    "title": "Two US data center sites set to outgun all of Europe on AI compute by end of 2026",
+    "tags": [
+      "United States",
+      "Europe"
+    ],
+    "source": "CryptoBriefing",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-01T06:29:06.000Z"
+  },
+  {
+    "id": "777abcf812b02211",
+    "slug": "ngk-commits-206-5-billion-to-lift-chip-equipment-parts-capacity-by-about-70",
+    "title": "NGK commits ¥206.5 billion to lift chip-equipment parts capacity by about 70%",
+    "tags": [
+      "NGK",
+      "Japan"
+    ],
+    "source": "CryptoBriefing",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-01T06:21:30.000Z"
+  },
+  {
+    "id": "e59b4caca04e27da",
+    "slug": "house-democrats-seek-broader-prediction-market-ban-for-top-officials",
+    "title": "House Democrats seek broader prediction market ban for top officials",
+    "tags": [
+      "United States",
+      "House Democrats"
+    ],
+    "source": "The Block",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-01T06:21:02.000Z"
+  },
+  {
+    "id": "ba4efcdd7d9717e5",
+    "slug": "aave-raises-etherfi-s-borrowing-limit-by-64-but-liquidity-covers-just-30-of-its-unused-capacity",
+    "title": "Aave raises EtherFi’s borrowing limit by 64% but liquidity covers just 30% of its unused capacity",
+    "tags": [
+      "Aave",
+      "EtherFi",
+      "WETH"
+    ],
+    "source": "CryptoSlate",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-01T06:20:07.000Z"
+  },
+  {
+    "id": "73d595bebba3ce7a",
+    "title": "Stablecoin Supply Drops 5.4% to $279.26B as Liquidity Contracts",
+    "summary": "The post Stablecoin Supply Drops 5.4% to $279.26B as Liquidity Contracts appeared first on Coinpedia Fintech News\nTable of contentsWhy Stablecoins Act as Crypto’s Base MoneyIssuer Breakdown: Who Redeemed and Who Held SteadyChain-by-Chain Breakdown: Ethereum vs. Tron and SolanaWhat Drove Redemptions: Liquidity Drain and Exchange FlowsRecovery Scenarios: What Stablecoin Supply Must Do NextScenario 1: Liquidity Expansion (Bullish Recovery)Scenario 2: Sideways Stabilization (Range-Bound Market)Scenario 3: Extended Liquidity Contraction (Bearish Continuation) Total stablecoin supply …",
+    "hasSummary": true,
+    "link": "https://coinpedia.org/research-report/stablecoin-supply-drops-5-4-to-279-26b-as-liquidity-contracts/",
+    "source": "Coinpedia",
+    "tags": [
+      "Ethereum",
+      "Tron",
+      "Solana"
+    ],
+    "origin": "rss",
+    "pubDate": "2026-12-01T06:18:42.000Z",
+    "fetchedAt": "2026-12-01T09:01:39.645Z",
+    "isDuplicateOf": null,
+    "content": "The total stablecoin supply has dropped by 5.4% to $279.26B as market liquidity contracts. This decline reflects broader shifts in liquidity, exchange flows, and redemptions across major blockchain networks including Ethereum, Tron, and Solana. Market observers are analyzing whether this contraction will lead to a bearish continuation, a range-bound market stabilization, or a future liquidity expansion recovery.",
+    "content_ta": "சந்தை பணப்புழக்கம் சுருங்கி வருவதால், மொத்த stablecoin வழங்கல் 5.4% குறைந்து $279.26B ஆக சரிந்துள்ளது. இந்த வீழ்ச்சியானது Ethereum, Tron மற்றும் Solana உள்ளிட்ட முக்கிய பிளாக்சைன் நெட்வொர்க்குகளில் பணப்புழக்கம் மற்றும் பரிமாற்ற ஓட்டங்களில் ஏற்பட்ட மாற்றங்களை பிரதிபலிக்கிறது.",
+    "slug": "stablecoin-supply-drops-5-4-to-279-26b-as-liquidity-contracts"
+  },
+  {
+    "id": "74cccccb94693d40",
+    "title": "FDIC Warns Congress: Who Will Pay If a Stablecoin Bank Fails?",
+    "summary": "The post FDIC Warns Congress: Who Will Pay If a Stablecoin Bank Fails? appeared first on Coinpedia Fintech News\nWhat happens if a stablecoin bank fails, and who pays the bill? FDIC Chair Travis Hill says America’s new stablecoin law has not clearly answered that question. This forces the agency to handle a failed stablecoin bank without a clear source of funding.  He is now urging Congress to fix the issue before the GENIUS …",
+    "hasSummary": true,
+    "link": "https://coinpedia.org/news/fdic-warns-congress-who-will-pay-if-a-stablecoin-bank-fails/",
+    "source": "Coinpedia",
+    "tags": [
+      "FDIC",
+      "Travis Hill",
+      "United States"
+    ],
+    "origin": "rss",
+    "pubDate": "2026-12-01T06:09:32.000Z",
+    "fetchedAt": "2026-12-01T09:01:39.645Z",
+    "isDuplicateOf": null,
+    "content": "FDIC Chair Travis Hill has warned Congress that America's new stablecoin legislation leaves it unclear who will pay if a stablecoin bank fails. This gap prevents the agency from having a designated funding source to handle potential failures. Hill is urging lawmakers to address this issue before moving forward.",
+    "content_ta": "Stablecoin bank திவாலானால் யார் நஷ்ட ஈடு வழங்குவது என்பது புதிய stablecoin சட்டத்தில் தெளிவாகக் குறிப்பிடப்படவில்லை என்று FDIC Chair Travis Hill கங்கிரஸுக்கு எச்சரித்துள்ளார். இதனால் இதுபோன்ற தோல்விகளைச் சமாளிக்க முறையான நிதி ஆதாரம் இல்லாமல் agency தவிக்கிறது. உடனடியாக இந்த சிக்கலுக்குத் தீர்வு காணுமாறு அவர் வலியுறுத்தியுள்ளார்.",
+    "slug": "fdic-warns-congress-who-will-pay-if-a-stablecoin-bank-fails"
+  },
+  {
+    "id": "2368c1cc6ea53b2d",
+    "slug": "xpeng-now-runs-every-car-on-its-own-turing-chip-and-wants-to-sell-it-to-rivals",
+    "title": "Xpeng now runs every car on its own Turing chip, and wants to sell it to rivals",
+    "tags": [
+      "Xpeng"
+    ],
+    "source": "CryptoBriefing",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-01T06:07:37.000Z"
+  },
+  {
+    "id": "3b94f946b787cc8a",
+    "slug": "sumitomo-chemical-commits-over-jpy50-billion-to-photoresist-expansion-as-ai-chip-demand-climbs",
+    "title": "Sumitomo Chemical commits over JPY50 billion to photoresist expansion as AI chip demand climbs",
+    "tags": [
+      "Sumitomo Chemical"
+    ],
+    "source": "CryptoBriefing",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-01T06:06:53.000Z"
+  },
+  {
+    "id": "ba4e29ca024f5cca",
+    "slug": "multipolitan-raises-2m-pre-seed-to-launch-local-mobility-app",
+    "title": "Multipolitan Raises $2m Pre-Seed to Launch Local Mobility App",
     "tags": [
       "Multipolitan",
       "EmergentX"
     ],
+    "source": "The Fintech Times",
     "origin": "rss",
-    "pubDate": "2026-12-01T06:00:28.000Z",
-    "fetchedAt": "2026-12-01T06:01:25.750Z",
-    "isDuplicateOf": null,
-    "content": "Multipolitan, an ADGM-incorporated startup, has successfully raised $2 million in a pre-seed funding round. Led by EmergentX, the round valued the company at $25 million pre-money. The capital will support the upcoming December consumer launch of its local mobility app, aimed at expanding its service offerings.",
-    "content_ta": "ADGM-ஐ தளமாகக் கொண்ட Multipolitan ஸ்டார்ட்அப் நிறுவனம், தனது pre-seed நிதி திரட்டல் சுற்றில் $2 மில்லியன் உயர்த்தியுள்ளது. EmergentX தலைமையில் நடைபெற்ற இந்த முதலீட்டு சுற்றில், நிறுவனத்தின் pre-money மதிப்பு $25 மில்லியனாக நிர்ணயிக்கப்பட்டது. இந்த நிதி டிசம்பர் மாதம் அறிமுகமாகவுள்ள உள்ளூர் mobility செயலியின் பயன்பாட்டுக்கு உதவும்.",
-    "slug": "multipolitan-raises-2m-pre-seed-to-launch-local-mobility-app"
+    "hasContent": true,
+    "pubDate": "2026-12-01T06:00:28.000Z"
   },
   {
     "id": "f0323e4b0659330d",
@@ -77,21 +504,15 @@
   },
   {
     "id": "8a787c8ed7d3fa26",
+    "slug": "gitex-global-2026-maps-sovereign-data-and-ai-infrastructure-shifts",
     "title": "GITEX GLOBAL 2026 Maps Sovereign Data and AI Infrastructure Shifts",
-    "summary": "GITEX GLOBAL 2026 will spotlight the infrastructure powering the AI economy, with major cloud and data providers showcasing advances in AI sovereignty, governed data, data centres and high-speed networks.\nThe post GITEX GLOBAL 2026 Maps Sovereign Data and AI Infrastructure Shifts appeared first on The Fintech Times.",
-    "hasSummary": true,
-    "link": "https://thefintechtimes.com/gitex-global-2026-maps-sovereign-data-and-ai-infrastructure-shifts/",
-    "source": "The Fintech Times",
     "tags": [
       "GITEX GLOBAL"
     ],
+    "source": "The Fintech Times",
     "origin": "rss",
-    "pubDate": "2026-12-01T05:01:42.000Z",
-    "fetchedAt": "2026-12-01T06:01:25.750Z",
-    "isDuplicateOf": null,
-    "content": "GITEX GLOBAL 2026 is set to highlight the critical infrastructure driving the global AI economy. Major cloud and data providers will showcase significant advancements in AI sovereignty, governed data management, advanced data centres, and high-speed networks, focusing on how governments and enterprises secure their digital futures.",
-    "content_ta": "GITEX GLOBAL 2026 மாநாடானது உலகளாவிய AI பொருளாதாரத்தை இயக்கும் முக்கிய உள்கட்டமைப்புகளை சிறப்பித்துக் காட்ட உள்ளது. முக்கிய கிளவுட் மற்றும் டேட்டா நிறுவனங்கள் AI இறையாண்மை, கட்டுப்படுத்தப்பட்ட தரவு மேலாண்மை, மேம்பட்ட டேட்டா சென்டர்கள் மற்றும் அதிவேக நெட்வொர்க்குகள் தொடர்பான தங்கள் புதிய முன்னேற்றங்களை காட்சிப்படுத்த உள்ளன.",
-    "slug": "gitex-global-2026-maps-sovereign-data-and-ai-infrastructure-shifts"
+    "hasContent": true,
+    "pubDate": "2026-12-01T05:01:42.000Z"
   },
   {
     "id": "ce0afcc041d1d880",
@@ -419,378 +840,5 @@
     "origin": "rss",
     "hasContent": true,
     "pubDate": "2026-12-01T02:02:54.000Z"
-  },
-  {
-    "id": "cc9beb0ae6ba12f0",
-    "slug": "korea-telecom-launches-mi-dm-k-3-0-pro-reasoning-model-with-an-11-on-the-ai-index",
-    "title": "Korea Telecom launches Mi:dm K 3.0 Pro reasoning model with an 11 on the AI Index",
-    "tags": [
-      "Korea Telecom",
-      "South Korea"
-    ],
-    "source": "CryptoBriefing",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-01T01:54:31.000Z"
-  },
-  {
-    "id": "9d2ab2f4cde196cf",
-    "slug": "finovate-podcast-features-finovatefall-2026-best-of-show-winners",
-    "title": "Finovate Podcast Features FinovateFall 2026 Best of Show Winners",
-    "tags": [
-      "Finovate Podcast",
-      "FinovateFall",
-      "Greg Palmer"
-    ],
-    "source": "Finovate",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-01T01:43:23.000Z"
-  },
-  {
-    "id": "fd9728f222e1bbb4",
-    "slug": "nvidia-ai-chip-rental-rates-fall-nearly-50-after-us-export-crackdown",
-    "title": "Nvidia AI chip rental rates fall nearly 50% after US export crackdown",
-    "tags": [
-      "Nvidia",
-      "United States"
-    ],
-    "source": "CryptoBriefing",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-01T01:42:03.000Z"
-  },
-  {
-    "id": "5f49c4ecfd119e27",
-    "slug": "aws-launches-ai-agents-that-predict-returns-and-process-refunds",
-    "title": "AWS Launches AI Agents That Predict Returns and Process Refunds",
-    "tags": [
-      "Amazon Web Services",
-      "AWS",
-      "Amazon Connect Customer"
-    ],
-    "source": "PYMNTS",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-01T01:37:52.000Z"
-  },
-  {
-    "id": "5e28ddaa40ec57ab",
-    "slug": "spacex-picks-bloom-energy-fuel-cells-to-power-a-4-3-gigawatt-ai-data-center-in-texas",
-    "title": "SpaceX picks Bloom Energy fuel cells to power a 4.3-gigawatt AI data center in Texas",
-    "tags": [
-      "SpaceX",
-      "Bloom Energy",
-      "Texas"
-    ],
-    "source": "CryptoBriefing",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-01T01:34:18.000Z"
-  },
-  {
-    "id": "fa86ad071f518221",
-    "slug": "google-s-gemini-4-carbon-model-claims-proof-of-hadwiger-s-covering-conjecture-in-3d",
-    "title": "Google’s Gemini 4 Carbon model claims proof of Hadwiger’s covering conjecture in 3D",
-    "tags": [
-      "Google",
-      "Gemini"
-    ],
-    "source": "CryptoBriefing",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-01T01:29:44.000Z"
-  },
-  {
-    "id": "c76eea3baad49646",
-    "slug": "how-consumers-cover-gap-between-holiday-spending-and-paycheck",
-    "title": "How Consumers Cover Gap Between Holiday Spending and Paycheck",
-    "tags": [
-      "PYMNTS.com"
-    ],
-    "source": "PYMNTS",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-01T01:07:44.000Z"
-  },
-  {
-    "id": "aa51d9797da35b5c",
-    "slug": "is-solana-ready-to-outperform-bitcoin-in-december-after-sol-btc-s-7-gains",
-    "title": "Is Solana ready to outperform Bitcoin in December after SOL/BTC’s 7% gains?",
-    "tags": [
-      "Solana",
-      "Bitcoin"
-    ],
-    "source": "AMBCrypto",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-01T01:00:26.000Z"
-  },
-  {
-    "id": "090e11ae2f29cbc5",
-    "slug": "anthropic-ai-finds-flaw-in-quantum-resistant-encryption-impacts-rsa-2048-markets",
-    "title": "Anthropic AI finds flaw in quantum-resistant encryption, impacts RSA-2048 markets",
-    "tags": [
-      "Anthropic"
-    ],
-    "source": "CryptoBriefing",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-01T00:56:54.000Z"
-  },
-  {
-    "id": "45c250fa42944cf6",
-    "slug": "nasdaq-composite-slides-4-in-november-as-nvidia-leadership-drama-rattles-tech",
-    "title": "Nasdaq Composite slides 4% in November as Nvidia leadership drama rattles tech",
-    "tags": [
-      "Nasdaq Composite",
-      "Nvidia"
-    ],
-    "source": "CryptoBriefing",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-01T00:55:54.000Z"
-  },
-  {
-    "id": "d1d447435bd419a0",
-    "slug": "hyperliquid-s-139-million-silver-market-exposes-a-hidden-risk-in-24-7-commodity-trading",
-    "title": "Hyperliquid’s $139 million silver market exposes a hidden risk in 24/7 commodity trading",
-    "tags": [
-      "Hyperliquid",
-      "CME"
-    ],
-    "source": "CryptoSlate",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-01T00:50:42.000Z"
-  },
-  {
-    "id": "b7334a9b842f1943",
-    "slug": "tesla-registrations-in-france-jump-478-94-year-over-year-in-november",
-    "title": "Tesla registrations in France jump 478.94% year over year in November",
-    "tags": [],
-    "source": "CryptoBriefing",
-    "origin": "rss",
-    "hasContent": false,
-    "pubDate": "2026-12-01T00:48:35.000Z"
-  },
-  {
-    "id": "791149494a9ec7ac",
-    "slug": "black-friday-shoppers-hit-amazon-and-walmart-then-kept-shopping",
-    "title": "Black Friday Shoppers Hit Amazon and Walmart, Then Kept Shopping",
-    "tags": [
-      "Amazon",
-      "Walmart"
-    ],
-    "source": "PYMNTS",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-01T00:42:04.000Z"
-  },
-  {
-    "id": "35ce08424339972e",
-    "slug": "anthropic-tests-14-day-speed-limit-on-ai-models-building-successors",
-    "title": "Anthropic tests 14-day ‘speed limit’ on AI models building successors",
-    "tags": [
-      "Anthropic",
-      "Dario Amodei"
-    ],
-    "source": "Cointelegraph",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-01T00:37:27.000Z"
-  },
-  {
-    "id": "2645deea6bca02a6",
-    "slug": "nvidia-blackwell-rack-used-as-loan-collateral-in-shanghai-amid-export-scrutiny",
-    "title": "Nvidia Blackwell Rack used as loan collateral in Shanghai amid export scrutiny",
-    "tags": [
-      "Nvidia",
-      "Shanghai"
-    ],
-    "source": "CryptoBriefing",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-01T00:20:03.000Z"
-  },
-  {
-    "id": "610964d5e598123c",
-    "slug": "anthropic-releases-lattice-cryptography-papers-says-quantum-attack-has-no-practical-impact-today",
-    "title": "Anthropic releases lattice cryptography papers, says quantum attack has no practical impact today",
-    "tags": [
-      "Anthropic"
-    ],
-    "source": "CryptoBriefing",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-01T00:16:33.000Z"
-  },
-  {
-    "id": "be77f02383bf667f",
-    "slug": "sk-hynix-shares-climb-3-as-nvidia-results-lift-korean-chipmakers",
-    "title": "SK Hynix shares climb 3% as Nvidia results lift Korean chipmakers",
-    "tags": [
-      "SK Hynix",
-      "Nvidia",
-      "South Korea"
-    ],
-    "source": "CryptoBriefing",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-01T00:12:21.000Z"
-  },
-  {
-    "id": "5b61f8e26a71bdbc",
-    "slug": "ai-math-breakthroughs-put-bank-encryption-on-notice",
-    "title": "AI Math Breakthroughs Put Bank Encryption on Notice",
-    "tags": [
-      "PYMNTS.com"
-    ],
-    "source": "PYMNTS",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-01T00:12:02.000Z"
-  },
-  {
-    "id": "e8a5b4c661548014",
-    "slug": "glassnode-flags-bitcoin-bottom-zone-but-2-past-bottoms-lasted-months",
-    "title": "Glassnode Flags Bitcoin Bottom Zone, but 2 Past Bottoms Lasted Months",
-    "tags": [
-      "Glassnode",
-      "Bitcoin"
-    ],
-    "source": "BeInCrypto",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-01T00:02:00.000Z"
-  },
-  {
-    "id": "7e9ca24db02c4701",
-    "slug": "world-liberty-financial-repays-nearly-14m-on-dolomite-withdrawals-follow",
-    "title": "World Liberty Financial repays nearly $14M on Dolomite, withdrawals follow",
-    "tags": [
-      "World Liberty Financial",
-      "Dolomite"
-    ],
-    "source": "CryptoBriefing",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-11-30T20:52:59.000Z"
-  },
-  {
-    "id": "77728019fef002ff",
-    "slug": "ai-adoption-in-us-health-care-is-lagging-where-it-could-ease-the-administrative-burden",
-    "title": "AI adoption in US health care is lagging where it could ease the administrative burden",
-    "tags": [
-      "United States"
-    ],
-    "source": "CryptoSlate",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-11-30T20:50:16.000Z"
-  },
-  {
-    "id": "5d8f6ddbed7e08ee",
-    "slug": "lawsuit-accuses-perplexity-of-tracking-users-despite-privacy-toggle",
-    "title": "Lawsuit Accuses Perplexity of Tracking Users Despite Privacy Toggle",
-    "tags": [
-      "Perplexity",
-      "Chromium"
-    ],
-    "source": "PYMNTS",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-11-30T20:43:23.000Z"
-  },
-  {
-    "id": "1e02b66549eff3c4",
-    "slug": "capcut-plugin-launches-in-chatgpt-for-ai-driven-video-creation",
-    "title": "CapCut plugin launches in ChatGPT for AI-driven video creation",
-    "tags": [
-      "CapCut",
-      "ChatGPT"
-    ],
-    "source": "CryptoBriefing",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-11-30T20:37:57.000Z"
-  },
-  {
-    "id": "e6ad6a7e228c488c",
-    "slug": "speculators-shift-to-net-long-in-treasury-bond-futures-amid-high-yields",
-    "title": "Speculators shift to net long in Treasury bond futures amid high yields",
-    "tags": [
-      "Treasury"
-    ],
-    "source": "CryptoBriefing",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-11-30T20:36:33.000Z"
-  },
-  {
-    "id": "c1ab7d1cb376dea5",
-    "slug": "cftc-positions-report-for-week-ending-november-24-lands-after-thanksgiving-delay",
-    "title": "CFTC positions report for week ending November 24 lands after Thanksgiving delay",
-    "tags": [
-      "CFTC"
-    ],
-    "source": "CryptoBriefing",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-11-30T20:36:23.000Z"
-  },
-  {
-    "id": "a9a5a0c51b2be7a1",
-    "slug": "google-to-charge-developers-for-ai-agents-on-workspace-apps-starting-april",
-    "title": "Google to charge developers for AI agents on Workspace apps starting April",
-    "tags": [
-      "Google",
-      "Workspace"
-    ],
-    "source": "CryptoBriefing",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-11-30T20:32:54.000Z"
-  },
-  {
-    "id": "6532b4db3a7620eb",
-    "slug": "visa-helps-rally-bring-fleet-cards-to-eu-and-uk",
-    "title": "Visa Helps Rally Bring Fleet Cards to EU and UK",
-    "tags": [
-      "Visa",
-      "Rally",
-      "Europe",
-      "United Kingdom"
-    ],
-    "source": "PYMNTS",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-11-30T20:32:25.000Z"
-  },
-  {
-    "id": "c4d981d2fcac3d65",
-    "slug": "bitcoin-heads-for-worst-month-since-june-2022-as-price-crashes-25-in-november",
-    "title": "Bitcoin Heads for Worst Month Since June 2022 as Price Crashes 25% in November",
-    "tags": [
-      "Bitcoin"
-    ],
-    "source": "Decrypt",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-11-30T20:26:02.000Z"
-  },
-  {
-    "id": "f89ddb7d6b5de78f",
-    "slug": "gta-vi-soundtrack-makes-history-debuts-at-1-on-billboard-200",
-    "title": "GTA VI soundtrack makes history, debuts at #1 on Billboard 200",
-    "tags": [
-      "GTA VI",
-      "Billboard 200",
-      "Crypto Briefing"
-    ],
-    "source": "CryptoBriefing",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-11-30T20:17:51.000Z"
   }
 ]
