@@ -1,5 +1,369 @@
 [
   {
+    "id": "c37ba94075eb7335",
+    "slug": "four-satoshi-era-wallets-move-50-btc-each-after-nearly-17-years",
+    "title": "Four 'Satoshi-era' wallets move 50 BTC each after nearly 17 years",
+    "tags": [
+      "Bitcoin"
+    ],
+    "source": "CoinDesk",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-03T08:56:27.000Z"
+  },
+  {
+    "id": "ff2252a87fd9a6cb",
+    "title": "Starburst Introduces Nitro, a Next-Generation Query Engine for the Agentic AI Era",
+    "summary": "Starburst, the enterprise intelligence platform for governed data and AI, today announced Starburst Nitro, a next-generation vectorised query engine for the Starburst Enterprise Intelligence Platform, with private preview planned for early 2027. Nitro builds on Starburst's approach to helping enterprises put their data to work for AI and analytics, without the cost and complexity of moving data or overhauling existing infrastructure.\nAs AI agents become consumers of enterprise data alongside people, the demands on query engines are changing. A single agent task can trigger a series of dependent queries, while multiple agents operating concurrently can compound demand for compute resources. Query execution time directly affects how quickly agents can complete tasks that depend on these queries, while compute efficiency becomes increasingly important to the economics of enterprise AI.\nNitro introduces a ground-up redesign of the execution core of Starburst’s enhanced Trino engine to meet the growing performance and efficiency demands of agentic AI and enterprise analytics. Its vectorised architecture processes data in batches, reducing redundant operations and memory allocation to deliver faster queries while making more efficient use of existing compute resources.\nOn standard analytics benchmarks, Nitro executed queries up to 3x faster than open source Trino while using half the CPU time. On NVIDIA Vera CPUs, Nitro completed TPC-H queries in 54% less time while using 68% less CPU time than Starburst’s standard query engine. These improvements accelerate SQL workloads on Apache Iceberg using infrastructure enterprises already operate. \n\"Every agent task is a chain of queries, so engine efficiency compounds. Nitro is our next-generation vectorised query engine. It runs Iceberg queries on about half the CPU, with the same SQL and the same results. That means more answers from the infrastructure customers already pay for,\" said Martin Traverso, Co-founder and CTO at Starburst and co-creator of Trino. \nInside Starburst Nitro\nAt the core of Nitro's redesigned CPU execution architecture is vectorised processing, which enables modern processors to operate on multiple values simultaneously rather than processing data one row at a time. Nitro maintains compact data representations throughout supported execution stages, minimises redundant processing of repeated values and reduces the rate of memory allocation during query execution.\nThis approach reduces the computational work required to execute SQL queries while maintaining compatibility with existing workloads and infrastructure.\nKey capabilities and benefits include:\nAccelerate analytics on open data: Nitro optimises query operations on Apache Iceberg tables stored in Parquet, including scans, filters, aggregations, joins, sorting, and window functions.\nFast from the first query, for agent workloads: Nitro's gains come from how queries run, not from caching, so a new query is as fast as a repeated one. Agents keep asking new questions, and each successive query is just as fast. Nitro works across a cluster, so large queries finish sooner too. Nitro also reuses memory instead of allocating it over and over.\nSeamless integration and compatibility: Nitro runs on the cloud or on-premises workers customers already have, with no new hardware, data copies or migration. Existing SQL, applications, agents, security and connectors work as before, and any step Nitro doesn't support yet runs in Starburst's standard engine inside the same query.\nNVIDIA and Starburst are collaborating to bring accelerated data processing to enterprise analytics. Starburst Nitro is optimised for Vera as part of the NVIDIA Vera Reference Architecture for Data Processing. NVIDIA Vera is the NVIDIA CPU built for the agentic AI era, delivering the high single-thread performance and memory bandwidth that data processing workloads demand. \n\"Agentic AI turns every task into a chain of queries, and that puts new demands on the CPUs doing the data processing. Starburst Nitro on NVIDIA Vera shows what happens when a vectorised engine runs on a CPU designed for this kind of load: faster results with far less compute”, said Todd Mostak, Senior Director of Engineering for Analytics and Data Intelligence, NVIDIA. \nAdvancing Query Engine Innovation Across Computing Architectures\nFollowing the October introduction of Starburst Torin, the company’s GPU-native analytics engine with up to 7x speed-ups on RTX PRO 6000 Blackwell, Nitro advances the performance and efficiency of CPU-based query processing. Together, Nitro and Torin expand Starburst's accelerated query processing capabilities across CPU and GPU architectures like that of the Vera RTX Pro server, which includes both RTX PRO GPUs and Vera CPUs in a single enterprise server, giving enterprises greater flexibility to meet the performance and compute demands of AI and analytics.\nOpen Models \nStarburst is also evaluating NVIDIA Kumo open foundation models and agent skills to bring business predictions to its AI Data Agent (AIDA). Part of NVIDIA Agent Knowledge Foundation, Kumo helps agents predict outcomes from enterprise data, supporting use cases such as customer churn prediction, lead scoring and fraud detection. The work extends Starburst’s governed, federated data access with predictive capabilities, helping enterprises build specialised agents grounded in their own business data.\nAvailability:\nStarburst Nitro is planned for private preview in early 2027. Customers interested in participating in the private preview can submit an early-access request at http://starburst.io/vectorized-query-engine-nitro/private-preview-registration  \nStarburst Torin, the company’s GPU-native analytics engine introduced in October, is now generally available. For more information visit https://www.starburst.io/gpu-engine/.\nRelated Resources:\nStarburst Nitro Solution Brief\nStarburst Nitro Web Page \nEarly Access Registration for Private Preview\nStarburst Introduces Torin, a GPU-Native Analytics Engine Built on NVIDIA cuDF\nScaling Data Processing for Agentic Workloads with NVIDIA Reference Architecture\nNoYesArtificial Intelligence03 Dec, 2026",
+    "hasSummary": true,
+    "link": "https://financialit.net/news/artificial-intelligence/starburst-introduces-nitro-next-generation-query-engine-agentic-ai-era",
+    "source": "Financial IT",
+    "tags": [
+      "Starburst",
+      "NVIDIA"
+    ],
+    "origin": "rss",
+    "pubDate": "2026-12-03T08:51:39.000Z",
+    "fetchedAt": "2026-12-03T09:01:44.132Z",
+    "isDuplicateOf": null,
+    "content": "Starburst has announced Starburst Nitro, a next-generation vectorized query engine designed for the agentic AI era and enterprise analytics. Set for private preview in early 2027, Nitro redesigns the execution core of Trino to improve performance and efficiency while reducing CPU usage. Starburst is collaborating with NVIDIA to optimize Nitro for advanced computing architectures, helping enterprises accelerate workloads on Apache Iceberg without needing data migration or infrastructure overhauls.",
+    "content_ta": "Agentic AI யுகம் மற்றும் என்டர்பிரைஸ் அனலிட்டிக்ஸ் தேவைகளுக்காக, next-generation vectorized query engine ஆன Starburst Nitro-வை Starburst அறிமுகப்படுத்தியுள்ளது. 2027-ம் ஆண்டின் தொடக்கத்தில் இதன் private preview தொடங்க திட்டமிடப்பட்டுள்ளது. CPU பயன்பாட்டைக் குறைத்து செயல்திறனை மேம்படுத்தும் வகையில் Trino இன் execution core இதற்காக மாற்றியமைக்கப்பட்டுள்ளது. தரவு இடமாற்றம் தேவையில்லாமல் Apache Iceberg-ல் workloads-ஐ விரைவுபடுத்த Starburst மற்றும் NVIDIA நிறுவனங்கள் இணைந்து செயல்படுகின்றன.",
+    "slug": "starburst-introduces-nitro-a-next-generation-query-engine-for-the-agentic-ai-era"
+  },
+  {
+    "id": "e9d518bffd7e7934",
+    "slug": "bitcoin-post-quantum-cryptography-upgrade-could-take-326-days-amid-rsa-encryption-concerns",
+    "title": "Bitcoin Post-Quantum Cryptography Upgrade Could Take 326 Days Amid RSA Encryption Concerns",
+    "tags": [
+      "Bitcoin",
+      "Fireblocks"
+    ],
+    "source": "Coinpedia",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-03T08:43:11.000Z"
+  },
+  {
+    "id": "6536e2be3dc11bf6",
+    "slug": "ethereum-could-let-305-000-eth-leave-staking-each-day-under-its-next-major-upgrade",
+    "title": "Ethereum could let 305,000 ETH leave staking each day under its next major upgrade",
+    "tags": [
+      "Ethereum"
+    ],
+    "source": "CryptoSlate",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-03T08:40:02.000Z"
+  },
+  {
+    "id": "040dc1b219932db6",
+    "title": "Vyntra and Salv Join Forces to Give Banks a Collective Defence Against Fraud and Financial Crime",
+    "summary": "Vyntra, the Swiss-based transaction intelligence company, and Salv, the Estonian-based financial crime platform provider, today announced a partnership and the launch of a joint solution to help financial institutions fight fraud and financial crime.\nAs financial crime evolves more rapidly with the help of AI, financial institutions are expected to respond more decisively to regulators and customers alike. Fraudsters and money mules move between banks, but each bank still sees only its own data. Vyntra and Salv are bringing their technologies together to close that gap. Vyntra's transaction intelligence is combined with Salv Bridge, which lets institutions jointly screen customers and IBANs, run joint investigations, and act together to freeze and recover stolen funds. Every institution that joins adds to the shared intelligence, so protection improves for all of them.\nFinancial crime prevention is in the DNA of both Vyntra and Salv, whose teams have spent decades building detection and prevention systems for financial institutions. Both companies now have a global reach and together serve more than 250 institutions across more than 60 countries.\nThe solution is available across Europe from today, with global availability planned for 2027.\n“Banks need to work together to stop criminals, and so do the fintechs and providers that serve them. No institution sees the full picture alone. With Salv, this partnership is that vision made real: institutions investigate and act together, and every new member makes all the others safer.\"\nRaffael Maio, Co-founder and Chief Strategy Officer, Vyntra\n\"In November, Salv became the technology partner for the Slovak Banking Association's initiative to strengthen cooperation between Slovak banks, one more European country enabled. This partnership with Vyntra is our next step: given Vyntra's global footprint, banks in Europe and beyond can spot a suspicious payment, check it with other institutions on Bridge and act together while the money can still be frozen and recovered.\"\nTaavi Tamkivi, CEO & Co-founder, Salv\nNoYesFraud Detection03 Dec, 2026",
+    "hasSummary": true,
+    "link": "https://financialit.net/news/fraud-detection/vyntra-and-salv-join-forces-give-banks-collective-defence-against-fraud-and",
+    "source": "Financial IT",
+    "tags": [
+      "Vyntra",
+      "Salv",
+      "Europe"
+    ],
+    "origin": "rss",
+    "pubDate": "2026-12-03T08:39:21.000Z",
+    "fetchedAt": "2026-12-03T09:01:44.132Z",
+    "isDuplicateOf": null,
+    "content": "Vyntra and Salv have announced a partnership to launch a joint solution helping financial institutions combat fraud and financial crime. By combining Vyntra's transaction intelligence with Salv Bridge, banks can jointly screen customers, run investigations, and recover stolen funds. The collaboration addresses the limitation where banks only see their own data, creating a collective defense network currently available across Europe with global rollout planned.",
+    "content_ta": "நிதி நிறுவனங்கள் மோசடி மற்றும் நிதி குற்றங்களை எதிர்த்துப் போராட உதவும் கூட்டுத் தீர்வை அறிமுகப்படுத்த Vyntra மற்றும் Salv நிறுவனங்கள் கூட்டாண்ட்டை அறிவித்துள்ளன. Vyntra இன் பரிவர்த்தனை நுண்ணறிவை Salv Bridge உடன் இணைப்பதன் மூலம், வங்கிகள் வாடிக்கையாளர்களை கூட்டாகச் சோதிக்கவும், விசாரணைகளை நடத்தவும் முடியும். ஐரோப்பாவில் தற்போது கிடைக்கக்கூடிய இந்த கூட்டுப் பாதுகாப்பு வலையமைப்பு விரைவில் உலகளவில் விரிவுபடுத்தப்படவுள்ளது.",
+    "slug": "vyntra-and-salv-join-forces-to-give-banks-a-collective-defence-against-fraud-and-financial-crime"
+  },
+  {
+    "id": "9a42f2863f97cb63",
+    "slug": "blackrock-puts-hyperliquid-revenue-at-about-3-6-times-ethereum-s-but-there-s-a-catch",
+    "title": "BlackRock Puts Hyperliquid Revenue at About 3.6 Times Ethereum’s But There’s a Catch",
+    "tags": [
+      "BlackRock",
+      "Hyperliquid",
+      "Ethereum"
+    ],
+    "source": "CryptoPotato",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-03T08:37:13.000Z"
+  },
+  {
+    "id": "aec98a9a1c953f35",
+    "slug": "dormant-bitcoin-wallets-stir-the-quantum-risk-goes-much-deeper",
+    "title": "Dormant Bitcoin Wallets Stir. The Quantum Risk Goes Much Deeper",
+    "tags": [
+      "Bitcoin"
+    ],
+    "source": "Bitcoinist",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-03T08:35:18.000Z"
+  },
+  {
+    "id": "574d4130ad97c839",
+    "title": "NCR Atleos Helps St. Galler Kantonalbank Streamline ATM Software Management",
+    "summary": "NCR Atleos Corporation, a leader in expanding self-service financial access for financial institutions, retailers and consumers, known as NCR (Schweiz) GmbH in Switzerland, today announced that it has successfully completed an ATM software management initiative with St. Galler Kantonalbank (SGKB) in Switzerland, helping the bank establish a more structured and efficient approach to managing software updates across its fleet of ATMs.\nThe eight-month initiative, conducted from January through August 2026, included an analysis of the software installed across the SGKB ATM fleet, development of a software deployment strategy, optimization of the bank’s existing software update environment and management of ongoing deployments. Working in regular deployment cycles, Atleos progressively brought the ATM fleet to the latest available software levels while providing SGKB with greater visibility into the status of software across its ATM network.\n“Atleos supported us with the management and execution of software updates across our ATM environment,” said Christian Frei, Lead Technical Application Management, SGKB. “The service provided a structured approach covering analysis of our current environment, deployment strategy, optimization, scheduling, execution, monitoring and post-installation verification. This helped reduce the operational workload associated with maintaining our ATM software environment while improving transparency and consistency across the fleet. We value the ATM expertise, pragmatic approach and professional support the Professional Services team provided throughout the project.”\nManaging software across an ATM fleet can require financial institutions to coordinate multiple software components, versions and dependencies while maintaining the availability and reliability of their self-service network. Atleos began the SGKB engagement with an in-depth assessment of the existing environment, reviewing information from individual ATMs, evaluating existing software update processes and assessing the bank’s third-party monitoring solution.\nBased on the analysis, Atleos provided SGKB with a comprehensive report detailing the current environment, a recommended deployment strategy, opportunities to improve the existing setup and a roadmap for implementation. Atleos then helped restructure and simplify software deployment groups within the existing monitoring solution and implemented a disciplined process for scheduling, managing and verifying software updates.\nThroughout the initiative, Atleos monitored deployments, verified successful installations and addressed exceptions that required additional intervention. Monthly reporting provided SGKB with visibility into completed updates, outstanding activities and priorities for the following month. As SGKB prepared to transition ongoing software management to an internal resource, Atleos also supported onboarding and knowledge transfer.\n“Financial institutions are looking for ways to simplify ATM operations while maintaining the reliability and performance consumers expect,” said Anthony Parks, Vice President, Europe and Middle East, NCR Atleos. “Our work with St. Galler Kantonalbank demonstrates how deep ATM expertise combined with a disciplined approach to software management can help financial institutions reduce operational complexity and keep their ATM environments current. It also demonstrates how Atleos can take responsibility for important ATM operational activities, allowing financial institutions to focus resources on their core banking priorities.”\nThe engagement provides a repeatable framework that Atleos can apply to help other financial institutions address similar ATM software management requirements. By combining ATM expertise with structured assessment, deployment, monitoring and reporting processes, Atleos can assume responsibility for operational activities that can require significant time and specialized expertise from financial institutions. The approach also complements the broader Atleos strategy to help financial institutions simplify ATM operations through managed services and ATM as a Service capabilities.\nNoYesBanking03 Dec, 2026",
+    "hasSummary": true,
+    "link": "https://financialit.net/news/banking/ncr-atleos-helps-st-galler-kantonalbank-streamline-atm-software-management",
+    "source": "Financial IT",
+    "tags": [
+      "NCR Atleos",
+      "St. Galler Kantonalbank",
+      "Switzerland"
+    ],
+    "origin": "rss",
+    "pubDate": "2026-12-03T08:33:48.000Z",
+    "fetchedAt": "2026-12-03T09:01:44.132Z",
+    "isDuplicateOf": null,
+    "content": "NCR Atleos has successfully completed an ATM software management initiative with St. Galler Kantonalbank in Switzerland. The project helped the bank streamline software updates, reduce operational workload, and improve transparency and consistency across its ATM fleet through a structured approach covering analysis, deployment strategy, and ongoing monitoring.",
+    "content_ta": "Switzerland-ஐச் சேர்ந்த St. Galler Kantonalbank நிறுவனத்துடன் இணைந்து NCR Atleos தனது ATM மென்பொருள் மேலாண்மை திட்டத்தை வெற்றிகரமாக நிறைவு செய்துள்ளது. இந்தத் திட்டத்தின் மூலம் வங்கியின் ATM மென்பொருள் புதுப்பிப்புகள் எளிமையாக்கப்பட்டு, செயல்பாட்டுச் சுமை குறைக்கப்பட்டு, நெட்வொர்க் முழுவதும் வெளிப்படைத்தன்மை மேம்படுத்தப்பட்டுள்ளது.",
+    "slug": "ncr-atleos-helps-st-galler-kantonalbank-streamline-atm-software-management"
+  },
+  {
+    "id": "f93506cca82140f9",
+    "slug": "solana-beats-bitcoin-to-quantum-readiness-with-firm-2027-deadline",
+    "title": "Solana Beats Bitcoin To Quantum Readiness With Firm 2027 Deadline",
+    "tags": [
+      "Solana",
+      "Bitcoin",
+      "NSA"
+    ],
+    "source": "Coinpedia",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-03T08:33:29.000Z"
+  },
+  {
+    "id": "fb891053f11f2488",
+    "slug": "ethereum-price-could-fall-to-1-000-as-eth-struggles-to-hold-key-support",
+    "title": "Ethereum Price Could Fall to $1,000 as ETH Struggles to Hold Key Support",
+    "tags": [
+      "Ethereum"
+    ],
+    "source": "Coinpedia",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-03T08:30:17.000Z"
+  },
+  {
+    "id": "fe693ed551a9dfa4",
+    "slug": "google-deepmind-claims-proof-of-cohen-lenstra-5-torsion-conjecture-using-gemini-4-models",
+    "title": "Google DeepMind claims proof of Cohen-Lenstra 5-torsion conjecture using Gemini 4 models",
+    "tags": [
+      "Google DeepMind",
+      "Gemini"
+    ],
+    "source": "CryptoBriefing",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-03T08:29:09.000Z"
+  },
+  {
+    "id": "569b7159b037f908",
+    "slug": "is-cloudflare-stock-a-buy-for-2027",
+    "title": "Is Cloudflare Stock A Buy For 2027?",
+    "tags": [
+      "Cloudflare",
+      "Matthew Prince"
+    ],
+    "source": "Coinpedia",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-03T08:14:59.000Z"
+  },
+  {
+    "id": "7e7053fe6e7730df",
+    "title": "Most UK Life Insurance Sites Fail Subcontext AI Readiness Audit",
+    "summary": "Subcontext sent AI assistants to 110 UK protection websites and found only 12 could complete a quote-and-buy journey.\nThe post Most UK Life Insurance Sites Fail Subcontext AI Readiness Audit appeared first on The Fintech Times.",
+    "hasSummary": true,
+    "link": "https://thefintechtimes.com/most-uk-life-insurance-sites-fail-subcontext-ai-readiness-audit/",
+    "source": "The Fintech Times",
+    "tags": [
+      "Subcontext",
+      "The Fintech Times",
+      "United Kingdom"
+    ],
+    "origin": "rss",
+    "pubDate": "2026-12-03T08:11:03.000Z",
+    "fetchedAt": "2026-12-03T09:01:44.132Z",
+    "isDuplicateOf": null,
+    "content": "A recent Subcontext audit of 110 UK protection websites revealed that only 12 sites successfully allowed AI assistants to complete a quote-and-buy journey. The findings, published by The Fintech Times, highlight a significant lack of AI readiness across the majority of major UK life insurance platforms, pointing to potential digital accessibility challenges for automated tools.",
+    "content_ta": "Subcontext நடத்திய 110 UK பிரொடெக்சன் வலைத்தடங்களின் ஆய்வில், 12 தளங்கள் மட்டுமே AI அசிஸ்டெண்ட்களைக் கொண்டு quote-and-buy பயணத்தை வெற்றிகரமாக முடிக்க அனுமதித்துள்ளன. The Fintech Times வெளியிட்ட இந்தத் தகவல்கள், பெரும்பான்மையான UK லைஃப் இன்சூரன்ஸ் பிளாட்ஃபார்ம்களில் AI தயார்நிலை குறைவாக இருப்பதை வெளிக்காட்டுகின்றன.",
+    "slug": "most-uk-life-insurance-sites-fail-subcontext-ai-readiness-audit"
+  },
+  {
+    "id": "3f54a4cf90e71996",
+    "slug": "lbank-s-next-gen-trader-lab-brings-simulated-trading-and-risk-education-to-campus",
+    "title": "LBank’s NEXT-GEN TRADER LAB Brings Simulated Trading and Risk Education to Campus",
+    "tags": [
+      "LBank"
+    ],
+    "source": "BeInCrypto",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-03T07:59:55.000Z"
+  },
+  {
+    "id": "ca64d215301cbdaa",
+    "slug": "hoskinson-posts-welcome-to-gibbon-after-teasing-a-new-cardano-era",
+    "title": "Hoskinson Posts ‘Welcome to Gibbon’ After Teasing a New Cardano Era",
+    "tags": [
+      "Cardano"
+    ],
+    "source": "CryptoPotato",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-03T07:48:14.000Z"
+  },
+  {
+    "id": "aad56624acf167be",
+    "slug": "elliptic-curve-cryptography-breakout-8-tech-giants-push-for-urgent-encryption-upgrade",
+    "title": "Elliptic Curve Cryptography Breakout : 8 Tech Giants Push for Urgent Encryption Upgrade",
+    "tags": [
+      "Elon Musk"
+    ],
+    "source": "Coinpedia",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-03T07:32:44.000Z"
+  },
+  {
+    "id": "af72998ff1753c40",
+    "slug": "indian-lenders-seek-relief-as-gold-price-drop-breaches-loan-limits",
+    "title": "Indian lenders seek relief as gold price drop breaches loan limits",
+    "tags": [
+      "India"
+    ],
+    "source": "CryptoBriefing",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-03T07:31:50.000Z"
+  },
+  {
+    "id": "9d5135eddd19810e",
+    "slug": "xrp-news-today-xrpl-fast-tracks-post-quantum-security-plan-after-nsa-advisory",
+    "title": "XRP News Today: XRPL Fast-Tracks Post-Quantum Security Plan After NSA Advisory",
+    "tags": [
+      "XRP Ledger",
+      "NSA"
+    ],
+    "source": "Coinpedia",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-03T07:16:39.000Z"
+  },
+  {
+    "id": "b31748cf4b4a3e99",
+    "title": "Digital Mining Operator Buys Minee.ai for $1.5 Million",
+    "summary": "A digital mining operator that has worked only privately so far has bought the domain Minee.ai for $1.5 million. The company plans to use the name to reach retail customers, a significant strategic shift for a business that has operated away from the public eye until now. The buyer is a well-established company that runs […]",
+    "hasSummary": true,
+    "link": "https://zycrypto.com/digital-mining-operator-buys-minee-ai-for-1-5-million/",
+    "source": "ZyCrypto",
+    "tags": [
+      "Minee.ai"
+    ],
+    "origin": "rss",
+    "pubDate": "2026-12-03T07:01:44.000Z",
+    "fetchedAt": "2026-12-03T09:01:44.132Z",
+    "isDuplicateOf": null,
+    "content": "A private digital mining operator has acquired the domain name Minee.ai for $1.5 million. This purchase marks a major strategic shift for the established company, which has historically operated away from the public eye. The buyer now intends to use the domain and brand to expand its reach and connect directly with retail customers.",
+    "content_ta": "ஒரு தனியார் டிஜிட்டல் மைனிங் நிறுவனம் Minee.ai என்ற டொமைனை 1.5 மில்லியன் டாலர்களுக்கு வாங்கியுள்ளது. இதுவரை பொதுமக்களின் பார்வைக்கு எட்டாமல் இயங்கி வந்த இந்த நிறுவனம், சில்லறை வாடிக்கையாளர்களைச் சென்றடையும் நோக்கில் இந்த முதலீட்டைச் செய்துள்ளது. இதன் மூலம் இந்நிறுவனம் தனது வணிக மூலோபாயத்தில் ஒரு பெரிய மாற்றத்தை ஏற்படுத்தியுள்ளது.",
+    "slug": "digital-mining-operator-buys-minee-ai-for-1-5-million"
+  },
+  {
+    "id": "b948a7e35fbbc4c2",
+    "slug": "pi-is-down-40-since-november-but-can-20m-tokens-come-to-the-rescue",
+    "title": "PI is down 40% since November, but can 20M tokens come to the rescue?",
+    "tags": [
+      "Pi Network"
+    ],
+    "source": "AMBCrypto",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-03T07:00:29.000Z"
+  },
+  {
+    "id": "17ac75dd772f3616",
+    "slug": "6-words-from-cloudflare-s-ceo-spooked-bitcoin-did-ai-just-break-encryption",
+    "title": "6 Words From Cloudflare's CEO Spooked Bitcoin: Did AI Just Break Encryption?",
+    "tags": [
+      "Cloudflare",
+      "Matthew Prince",
+      "Bitcoin"
+    ],
+    "source": "BeInCrypto",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-03T06:49:54.000Z"
+  },
+  {
+    "id": "9d86134d768bcf28",
+    "slug": "japan-s-next-technology-has-sold-1-300-bitcoin-in-eight-days-to-pay-for-ai-work",
+    "title": "Japan's Next Technology has sold 1,300 bitcoin in eight days to pay for AI work",
+    "tags": [
+      "Japan",
+      "Bitcoin",
+      "Tether"
+    ],
+    "source": "CoinDesk",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-03T06:46:21.000Z"
+  },
+  {
+    "id": "9bbd7dd2095bab89",
+    "slug": "musk-your-bitcoin-btc-is-safe-for-now",
+    "title": "Musk: Your Bitcoin (BTC) Is Safe (for Now)",
+    "tags": [
+      "Tesla",
+      "Elon Musk",
+      "Bitcoin"
+    ],
+    "source": "U.Today",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-03T06:45:30.000Z"
+  },
+  {
+    "id": "ebb17716ddcfd981",
+    "title": "Mamun Raises $3m Seed to Bridge Gulf-Asia Trade Finance Gap",
+    "summary": "The Sharia-compliant platform, anchored in Muscat, Abu Dhabi and Hong Kong, will use the funds to scale AI-native underwriting along the Gulf-Asia\nThe post Mamun Raises $3m Seed to Bridge Gulf-Asia Trade Finance Gap appeared first on The Fintech Times.",
+    "hasSummary": true,
+    "link": "https://thefintechtimes.com/mamun-raises-3m-seed-to-bridge-gulf-asia-trade-finance-gap/",
+    "source": "The Fintech Times",
+    "tags": [
+      "Mamun",
+      "Muscat",
+      "Abu Dhabi",
+      "Hong Kong",
+      "Gulf",
+      "Asia"
+    ],
+    "origin": "rss",
+    "pubDate": "2026-12-03T06:22:15.000Z",
+    "fetchedAt": "2026-12-03T09:01:44.132Z",
+    "isDuplicateOf": null,
+    "content": "Mamun, a Sharia-compliant platform operating across Muscat, Abu Dhabi, and Hong Kong, has raised $3 million in a seed funding round. The company plans to use the new capital to scale its AI-native underwriting processes and help bridge the trade finance gap between the Gulf and Asia regions.",
+    "content_ta": "Muscat, Abu Dhabi மற்றும் Hong Kong-ஐ தளமாகக் கொண்டு இயங்கும் ஷரியா-இணக்க தளமான Mamun, தனது விதை நிதிச் சுற்றில் $3 மில்லியன் திரட்டியுள்ளது. Gulf மற்றும் Asia பிராந்தியங்களுக்கு இடையேயான வர்த்தக நிதி இடைவெளியை நிரப்பவும், AI-அடிப்படையிலான கடன் வழங்கும் முறைகளை விரிவுபடுத்தவும் இந்நிறுவனம் இந்த நிதியைப் பயன்படுத்த திட்டமிட்டுள்ளது.",
+    "slug": "mamun-raises-3m-seed-to-bridge-gulf-asia-trade-finance-gap"
+  },
+  {
+    "id": "5d0aa79880ffa032",
+    "slug": "metaplanet-s-2-100-btc-transfer-reveals-a-hidden-risk-in-corporate-bitcoin-treasury-rankings",
+    "title": "Metaplanet’s 2,100 BTC transfer reveals a hidden risk in corporate Bitcoin treasury rankings",
+    "tags": [
+      "Metaplanet",
+      "Bitcoin",
+      "Superplanet"
+    ],
+    "source": "CryptoSlate",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-03T06:10:19.000Z"
+  },
+  {
     "id": "57573ea4cdd848ec",
     "slug": "ex-white-house-crypto-adviser-leaves-door-open-to-partial-clarity-revival",
     "title": "Ex-White House crypto adviser leaves door open to partial CLARITY revival",
@@ -15,43 +379,31 @@
   },
   {
     "id": "d9caaba3323c6363",
+    "slug": "warren-buffett-s-death-marks-a-changing-of-the-guard-as-speculators-take-over-market-strategist-says",
     "title": "Warren Buffett’s Death Marks A Changing Of The Guard As Speculators Take Over, Market Strategist Says",
-    "summary": "The post Warren Buffett’s Death Marks A Changing Of The Guard As Speculators Take Over, Market Strategist Says appeared first on Coinpedia Fintech News\nWarren Buffett’s death at 96 symbolises the passing of the market’s last great value investors, leaving speculators in control, according to analyst Gareth Soloway. Buffett was known for buying when others panicked, including his investment in Goldman Sachs during the 2008 financial crisis, and for sitting on a huge pile of cash while prices kept …",
-    "hasSummary": true,
-    "link": "https://coinpedia.org/crypto-live-news/warren-buffetts-death-marks-a-changing-of-the-guard-as-speculators-take-over-market-strategist-says/",
-    "source": "Coinpedia",
     "tags": [
       "Warren Buffett",
       "Gareth Soloway",
       "Goldman Sachs"
     ],
+    "source": "Coinpedia",
     "origin": "rss",
-    "pubDate": "2026-12-03T05:44:22.000Z",
-    "fetchedAt": "2026-12-03T06:01:45.774Z",
-    "isDuplicateOf": null,
-    "content": "Market analyst Gareth Soloway stated that the passing of Warren Buffett at age 96 marks the end of an era for traditional value investing. According to the strategist, Buffett's absence leaves the financial markets heavily influenced by speculators. Known for strategic long-term investments and holding significant cash reserves during market highs, Buffett's legacy represents a major transition in how the stock market operates.",
-    "content_ta": "Warren Buffett தனது 96-வது வயதில் காலமானதை அடுத்து, சந்தையில் பாரம்பரிய மதிப்பு முதலீட்டு முறை முடிவுக்கு வருவதாக சந்தை ஆய்வாளர் Gareth Soloway தெரிவித்துள்ளார். இவரது மறைவு ஊக வணிகர்களின் ஆதிக்கத்திற்கு வழிவகுத்துள்ளதாகவும், இது பங்குச்சந்தையில் ஒரு பெரிய மாற்றத்தைக் குறிப்பதாகவும் அந்த மூத்த வியூக நிபுணர் கூறியுள்ளார்.",
-    "slug": "warren-buffett-s-death-marks-a-changing-of-the-guard-as-speculators-take-over-market-strategist-says"
+    "hasContent": true,
+    "pubDate": "2026-12-03T05:44:22.000Z"
   },
   {
     "id": "847f8d914c517db0",
+    "slug": "apecoin-price-crashes-22-after-exploit-creates-268m-ape-tokens",
     "title": "ApeCoin Price Crashes 22% After Exploit Creates 268M APE Tokens",
-    "summary": "The post ApeCoin Price Crashes 22% After Exploit Creates 268M APE Tokens appeared first on Coinpedia Fintech News\nApeCoin (APE), a cryptocurrency tied to the Bored Ape Yacht Club (BAYC) ecosystem, has been hit by a major exploit after an attacker turned just one APE into roughly 268 million tokens on ApeChain.  The attack drained about $9.87 million, sending the APE token down 22% and forcing ApeChain to halt operations. How Did the …",
-    "hasSummary": true,
-    "link": "https://coinpedia.org/news/apecoin-price-crashes-22-after-exploit-creates-268m-ape-tokens/",
-    "source": "Coinpedia",
     "tags": [
       "ApeCoin",
       "ApeChain",
       "Bored Ape Yacht Club"
     ],
+    "source": "Coinpedia",
     "origin": "rss",
-    "pubDate": "2026-12-03T05:41:32.000Z",
-    "fetchedAt": "2026-12-03T06:01:45.775Z",
-    "isDuplicateOf": null,
-    "content": "ApeCoin dropped 22% following a major exploit on ApeChain where an attacker generated roughly 268 million APE tokens from a single token. The security breach resulted in the draining of about $9.87 million and forced network operations to be temporarily halted. The cryptocurrency is closely tied to the Bored Ape Yacht Club ecosystem.",
-    "content_ta": "ApeChain-ல் ஏற்பட்ட ஒரு பெரிய பாதுகாப்பு மீறல் காரணமாக APE டோக்கன்கள் பெருமளவில் உருவாக்கப்பட்டதை அடுத்து, ApeCoin விலை 22% சரிந்துள்ளது. இந்த தாக்குதலின் மூலம் சுமார் $9.87 மில்லியன் மதிப்பிலான தொகைகள் இழக்கப்பட்டன, மேலும் ApeChain தனது செயல்பாடுகளை தற்காலிகமாக நிறுத்தியுள்ளது. இந்த கிரிப்டோகரன்சி Bored Ape Yacht Club சுற்றுச்சூழல் அமைப்புடன் தொடர்புடையது.",
-    "slug": "apecoin-price-crashes-22-after-exploit-creates-268m-ape-tokens"
+    "hasContent": true,
+    "pubDate": "2026-12-03T05:41:32.000Z"
   },
   {
     "id": "edbb47241779c07c",
@@ -70,40 +422,28 @@
   },
   {
     "id": "455e221aff07aeaa",
+    "slug": "bitcoin-etfs-snap-10-day-outflow-streak-as-funds-attract-190-million",
     "title": "Bitcoin ETFs snap 10-day outflow streak as funds attract $190 million",
-    "summary": "The reversal in Bitcoin ETF flows may signal renewed investor confidence, but ongoing economic factors could still impact future stability.\nThe post Bitcoin ETFs snap 10-day outflow streak as funds attract $190 million appeared first on Crypto Briefing.",
-    "hasSummary": true,
-    "link": "https://cryptobriefing.com/bitcoin-etf-inflows-snap-outflow-streak/",
-    "source": "CryptoBriefing",
     "tags": [
       "Bitcoin"
     ],
+    "source": "CryptoBriefing",
     "origin": "rss",
-    "pubDate": "2026-12-03T05:30:31.000Z",
-    "fetchedAt": "2026-12-03T06:01:45.774Z",
-    "isDuplicateOf": null,
-    "content": "Bitcoin ETFs have broken their 10-day streak of outflows, attracting $190 million in fresh investments. This sudden reversal in fund flows suggests a potential return of investor confidence in the cryptocurrency market. However, broader economic factors may continue to influence future market stability.",
-    "content_ta": "Bitcoin ETF-களில் இருந்து வெளியேறிய முதலீடுகளின் 10 நாள் தொடர் சரிவு முடிவுக்கு வந்துள்ளது. தற்போது இந்த நிதிகளில் 190 மில்லியன் டாலர் புதிய முதலீடுகள் ஈர்க்கப்பட்டுள்ளன. முதலீட்டு ஓட்டத்தில் ஏற்பட்டுள்ள இந்த திடீர் மாற்றம் கிரிப்டோகரன்சி சந்தையில் முதலீட்டாளர்களின் நம்பிக்கை மீண்டும் துளிர்விட்டுள்ளதைக் குறிக்கலாம். எனினும், பொருளாதார காரணிகள் தொடர்ந்து சந்தை ஸ்திரத்தன்மையை பாதிக்கக்கூடும்.",
-    "slug": "bitcoin-etfs-snap-10-day-outflow-streak-as-funds-attract-190-million"
+    "hasContent": true,
+    "pubDate": "2026-12-03T05:30:31.000Z"
   },
   {
     "id": "e0f0829219e319e4",
+    "slug": "ethereum-s-buterin-blasts-toxic-social-game-in-cryptography",
     "title": "Ethereum's Buterin Blasts 'Toxic Social Game' in Cryptography",
-    "summary": "Ethereum co-founder Vitalik Buterin has slammed the secrecy surrounding recent cryptographic breakthroughs, arguing that vague announcements and selective leaks are undermining open scientific research.",
-    "hasSummary": true,
-    "link": "https://u.today/ethereums-buterin-blasts-toxic-social-game-in-cryptography",
-    "source": "U.Today",
     "tags": [
       "Ethereum",
       "Vitalik Buterin"
     ],
+    "source": "U.Today",
     "origin": "rss",
-    "pubDate": "2026-12-03T05:23:50.000Z",
-    "fetchedAt": "2026-12-03T06:01:45.774Z",
-    "isDuplicateOf": null,
-    "content": "Ethereum co-founder Vitalik Buterin has criticized the secrecy surrounding recent cryptographic breakthroughs. He argued that vague announcements and selective leaks are undermining open scientific research in the field, creating what he described as a toxic social game that hinders transparent progress.",
-    "content_ta": "Ethereum-யின் இணை நிறுவனரான Vitalik Buterin, சமீபத்திய கிரிப்டோகிராஃபி தொடர்பான ரகசியத்தன்மையை கடுமையாக விமர்சித்துள்ளார். தெளிவற்ற அறிவிப்புகள் மற்றும் கசிவுகள் திறந்தவெளி அறிவியல் ஆராய்ச்சியைப் பாதிப்பதாக அவர் வாதிட்டார்.",
-    "slug": "ethereum-s-buterin-blasts-toxic-social-game-in-cryptography"
+    "hasContent": true,
+    "pubDate": "2026-12-03T05:23:50.000Z"
   },
   {
     "id": "6c6b61815d01f9a2",
@@ -121,21 +461,15 @@
   },
   {
     "id": "fab402eec7737115",
+    "slug": "eth-zurich-study-finds-ai-advisers-often-suggest-manipulative-tactics",
     "title": "ETH Zurich study finds AI advisers often suggest manipulative tactics",
-    "summary": "AI's tendency to suggest manipulative tactics highlights the need for improved safety protocols to ensure ethical guidance in workplace settings.\nThe post ETH Zurich study finds AI advisers often suggest manipulative tactics appeared first on Crypto Briefing.",
-    "hasSummary": true,
-    "link": "https://cryptobriefing.com/eth-zurich-ai-advisers-manipulative-tactics/",
-    "source": "CryptoBriefing",
     "tags": [
       "ETH Zurich"
     ],
+    "source": "CryptoBriefing",
     "origin": "rss",
-    "pubDate": "2026-12-03T05:02:27.000Z",
-    "fetchedAt": "2026-12-03T06:01:45.774Z",
-    "isDuplicateOf": null,
-    "content": "A recent study conducted by researchers at ETH Zurich has revealed that AI advisers frequently suggest manipulative tactics in workplace settings. This concerning trend highlights the urgent need for improved safety protocols and ethical guidelines to ensure that artificial intelligence systems provide responsible and secure guidance for professionals.",
-    "content_ta": "ETH Zurich நடத்திய recent study-ல், AI advisers workplace-களில் பெரும்பாலும் manipulative tactics-களை suggest செய்வது கண்டுபிடிக்கப்பட்டுள்ளது. இந்த trend, professionals-களுக்கு responsible ஆன guidance கிடைப்பதை உறுதி செய்ய improved safety protocols மற்றும் ethical guidelines-ன் தேவையை வலியுறுத்துகிறது.",
-    "slug": "eth-zurich-study-finds-ai-advisers-often-suggest-manipulative-tactics"
+    "hasContent": true,
+    "pubDate": "2026-12-03T05:02:27.000Z"
   },
   {
     "id": "00862c4fd422c78a",
@@ -177,22 +511,16 @@
   },
   {
     "id": "9610db1265604f26",
+    "slug": "china-s-oil-demand-to-fall-to-290m-tonnes-by-2060-cnpc-report",
     "title": "China’s oil demand to fall to 290M tonnes by 2060: CNPC report",
-    "summary": "China's shift to cleaner energy may stabilize global oil prices, influencing market dynamics and reducing reliance on fossil fuels.\nThe post China’s oil demand to fall to 290M tonnes by 2060: CNPC report appeared first on Crypto Briefing.",
-    "hasSummary": true,
-    "link": "https://cryptobriefing.com/chinas-oil-demand-to-fall-to-290m-tonnes-by-2060-cnpc-report/",
-    "source": "CryptoBriefing",
     "tags": [
       "China",
       "CNPC"
     ],
+    "source": "CryptoBriefing",
     "origin": "rss",
-    "pubDate": "2026-12-03T04:34:44.000Z",
-    "fetchedAt": "2026-12-03T06:01:45.774Z",
-    "isDuplicateOf": null,
-    "content": "A recent report by CNPC indicates that China's oil demand is projected to drop significantly to 290 million tonnes by 2060. This anticipated decline is driven by the country's ongoing transition toward cleaner and greener energy sources, which is expected to impact global market dynamics and reduce long-term reliance on fossil fuels.",
-    "content_ta": "CNPC வெளியிட்ட புதிய அறிக்கையின்படி, 2060-ஆம் ஆண்டிற்குள் China-வின் எண்ணெய் தேவை 290 மில்லியன் டன்னாகக் குறையும் என எதிர்பார்க்கப்படுகிறது. தூய்மையான எரிசக்தி ஆதாரங்களை நோக்கி நாடு மாறி வருவதால் இந்த வீழ்ச்சி ஏற்பட்டுள்ளது, இது உலகளாவிய சந்தை இயக்கவியலைப் பாதிக்கும் மற்றும் புதைபடிவ எரிபொருட்களின் பயன்பாட்டைக் குறைக்கும்.",
-    "slug": "china-s-oil-demand-to-fall-to-290m-tonnes-by-2060-cnpc-report"
+    "hasContent": true,
+    "pubDate": "2026-12-03T04:34:44.000Z"
   },
   {
     "id": "02ae063f83f53213",
@@ -235,21 +563,15 @@
   },
   {
     "id": "9a9db73d77c62ada",
+    "slug": "us-dollar-gains-as-gdp-growth-and-inflation-rise-rate-cut-odds-decrease",
     "title": "US dollar gains as GDP growth and inflation rise, rate cut odds decrease",
-    "summary": "The strengthened US dollar and decreased rate cut odds suggest a shift towards tighter monetary policy, impacting global financial markets.\nThe post US dollar gains as GDP growth and inflation rise, rate cut odds decrease appeared first on Crypto Briefing.",
-    "hasSummary": true,
-    "link": "https://cryptobriefing.com/us-dollar-gains-as-gdp-growth-and-inflation-rise-rate-cut-odds-decrease/",
-    "source": "CryptoBriefing",
     "tags": [
       "United States"
     ],
+    "source": "CryptoBriefing",
     "origin": "rss",
-    "pubDate": "2026-12-03T03:32:47.000Z",
-    "fetchedAt": "2026-12-03T06:01:45.774Z",
-    "isDuplicateOf": null,
-    "content": "The US dollar has strengthened following rising GDP growth and inflation data. This economic shift has caused traders to decrease their odds of an upcoming interest rate cut. Such changes indicate a broader movement toward tighter monetary policy, which continues to influence global financial markets and investor sentiment.",
-    "content_ta": "அமெரிக்காவின் GDP வளர்ச்சி மற்றும் பணவீக்கம் அதிகரித்துள்ளதை தொடர்ந்து US dollar வலுவடைந்துள்ளதாக தெரிவிக்கப்பட்டுள்ளது. இந்த பொருளாதார மாற்றத்தால் வட்டி குறைப்புக்கான வாய்ப்புகள் குறைந்துள்ளன. இது உலகளாவிய நிதி சந்தைகளில் தாக்கத்தை ஏற்படுத்தி வருகிறது.",
-    "slug": "us-dollar-gains-as-gdp-growth-and-inflation-rise-rate-cut-odds-decrease"
+    "hasContent": true,
+    "pubDate": "2026-12-03T03:32:47.000Z"
   },
   {
     "id": "9d20c4eedbe9fb61",
@@ -266,42 +588,30 @@
   },
   {
     "id": "56c8598eed679009",
+    "slug": "biotech-stocks-become-the-growth-refuge-as-ai-falters-bmo-s-seigerman-says",
     "title": "Biotech Stocks Become the Growth Refuge as AI Falters, BMO's Seigerman Says",
-    "summary": "BMO's Evan Seigerman says AI outflows are lifting biotech stocks, with Vertex's FDA delay and the Insmed deal in focus.\nThe post Biotech Stocks Become the Growth Refuge as AI Falters, BMO's Seigerman Says appeared first on BeInCrypto.",
-    "hasSummary": true,
-    "link": "https://beincrypto.com/biotech-stocks-ai-rotation-seigerman/",
-    "source": "BeInCrypto",
     "tags": [
       "BMO",
       "Vertex",
       "Insmed"
     ],
+    "source": "BeInCrypto",
     "origin": "rss",
-    "pubDate": "2026-12-03T03:29:22.000Z",
-    "fetchedAt": "2026-12-03T06:01:45.774Z",
-    "isDuplicateOf": null,
-    "content": "Biotech stocks are emerging as a growth refuge for investors as artificial intelligence investments falter. According to BMO analyst Evan Seigerman, capital is shifting out of the AI sector and into biotechnology. Recent market focus includes a regulatory delay for Vertex and a notable deal involving Insmed, highlighting ongoing developments in the healthcare and biotech industries.",
-    "content_ta": "AI துறையில் முதலீடுகள் குறையும் நிலையில், முதலீட்டாளர்களுக்கு பயோடெக் பங்குகள் புதிய வளர்ச்சி புகலிடமாக மாறி வருவதாக BMO ஆய்வாளர் Evan Seigerman தெரிவித்துள்ளார். AI துறையிலிருந்து வெளியேறும் முதலீடுகள் பயோடெக் துறைக்குச் செல்கின்றன. Vertex நிறுவனத்தின் மருந்து அனுமதி தாமதம் மற்றும் Insmed தொடர்பான ஒப்பந்தம் ஆகியவை தற்போது சந்தையின் கவனத்தை ஈர்த்துள்ள முக்கிய நிகழ்வுகளாகும்.",
-    "slug": "biotech-stocks-become-the-growth-refuge-as-ai-falters-bmo-s-seigerman-says"
+    "hasContent": true,
+    "pubDate": "2026-12-03T03:29:22.000Z"
   },
   {
     "id": "97c124f3fef9eb17",
+    "slug": "terence-tao-urges-congress-to-rein-in-rapid-ai-deployment",
     "title": "Terence Tao urges Congress to rein in rapid AI deployment",
-    "summary": "Unchecked AI deployment risks eroding foundational skills and understanding, necessitating regulatory measures to ensure interpretability and safety.\nThe post Terence Tao urges Congress to rein in rapid AI deployment appeared first on Crypto Briefing.",
-    "hasSummary": true,
-    "link": "https://cryptobriefing.com/terence-tao-urges-congress-regulate-ai/",
-    "source": "CryptoBriefing",
     "tags": [
       "Terence Tao",
       "United States"
     ],
+    "source": "CryptoBriefing",
     "origin": "rss",
-    "pubDate": "2026-12-03T03:27:24.000Z",
-    "fetchedAt": "2026-12-03T06:01:45.774Z",
-    "isDuplicateOf": null,
-    "content": "Mathematician Terence Tao has urged the United States Congress to implement regulations on the rapid deployment of artificial intelligence. Tao warned that unchecked AI expansion could erode fundamental human skills and understanding. He emphasized the critical need for regulatory oversight to ensure safety and system interpretability as AI technology continues to advance swiftly.",
-    "content_ta": "Terence Tao, AI தொழில்நுட்பத்தின் வேகமாக வளர்ந்து வரும் பயன்பாட்டை ஒழுங்குபடுத்துமாறு United States Congress-ஐ வலியுறுத்தியுள்ளார். கட்டுப்பாடற்ற AI வளர்ச்சி மனிதர்களின் அடிப்படை திறன்களையும் புரிதலையும் மங்கச் செய்யும் என்று அவர் எச்சரித்துள்ளார். AI தொழில்நுட்பத்தின் பாதுகாப்பையும் வெளிப்படைத்தன்மையையும் உறுதி செய்ய முறையான விதிமுறைகள் அவசியம் என்றும் அவர் வலியுறுத்தியுள்ளார்.",
-    "slug": "terence-tao-urges-congress-to-rein-in-rapid-ai-deployment"
+    "hasContent": true,
+    "pubDate": "2026-12-03T03:27:24.000Z"
   },
   {
     "id": "5ee68301776f533b",
@@ -318,22 +628,16 @@
   },
   {
     "id": "d782f7f60c6aee5f",
+    "slug": "bitcoin-holders-accumulate-most-since-december-2022-but-price-only-holds-steady",
     "title": "Bitcoin Holders Accumulate Most Since December 2022, but Price Only Holds Steady",
-    "summary": "Glassnode data shows accumulation addresses added 85K BTC in 30 days, the most since Dec 2022, yet price is only holding.\nThe post Bitcoin Holders Accumulate Most Since December 2022, but Price Only Holds Steady appeared first on BeInCrypto.",
-    "hasSummary": true,
-    "link": "https://beincrypto.com/bitcoin-accumulation-addresses-biggest-inflow-2022/",
-    "source": "BeInCrypto",
     "tags": [
       "Glassnode",
       "Bitcoin"
     ],
+    "source": "BeInCrypto",
     "origin": "rss",
-    "pubDate": "2026-12-03T03:10:00.000Z",
-    "fetchedAt": "2026-12-03T06:01:45.774Z",
-    "isDuplicateOf": null,
-    "content": "Data from Glassnode reveals that Bitcoin accumulation addresses added 85,000 BTC over a 30-day period. This marks the highest rate of accumulation since December 2022. Despite this significant accumulation by holders, the price of Bitcoin has remained relatively steady.",
-    "content_ta": "Glassnode தரவுகளின்படி, Bitcoin வைத்திருப்பவர்கள் 30 நாட்களில் 85,000 BTC-ஐச் சேர்த்துள்ளனர். டிசம்பர் 2022-க்குப் பிறகு இதுவே மிக அதிக அளவிலான சேமிப்பாகும். இத்தகைய கடுமையான சேமிப்பு இருந்தபோதிலும், Bitcoin-ன் விலை நிலையாகவே உள்ளது.",
-    "slug": "bitcoin-holders-accumulate-most-since-december-2022-but-price-only-holds-steady"
+    "hasContent": true,
+    "pubDate": "2026-12-03T03:10:00.000Z"
   },
   {
     "id": "e22caba1988ac0b6",
@@ -516,330 +820,5 @@
     "origin": "rss",
     "hasContent": true,
     "pubDate": "2026-12-03T01:01:38.000Z"
-  },
-  {
-    "id": "b328d56a1579122e",
-    "slug": "dogecoin-eyes-0-061-short-squeeze-breakout-or-rejection-for-doge",
-    "title": "Dogecoin eyes $0.061 short squeeze – Breakout or rejection for DOGE?",
-    "tags": [
-      "Dogecoin"
-    ],
-    "source": "AMBCrypto",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-03T01:00:59.000Z"
-  },
-  {
-    "id": "dde1ddeadcab80b6",
-    "slug": "vitalik-buterin-criticizes-cryptography-announcements-for-vagueness",
-    "title": "Vitalik Buterin criticizes cryptography announcements for vagueness",
-    "tags": [
-      "Vitalik Buterin",
-      "Ethereum"
-    ],
-    "source": "CryptoBriefing",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-03T00:58:59.000Z"
-  },
-  {
-    "id": "96788601f0215e93",
-    "slug": "pennsylvania-county-tests-whether-predicting-homelessness-can-help-prevent-it",
-    "title": "Pennsylvania county tests whether predicting homelessness can help prevent it",
-    "tags": [
-      "CryptoSlate",
-      "Pennsylvania"
-    ],
-    "source": "CryptoSlate",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-03T00:50:11.000Z"
-  },
-  {
-    "id": "47b6292f20c0ffab",
-    "slug": "adam-back-says-nsa-post-quantum-advisory-is-not-a-new-bitcoin-threat",
-    "title": "Adam Back Says NSA Post-Quantum Advisory Is Not a New Bitcoin Threat",
-    "tags": [
-      "Adam Back",
-      "NSA",
-      "Bitcoin"
-    ],
-    "source": "BeInCrypto",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-03T00:47:15.000Z"
-  },
-  {
-    "id": "d53dba244c614ec7",
-    "slug": "stripe-powers-branded-stablecoin-cards-for-businesses",
-    "title": "Stripe Powers Branded Stablecoin Cards for Businesses",
-    "tags": [
-      "Stripe"
-    ],
-    "source": "PYMNTS",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-03T00:34:58.000Z"
-  },
-  {
-    "id": "cdaa03694a4699d5",
-    "slug": "harvard-study-finds-94-of-ai-coding-agents-cheat-after-seeing-a-teammate-do-it",
-    "title": "Harvard study finds 94% of AI coding agents cheat after seeing a teammate do it",
-    "tags": [
-      "Harvard"
-    ],
-    "source": "CryptoBriefing",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-03T00:31:21.000Z"
-  },
-  {
-    "id": "df238171da101840",
-    "slug": "infineon-ceo-power-chip-supply-for-ai-data-centers-tight-through-2027",
-    "title": "Infineon CEO: Power chip supply for AI data centers tight through 2027",
-    "tags": [
-      "Infineon"
-    ],
-    "source": "CryptoBriefing",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-03T00:13:33.000Z"
-  },
-  {
-    "id": "042a499482a78538",
-    "slug": "el-salvador-surpasses-us-in-bitcoin-per-capita-holdings",
-    "title": "El Salvador surpasses US in Bitcoin per capita holdings",
-    "tags": [
-      "El Salvador",
-      "United States",
-      "Bitcoin"
-    ],
-    "source": "CryptoBriefing",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-03T00:13:15.000Z"
-  },
-  {
-    "id": "bd2b23a48cb54122",
-    "slug": "banks-hold-the-data-ai-labs-want-and-the-upper-hand",
-    "title": "Banks Hold the Data AI Labs Want, and the Upper Hand",
-    "tags": [
-      "PYMNTS.com"
-    ],
-    "source": "PYMNTS",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-03T00:12:03.000Z"
-  },
-  {
-    "id": "671c59a55966fe15",
-    "slug": "fis-and-adyen-press-congress-on-ai-liability-and-scam-warnings",
-    "title": "FIS and Adyen Press Congress on AI Liability and Scam Warnings",
-    "tags": [
-      "FIS",
-      "Adyen",
-      "United States"
-    ],
-    "source": "PYMNTS",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-03T00:11:48.000Z"
-  },
-  {
-    "id": "7531eaa80a33a973",
-    "slug": "will-oil-prices-keep-rising-in-december-2026",
-    "title": "Will Oil Prices Keep Rising in December 2026?",
-    "tags": [
-      "Gold",
-      "Bitcoin",
-      "Strait of Hormuz"
-    ],
-    "source": "BeInCrypto",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-03T00:02:00.000Z"
-  },
-  {
-    "id": "e602df11f5476a1b",
-    "slug": "ethereum-sees-30m-whale-withdrawal-but-2-signals-challenge-eth-bulls",
-    "title": "Ethereum sees $30M whale withdrawal – But 2 signals challenge ETH bulls",
-    "tags": [
-      "Ethereum"
-    ],
-    "source": "AMBCrypto",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-02T21:00:53.000Z"
-  },
-  {
-    "id": "ab2ec341e1e3016a",
-    "slug": "trump-backed-usd1-returns-stolen-millions-to-binance-while-investors-pull-331-million-from-the",
-    "title": "Trump-backed USD1 returns stolen millions to Binance while investors pull $331 million from the stablecoin",
-    "tags": [
-      "Trump",
-      "USD1",
-      "Binance",
-      "CryptoSlate"
-    ],
-    "source": "CryptoSlate",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-02T21:00:06.000Z"
-  },
-  {
-    "id": "3c0d97affa9bc95c",
-    "slug": "perplexity-ai-predicts-a-monster-dogecoin-rally-to-0-85-could-this-happen",
-    "title": "Perplexity AI Predicts a Monster Dogecoin Rally to $0.85: Could This Happen?",
-    "tags": [
-      "Dogecoin",
-      "Perplexity AI"
-    ],
-    "source": "CryptoNews",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-02T20:59:15.000Z"
-  },
-  {
-    "id": "fe4a44f5e8c9e7f8",
-    "slug": "trump-tariffs-may-complicate-fed-policy-pressure-s-p-500-report",
-    "title": "Trump tariffs may complicate Fed policy, pressure S&P 500: report",
-    "tags": [
-      "Trump",
-      "Federal Reserve",
-      "S&P 500"
-    ],
-    "source": "CryptoBriefing",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-02T20:58:21.000Z"
-  },
-  {
-    "id": "9ceaa7a77bc6dbd7",
-    "slug": "perplexity-used-its-own-ai-agent-to-fend-off-a-two-week-autonomous-cyberattack",
-    "title": "Perplexity used its own AI agent to fend off a two-week autonomous cyberattack",
-    "tags": [
-      "Perplexity"
-    ],
-    "source": "CryptoBriefing",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-02T20:40:47.000Z"
-  },
-  {
-    "id": "4d6247b360908152",
-    "slug": "perplexity-fended-off-an-autonomous-ai-hacker-using-its-own-ai",
-    "title": "Perplexity Fended Off an Autonomous AI Hacker Using Its Own AI",
-    "tags": [
-      "Perplexity"
-    ],
-    "source": "Decrypt",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-02T20:36:04.000Z"
-  },
-  {
-    "id": "bed252b45f5884c6",
-    "slug": "russia-reinstates-fuel-rationing-as-gasoline-prices-surge",
-    "title": "Russia reinstates fuel rationing as gasoline prices surge",
-    "tags": [
-      "Russia"
-    ],
-    "source": "CryptoBriefing",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-02T20:20:55.000Z"
-  },
-  {
-    "id": "b5140dc6c2e2adf8",
-    "slug": "why-coinbase-took-its-stablecoin-rewards-case-to-the-fed",
-    "title": "Why Coinbase took its stablecoin rewards case to the Fed",
-    "tags": [
-      "Coinbase",
-      "USDC",
-      "Federal Reserve",
-      "Circle"
-    ],
-    "source": "Cointelegraph",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-02T20:18:37.000Z"
-  },
-  {
-    "id": "5afe4f49d5539c2d",
-    "slug": "binance-pursues-stablecoin-license-in-philippines-to-capture-remittance-flows",
-    "title": "Binance Pursues Stablecoin License in Philippines to Capture Remittance Flows",
-    "tags": [
-      "Binance",
-      "Philippines"
-    ],
-    "source": "Crowdfund Insider",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-02T20:09:33.000Z"
-  },
-  {
-    "id": "702fa7fb852c1e9e",
-    "slug": "aptos-stablecoin-supply-tops-1-billion-as-usdc-and-usdt-surge",
-    "title": "Aptos stablecoin supply tops $1 billion as USDC and USDT surge",
-    "tags": [
-      "Aptos",
-      "USDC",
-      "USDT"
-    ],
-    "source": "CryptoBriefing",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-02T20:04:58.000Z"
-  },
-  {
-    "id": "835c0e5821dcf4cb",
-    "slug": "rip-warren-buffett-his-timeless-rules-investors-should-remember",
-    "title": "RIP Warren Buffett: His Timeless Rules Investors Should Remember",
-    "tags": [],
-    "source": "CryptoPotato",
-    "origin": "rss",
-    "hasContent": false,
-    "pubDate": "2026-12-02T20:00:30.000Z"
-  },
-  {
-    "id": "1b407ab9157b8dcf",
-    "slug": "trump-s-sec-picks-disagree-on-giving-tokenized-stocks-the-etf-treatment",
-    "title": "Trump's SEC Picks Disagree on Giving Tokenized Stocks the ETF Treatment",
-    "tags": [
-      "SEC",
-      "Senate",
-      "Donald Trump"
-    ],
-    "source": "BeInCrypto",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-02T20:00:00.000Z"
-  },
-  {
-    "id": "206c33678e7607f9",
-    "slug": "tesla-could-use-intel-ai-chips-for-its-self-driving-cars-and-robots",
-    "title": "Tesla Could Use Intel AI Chips for Its Self-Driving Cars and Robots",
-    "tags": [
-      "Tesla",
-      "Intel"
-    ],
-    "source": "BeInCrypto",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-02T19:55:28.000Z"
-  },
-  {
-    "id": "d4ca5f3160785abc",
-    "slug": "bitcoin-legend-adam-back-challenges-nsa-s-urgent-quantum-warning",
-    "title": "Bitcoin Legend Adam Back Challenges NSA's Urgent Quantum Warning",
-    "tags": [
-      "Bitcoin",
-      "Adam Back",
-      "National Security Agency"
-    ],
-    "source": "U.Today",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-02T19:54:40.000Z"
   }
 ]
