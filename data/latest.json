@@ -1,41 +1,679 @@
 [
   {
-    "id": "d14f7a90712c4e78",
-    "title": "Tether just got fixed-rate loans on Morpho Midnight — Details inside!",
-    "summary": "Fintechs can now offer set-rate credit without building everything from scratch.",
+    "id": "1d7ced995be49075",
+    "slug": "bitcoin-s-post-quantum-push-gets-january-target-but-it-s-not-an-upgrade",
+    "title": "Bitcoin’s Post-Quantum Push Gets January Target: But It’s Not an Upgrade",
+    "tags": [
+      "Bitcoin"
+    ],
+    "source": "CryptoPotato",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-04T11:56:03.000Z"
+  },
+  {
+    "id": "cf00031ff098bbd2",
+    "slug": "are-brokers-built-for-the-new-trading-mix",
+    "title": "Are Brokers Built for the New Trading Mix?",
+    "tags": [
+      "XTB Institutional",
+      "XTB Group"
+    ],
+    "source": "Financial IT",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-04T11:52:21.000Z"
+  },
+  {
+    "id": "7aa5bf0d93014a20",
+    "slug": "amundi-cio-lower-inflation-could-boost-euro-area-bonds",
+    "title": "Amundi CIO: Lower inflation could boost euro-area bonds",
+    "tags": [
+      "Amundi"
+    ],
+    "source": "CryptoBriefing",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-04T11:46:07.000Z"
+  },
+  {
+    "id": "32305a25a3379c80",
+    "slug": "meta-blocks-unlabeled-ai-content-from-instagram-recommendations",
+    "title": "Meta blocks unlabeled AI content from Instagram recommendations",
+    "tags": [
+      "Meta",
+      "Instagram"
+    ],
+    "source": "CryptoBriefing",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-04T11:44:11.000Z"
+  },
+  {
+    "id": "8442bd3530d04f35",
+    "slug": "cardano-proposes-post-quantum-migration-plan-no-date-set",
+    "title": "Cardano proposes post-quantum migration plan, no date set",
+    "tags": [
+      "Cardano"
+    ],
+    "source": "CryptoBriefing",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-04T11:40:04.000Z"
+  },
+  {
+    "id": "2787d5c20039b126",
+    "slug": "latest-cardano-ada-developments-ethereum-eth-slumps-and-more-bits-recap-dec-4",
+    "title": "Latest Cardano (ADA) Developments, Ethereum (ETH) Slumps, and More: Bits Recap Dec 4",
+    "tags": [],
+    "source": "CryptoPotato",
+    "origin": "rss",
+    "hasContent": false,
+    "pubDate": "2026-12-04T11:36:30.000Z"
+  },
+  {
+    "id": "aef7e09ebd8c8af1",
+    "title": "Financial Institutions Moving Past AI Pilots Need a Way to Collaborate on Sensitive Data",
+    "summary": "Agentic AI is moving out of the lab and into financial services operations. Financial institutions are building systems that retrieve information and coordinate workflows across functions such as fraud detection, credit assessment, onboarding, and customer service. Most pilots run on data the institution already holds. Production systems need more than that.\nThis is because the most valuable data for an agent often sits elsewhere. A fraud agent gets sharper when it sees patterns across institutions, since criminals rarely limit themselves to one institution. A credit agent improves with signals held by a commercial partner, such as a payments provider. Getting to that information raises hard questions about permissions and governance, and about how sensitive data can be used without exposing it to other parties.\nContracts and manual approvals do not scale to agents\nThe traditional answers are legal agreements, copies of data moved between environments, and case-by-case sign-off. These work, slowly, when a human analyst makes a handful of requests a week. They break down when an agent issues thousands of requests a day and each one needs a clear answer on which party may query what, and for which purpose. A regulator will also want evidence of how sensitive customer information was used, and reconstructing that after the fact is a poor substitute for enforcing it in advance.\nGovernance belongs in the infrastructure\nControls have to be enforced by the system where collaboration takes place, at the moment data is used. Each participant defines in advance which computations may run and who receives the results, and the system rejects anything outside those terms.\nA data clean room is a secure environment where two or more parties collaborate on their combined data under rules each of them has agreed to. For financial institutions, that means an institution and a commercial partner can answer a shared question, such as whether a fraud pattern spans both. Neither side opens its records to the other.\nClean rooms enforce those rules with different privacy-enhancing technologies. One of them is confidential computing: data is encrypted and collaboration takes place inside a hardware enclave, where the data is never exposed to partners or to the clean room provider. In those clean rooms, each party keeps authority over how its data is used, and only approved results leave the enclave. Because the guarantees are technical, security and compliance teams can verify them directly.\nThat lets a financial institution's agent answer a specific question using a partner's data while the underlying records stay protected from everyone but the original data owner.\nWhat financial institutions can do now\nInstitutions moving beyond pilots can start by mapping which agent use cases depend on external data, since those are the ones that will stall without a collaboration model. They can then bring risk and security teams into the design early, because these teams will ultimately approve any collaboration.\nFinancial institutions have spent years learning to govern the data they own. The next test is governing how data is used across organizations, at the speed agents operate. Institutions that build trusted collaboration into their infrastructure now will have a clear path from pilot to production.\n#DataSecurityMaximilian GrothCo-Founder & CEODecentriq04 Dec, 2026",
     "hasSummary": true,
-    "link": "https://ambcrypto.com/tether-just-got-fixed-rate-loans-on-morpho-midnight-details-inside/",
+    "link": "https://financialit.net/blog/datasecurity/financial-institutions-moving-past-ai-pilots-need-way-collaborate-sensitive-data",
+    "source": "Financial IT",
+    "tags": [
+      "Decentriq"
+    ],
+    "origin": "rss",
+    "pubDate": "2026-12-04T11:32:38.000Z",
+    "fetchedAt": "2026-12-04T12:01:37.626Z",
+    "isDuplicateOf": null,
+    "content": "Financial institutions moving agentic AI systems into production require secure ways to collaborate on sensitive data with external partners. Traditional legal agreements and manual approvals fail to scale with the high volume of agent requests. To solve this, organizations are turning to data clean rooms and confidential computing technologies. These secure environments allow institutions and partners to share critical insights, such as fraud patterns, without exposing their underlying records.",
+    "content_ta": "நிதி நிறுவனங்கள் தங்கள் agentic AI அமைப்புகளை தயாரிப்பு நிலைக்கு மாற்றும்போது, வெளிப்படையான கூட்டாளர்களுடன் உணர்திறன் வாய்ந்த தரவுகளில் பாதுகாப்பாக ஒத்துழைக்க வேண்டியது அவசியமாகிறது. பாரம்பரிய சட்ட ஒப்பந்தங்களும் கைமுறை ஒப்புதல்களும் இந்த ஏஜெண்டுகளின் அதிகப்படியான கோரிக்கைகளுக்கு ஈடுகொடுத்து வளரத் தவறி விடுகின்றன. இதைத் தீர்க்க, நிறுவனங்கள் டேட்டா க்ளீன் ரூம்கள் (data clean rooms) மற்றும் ரகசிய கணினி (confidential computing) தொழில்நுட்பங்களைப் பயன்படுத்துகின்றன. இந்த பாதுகாப்பான சூழல்கள், நிறுவனங்களும் கூட்டாளர்களும் தங்கள் அடிப்படை பதிவுகளை வெளிப்படுத்தாமல் மோசடி வடிவங்கள் போன்ற முக்கியமான தகவல்களைப் பகிர்ந்து கொள்ள அனுமதிக்கின்றன.",
+    "slug": "financial-institutions-moving-past-ai-pilots-need-a-way-to-collaborate-on-sensitive-data"
+  },
+  {
+    "id": "6f729cbb306f4f94",
+    "slug": "france-backs-eu-wide-approval-of-tesla-s-assisted-driving-system-ahead-of-december-15-vote",
+    "title": "France backs EU-wide approval of Tesla’s assisted-driving system ahead of December 15 vote",
+    "tags": [
+      "France",
+      "Tesla",
+      "European Union"
+    ],
+    "source": "CryptoBriefing",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-04T11:32:13.000Z"
+  },
+  {
+    "id": "5f091d70a7701307",
+    "slug": "early-bitcoin-miners-move-183-million-in-btc-to-new-addresses-in-apparent-defensive-shift",
+    "title": "Early bitcoin miners move $183 million in BTC to new addresses in apparent defensive shift",
+    "tags": [],
+    "source": "CoinDesk",
+    "origin": "rss",
+    "hasContent": false,
+    "pubDate": "2026-12-04T11:20:46.000Z"
+  },
+  {
+    "id": "658f795b1680417e",
+    "slug": "hyperliquid-s-748-million-revenue-beats-ethereum-solana-and-bnb-chain-combined",
+    "title": "Hyperliquid’s $748 Million Revenue Beats Ethereum, Solana and BNB Chain Combined",
+    "tags": [
+      "Hyperliquid",
+      "Ethereum",
+      "Solana",
+      "BNB Chain",
+      "BlackRock"
+    ],
+    "source": "NewsBTC",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-04T11:10:34.000Z"
+  },
+  {
+    "id": "efc82d4f20bee2f5",
+    "slug": "ark-buys-the-market-slump-with-biggest-coinbase-circle-purchases-in-months",
+    "title": "Ark buys the market slump with biggest Coinbase, Circle purchases in months",
+    "tags": [
+      "Ark",
+      "Coinbase",
+      "Circle",
+      "Bitcoin"
+    ],
+    "source": "CoinDesk",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-04T11:01:10.000Z"
+  },
+  {
+    "id": "3a9a5432739aabf9",
+    "slug": "bitcoin-s-1b-liquidation-sweep-is-quantum-fud-offering-a-buying-opportunity",
+    "title": "Bitcoin’s $1B liquidation sweep: Is quantum FUD offering a buying opportunity?",
+    "tags": [
+      "Bitcoin"
+    ],
     "source": "AMBCrypto",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-04T11:00:47.000Z"
+  },
+  {
+    "id": "b05432d82594a6ec",
+    "slug": "bitcoin-investors-just-realized-their-biggest-losses-ever-and-friday-s-jobs-report-could-make",
+    "title": "Bitcoin investors just realized their biggest losses ever and Friday’s jobs report could make things worse",
+    "tags": [
+      "Bitcoin",
+      "Federal Reserve",
+      "United States",
+      "Wall Street"
+    ],
+    "source": "CryptoSlate",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-04T11:00:31.000Z"
+  },
+  {
+    "id": "03b6c70313333427",
+    "slug": "live-news-bitcoin-tests-50-000-as-openai-revenue-report-sparks-global-tech-selloff",
+    "title": "Live news: Bitcoin tests $50,000 as OpenAI revenue report sparks global tech selloff",
+    "tags": [
+      "Bitcoin",
+      "OpenAI",
+      "Metaplanet",
+      "United States",
+      "Japan"
+    ],
+    "source": "CoinDesk",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-04T11:00:12.000Z"
+  },
+  {
+    "id": "24b21a5bce97337f",
+    "slug": "trump-faces-gop-backlash-over-nvidia-s-china-dealings-as-his-grip-on-congress-slips",
+    "title": "Trump faces GOP backlash over Nvidia’s China dealings as his grip on Congress slips",
+    "tags": [
+      "Donald Trump",
+      "Nvidia",
+      "GOP",
+      "Congress",
+      "China",
+      "United States"
+    ],
+    "source": "CryptoBriefing",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-04T10:54:36.000Z"
+  },
+  {
+    "id": "620e529d33b07059",
+    "slug": "bitcoin-price-tags-50k-as-developers-pledge-january-quantum-proposals",
+    "title": "Bitcoin price tags $50K as developers pledge January quantum ‘proposals’",
+    "tags": [
+      "Bitcoin"
+    ],
+    "source": "Cointelegraph",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-04T10:54:21.000Z"
+  },
+  {
+    "id": "d9065bddbee130e6",
+    "slug": "gop-fears-trump-s-nvidia-ties-could-lead-to-impeachment-proceedings",
+    "title": "GOP fears Trump’s Nvidia ties could lead to impeachment proceedings",
+    "tags": [
+      "Donald Trump",
+      "Nvidia",
+      "GOP"
+    ],
+    "source": "CryptoBriefing",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-04T10:52:18.000Z"
+  },
+  {
+    "id": "1165481d5d059d93",
+    "slug": "strong-us-labor-market-allows-fed-to-prioritize-inflation-control-with-rate-hikes",
+    "title": "Strong US labor market allows Fed to prioritize inflation control with rate hikes",
+    "tags": [
+      "Federal Reserve",
+      "United States"
+    ],
+    "source": "CryptoBriefing",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-04T10:49:41.000Z"
+  },
+  {
+    "id": "2f1f29e50beaf430",
+    "slug": "aws-partners-with-samsung-sk-hynix-for-ai-chip-memory-tech",
+    "title": "AWS partners with Samsung, SK Hynix for AI chip memory tech",
+    "tags": [
+      "AWS",
+      "Samsung",
+      "SK Hynix"
+    ],
+    "source": "CryptoBriefing",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-04T10:48:19.000Z"
+  },
+  {
+    "id": "8c543acc6eb0589e",
+    "slug": "vitalik-buterin-unveils-eip-8288-breakthrough-for-ethereum-privacy-scaling",
+    "title": "Vitalik Buterin Unveils EIP-8288: Breakthrough for Ethereum Privacy Scaling",
+    "tags": [
+      "Ethereum",
+      "Vitalik Buterin"
+    ],
+    "source": "U.Today",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-04T10:45:00.000Z"
+  },
+  {
+    "id": "9fd110337c7f8834",
+    "slug": "what-was-the-first-clue-sherlock-senators-grill-jensen-huang-over-china-chips",
+    "title": "'What Was the First Clue, Sherlock?': Senators Grill Jensen Huang Over China Chips",
+    "tags": [
+      "Nvidia",
+      "Jensen Huang",
+      "Elizabeth Warren",
+      "Donald Trump",
+      "China"
+    ],
+    "source": "Decrypt",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-04T10:36:15.000Z"
+  },
+  {
+    "id": "fb960a727c30a960",
+    "slug": "palo-alto-networks-stock-surges-14-to-record-high-why-wall-street-is-betting-on-a-quantum-security",
+    "title": "Palo Alto Networks Stock Surges 14% to Record High: Why Wall Street Is Betting on a Quantum Security Boom",
+    "tags": [
+      "Palo Alto Networks",
+      "United States"
+    ],
+    "source": "Coinpedia",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-04T10:33:44.000Z"
+  },
+  {
+    "id": "226695787fb9d103",
+    "slug": "elon-musk-s-grok-ai-predicts-a-monster-reversal-for-solana-sol-can-it-hit-181",
+    "title": "Elon Musk’s Grok AI Predicts a Monster Reversal for Solana (SOL): Can It Hit $181?",
+    "tags": [
+      "Elon Musk",
+      "Grok",
+      "Solana"
+    ],
+    "source": "CryptoNews",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-04T10:32:56.000Z"
+  },
+  {
+    "id": "b745ae62c297ddb9",
+    "slug": "tesla-begins-batch-rollout-of-assisted-driving-upgrade-in-china",
+    "title": "Tesla begins batch rollout of assisted driving upgrade in China",
+    "tags": [
+      "Tesla",
+      "China"
+    ],
+    "source": "CryptoBriefing",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-04T10:30:14.000Z"
+  },
+  {
+    "id": "1a79d5dfa3a1e96d",
+    "slug": "anthropic-bets-ai-could-reshape-the-drug-industry-within-a-decade",
+    "title": "Anthropic bets AI could reshape the drug industry within a decade",
+    "tags": [
+      "Anthropic"
+    ],
+    "source": "CryptoBriefing",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-04T10:26:54.000Z"
+  },
+  {
+    "id": "11e58064cd2eea0d",
+    "slug": "globacap-limited-enters-liquidation",
+    "title": "Globacap Limited enters liquidation",
+    "tags": [
+      "Globacap Limited",
+      "Novus Black Fund"
+    ],
+    "source": "Crowdfund Insider",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-04T10:26:51.000Z"
+  },
+  {
+    "id": "cc32e9972faee1a6",
+    "slug": "arkham-flags-3-400-bitcoin-moving-after-more-than-16-years-of-dormancy",
+    "title": "Arkham flags 3,400 Bitcoin moving after more than 16 years of dormancy",
+    "tags": [
+      "Arkham",
+      "Bitcoin"
+    ],
+    "source": "CryptoBriefing",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-04T10:23:20.000Z"
+  },
+  {
+    "id": "9b437015537de8d1",
+    "slug": "bofa-upgrades-european-semiconductors-to-marketweight-as-ai-demand-lifts-outlook",
+    "title": "BofA upgrades European semiconductors to marketweight as AI demand lifts outlook",
+    "tags": [
+      "Bank of America",
+      "Europe"
+    ],
+    "source": "CryptoBriefing",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-04T10:22:10.000Z"
+  },
+  {
+    "id": "e89c877797675f31",
+    "slug": "spark-launches-blue-chip-usdc-vault-on-x-layer-with-morpho",
+    "title": "Spark launches Blue Chip USDC vault on X Layer with Morpho",
+    "tags": [
+      "Spark",
+      "USDC",
+      "X Layer",
+      "Morpho"
+    ],
+    "source": "CryptoBriefing",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-04T10:21:18.000Z"
+  },
+  {
+    "id": "f657b50d907d04a1",
+    "slug": "bitrue-launches-xrp-x-tradfi-campaign-with-80-000-usdt-in-stock-rewards",
+    "title": "Bitrue Launches XRP x TradFi Campaign With 80,000 USDT in Stock Rewards",
+    "tags": [
+      "Bitrue",
+      "XRP",
+      "USDT"
+    ],
+    "source": "BeInCrypto",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-04T10:17:38.000Z"
+  },
+  {
+    "id": "32cb8fb4dfb6fbfb",
+    "slug": "shanghai-investor-kang-wei-draws-scrutiny-in-nvidia-chip-export-probe",
+    "title": "Shanghai investor Kang Wei draws scrutiny in Nvidia chip export probe",
+    "tags": [
+      "Kang Wei",
+      "Nvidia",
+      "Shanghai"
+    ],
+    "source": "CryptoBriefing",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-04T10:11:47.000Z"
+  },
+  {
+    "id": "250624424aead066",
+    "title": "Lumin Digital Adds BioCatch AiRE to Help Banks and Credit Unions Detect AI-Driven Activity in Digital Banking",
+    "summary": "Lumin Digital, the Compounding Growth Platform for banks and credit unions, today announced that BioCatch AiRE (Agentic AI Risk Essentials) is live for every financial institution using BioCatch on the Lumin platform. Lumin deployed the new detection capabilities through its existing Visa BioCatch integration within two days of AiRE’s Nov. 10 launch.\nAiRE adds new signals to the behavioral protection already in the Lumin platform to help identify AI-driven activity in digital banking sessions. These signals include behavioral anomalies, unusual interaction patterns such as synthetic inputs, browser permission profiles, agent infrastructure, and agent declarations. \n“At Lumin, we believe executing digital banking transactions should always require a verified human,” said Sean Weadock, Chief Product and Technology Officer at Lumin Digital. “AiRE reinforces that commitment, adding another layer of protection for every client using BioCatch on the Lumin platform. Our cloud-native architecture allows us to deliver new capabilities like this without delay, and we will continue to expand the ways our clients can detect and respond to AI-driven activity.”\nDelivered on the Lumin platform, BioCatch AiRE is designed to give financial institutions:\nVisibility into AI-driven activity: New AiRE signals add to the behavioral protection already in the Lumin platform, with no new contract required.\nControl over the response: Each institution sets its own BioCatch rules for responding to AiRE detections, helping to ensure that a verified human stands behind every digital banking transaction.\nAn added layer of protection: AiRE works alongside the strong sign-in options account holders already use, with detection that will keep improving as Lumin Digital and Visa BioCatch continue working together.\n“Increasingly, the first question every bank must ask about every digital banking session is whether a human or an AI agent is in control,” BioCatch Vice President of Global Integration Partners Jay Whoriskey said. “AiRE answers that question continuously, from login to logout, so financial institutions can make sure a real account holder stands behind every transaction. Lumin made AiRE available to its clients within two days of our launch, putting that protection to work through the integration we already share.”\nBioCatch AiRE has been live since Nov. 12 for all financial institutions using BioCatch on the Lumin platform, and Lumin Digital will continue to update clients as detection evolves.\nNoYesArtificial Intelligence04 Dec, 2026",
+    "hasSummary": true,
+    "link": "https://financialit.net/news/artificial-intelligence/lumin-digital-adds-biocatch-aire-help-banks-and-credit-unions-detect-ai",
+    "source": "Financial IT",
+    "tags": [
+      "Lumin Digital",
+      "BioCatch",
+      "Visa"
+    ],
+    "origin": "rss",
+    "pubDate": "2026-12-04T10:11:24.000Z",
+    "fetchedAt": "2026-12-04T12:01:37.626Z",
+    "isDuplicateOf": null,
+    "content": "Lumin Digital has integrated BioCatch AiRE into its platform to help banks and credit unions detect AI-driven activity and behavioral anomalies in digital banking sessions. The new capabilities provide financial institutions with enhanced visibility and control to ensure transactions are driven by verified humans. The feature went live for all Lumin platform clients using BioCatch following its recent launch.",
+    "content_ta": "டிஜிட்டல் பாங்கிங் சேவுகளில் AI சார்ந்த செயல்பாடுகள் மற்றும் நடத்தை முரண்பாடுகளைக் கண்டறிய உதவும் BioCatch AiRE-ஐ Lumin Digital தனது பிளாட்ஃபார்மில் ஒருங்கிணைத்துள்ளது. இந்த புதிய வசதியானது நிதி நிறுவனங்களுக்கு மேம்பட்ட பாதுகாப்பையும், ஒவ்வொரு பரிவர்த்தனைக்கும் பின்னால் உண்மையான மனிதர்கள் இருப்பதை உறுதி செய்வதற்கான கட்டுப்பாட்டையும் வழங்குகிறது. BioCatch-ஐப் பயன்படுத்தும் அனைத்து Lumin பிளாட்ஃபார்ம் வாடிக்கையாளர்களுக்கும் இந்த அம்சம் வெளியிடப்பட்டுள்ளது.",
+    "slug": "lumin-digital-adds-biocatch-aire-to-help-banks-and-credit-unions-detect-ai-driven-activity-in"
+  },
+  {
+    "id": "8c1617ac7dc94fa6",
+    "title": "Bloomberg Electronic Markets Collaborates With Bank of China (Hong Kong) to Expand Liquidity Access in Dim Sum and HKD Bond Markets",
+    "summary": "Bloomberg today announced the addition of Bank of China (Hong Kong) (BOCHK) as a provider of trade facilitation services on Bloomberg Electronic Markets, promoted as \"Bloomberg Bridge\". This broadens liquidity access for offshore RMB bonds (\"Dim Sum bonds\") and Hong Kong dollar (HKD) bonds across Asia-Pacific markets through Bloomberg trading venues and systems. On the organised market operated by Bloomberg Tradebook Singapore Pte Ltd, BTBS, BOCHK provides dealer facilitation for anonymous trading between buy-side and sell-side market participants, acting as the principal counterparty to each side of the trade.\nBloomberg Bridge connects market participants through anonymous request-for-quote (RFQ) workflows, helping firms access liquidity from a global pool of counterparties. The expansion introduces this service in two local-currency markets seeing increased issuance and strong investor demand, complementing traditional dealer relationships while giving participants access to broader and more diverse liquidity pools.\n\"Hong Kong has outlined a strategic blueprint to consolidate its position as the global leading offshore RMB hub and further develop the Dim Sum bond markets,\" said Nicholas Bean, Global Head of Electronic Markets at Bloomberg. \"With Bloomberg Bridge expanding to Dim Sum and HKD bonds, Bloomberg plays a role in supporting that direction with technology that broadens access to liquidity and makes it easier for global investors to participate in these markets. This reflects Bloomberg's long-term commitment to Hong Kong and to the continued internationalization of the RMB.\"\n\"BOCHK's collaboration with Bloomberg Bridge as its first global client to support the expansion of liquidity access to Dim Sum and HKD bonds brings together our extensive global counterparty network and strong settlement capabilities with Bloomberg's trading technology,\" said Wang Huabin, Deputy Chief Executive, Bank of China (Hong Kong). \"By providing important secondary-market liquidity and strengthening market connectivity, the collaboration will support more investors to allocate capital to RMB and Hong Kong dollar assets and enhance price discovery and market depth. It will also contribute to the development of Hong Kong's bond market and reinforce its competitive advantage as a leading offshore RMB hub and international bond trading centre.\"\nThe expansion comes amid accelerating activity across both markets. Bloomberg-compiled data shows that the outstanding Dim Sum bond market reached CNY 3.29 trillion as of November 30, 2026, while issuance rose 52.7% year over year to approximately CNY 2.17 trillion from January through November, supported by attractive funding costs and ample liquidity. Over the same period, Hong Kong's local-currency bond market recorded HKD 5.41 trillion in issuance, underscoring increasing financing activity and investor demand across the region.\n\"The offshore RMB bond market has become an increasingly important source of portfolio diversification and RMB exposure for global investors. Bloomberg Bridge's anonymous RFQ workflow enables us to engage with multiple liquidity providers, compare pricing more effectively, and negotiate trade seamlessly without disrupting our existing workflows,\" said Paula Chan, Head of Hong Kong Fixed Income, Manulife Investment Management (Hong Kong) Limited.\n\"The offshore RMB bond market has grown significantly and has become an increasingly important part of the global fixed income opportunity set. As a significant and active investor across a broad range of Dim Sum bonds, access to deep and diverse sources of liquidity is important to how we invest. Bloomberg Bridge broadens the range of liquidity providers our traders can access within their existing workflows, supporting efficient price discovery and execution and, ultimately, helping us deliver better outcomes for our clients,\" said Eric Liu, Co-Head of Asia Fixed Income at AllianceBernstein.\nSince becoming available on December 1, 2026, Bloomberg Bridge has seen activity from more than ten financial institutions across Dim Sum bonds and HKD bonds, including AllianceBernstein, China Construction Bank Asia, China Minsheng Bank, Huatai Financial Holdings, Manulife Investment Management, Shanghai Pudong Development Bank Hong Kong Branch and BOCHK, among others. The early participation reflects clients' interest in an additional electronic channel for accessing liquidity and connecting with a broader range of counterparties.\nNoYesInfrastructure04 Dec, 2026",
+    "hasSummary": true,
+    "link": "https://financialit.net/news/infrastructure/bloomberg-electronic-markets-collaborates-bank-china-hong-kong-expand-liquidity",
+    "source": "Financial IT",
+    "tags": [
+      "Bloomberg",
+      "Bank of China (Hong Kong)",
+      "Hong Kong"
+    ],
+    "origin": "rss",
+    "pubDate": "2026-12-04T10:08:55.000Z",
+    "fetchedAt": "2026-12-04T12:01:37.626Z",
+    "isDuplicateOf": null,
+    "content": "Bloomberg Electronic Markets has collaborated with Bank of China (Hong Kong) to expand liquidity access for Dim Sum and Hong Kong dollar bonds through its \"Bloomberg Bridge\" service. This partnership introduces trade facilitation services to support offshore RMB bonds and HKD bonds, enhancing market connectivity and price discovery for global investors across Asia-Pacific markets.",
+    "content_ta": "Bloomberg Electronic Markets மற்றும் Bank of China (Hong Kong) இணைந்து Dim Sum மற்றும் Hong Kong dollar பாண்ட்களுக்கான பணப்புழக்க அணுகலை தங்கள் \"Bloomberg Bridge\" சேவை மூலம் விரிவுபடுத்தியுள்ளன. இந்த கூட்டுறவு ஆஃப்ஷோர் RMB பாண்ட்கள் மற்றும் HKD பாண்ட்களை ஆதரிக்க வர்த்தக வசதி சேவைகளை அறிமுகப்படுத்துகிறது, இது ஆசிய-பசிபிக் சந்தைகளில் உள்ள உலகளாவிய முதலீட்டாளர்களுக்கு சந்தை இணைப்பையும் விலை கண்டறிதலையும் மேம்படுத்துகிறது.",
+    "slug": "bloomberg-electronic-markets-collaborates-with-bank-of-china-hong-kong-to-expand-liquidity-access"
+  },
+  {
+    "id": "8447fbcf8887423c",
+    "slug": "gop-support-grows-for-impeaching-commerce-secretary-lutnick-over-nvidia-exports",
+    "title": "GOP support grows for impeaching Commerce Secretary Lutnick over Nvidia exports",
+    "tags": [
+      "Nvidia",
+      "United States",
+      "China"
+    ],
+    "source": "CryptoBriefing",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-04T10:04:09.000Z"
+  },
+  {
+    "id": "9bd22baeee475279",
+    "title": "Mambu Research: Core Banking Modernisation Tops the List for Action in 2027",
+    "summary": "Core banking modernisation has emerged as the financial services industry's strongest signal for action in 2027, according to a new international report from Mambu, the leading SaaS cloud banking platform. The Noise vs. Signal report explores the trends shaping the future of financial services, revealing which industry leaders believe are overhyped, which are worth keeping an eye on, and which demand action in 2027.\nThe research, conducted among 300 financial services decision-makers across the UK, Germany, Singapore and the Philippines, found that core banking modernisation was the most widely identified trend requiring action or investment in 2027 (57%), ahead of AI automation of internal banking operations (53%). Meanwhile, Buy Now Pay Later (BNPL) (45%) and stablecoins (49%) were more commonly identified as trends to watch.\nSignal: What should financial institutions act on in 2027?\nWhile core banking modernisation topped the list of trends demanding action in 2027, financial services leaders also identified several other areas requiring attention:\n54% identified greater control over banking technology and data.\n53% highlighted financial fraud and emerging threats.\n53% pointed to AI automation of internal banking operations, rising to 61% in the UK.\n52% identified real-time and account-to-account payments.\nHowever, when asked which single technology initiative their organisation would prioritise  for 2027, respondents placed security and fraud prevention first (19%), followed by internal AI and automation (16%), and customer-facing AI (12%). \nOn average, respondents expect around 40% of their existing front, middle and back-office capabilities, including products, services, processes and systems, to require fundamental redesign or replacement within the next five years.\nLooking ahead, established banks modernising their technology and AI-native financial services providers ranked equally (35%) among those expected to be most successful at gaining customers or market share in 2027.\nWatch: What's worth keeping an eye on?\nWhile financial services leaders are focusing on modernisation, AI and payments innovation, other technologies are emerging as trends to watch rather than immediate priorities.\nMore than half of respondents (52%) identified the tokenisation of real-world assets as something to watch, followed by stablecoins for payments and settlement (49%) and BNPL (45%).\nViews on stablecoins varied across markets, with 61% of respondents in Singapore and the Philippines identifying them as a trend to watch, compared with 49% in Germany and 38% in the UK.\nNoise: What's overhyped?\nDespite the attention surrounding emerging financial technologies, none of the 20 trends tested was classified as Noise by a majority of respondents. Quantum computing and the evolution of BNPL attracted the highest Noise scores, at 15% each, although both were more commonly classified as Watch or Signal.\nFernando Zandona, CEO of Mambu, commented, ‘Financial institutions aren’t dismissing emerging technologies and trends, but they are getting sharper about what demands action right now. Amid all the noise, our research shows that modernising the foundations of banking could be the biggest trend for 2027. Financial services leaders recognise that getting their foundations right is what will allow them to make the most of the ‘next big thing’ in 2027 and years to come.’\nNoYesBanking04 Dec, 2026",
+    "hasSummary": true,
+    "link": "https://financialit.net/news/banking/mambu-research-core-banking-modernisation-tops-list-action-2027",
+    "source": "Financial IT",
+    "tags": [
+      "Mambu",
+      "UK",
+      "Germany",
+      "Singapore",
+      "Philippines"
+    ],
+    "origin": "rss",
+    "pubDate": "2026-12-04T10:04:00.000Z",
+    "fetchedAt": "2026-12-04T12:01:37.626Z",
+    "isDuplicateOf": null,
+    "content": "A new international report by Mambu reveals that core banking modernisation is the top priority for action in the financial services industry for 2027. Based on research among decision-makers across the UK, Germany, Singapore, and the Philippines, modernization outranked artificial intelligence automation and other emerging trends. While technologies like tokenization and stablecoins remain important trends to watch, financial leaders emphasize that upgrading core foundations is essential for future success.",
+    "content_ta": "Mambu வெளியிட்டுள்ள புதிய சர்வதேச அறிக்கையின்படி, 2027 ஆம் ஆண்டில் நிதிச் சேவைகள் துறையின் முதன்மையான முன்னுரிமை நடவடிக்கையாக கோர் பேங்கிங் நவீனமயமாக்கல் மாறியுள்ளது. UK, Germany, Singapore மற்றும் the Philippines ஆகிய நாடுகளில் உள்ள முடிவு எடுப்பவர்களிடையே நடத்தப்பட்ட ஆராய்ச்சியின் அடிப்படையில், செயற்கை நுண்ணறிவு ஆட்டோமேஷன் மற்றும் பிற வளர்ந்து வரும் போக்குகளை விட நவீனமயமாக்கல் முன்னணியில் உள்ளது. டோக்கனைசேஷன் மற்றும் stablecoins போன்ற தொழில்நுட்பங்கள் கவனிக்க வேண்டிய போக்குகளாக உள்ளபோதிலும், எதிர்கால வெற்றிக்கு அடிப்படை கட்டமைப்புகளை மேம்படுத்துவது அவசியம் என்று நிதித்துறை தலைவர்கள் வலியுறுத்துகின்றனர்.",
+    "slug": "mambu-research-core-banking-modernisation-tops-the-list-for-action-in-2027"
+  },
+  {
+    "id": "ae42c0b3ccde8f11",
+    "slug": "neocloud-stocks-slide-after-wsj-reports-openai-is-missing-fourth-quarter-revenue-targets",
+    "title": "Neocloud stocks slide after WSJ reports OpenAI is missing fourth-quarter revenue targets",
+    "tags": [],
+    "source": "CryptoBriefing",
+    "origin": "rss",
+    "hasContent": false,
+    "pubDate": "2026-12-04T10:02:49.000Z"
+  },
+  {
+    "id": "ba11caa24285e57d",
+    "title": "Crypto.com Exchange and OG.com Partner With Haruko to Bring Regulated Prediction Markets to Institutional Traders",
+    "summary": "Crypto.com Exchange and OG.com today announced a strategic partnership with Haruko, a provider of multi-asset technology solutions for institutional investors in both digital assets and traditional markets. The partnership will give Haruko’s institutional clients, that include hedge funds, quantitative trading firms and OTC desks, access to OG.com’s CFTC-regulated prediction markets alongside Crypto.com Exchange’s deep digital asset spot market liquidity.\nHeadquartered in London, Haruko provides unified portfolio management (PMS), real-time risk analytics (RMS), and multi-venue connectivity across digital assets and derivatives.\nThrough this integration, institutional traders can access OG.com and Crypto.com Exchange’s trading facilities and market liquidity via Haruko’s front-end interface and high-performance API connections (FIX and REST). Desks can execute sophisticated event contract strategies across macroeconomics, finance, sports, politics, and culture while utilizing Haruko’s unified portfolio tracking, audit trails, and real-time risk controls. Haruko will serve as an Application Service Provider (ASP) and Member connection, enabling eligible participants to enter and monitor orders, stream market quotations, and track portfolio activity, with clearing and execution handled directly through the exchange's regulated facilities.\nPowered by a CFTC-regulated event contracts infrastructure, OG.com provides a secure, fully collateralized, and transparent trading environment through OG.com Markets, a regulated Designated Contract Market (DCM) and Derivatives Clearing Organization (DCO).\nOriginally established by Crypto.com, OG.com is an independent trading platform following its announced spin off from Crypto.com in September 2026. Separately, the Crypto.com Exchange is Crypto.com’s institutional-grade trading platform for advanced and institutional users.\n\"Expanding our institutional ecosystem through Haruko broadens access to our global digital asset liquidity,\" said Iskandar Vanblarcum, Managing Director of Crypto.com Exchange. \"As quantitative participants diversify across asset classes, this integration enables desks to manage broader digital asset exposure and complex risk profiles on a high-performance, secure trading venue.\"\n“As institutional interest in prediction markets continues to grow, we are excited to partner with Crypto.com Exchange and OG.com to extend institutional access to these new markets that continue to gain more and more traction on a daily basis,” said Shamyl Malik, CEO of Haruko. “By bringing together Crypto.com Exchange’s deep digital asset liquidity and OG.com’s prediction markets with Haruko’s multi-asset portfolio and risk management technology, we are providing institutional clients with an integrated solution to access, monitor and manage exposures across an expanding range of asset classes, all through a unified front to back platform.” \nNoYesCryptocurrencies04 Dec, 2026",
+    "hasSummary": true,
+    "link": "https://financialit.net/news/cryptocurrencies/cryptocom-exchange-and-ogcom-partner-haruko-bring-regulated-prediction-markets",
+    "source": "Financial IT",
+    "tags": [
+      "Crypto.com",
+      "OG.com",
+      "Haruko",
+      "London"
+    ],
+    "origin": "rss",
+    "pubDate": "2026-12-04T10:00:04.000Z",
+    "fetchedAt": "2026-12-04T12:01:37.626Z",
+    "isDuplicateOf": null,
+    "content": "Crypto.com Exchange and OG.com have partnered with institutional technology provider Haruko to offer regulated prediction markets and digital asset liquidity to institutional traders. The integration allows hedge funds, quantitative trading firms, and OTC desks to access OG.com's CFTC-regulated prediction markets and Crypto.com Exchange's spot market liquidity through Haruko's unified portfolio management, real-time risk analytics, and multi-venue connectivity.",
+    "content_ta": "Crypto.com Exchange மற்றும் OG.com நிறுவனங்கள், நிறுவன முதலீட்டாளர்களுக்கான ஒழுங்குபடுத்தப்பட்ட கணிப்பு சந்தைகள் மற்றும் டிஜிட்டல் சொத்து திரவத்தன்மையை வழங்குவதற்காக Haruko உடன் கூட்டு சேர்ந்துள்ளன. இந்த ஒருங்கிணைப்பு மூலம் ஹெட்ஜ் ஃபண்டுகள், குவாண்டிடேட்டிவ் வர்த்தக நிறுவனங்கள் மற்றும் OTC டெஸ்க்குகள் ஆகியவை Haruko இன் போர்ட்ஃபோலியோ மேலாண்மை மற்றும் ஆபத்து பகுப்பாய்வு தொழில்நுட்பம் வழியாக OG.com இன் கணிப்பு சந்தைகளையும், Crypto.com Exchange இன் திரவத்தன்&#3009;மையையும் அணுக முடியும்.",
+    "slug": "crypto-com-exchange-and-og-com-partner-with-haruko-to-bring-regulated-prediction-markets-to"
+  },
+  {
+    "id": "d5eaf5f371f546eb",
+    "title": "LSEG Directorate Changes",
+    "summary": "London Stock Exchange Group plc (LSEG) today announces that Cressida Hogg CBE has confirmed her intention to step down from the Board following LSEG’s Annual General Meeting (AGM) in April 2027. She has served as a Non-Executive Director since March 2019 and has been Senior Independent Director since August 2021. \nDame Elizabeth Corley will succeed Cressida as Senior Independent Director after the conclusion of the AGM in April 2027. Elizabeth has been a member of the LSEG Board since December 2025 and is also a member of the Risk and Nomination Committees.\nDr. Val Rahmani will also step down from the Board following the AGM in April 2027, having served as a Non-Executive Director since December 2017. \nDon Robert, Chair, LSEG, said:\n\n\nNoYesPeople Moves04 Dec, 2026",
+    "hasSummary": true,
+    "link": "https://financialit.net/news/people-moves/lseg-directorate-changes",
+    "source": "Financial IT",
+    "tags": [
+      "London Stock Exchange Group plc"
+    ],
+    "origin": "rss",
+    "pubDate": "2026-12-04T09:56:48.000Z",
+    "fetchedAt": "2026-12-04T12:01:37.626Z",
+    "isDuplicateOf": null,
+    "content": "London Stock Exchange Group plc has announced key board changes, with Cressida Hogg and Dr. Val Rahmani planning to step down following the company's Annual General Meeting in April 2027. Hogg, who has served as a Non-Executive Director since 2019 and Senior Independent Director since 2021, will be succeeded by Dame Elizabeth Corley. The leadership transition marks a significant update to the LSEG board structure.",
+    "content_ta": "London Stock Exchange Group plc தனது நிர்வாகக் குழுவில் முக்கிய மாற்றங்களை அறிவித்துள்ளது. நிறுவனத்தின் 2027 ஏப்ரல் மாத ஆண்டுப் பொதுக் கூட்டத்தைத் தொடர்ந்து Cressida Hogg மற்றும் Dr. Val Rahmani ஆகியோர் பதவிகளிலிருந்து விலகவுள்ளனர். 2019 முதல் நிர்வாக அல்லாத இயக்குநராகவும், 2021 முதல் மூத்த சுதந்திர இயக்குநராகவும் பணியாற்றிய Hogg-க்கு பதிலாக Dame Elizabeth Corley நியமிக்கப்படவுள்ளார். இந்தத் தலைமைத்துவ மாற்றம் LSEG வாரிய அமைப்பில் ஒரு குறிப்பிடத்தக்க மாற்றத்தைக் குறிக்கிறது.",
+    "slug": "lseg-directorate-changes"
+  },
+  {
+    "id": "4a1de87a53fc7bb2",
+    "title": "Thredd Expands Agentic Commerce and Stablecoin Capabilities in Asia Pacific, Accelerating Issuers’ Move From Pilot to Production",
+    "summary": "Thredd, the AI-first issuer processing platform, today announced new agentic commerce and stablecoin milestones across Asia Pacific, working with Visa (NYSE: V) and building live programs with clients including Reap and Cashi.\nThese programs show how Thredd provides the region’s issuers and fintechs with one integration, one platform and one partner supporting pay-ins, payouts and settlement across card, fiat and stablecoin rails.\n“Asia Pacific is one of the fastest-moving regions for agentic commerce and stablecoin payments, and our clients need infrastructure that can keep pace,” said Damien Gough, Head of APAC at Thredd. “Working with Visa strengthens our ability to help issuers become ready for agent-initiated payments on a network they already trust, while our multi-rail platform lets them move value across card, fiat and stablecoin rails.”\nThrough the Visa Digitalization Ready Program (VDRP), Thredd can onboard issuers in the region to the Visa capabilities that underpin agentic commerce\n\"Trust will be the foundation of agentic commerce. Visa's capabilities such as Tokenisation and Visa Payment Passkeys provide Issuers greater confidence that an AI agent is acting within the customer’s intent, while giving customers the security, transparency and control they expect\" said Krishna Thiruvengadam, Head of Core Platforms & Digital Solutions at Visa. Through the VDRP Program, partners such as Thredd can onboard financial institutions faster on these capabilities bringing agentic commerce to more of the region's fintechs.”\nAgentic commerce and stablecoins are changing how transactions are initiated and how value moves and settles. Thredd sits between issuers, card networks and emerging rails, enabling clients to convert between fiat currencies and stablecoins, move funds on-chain or through traditional rails, and use stablecoins for B2B funding, payouts and settlement.\nStablecoin and digital asset clients in the region include Reap, a global fintech technology company building stablecoin-enabled infrastructure to enable financial connectivity and access for cards and payments; and Cashi, a stablecoin spending app and cashback card now live in Hong Kong and Mexico.\nNoYesCryptocurrencies04 Dec, 2026",
+    "hasSummary": true,
+    "link": "https://financialit.net/news/cryptocurrencies/thredd-expands-agentic-commerce-and-stablecoin-capabilities-asia-pacific",
+    "source": "Financial IT",
+    "tags": [
+      "Thredd",
+      "Visa",
+      "Reap",
+      "Cashi",
+      "Asia Pacific",
+      "Hong Kong",
+      "Mexico"
+    ],
+    "origin": "rss",
+    "pubDate": "2026-12-04T09:54:55.000Z",
+    "fetchedAt": "2026-12-04T12:01:37.626Z",
+    "isDuplicateOf": null,
+    "content": "Thredd has expanded its agentic commerce and stablecoin capabilities across Asia Pacific in collaboration with Visa, helping issuers transition from pilot programs to live production. Working with clients like Reap and Cashi, Thredd's platform supports pay-ins, payouts, and settlement across traditional card, fiat, and stablecoin rails. The initiative leverages the Visa Digitalization Ready Program to accelerate onboarding for financial institutions in the region.",
+    "content_ta": "Asia Pacific பகுதியில் தமது agentic commerce மற்றும் stablecoin சேவைகளை Thredd நிறுவனம் Visa நிறுவனத்துடன் இணைந்து விரிவுபடுத்தியுள்ளது. Reap மற்றும் Cashi போன்ற வாடிக்கையாளர்களுடன் இணைந்துள்ள இந்த தளம், பாரம்பரிய card, fiat மற்றும் stablecoin முறைகளில் பணப் பரிமாற்றங்களை ஆதரிக்கிறது. இந்த புதிய திட்டமானது இப்பகுதியில் உள்ள நிதி நிறுவனங்களின் பணிகளை துரிதப்படுத்த Visa Digitalization Ready Program-ஐப் பயன்படுத்துகிறது.",
+    "slug": "thredd-expands-agentic-commerce-and-stablecoin-capabilities-in-asia-pacific-accelerating-issuers"
+  },
+  {
+    "id": "345219da6e2617c3",
+    "slug": "us-chip-export-controls-delay-asian-ai-firms-loan-syndication-plans",
+    "title": "US chip export controls delay Asian AI firms’ loan syndication plans",
+    "tags": [
+      "United States",
+      "Asia"
+    ],
+    "source": "CryptoBriefing",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-04T09:43:22.000Z"
+  },
+  {
+    "id": "da126ef894632677",
+    "slug": "hyperliquid-says-its-main-blockchain-is-well-positioned-to-move-to-post-quantum",
+    "title": "Hyperliquid says its main blockchain is ‘well-positioned to move to post-quantum’",
+    "tags": [
+      "Hyperliquid"
+    ],
+    "source": "CoinDesk",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-04T09:41:21.000Z"
+  },
+  {
+    "id": "8c985ef63f812ce4",
+    "slug": "hardware-wallet-implants-may-share-a-source-mark-karpeles-says",
+    "title": "Hardware wallet implants may share a source, Mark Karpelès says",
+    "tags": [
+      "Mark Karpelès",
+      "Mt. Gox"
+    ],
+    "source": "Cointelegraph",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-04T09:40:24.000Z"
+  },
+  {
+    "id": "235ebdcb04ac4091",
+    "slug": "charles-hoskinson-says-satoshi-s-bitcoin-will-be-stolen-what-happens-to-btc-price",
+    "title": "Charles Hoskinson Says Satoshi's Bitcoin Will Be Stolen. What Happens to BTC Price?",
+    "tags": [
+      "Cardano",
+      "Bitcoin",
+      "Charles Hoskinson",
+      "Satoshi Nakamoto"
+    ],
+    "source": "BeInCrypto",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-04T09:36:43.000Z"
+  },
+  {
+    "id": "dd4438c0cc73bca3",
+    "slug": "trader-behind-700-xrp-call-shares-200-000-bitcoin-target",
+    "title": "Trader Behind 700% XRP Call Shares $200,000 Bitcoin Target",
+    "tags": [
+      "Bitcoin",
+      "XRP"
+    ],
+    "source": "U.Today",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-04T09:25:10.000Z"
+  },
+  {
+    "id": "1bb9d9a5511cb26e",
+    "slug": "solana-foundation-joins-hong-kong-s-tokenized-securities-framework-initiative",
+    "title": "Solana Foundation joins Hong Kong’s tokenized securities framework initiative",
+    "tags": [
+      "Solana Foundation",
+      "Hong Kong",
+      "Solana"
+    ],
+    "source": "CryptoBriefing",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-04T09:20:18.000Z"
+  },
+  {
+    "id": "d14f7a90712c4e78",
+    "slug": "tether-just-got-fixed-rate-loans-on-morpho-midnight-details-inside",
+    "title": "Tether just got fixed-rate loans on Morpho Midnight — Details inside!",
     "tags": [
       "Tether",
       "Morpho Midnight"
     ],
+    "source": "AMBCrypto",
     "origin": "rss",
-    "pubDate": "2026-12-04T09:00:18.000Z",
-    "fetchedAt": "2026-12-04T09:01:34.187Z",
-    "isDuplicateOf": null,
-    "content": "Tether fixed-rate loans are now available on Morpho Midnight. This integration enables fintech companies to offer set-rate credit options to their users without having to build the underlying infrastructure entirely from scratch.",
-    "content_ta": "Tether-இன் fixed-rate loans இப்போது Morpho Midnight-ல் கிடைக்கின்றன. இந்த ஒருங்கிணைப்பு மூலம் fintech நிறுவனங்கள் தங்கள் பயனர்களுக்கு set-rate credit வசதிகளை அடிப்படைக் கட்டமைப்பை முதல் உருவாக்காமல் வழங்க முடியும்.",
-    "slug": "tether-just-got-fixed-rate-loans-on-morpho-midnight-details-inside"
+    "hasContent": true,
+    "pubDate": "2026-12-04T09:00:18.000Z"
   },
   {
     "id": "8fa701e8f0b29118",
+    "slug": "gemini-4-neon-burns-through-1-11-trillion-tokens-on-perplexity-in-two-weeks",
     "title": "Gemini 4 Neon burns through 1.11 trillion tokens on Perplexity in two weeks",
-    "summary": "Gemini 4 Neon's rapid adoption highlights a shift in user preference towards efficient mid-tier AI models, impacting competitors' market share.\nThe post Gemini 4 Neon burns through 1.11 trillion tokens on Perplexity in two weeks appeared first on Crypto Briefing.",
-    "hasSummary": true,
-    "link": "https://cryptobriefing.com/gemini-4-neon-perplexity-trillion-tokens/",
-    "source": "CryptoBriefing",
     "tags": [
       "Gemini 4 Neon",
       "Perplexity"
     ],
+    "source": "CryptoBriefing",
     "origin": "rss",
-    "pubDate": "2026-12-04T08:57:57.000Z",
-    "fetchedAt": "2026-12-04T09:01:34.187Z",
-    "isDuplicateOf": null,
-    "content": "Gemini 4 Neon has achieved massive adoption, consuming 1.11 trillion tokens on Perplexity in just two weeks. This rapid usage highlights a major shift in user preference toward efficient mid-tier artificial intelligence models. The surge in demand demonstrates the growing competitiveness of these systems and their potential to significantly impact the market share of competing platforms.",
-    "content_ta": "Gemini 4 Neon வெறும் இரண்டு வாரங்களில் Perplexity-ல் 1.11 டிரில்லியன் டோக்கன்களைப் பயன்படுத்தி மிகப்பெரிய அளவில் பிரபலமடைந்துள்ளது. இந்த விரைவான பயன்பாடு திறமையான மிட்-டயர் செயற்கை நுண்ணறிவு மாதிரிகளை நோக்கி பயனர்களின் விருப்பம் மாறுவதை எடுத்துக்காட்டுகிறது.",
-    "slug": "gemini-4-neon-burns-through-1-11-trillion-tokens-on-perplexity-in-two-weeks"
+    "hasContent": true,
+    "pubDate": "2026-12-04T08:57:57.000Z"
   },
   {
     "id": "f1612d59fc1c8aee",
@@ -214,599 +852,5 @@
     "origin": "rss",
     "hasContent": true,
     "pubDate": "2026-12-04T06:09:07.000Z"
-  },
-  {
-    "id": "108b838f7ce4ac78",
-    "slug": "solana-unveils-post-quantum-plans-after-fud-triggers-12-price-drop-for-sol-is-56-next",
-    "title": "Solana unveils post-quantum plans after FUD triggers 12% price drop for SOL — Is $56 next?",
-    "tags": [
-      "Solana",
-      "Bitcoin"
-    ],
-    "source": "AMBCrypto",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-04T06:00:38.000Z"
-  },
-  {
-    "id": "0d35179b16d73f79",
-    "slug": "best-robinhood-chain-apis-of-2026",
-    "title": "Best Robinhood Chain APIs of 2026",
-    "tags": [
-      "Robinhood Chain",
-      "Ethereum"
-    ],
-    "source": "AMBCrypto",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-04T05:30:23.000Z"
-  },
-  {
-    "id": "6969ca84007b020b",
-    "slug": "arthur-hayes-these-3-assets-win-when-the-ai-credit-machine-breaks",
-    "title": "Arthur Hayes: These 3 Assets Win When the AI Credit Machine Breaks",
-    "tags": [
-      "Arthur Hayes",
-      "Zcash"
-    ],
-    "source": "CryptoPotato",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-04T05:19:51.000Z"
-  },
-  {
-    "id": "1e2cbf23a70e4065",
-    "slug": "cramer-picks-gold-for-newborns-and-leaves-bitcoin-out",
-    "title": "Cramer Picks Gold for Newborns and Leaves Bitcoin Out",
-    "tags": [
-      "Cramer",
-      "Gold",
-      "Bitcoin"
-    ],
-    "source": "BeInCrypto",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-04T05:02:00.000Z"
-  },
-  {
-    "id": "a770edfe1a2ebe76",
-    "slug": "satoshi-era-bitcoin-awakenings-hit-2-9k-btc-amid-cryptographic-war-mode",
-    "title": "Satoshi-era Bitcoin awakenings hit 2.9K BTC amid ‘cryptographic war mode’",
-    "tags": [
-      "Bitcoin",
-      "Chainalysis"
-    ],
-    "source": "Cointelegraph",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-04T04:52:59.000Z"
-  },
-  {
-    "id": "423d5e13e76aba92",
-    "slug": "upbit-lists-stable-ousd-and-fdusd-on-december-4",
-    "title": "Upbit lists STABLE, OUSD and FDUSD on December 4",
-    "tags": [
-      "Upbit",
-      "STABLE",
-      "OUSD",
-      "FDUSD"
-    ],
-    "source": "CryptoBriefing",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-04T04:41:04.000Z"
-  },
-  {
-    "id": "476a79fe17361387",
-    "slug": "bitcoin-miners-could-get-cheaper-access-to-the-us-power-grid-by-agreeing-to-shut-down-when-needed",
-    "title": "Bitcoin miners could get cheaper access to the US power grid by agreeing to shut down when needed",
-    "tags": [
-      "Bitcoin",
-      "United States"
-    ],
-    "source": "CryptoSlate",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-04T04:30:36.000Z"
-  },
-  {
-    "id": "afd4dcc5d546ed7c",
-    "slug": "terawulf-plans-3-5-billion-debt-raise-for-kentucky-ai-data-center",
-    "title": "TeraWulf plans $3.5 billion debt raise for Kentucky AI data center",
-    "tags": [
-      "TeraWulf",
-      "Kentucky"
-    ],
-    "source": "CryptoBriefing",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-04T04:09:11.000Z"
-  },
-  {
-    "id": "d3dd817e236501db",
-    "slug": "bnb-chain-unveils-new-l1-design-that-reserves-block-space-for-payments",
-    "title": "BNB Chain unveils new L1 design that reserves block space for payments",
-    "tags": [
-      "BNB Chain"
-    ],
-    "source": "CryptoBriefing",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-04T04:06:36.000Z"
-  },
-  {
-    "id": "68eebffb2c420c04",
-    "slug": "mark-cuban-and-dan-held-clash-over-bitcoin-miners-breaking-point",
-    "title": "Mark Cuban and Dan Held Clash Over Bitcoin Miners' Breaking Point",
-    "tags": [],
-    "source": "BeInCrypto",
-    "origin": "rss",
-    "hasContent": false,
-    "pubDate": "2026-12-04T04:03:00.000Z"
-  },
-  {
-    "id": "428b479ba9449302",
-    "slug": "lido-co-founder-linked-to-59-million-in-steth-transfers",
-    "title": "Lido Co-Founder Linked to $59 Million in stETH Transfers",
-    "tags": [
-      "Lido",
-      "stETH",
-      "Konstantin Lomashuk"
-    ],
-    "source": "NewsBTC",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-04T03:55:19.000Z"
-  },
-  {
-    "id": "6295621cbb026c12",
-    "slug": "ethereum-vs-bitcoin-which-is-better-prepared-for-the-quantum-threat",
-    "title": "Ethereum Vs Bitcoin: Which Is Better Prepared For The Quantum Threat?",
-    "tags": [
-      "Ethereum",
-      "Bitcoin",
-      "Vitalik Buterin"
-    ],
-    "source": "Coinpedia",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-04T03:50:32.000Z"
-  },
-  {
-    "id": "028bdd6203d315d3",
-    "slug": "metaplanet-may-sell-up-to-15-of-its-bitcoin-to-shore-up-liquidity",
-    "title": "Metaplanet may sell up to 15% of its Bitcoin to shore up liquidity",
-    "tags": [
-      "Metaplanet",
-      "Bitcoin"
-    ],
-    "source": "CryptoBriefing",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-04T03:40:33.000Z"
-  },
-  {
-    "id": "7856639884af4abb",
-    "slug": "jeffries-calls-for-end-to-iran-war-removal-of-defense-secretary-hegseth",
-    "title": "Jeffries calls for end to Iran war, removal of Defense Secretary Hegseth",
-    "tags": [
-      "Jeffries",
-      "Hegseth",
-      "Iran",
-      "United States"
-    ],
-    "source": "CryptoBriefing",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-04T03:30:51.000Z"
-  },
-  {
-    "id": "c782a3fbe3ae24dc",
-    "slug": "coinbase-s-quantum-code-red-can-it-protect-12-of-bitcoin-s-supply",
-    "title": "Coinbase’s Quantum ‘Code Red’: Can It Protect 12% of Bitcoin’s Supply?",
-    "tags": [
-      "Coinbase",
-      "Bitcoin"
-    ],
-    "source": "Bitcoinist",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-04T03:30:21.000Z"
-  },
-  {
-    "id": "0ec6b251bef91d1e",
-    "slug": "caroline-pham-said-to-have-new-opportunity-after-nfa-withdraws-her-principal-approval",
-    "title": "Caroline Pham said to have new opportunity after NFA withdraws her principal approval",
-    "tags": [
-      "Caroline Pham",
-      "NFA",
-      "MoonPay"
-    ],
-    "source": "CryptoBriefing",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-04T03:09:09.000Z"
-  },
-  {
-    "id": "ffd7524d5a972a87",
-    "slug": "bitcoin-developers-say-the-world-is-watching-its-next-upgrade-for-the-first-time-in-a-decade",
-    "title": "Bitcoin developers say the world is watching its next upgrade for the first time in a decade",
-    "tags": [
-      "Bitcoin"
-    ],
-    "source": "CryptoBriefing",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-04T02:26:04.000Z"
-  },
-  {
-    "id": "a3b2ca21301c1992",
-    "slug": "uk-s-prudential-regulation-authority-pra-and-lloyds-bank-express-concerns-about-ai-and-quantum",
-    "title": "UK’s Prudential Regulation Authority (PRA) and Lloyds Bank Express Concerns about AI and Quantum Threats to Banking Encryption",
-    "tags": [
-      "Prudential Regulation Authority",
-      "Lloyds Bank",
-      "United Kingdom"
-    ],
-    "source": "Crowdfund Insider",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-04T02:21:26.000Z"
-  },
-  {
-    "id": "d39a4889963d115e",
-    "slug": "ethereum-maps-its-post-quantum-account-shift-with-eip-8141-and-leansphincs-wallets",
-    "title": "Ethereum maps its post-quantum account shift with EIP-8141 and leanSPHINCS wallets",
-    "tags": [
-      "Ethereum"
-    ],
-    "source": "CryptoBriefing",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-04T02:08:09.000Z"
-  },
-  {
-    "id": "24edc9fb04d35ec2",
-    "slug": "hashdex-expands-nciq-etf-with-bnb-litecoin-sui-avalanche-and-hedera",
-    "title": "Hashdex expands NCIQ ETF with BNB, Litecoin, Sui, Avalanche, and Hedera",
-    "tags": [
-      "Hashdex",
-      "BNB",
-      "Litecoin",
-      "Sui",
-      "Avalanche",
-      "Hedera"
-    ],
-    "source": "CryptoBriefing",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-04T01:51:15.000Z"
-  },
-  {
-    "id": "77a31ffd7f57d6a6",
-    "slug": "deepseek-sets-conditions-for-withholding-its-most-advanced-ai-models",
-    "title": "DeepSeek sets conditions for withholding its most advanced AI models",
-    "tags": [
-      "DeepSeek"
-    ],
-    "source": "CryptoBriefing",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-04T01:44:25.000Z"
-  },
-  {
-    "id": "2005c9a53746a39b",
-    "slug": "cz-says-nsa-and-cisa-warning-is-about-cryptography-not-crypto",
-    "title": "CZ says NSA and CISA warning is about cryptography, not crypto",
-    "tags": [
-      "NSA",
-      "CISA"
-    ],
-    "source": "CryptoBriefing",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-04T01:35:12.000Z"
-  },
-  {
-    "id": "845553c20d3477fc",
-    "slug": "bill-gates-calls-ai-a-replacement-for-human-cognition-at-axios-ai-summit",
-    "title": "Bill Gates calls AI a replacement for human cognition at Axios AI Summit",
-    "tags": [
-      "Bill Gates",
-      "Axios"
-    ],
-    "source": "CryptoBriefing",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-04T01:33:27.000Z"
-  },
-  {
-    "id": "97173cdb2f6d3955",
-    "slug": "ulta-beauty-taps-chatgpt-and-tiktok-shop-to-fuel-ecommerce-growth",
-    "title": "Ulta Beauty Taps ChatGPT and TikTok Shop to Fuel eCommerce Growth",
-    "tags": [
-      "Ulta Beauty",
-      "ChatGPT",
-      "TikTok Shop"
-    ],
-    "source": "PYMNTS",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-04T01:29:31.000Z"
-  },
-  {
-    "id": "dbb9c5f449b52fcc",
-    "slug": "apechain-remains-halted-nearly-24-hours-after-exploit-as-kucoin-suspends-apecoin-transfers",
-    "title": "ApeChain remains halted nearly 24 hours after exploit as KuCoin suspends ApeCoin transfers",
-    "tags": [
-      "ApeChain",
-      "KuCoin",
-      "ApeCoin"
-    ],
-    "source": "CryptoSlate",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-04T01:20:00.000Z"
-  },
-  {
-    "id": "072e89793582589c",
-    "slug": "intel-says-foundry-customers-want-to-buy-stakes-in-the-chipmaker",
-    "title": "Intel says foundry customers want to buy stakes in the chipmaker",
-    "tags": [
-      "Intel"
-    ],
-    "source": "CryptoBriefing",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-04T01:15:52.000Z"
-  },
-  {
-    "id": "350bbaf0159dd403",
-    "slug": "anthropic-set-to-enter-nasdaq-100-under-fast-entry-rules",
-    "title": "Anthropic set to enter Nasdaq-100 under fast-entry rules",
-    "tags": [
-      "Anthropic",
-      "Nasdaq-100"
-    ],
-    "source": "CryptoBriefing",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-04T01:08:28.000Z"
-  },
-  {
-    "id": "b1bc5a46008a93e5",
-    "slug": "t-rowe-price-closes-880-million-fund-for-late-stage-startups",
-    "title": "T. Rowe Price closes $880 million fund for late-stage startups",
-    "tags": [
-      "T. Rowe Price"
-    ],
-    "source": "CryptoBriefing",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-04T00:41:36.000Z"
-  },
-  {
-    "id": "bb5fa7c8d9484b0a",
-    "slug": "trump-signs-law-making-data-centers-pay-their-own-grid-costs",
-    "title": "Trump signs law making data centers pay their own grid costs",
-    "tags": [
-      "United States"
-    ],
-    "source": "Cointelegraph",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-04T00:37:19.000Z"
-  },
-  {
-    "id": "473f19457fd9255e",
-    "slug": "blockchain-life-2026-draws-12-416-attendees-to-dubai-for-17th-edition",
-    "title": "Blockchain Life 2026 Draws 12,416 Attendees to Dubai for 17th Edition",
-    "tags": [
-      "Blockchain Life Forum",
-      "Dubai",
-      "Telegram",
-      "Pavel Durov"
-    ],
-    "source": "BeInCrypto",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-04T00:32:46.000Z"
-  },
-  {
-    "id": "523dcab9ea592214",
-    "slug": "resolvd-raises-7-million-for-ai-agents-that-police-hospital-supply-chain-costs",
-    "title": "Resolvd Raises $7 Million for AI Agents That Police Hospital Supply Chain Costs",
-    "tags": [
-      "Resolvd",
-      "United States"
-    ],
-    "source": "PYMNTS",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-04T00:31:30.000Z"
-  },
-  {
-    "id": "fdf42053dcd05607",
-    "slug": "stacks-targets-post-quantum-security-upgrades-for-april-2027",
-    "title": "Stacks targets post-quantum security upgrades for April 2027",
-    "tags": [
-      "Stacks"
-    ],
-    "source": "CryptoBriefing",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-04T00:31:17.000Z"
-  },
-  {
-    "id": "cfa5e9e4cbd54488",
-    "slug": "amazon-unveils-ergo-its-first-open-weight-ai-model-as-nvidia-updates-nemotron",
-    "title": "Amazon unveils Ergo, its first open-weight AI model, as Nvidia updates Nemotron",
-    "tags": [
-      "Amazon",
-      "Nvidia",
-      "United States"
-    ],
-    "source": "CryptoBriefing",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-04T00:29:17.000Z"
-  },
-  {
-    "id": "629ba3913ee2d595",
-    "slug": "cnn-reports-huang-s-security-clearance-is-no-longer-active-citing-multiple-sources",
-    "title": "CNN reports Huang’s security clearance is no longer active, citing multiple sources",
-    "tags": [
-      "CNN",
-      "Nvidia"
-    ],
-    "source": "CryptoBriefing",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-04T00:26:02.000Z"
-  },
-  {
-    "id": "42e0a565e48f0630",
-    "slug": "rmit-university-unveils-sans-ai-a-font-built-to-confuse-ai-scrapers",
-    "title": "RMIT University unveils Sans AI, a font built to confuse AI scrapers",
-    "tags": [
-      "RMIT University"
-    ],
-    "source": "CryptoBriefing",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-04T00:20:29.000Z"
-  },
-  {
-    "id": "f70bcd1c72fcea5a",
-    "slug": "nvidia-trading-is-over-70-cheaper-on-chain-than-at-major-cfd-brokers",
-    "title": "Nvidia Trading is Over 70% Cheaper On-Chain Than at Major CFD Brokers",
-    "tags": [
-      "Nvidia",
-      "BeInCrypto",
-      "IG",
-      "CMC",
-      "London"
-    ],
-    "source": "BeInCrypto",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-04T00:14:38.000Z"
-  },
-  {
-    "id": "557266244cf55f14",
-    "slug": "tesla-downgraded-from-strong-buy-to-hold-amid-merger-uncertainties",
-    "title": "Tesla downgraded from Strong Buy to Hold amid merger uncertainties",
-    "tags": [
-      "Tesla"
-    ],
-    "source": "CryptoBriefing",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-04T00:14:03.000Z"
-  },
-  {
-    "id": "ee7a2fea477c3b8a",
-    "slug": "bitcoin-s-next-confidence-boost-could-come-from-ai-companies-revealing-which-attacks-failed",
-    "title": "Bitcoin’s next confidence boost could come from AI companies revealing which attacks failed",
-    "tags": [
-      "Bitcoin"
-    ],
-    "source": "CryptoSlate",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-04T00:10:48.000Z"
-  },
-  {
-    "id": "5396e9cef4f7e463",
-    "slug": "justin-sun-says-he-would-still-buy-ftx-years-after-his-first-attempt",
-    "title": "Justin Sun says he would still buy FTX, years after his first attempt",
-    "tags": [
-      "Justin Sun",
-      "FTX"
-    ],
-    "source": "CryptoBriefing",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-04T00:06:05.000Z"
-  },
-  {
-    "id": "3f9f1862d0ec6f36",
-    "slug": "ethereum-falls-7-8-as-the-nsa-s-post-quantum-warning-hits-crypto-sentiment",
-    "title": "Ethereum falls 7.8% as the NSA’s post-quantum warning hits crypto sentiment",
-    "tags": [
-      "Ethereum",
-      "NSA"
-    ],
-    "source": "AMBCrypto",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-04T00:00:40.000Z"
-  },
-  {
-    "id": "156626e1a9bdd85b",
-    "slug": "us-dollar-climbs-to-highest-level-since-march-2025-as-fed-hike-bets-build",
-    "title": "US dollar climbs to highest level since March 2025 as Fed hike bets build",
-    "tags": [
-      "United States",
-      "Federal Reserve"
-    ],
-    "source": "CryptoBriefing",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-03T20:56:21.000Z"
-  },
-  {
-    "id": "56d6fee5138e31ca",
-    "slug": "defituna-shuts-down-after-reimbursing-exploit-victims-drains-its-treasury",
-    "title": "DefiTuna shuts down after reimbursing exploit victims drains its treasury",
-    "tags": [
-      "DefiTuna",
-      "Crypto Briefing"
-    ],
-    "source": "CryptoBriefing",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-03T20:54:54.000Z"
-  },
-  {
-    "id": "97390591190924b0",
-    "slug": "jensen-huang-s-senate-testimony-exposes-new-gaps-in-nvidia-s-china-timeline",
-    "title": "Jensen Huang’s Senate testimony exposes new gaps in Nvidia’s China timeline",
-    "tags": [
-      "Jensen Huang",
-      "Nvidia",
-      "China",
-      "United States"
-    ],
-    "source": "CryptoBriefing",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-03T20:54:50.000Z"
-  },
-  {
-    "id": "3891e0fbca7ad407",
-    "slug": "google-releases-medgemma-2-an-open-healthcare-ai-that-runs-offline-on-phones",
-    "title": "Google releases MedGemma 2, an open healthcare AI that runs offline on phones",
-    "tags": [
-      "Google"
-    ],
-    "source": "CryptoBriefing",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-03T20:53:34.000Z"
-  },
-  {
-    "id": "37e3af4374a70f47",
-    "slug": "kimi-k3-1-pro-ranks-second-on-arena-safety-leaderboard-for-refusing-harmful-requests",
-    "title": "Kimi K3.1 Pro ranks second on Arena Safety Leaderboard for refusing harmful requests",
-    "tags": [
-      "Kimi K3.1 Pro",
-      "Arena Safety Leaderboard",
-      "Crypto Briefing"
-    ],
-    "source": "CryptoBriefing",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-03T20:51:59.000Z"
   }
 ]
