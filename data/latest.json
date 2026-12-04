@@ -1,40 +1,66 @@
 [
   {
-    "id": "f1612d59fc1c8aee",
-    "title": "Three Predictions for Banks and Fintechs in 2027: From Digital Credentials to Agentic Identity",
-    "summary": "It’s that time of year again: dust off your crystal ball and try to predict what the coming year holds for fintechs.\nOne year ago, I wrote that corporate registries were changing from librarians into gatekeepers: moving from bodies that store what companies tell them towards bodies that verify it. In one respect that has held up, but in another, it has gone further than I expected.\nRegistries are now enshrined in EU identity law as the authentic source for companies in the new trust ecosystem. With time, they may begin to issue verifiable credentials about a business, which means the quality of the information they hold has to be of the highest standard and they will have to do far more verification than they previously had to.\nBut it has not all moved one way.  In August, the US Treasury permanently ended beneficial ownership reporting for US companies, leaving only foreign-registered entities in scope. The US is the world's largest economy. If you were writing the year in review, you would say it has been a bad year for beneficial ownership transparency on that basis.\nBut there are signs of positive forward momentum – and some crucial advancements for fintechs to be aware of.\nHere is what I think happens next.\nDigital credentials will move from theory to pilots\n Under eIDAS 2.0, banks and other regulated firms will have to accept the EU Digital Identity Wallet by the end of 2027, and the European Business Wallet regulation, which the EU aims to agree by year-end, extends the same model to companies. My first prediction is that 2027 is the year we see pilots kicking off at many banks and other obliged entities around accepting digital credentials through that wallet.\nFor banks and fintechs, this is the beginning of a different model of onboarding. Instead of asking a business to assemble and submit the same evidence it has already given to three other institutions, you accept a credential it already holds. Firms that run pilots in 2027 will understand the operational implications well before the firms that wait.\nAgentic identity will become an industry preoccupation\nPeople are already instructing AI agents to act for them commercially. Agents are being used today to  research suppliers, contact them, negotiate within a set range, and then in some places sign the contract.\nIf an agent approaches your business claiming to act for a customer, how do you know it is authorised to do so? How can you verify its identity and its provenance? The answer collectively at the moment is that we do not know. We need to work that out as an industry quickly, because people are doing this now.\nMy second prediction is that the business identity sector will spend 2027 talking about agentic identity. I would expect a good number of companies in this space to reposition around it. What it means in practice is that there is a new type of entity needing an identity distinct from both the business and the individual, and we will call that an agent.\nFor a bank or fintech, the practical question is already waiting to be answered. If a customer instructs an agent to open an account or make a payment, you need to know whether that agent is authorised, and today you mostly cannot.\nFirms will get caught out by the UBO requirements in AMLR\nThe EU Anti-Money Laundering Regulation and its accompanying draft technical standards are an enshrining of good practice. The requirement I think firms will be caught out by is the one to consult central  registers when verifying beneficial ownership.\nThere are obliged entities onboarding fifty thousand companies a year that are not systematically consulting those registers today and have no mechanism to do so at scale. My third prediction is that, when they discover that every request to some registries means an individual written application,  and that the register is allowed up to twelve working days to respond, they are going to find that quite challenging.\nIf you onboard businesses at volume in the EU, that is the operational problem to solve in 2027, and it is not one you can solve in the last quarter before the AMLR applies in July 2027.\nThe thread running through all three\nOne continuing development which affects all three of these things is, of course, AI.\nDoes AI make it easier to construct a convincing shell company? Almost certainly, yes. Are business verification processes keeping pace with criminals? Well, that’s less certain. The next year will see a constant contest between criminals using frontier models for their own purposes and businesses deploying the same models to detect identity fraud.\nWhat connects the credentials, the agents and the registers is that each is an answer to the same question: can you prove that the party you are dealing with is who it claims to be? In 2027, more of that proof becomes available. The firms that benefit will be the ones already set up to use it.\n \nYes#bankingSteve LambCEOKyckr04 Dec, 2026",
+    "id": "d14f7a90712c4e78",
+    "title": "Tether just got fixed-rate loans on Morpho Midnight — Details inside!",
+    "summary": "Fintechs can now offer set-rate credit without building everything from scratch.",
     "hasSummary": true,
-    "link": "https://financialit.net/blog/banking/three-predictions-banks-and-fintechs-2027-digital-credentials-agentic-identity",
-    "source": "Financial IT",
+    "link": "https://ambcrypto.com/tether-just-got-fixed-rate-loans-on-morpho-midnight-details-inside/",
+    "source": "AMBCrypto",
+    "tags": [
+      "Tether",
+      "Morpho Midnight"
+    ],
+    "origin": "rss",
+    "pubDate": "2026-12-04T09:00:18.000Z",
+    "fetchedAt": "2026-12-04T09:01:34.187Z",
+    "isDuplicateOf": null,
+    "content": "Tether fixed-rate loans are now available on Morpho Midnight. This integration enables fintech companies to offer set-rate credit options to their users without having to build the underlying infrastructure entirely from scratch.",
+    "content_ta": "Tether-இன் fixed-rate loans இப்போது Morpho Midnight-ல் கிடைக்கின்றன. இந்த ஒருங்கிணைப்பு மூலம் fintech நிறுவனங்கள் தங்கள் பயனர்களுக்கு set-rate credit வசதிகளை அடிப்படைக் கட்டமைப்பை முதல் உருவாக்காமல் வழங்க முடியும்.",
+    "slug": "tether-just-got-fixed-rate-loans-on-morpho-midnight-details-inside"
+  },
+  {
+    "id": "8fa701e8f0b29118",
+    "title": "Gemini 4 Neon burns through 1.11 trillion tokens on Perplexity in two weeks",
+    "summary": "Gemini 4 Neon's rapid adoption highlights a shift in user preference towards efficient mid-tier AI models, impacting competitors' market share.\nThe post Gemini 4 Neon burns through 1.11 trillion tokens on Perplexity in two weeks appeared first on Crypto Briefing.",
+    "hasSummary": true,
+    "link": "https://cryptobriefing.com/gemini-4-neon-perplexity-trillion-tokens/",
+    "source": "CryptoBriefing",
+    "tags": [
+      "Gemini 4 Neon",
+      "Perplexity"
+    ],
+    "origin": "rss",
+    "pubDate": "2026-12-04T08:57:57.000Z",
+    "fetchedAt": "2026-12-04T09:01:34.187Z",
+    "isDuplicateOf": null,
+    "content": "Gemini 4 Neon has achieved massive adoption, consuming 1.11 trillion tokens on Perplexity in just two weeks. This rapid usage highlights a major shift in user preference toward efficient mid-tier artificial intelligence models. The surge in demand demonstrates the growing competitiveness of these systems and their potential to significantly impact the market share of competing platforms.",
+    "content_ta": "Gemini 4 Neon வெறும் இரண்டு வாரங்களில் Perplexity-ல் 1.11 டிரில்லியன் டோக்கன்களைப் பயன்படுத்தி மிகப்பெரிய அளவில் பிரபலமடைந்துள்ளது. இந்த விரைவான பயன்பாடு திறமையான மிட்-டயர் செயற்கை நுண்ணறிவு மாதிரிகளை நோக்கி பயனர்களின் விருப்பம் மாறுவதை எடுத்துக்காட்டுகிறது.",
+    "slug": "gemini-4-neon-burns-through-1-11-trillion-tokens-on-perplexity-in-two-weeks"
+  },
+  {
+    "id": "f1612d59fc1c8aee",
+    "slug": "three-predictions-for-banks-and-fintechs-in-2027-from-digital-credentials-to-agentic-identity",
+    "title": "Three Predictions for Banks and Fintechs in 2027: From Digital Credentials to Agentic Identity",
     "tags": [
       "European Union"
     ],
+    "source": "Financial IT",
     "origin": "rss",
-    "pubDate": "2026-12-04T08:39:22.000Z",
-    "fetchedAt": "2026-12-04T08:42:16.774Z",
-    "isDuplicateOf": null,
-    "content": "A new industry outlook predicts three key developments for banks and fintechs in 2027: the rollout of digital identity wallet pilots under EU regulations, the rise of agentic identity as AI agents act commercially for users, and potential operational challenges for firms complying with EU Anti-Money Laundering Regulation beneficial ownership requirements. Artificial intelligence will also drive both fraud and detection methods.",
-    "content_ta": "2027-ஆம் ஆண்டில் பேங்குகள் மற்றும் fintech நிறுவனங்களுக்கான மூன்று முக்கிய கணிப்புகளை ஒரு புதிய அறிக்கை வெளியிட்டுள்ளது. ஐரோப்பிய ஒன்றிய விதிகளின் கீழ் டிஜிட்டல் அடையாள வாலட் சோதனைகள் தொடங்குதல், AI ஏஜெண்டுகள் வணிக ரீதியாகச் செயல்படுவதால் ஏஜென்டிக் அடையாளத்தின் எழுச்சி, மற்றும் ஐரோப்பிய ஒன்றிய பணமோசடி தடுப்பு ஒழுங்குமுறை தேவைகளைப் பூர்த்தி செய்வதில் நிறுவனங்கள் எதிர்கொள்ளும் செயல்பாட்டு சவால்கள் ஆகியவை இதில் அடங்கும்.",
-    "slug": "three-predictions-for-banks-and-fintechs-in-2027-from-digital-credentials-to-agentic-identity"
+    "hasContent": true,
+    "pubDate": "2026-12-04T08:39:22.000Z"
   },
   {
     "id": "3380b48d6caae6a8",
+    "slug": "gold-drops-over-2-as-strong-dollar-impacts-demand-ahead-of-us-payrolls",
     "title": "Gold drops over 2% as strong dollar impacts demand ahead of US payrolls",
-    "summary": "A strong dollar and anticipated U.S. payroll data may dampen gold demand, influencing investor sentiment and future market expectations.\nThe post Gold drops over 2% as strong dollar impacts demand ahead of US payrolls appeared first on Crypto Briefing.",
-    "hasSummary": true,
-    "link": "https://cryptobriefing.com/gold-drops-over-2-as-strong-dollar-impacts-demand-ahead-of-us-payrolls/",
-    "source": "CryptoBriefing",
     "tags": [
       "Gold",
       "United States"
     ],
+    "source": "CryptoBriefing",
     "origin": "rss",
-    "pubDate": "2026-12-04T08:32:13.000Z",
-    "fetchedAt": "2026-12-04T08:42:16.774Z",
-    "isDuplicateOf": null,
-    "content": "Gold prices dropped by over 2% recently, driven by a strengthening dollar and cautious investor sentiment. Market participants are closely monitoring upcoming U.S. payroll data, which is expected to significantly impact future demand and market expectations for the precious metal.",
-    "content_ta": "அமெரிக்க டாலரின் மதிப்பு வலுவடைந்ததாலும், வரவிருக்கும் US payroll தரவுகள் குறித்த முதலீட்டாளர்களின் எதிர்பார்ப்புகளாலும் Gold விலை 2% க்கும் அதிகமாக சரிந்துள்ளது. இந்த நிலவரம் எதிர்கால சந்தை போக்கை நிர்ணயிக்கக்கூடும்.",
-    "slug": "gold-drops-over-2-as-strong-dollar-impacts-demand-ahead-of-us-payrolls"
+    "hasContent": true,
+    "pubDate": "2026-12-04T08:32:13.000Z"
   },
   {
     "id": "5f8992d2ee5b997b",
@@ -52,11 +78,8 @@
   },
   {
     "id": "0f391bb3f4d75ee1",
+    "slug": "money20-20-s-2027-fintech-predictions-ai-agents-tokenisation-and-the-new-battle-for-trust",
     "title": "Money20/20's 2027 Fintech Predictions: AI Agents, Tokenisation and the New Battle for Trust",
-    "summary": "As the fintech industry looks ahead to 2027, Money20/20 has released a collection of bold predictions from its experts across Europe, the USA and Asia, highlighting the trends and tensions expected to shape the next era of financial services.\nCovering everything from AI-powered banking and tokenisation to embedded finance, fraud, trust and data ownership, the predictions offer a forward-looking view of the opportunities and challenges the industry is expected to face over the next year.\nIan Fong, VP Content, Money20/20 Asia\nHow Edge AI, Tokenized Finance, and APAC Innovation Are Redefining Financial Inclusion\n\nEdge AI is becoming the real competitive arm for financial health. Moving intelligence directly onto local agents' phones/terminals fixes the cloud cost and connectivity problem and it allows people on remote islands with zero internet to complete eKYC, credit scoring, deposit cash, and get approved for loans right on the spot.\nTokenization is eating up the world once again but the real game isn't on Wall Street. Recent SEC moves prove we can trade big public stocks on-chain but the real 2027 battleground is using Security Token Offerings/Digital Securities to close the SME funding gap. While this helps everyday businesses raise capital beyond slow bank loans, many will say compliance costs and low liquidity still stand in the way, which is exactly why solving SME issuance is the biggest test for digital assets in 2027.\nAsia is officially the \"New Original.\" APAC is done copying existing playbooks. Example: Across the region, people already pay for buses and coffees with just a wave of their palm, leaving their phones and cards in their pockets. In 2027, that same hand wave will verify your identity and clear your loyalty points at the exact same time, proving the future of global finance is being built right here in APAC\nOliver Smith, Head of Content, Money20/20 Europe\nForget Switching Banks. The New Battle Is Which AI Gets In.\nIn 2027, I think the next banking battle will be about who gets access to your account.\nTraditional challenger banks tried to convince customers to switch. AI agents may not need to: they'll want permission to act through the accounts people already have.\nSome banks are already blocking external agents, while others are building for them, as Anne Boden's new venture Lockwood demonstrates.\nI predict 'agent-friendly' banking will become a genuine competitive battleground, with banks competing not just for customers, but for the AI assistants they trust.\nDhanum Nursigadoo, Content Manager, Money20/20 Europe\nTokenisation Reduces FX Risk While FX Demands Increase in 2027\nLast year I predicted AI would retread a similar path to the fintech boom of post-2008. I’d say that was pretty on the money!\nThis year, I’ll go more granular. I predict we’ll see widespread adoption and growth of tokenisation to facilitate cash and treasury management through tokenised money market funds. We'll see a real impact on FX teams as currency risk reduces when moving financial positions globally, sparking faster money movement everywhere that goes beyond deposits.\nCharleene Tom, Content Manager, Money20/20 Europe\nIn 2027, more European merchants and payment providers will support AI purchases within verifiable, customer-defined limits, building on initiatives from Visa, Mastercard, and Google.\nIdentifying an agent is one thing, establishing what its customer authorised is another. “Book a flight to Spain” does not mean “accept any fare or refund policy.” Adoption will depend on making those permissions easy for consumers to set and change, with clear prompts when a purchase needs fresh approval.\nBryony Naylor, VP Europe, Money20/20 Europe\nEurope's Plan B Will Become a Business Priority in 2027\nIn 2027, Europe's push for greater independence will move from political debate to a practical business decision for every company. Which payment systems do we use? Where does our data live? How reliant are we on a handful of global technology providers?\nThis isn't about turning our backs on international partners. It's about having credible alternatives and the freedom to choose.\nAs European financial infrastructure develops and resilience becomes a boardroom priority, I predict the ability to choose, switch and stay in control will increasingly become a competitive advantage.\nSheryl Chen, Head of Content, Money20/20 USA\nIn 2027, fintechs that don’t own their data will end up working for someone else\nA good app and a smart idea used to be enough to grow, but not anymore. The big firms keep getting bigger, power consolidates, smaller ones get bought up, and those in the middle run out of time. What separates them is who owns the customer data. If you hold it, you set the terms. If you don’t, you depend on a platform, pay its fees and follow its rules. Economist Yanis Varoufakis calls this technofeudalism. November 2026 showed the risk: outages at Microsoft, AWS, and Chase in a single week showed how one provider’s failure can spread to everyone’s downstream, and the $6.3bn Binance hack in late October showed how much rides on a few big platforms. Open banking rules and open-source models give fintechs a way out, but only if they have their own data and customers to take with them. So in 2027, being useful won’t be enough. The fintechs that last will own something hard to replace, like their data, their customers or their licence.\nWhat does this mean for fintechs? Build direct customer relationships, keep control of your own data, avoid depending on a single partner or platform, and be hard to swap out.\nVirginia Pereira Alvarez, Content Manager, Money20/20 USA\nTrust Is the Price of Partnership\nAcross 2024, 2025 and 2026, AI adoption and evolving fraud helped shape the payments conversation. In 2027, I expect greater scrutiny of the evidence behind the promise: who can protect people’s money and data, verify who is authorized to act, and maintain reliable services when systems or partners are compromised. Investment signals the urgency. BCG’s 2026 research found that 83% of surveyed cybersecurity leaders were increasing spending, while PwC’s 2027 outlook found that 82% of surveyed financial services security and finance leaders expected their cyber budgets to increase. As payments become faster and more automated, companies will face greater pressure to demonstrate what that investment delivers.\nTrust will carry greater commercial weight as a currency for loyalty and partnerships. That expectation is already influencing business decisions: 43% of surveyed banking and capital markets security, risk and operations leaders said they were tightening contractual security requirements, while 53% planned continuous monitoring of supplier cyber risk.  My prediction for 2027 is that proven protection, clear accountability and tested recovery will increasingly influence who gets selected, who retains customers and who earns the confidence to scale.\nTrust will be the price of partnership, and resilience and faster recovery will be the proof.\nClare Corden, Content Manager, Money20/20 USA\nIn 2027, Embedded Finance Has a \"Fake Business\" Problem\nSoftware platforms have become fintechs in their own right, offering instant payouts, corporate cards and working capital loans to the businesses that run on them. That speed is the product, and in 2027 it becomes the weak spot. Fraudsters now use AI to generate convincing company documents, websites and even director identities at scale, so a fake business can clear onboarding as easily as a real one.\nRegistering a clean LLC and getting an EIN takes minutes, and a state registry check only proves the company exists, not that it trades. Once approved, these shells run fake sales to unlock cash advances, or move stolen funds out through instant settlement, and disappear before the losses surface.\nNext year, providers will stop treating Know Your Business (KYB) as a one-off onboarding step. The winners will verify continuously, tying payout limits and credit to evidence of real trading, such as bank cash flows and tax records, and loosening them as a business proves itself. The hard part is doing that without punishing genuine new businesses that have no history to show. Whoever solves it will define the next phase of embedded finance.\nNoYesArtificial Intelligence04 Dec, 2026",
-    "hasSummary": true,
-    "link": "https://financialit.net/news/artificial-intelligence/money2020s-2027-fintech-predictions-ai-agents-tokenisation-and-new",
-    "source": "Financial IT",
     "tags": [
       "Money20/20",
       "Europe",
@@ -69,13 +92,10 @@
       "Google",
       "Binance"
     ],
+    "source": "Financial IT",
     "origin": "rss",
-    "pubDate": "2026-12-04T08:28:43.000Z",
-    "fetchedAt": "2026-12-04T08:42:16.774Z",
-    "isDuplicateOf": null,
-    "content": "Money20/20 has released its fintech predictions for 2027, highlighting trends such as AI agents, tokenisation, and a renewed focus on data ownership and trust. Experts from Europe, the USA, and Asia predict that edge AI, digital securities, and agent-friendly banking will reshape financial services. As fraud risks and platform dependencies grow, companies face increased pressure to secure data and build resilient systems.",
-    "content_ta": "Money20/20 நிறுவனம் 2027 ஆம் ஆண்டுக்கான ஃபின்டெக் கணிப்புகளை வெளியிட்டுள்ளது. இதில் AI ஏஜெண்டுகள், டோக்கனைசேஷன், மற்றும் தரவு உரிமை மற்றும் நம்பிக்கை போன்ற முக்கிய போக்குகள் முன்னிலைப்படுத்தப்பட்டுள்ளன. ஐரோப்பா, அமெரிக்கா மற்றும் ஆசியாவைச் சேர்ந்த வல்லுநர்கள், எட்ஜ் AI மற்றும் டிஜிட்டல் செக்யூரிட்டிகள் நிதி சேவைகளை மாற்றிமைக்கும் என்று கணித்துள்ளனர்.",
-    "slug": "money20-20-s-2027-fintech-predictions-ai-agents-tokenisation-and-the-new-battle-for-trust"
+    "hasContent": true,
+    "pubDate": "2026-12-04T08:28:43.000Z"
   },
   {
     "id": "5f669d1deb4428e7",
@@ -157,42 +177,30 @@
   },
   {
     "id": "9b8879fdccd7af28",
+    "slug": "metaplanet-may-sell-6-600-bitcoin-is-it-following-strategy-s-playbook-or-panicking",
     "title": "Metaplanet May Sell 6,600 Bitcoin: Is It Following Strategy's Playbook or Panicking?",
-    "summary": "Metaplanet may sell Bitcoin to fund buybacks and has dropped its 2026 target. Here is how it compares with Strategy.\nThe post Metaplanet May Sell 6,600 Bitcoin: Is It Following Strategy's Playbook or Panicking? appeared first on BeInCrypto.",
-    "hasSummary": true,
-    "link": "https://beincrypto.com/metaplanet-may-sell-bitcoin-strategy/",
-    "source": "BeInCrypto",
     "tags": [
       "Metaplanet",
       "Bitcoin",
       "Strategy"
     ],
+    "source": "BeInCrypto",
     "origin": "rss",
-    "pubDate": "2026-12-04T06:42:46.000Z",
-    "fetchedAt": "2026-12-04T08:42:16.773Z",
-    "isDuplicateOf": null,
-    "content": "Metaplanet is considering selling 6,600 Bitcoin to fund potential buybacks and has officially dropped its 2026 target. Analysts are debating whether this move mirrors the playbook of Strategy or is simply a sign of panic. The company's future strategy remains under close observation as market participants compare its approach with broader industry standards.",
-    "content_ta": "Metaplanet நிறுவனம் தன் buybacks-களுக்கு நிதியளிக்க 6,600 Bitcoin-களை விற்க பரிசீலித்து வருவதுடன், தனது 2026 இலக்கையும் கைவிட்டுள்ளது. இது Strategy நிறுவனத்தின் முறையைப் பின்பற்றுவதா அல்லது பீதியா என்ற விவாதம் எழுந்துள்ளது.",
-    "slug": "metaplanet-may-sell-6-600-bitcoin-is-it-following-strategy-s-playbook-or-panicking"
+    "hasContent": true,
+    "pubDate": "2026-12-04T06:42:46.000Z"
   },
   {
     "id": "d0dcb14a810a4c9d",
+    "slug": "artificial-analysis-finds-some-ai-models-think-in-shorthand-inside-codex-and-score-lower-for-it",
     "title": "Artificial Analysis finds some AI models think in shorthand inside Codex, and score lower for it",
-    "summary": "The findings highlight the critical role of software frameworks in AI performance, influencing both efficiency and operational costs significantly.\nThe post Artificial Analysis finds some AI models think in shorthand inside Codex, and score lower for it appeared first on Crypto Briefing.",
-    "hasSummary": true,
-    "link": "https://cryptobriefing.com/artificial-analysis-codex-telegraphic-reasoning/",
-    "source": "CryptoBriefing",
     "tags": [
       "Artificial Analysis",
       "Codex"
     ],
+    "source": "CryptoBriefing",
     "origin": "rss",
-    "pubDate": "2026-12-04T06:40:50.000Z",
-    "fetchedAt": "2026-12-04T08:42:16.774Z",
-    "isDuplicateOf": null,
-    "content": "Artificial Analysis has discovered that certain AI models utilize shorthand thinking inside Codex, which results in lower performance scores. These findings underscore the vital importance of software frameworks in determining overall AI efficiency and operational costs.",
-    "content_ta": "Codex-ல் சில AI மாடல்கள் சுருக்கமான சிந்தனை முறையைப் பயன்படுத்துவதாகவும், அதனால் அவற்றின் மதிப்பெண்கள் குறைவதாகவும் Artificial Analysis கண்டறிந்துள்ளது. AI-யின் ஒட்டுமொத்த செயல்திறன் மற்றும் செயல்பாட்டுச் செலவுகளைத் தீர்மானிப்பதில் மென்பொருள் கட்டமைப்புகள் மிக முக்கியப் பங்கு வகிக்கின்றன என்பதை இந்த முடிவுகள் அடிக்கோடிட்டுக் காட்டுகின்றன.",
-    "slug": "artificial-analysis-finds-some-ai-models-think-in-shorthand-inside-codex-and-score-lower-for-it"
+    "hasContent": true,
+    "pubDate": "2026-12-04T06:40:50.000Z"
   },
   {
     "id": "da769812865f1029",
@@ -800,30 +808,5 @@
     "origin": "rss",
     "hasContent": true,
     "pubDate": "2026-12-03T20:51:59.000Z"
-  },
-  {
-    "id": "70113e0e408f4363",
-    "slug": "jpmorgan-says-bitcoin-short-covering-has-begun-after-extreme-bearish-positioning",
-    "title": "JPMorgan says bitcoin short covering has begun after ‘extreme’ bearish positioning",
-    "tags": [
-      "JPMorgan",
-      "Bitcoin"
-    ],
-    "source": "The Block",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-03T20:46:17.000Z"
-  },
-  {
-    "id": "9e35e2f58d0f03e0",
-    "slug": "meta-rethinks-shelved-hardware-devices-thanks-to-muse",
-    "title": "Meta Rethinks Shelved Hardware Devices Thanks to Muse",
-    "tags": [
-      "Meta"
-    ],
-    "source": "PYMNTS",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-03T20:41:51.000Z"
   }
 ]
