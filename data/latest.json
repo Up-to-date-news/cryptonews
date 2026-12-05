@@ -1,23 +1,378 @@
 [
   {
-    "id": "ab0c318a6e4df9d5",
-    "title": "Retailers Turn Christmas Countdowns Into Holiday Spending",
-    "summary": "Waiting for Christmas used to require patience. Now it requires refrigerator space. Cheese Brothers sells an Advent calendar containing 12 full-size portions of Wisconsin cheese. Mystery Tackle Box offers a countdown stocked with fishing lures. Dior has a beauty calendar priced at $800, for anyone who thinks December mornings should begin with a small […]\nThe post Retailers Turn Christmas Countdowns Into Holiday Spending appeared first on PYMNTS.com.",
+    "id": "24ff80b9de6f7fd4",
+    "slug": "micron-exits-mobile-nand-chip-production-to-focus-on-ai-ssds",
+    "title": "Micron exits mobile NAND chip production to focus on AI SSDs",
+    "tags": [
+      "Micron"
+    ],
+    "source": "CryptoBriefing",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-05T11:54:27.000Z"
+  },
+  {
+    "id": "bbc21cd624fcaefe",
+    "slug": "satoshi-wallet-moves-50-btc-from-2009-is-it-really-him",
+    "title": "Satoshi Wallet Moves 50 BTC From 2009: Is It Really Him?",
+    "tags": [
+      "Bitcoin",
+      "Satoshi Nakamoto",
+      "Arkham"
+    ],
+    "source": "BeInCrypto",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-05T11:44:38.000Z"
+  },
+  {
+    "id": "e92370908125d2ac",
+    "slug": "arkham-links-recent-50-btc-transfer-to-early-miner-not-satoshi-nakamoto",
+    "title": "Arkham links recent 50 BTC transfer to early miner, not Satoshi Nakamoto",
+    "tags": [
+      "Arkham",
+      "Bitcoin"
+    ],
+    "source": "CryptoBriefing",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-05T11:44:38.000Z"
+  },
+  {
+    "id": "85d8dcac82559d2f",
+    "slug": "is-nvidia-the-next-enron-stock-crashes-after-first-filing-miss-in-20-years",
+    "title": "Is Nvidia the Next Enron? Stock Crashes After First Filing Miss in 20 Years",
+    "tags": [
+      "Nvidia",
+      "Enron",
+      "BeInCrypto"
+    ],
+    "source": "BeInCrypto",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-05T11:32:36.000Z"
+  },
+  {
+    "id": "9a88d4e74b6a471b",
+    "slug": "dangote-petroleum-refinery-raises-2-05-billion-in-africa-s-largest-ipo",
+    "title": "Dangote Petroleum Refinery raises $2.05 billion in Africa’s largest IPO",
+    "tags": [
+      "Dangote Petroleum Refinery",
+      "Africa"
+    ],
+    "source": "CryptoBriefing",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-05T11:28:05.000Z"
+  },
+  {
+    "id": "d1a1d3744ee0cb36",
+    "slug": "ripple-xrp-nosedives-to-a-2-year-low-where-is-the-real-bottom",
+    "title": "Ripple (XRP) Nosedives to a 2-Year Low: Where is the Real Bottom?",
+    "tags": [
+      "Ripple",
+      "XRP",
+      "Ali Martinez"
+    ],
+    "source": "CryptoPotato",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-05T11:25:54.000Z"
+  },
+  {
+    "id": "420e6b3014de25c3",
+    "slug": "tsmc-clarifies-arizona-investment-remains-265-billion-after-trump-remarks",
+    "title": "TSMC clarifies Arizona investment remains $265 billion after Trump remarks",
+    "tags": [
+      "TSMC",
+      "Donald Trump",
+      "Arizona",
+      "United States"
+    ],
+    "source": "CryptoBriefing",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-05T11:13:20.000Z"
+  },
+  {
+    "id": "31b65fae67bbe558",
+    "slug": "central-banks-warn-payment-outages-pose-critical-threat-as-cyberattacks-rise",
+    "title": "Central banks warn payment outages pose critical threat as cyberattacks rise",
+    "tags": [],
+    "source": "CryptoBriefing",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-05T11:12:09.000Z"
+  },
+  {
+    "id": "dc789151192c8b9d",
+    "slug": "kalshi-traders-assign-18-chance-of-satoshi-moving-bitcoin-before-2027",
+    "title": "Kalshi traders assign 18% chance of Satoshi moving Bitcoin before 2027",
+    "tags": [
+      "Kalshi",
+      "Satoshi Nakamoto",
+      "Bitcoin"
+    ],
+    "source": "CryptoBriefing",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-05T11:11:33.000Z"
+  },
+  {
+    "id": "2e3926e9272d7458",
+    "slug": "arkham-confirms-hackers-planted-fake-satoshi-labels-on-bitcoin-wallets",
+    "title": "Arkham confirms hackers planted fake Satoshi labels on Bitcoin wallets",
+    "tags": [
+      "Arkham Intelligence",
+      "Bitcoin",
+      "Satoshi Nakamoto"
+    ],
+    "source": "CryptoBriefing",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-05T11:09:57.000Z"
+  },
+  {
+    "id": "61b3bc24effa4a72",
+    "slug": "deribit-volatility-index-hits-highest-level-since-may-2021-as-bitcoin-options-traders-brace-for",
+    "title": "Deribit volatility index hits highest level since May 2021 as Bitcoin options traders brace for turbulence",
+    "tags": [
+      "Deribit",
+      "Bitcoin"
+    ],
+    "source": "CryptoBriefing",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-05T10:54:17.000Z"
+  },
+  {
+    "id": "bbe0373668d7d206",
+    "slug": "nic-carter-and-adam-back-clash-over-bitcoin-s-post-quantum-upgrade-pace",
+    "title": "Nic Carter and Adam Back clash over Bitcoin’s post-quantum upgrade pace",
+    "tags": [
+      "Bitcoin",
+      "Nic Carter",
+      "Adam Back"
+    ],
+    "source": "CryptoBriefing",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-05T10:53:29.000Z"
+  },
+  {
+    "id": "9669baaff4d78daa",
+    "slug": "dormant-bitcoin-wallet-linked-to-satoshi-moves-50-btc-after-14-years",
+    "title": "Dormant Bitcoin wallet linked to Satoshi moves 50 BTC after 14 years",
+    "tags": [
+      "Bitcoin",
+      "Satoshi Nakamoto"
+    ],
+    "source": "CryptoBriefing",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-05T10:46:54.000Z"
+  },
+  {
+    "id": "65a1764f28793f7d",
+    "slug": "arkham-labeled-satoshi-wallet-sends-50-bitcoin-in-pending-transaction",
+    "title": "Arkham-labeled Satoshi wallet sends 50 Bitcoin in pending transaction",
+    "tags": [
+      "Arkham",
+      "Bitcoin"
+    ],
+    "source": "CryptoBriefing",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-05T10:46:07.000Z"
+  },
+  {
+    "id": "a56fef99f981893f",
+    "slug": "first-citizens-takes-over-failed-united-fidelity-bank-in-fdic-deal",
+    "title": "First Citizens takes over failed United Fidelity Bank in FDIC deal",
+    "tags": [
+      "First Citizens",
+      "United Fidelity Bank",
+      "FDIC"
+    ],
+    "source": "CryptoBriefing",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-05T10:35:30.000Z"
+  },
+  {
+    "id": "e56fa0a7fca9b9e9",
+    "slug": "bitcoin-btc-tanks-toward-a-3-year-low-this-viral-altcoin-hits-a-new-ath-market-watch",
+    "title": "Bitcoin (BTC) Tanks Toward a 3-Year Low, This Viral Altcoin Hits a New ATH: Market Watch",
+    "tags": [
+      "Bitcoin"
+    ],
+    "source": "CryptoPotato",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-05T10:23:21.000Z"
+  },
+  {
+    "id": "f4daeabab8b83e56",
+    "slug": "bronx-man-charged-with-6m-crypto-theft-in-coinbase-impersonation-fraud",
+    "title": "Bronx man charged with $6M crypto theft in Coinbase impersonation fraud",
+    "tags": [
+      "Bronx",
+      "Coinbase",
+      "United States"
+    ],
+    "source": "Cointelegraph",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-05T10:23:00.000Z"
+  },
+  {
+    "id": "cff812e5c4715492",
+    "title": "Anthropic refuses to give UK Parliament an unredacted METR safety report",
+    "summary": "The refusal highlights the need for stronger AI safety legislation to ensure transparency and accountability in AI research oversight.\nThe post Anthropic refuses to give UK Parliament an unredacted METR safety report appeared first on Crypto Briefing.",
     "hasSummary": true,
-    "link": "https://www.pymnts.com/news/retail/2026/retailers-turn-christmas-countdowns-into-holiday-spending/",
-    "source": "PYMNTS",
+    "link": "https://cryptobriefing.com/anthropic-refuses-uk-parliament-unredacted-metr-report/",
+    "source": "CryptoBriefing",
+    "tags": [
+      "Anthropic",
+      "UK Parliament"
+    ],
+    "origin": "rss",
+    "pubDate": "2026-12-05T10:17:24.000Z",
+    "fetchedAt": "2026-12-05T12:01:28.957Z",
+    "isDuplicateOf": null,
+    "content": "AI company Anthropic has reportedly refused to provide the UK Parliament with an unredacted METR safety report. This development has sparked discussions regarding the transparency of AI research and the oversight of advanced artificial intelligence models, emphasizing calls for stronger safety legislation and accountability measures in the technology sector.",
+    "content_ta": "AI நிறுவனமான Anthropic, UK Parliament-க்கு unredacted METR safety report-ஐ வழங்க மறுத்துவிட்டதாக கூறப்படுகிறது. AI ஆராய்ச்சி மற்றும் மேம்பட்ட செயற்கை நுண்ணறிவு மாதிரிகளின் கண்காணிப்பு தொடர்பான வெளிப்படைத்தன்மை குறித்த விவாதங்களை இந்த முடிவு தூண்டியுள்ளது.",
+    "slug": "anthropic-refuses-to-give-uk-parliament-an-unredacted-metr-safety-report"
+  },
+  {
+    "id": "39674bad53258b46",
+    "slug": "bitcoin-s-quantum-threat-could-expose-a-hidden-weakness-in-blackrock-s-38-billion-etf",
+    "title": "Bitcoin’s quantum threat could expose a hidden weakness in BlackRock’s $38 billion ETF",
+    "tags": [
+      "Bitcoin",
+      "BlackRock",
+      "IBIT"
+    ],
+    "source": "CryptoSlate",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-05T10:10:21.000Z"
+  },
+  {
+    "id": "e2f1f2785c69a5fd",
+    "title": "Five takeaways from Jensen Huang’s closed-door testimony to Congress",
+    "summary": "Huang's testimony may lead to increased scrutiny on Nvidia's export practices and raise concerns about leadership integrity and national security.\nThe post Five takeaways from Jensen Huang’s closed-door testimony to Congress appeared first on Crypto Briefing.",
+    "hasSummary": true,
+    "link": "https://cryptobriefing.com/jensen-huang-congressional-testimony-takeaways/",
+    "source": "CryptoBriefing",
+    "tags": [
+      "Jensen Huang",
+      "Nvidia",
+      "United States"
+    ],
+    "origin": "rss",
+    "pubDate": "2026-12-05T10:02:49.000Z",
+    "fetchedAt": "2026-12-05T12:01:28.957Z",
+    "isDuplicateOf": null,
+    "content": "Jensen Huang delivered closed-door testimony to Congress, prompting potential increased scrutiny regarding Nvidia's export practices. The discussions have raised broader questions surrounding leadership integrity and national security implications. Observers note that these developments could impact future regulatory oversight and trade compliance for major technology companies operating globally.",
+    "content_ta": "Jensen Huang காங்கிரஸில் ரகசியமாக சாட்சியம் அளித்துள்ளார். இது Nvidia-வின் ஏற்றுமதி முறைகள் குறித்த கூடுதல் ஆய்வுக்கு வழிவகுக்கலாம். இந்த விவாதங்கள் தலைமைத்துவ ஒருமைப்பாடு மற்றும் தேசிய பாதுகாப்பு குறித்த கவலைகளை எழுப்பியுள்ளன. இந்த நிகழ்வுகள் எதிர்கால ஒழுங்குமுறை மேற்பார்வை மற்றும் வர்த்தக இணக்கத்தை பாதிக்கக்கூடும் என்று கவனியாளர்கள் குறிப்பிடுகின்றனர்.",
+    "slug": "five-takeaways-from-jensen-huang-s-closed-door-testimony-to-congress"
+  },
+  {
+    "id": "d3a0cea7be682a86",
+    "slug": "satoshi-s-1-1m-btc-could-be-quantum-computing-s-first-target-here-s-why",
+    "title": "Satoshi’s 1.1M BTC could be quantum computing’s first target — Here’s why!",
+    "tags": [
+      "Bitcoin"
+    ],
+    "source": "AMBCrypto",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-05T10:00:55.000Z"
+  },
+  {
+    "id": "3a862b3cd03b289e",
+    "slug": "binance-s-cz-joins-elon-musk-to-reaffirm-bitcoin-stance-despite-heavy-price-crash",
+    "title": "Binance's CZ Joins Elon Musk to Reaffirm Bitcoin Stance Despite Heavy Price Crash",
+    "tags": [
+      "Binance",
+      "Elon Musk",
+      "Changpeng Zhao",
+      "Bitcoin"
+    ],
+    "source": "U.Today",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-05T09:49:38.000Z"
+  },
+  {
+    "id": "6a1975055f74d616",
+    "title": "MPs scrutinize UK’s datacenter planning amid resource concerns",
+    "summary": "The inquiry highlights the need to balance datacenter expansion with resource sustainability, impacting energy, environment, and local communities.\nThe post MPs scrutinize UK’s datacenter planning amid resource concerns appeared first on Crypto Briefing.",
+    "hasSummary": true,
+    "link": "https://cryptobriefing.com/mps-scrutinize-uk-datacenter-planning/",
+    "source": "CryptoBriefing",
+    "tags": [
+      "UK"
+    ],
+    "origin": "rss",
+    "pubDate": "2026-12-05T09:28:41.000Z",
+    "fetchedAt": "2026-12-05T12:01:28.957Z",
+    "isDuplicateOf": null,
+    "content": "UK Members of Parliament are conducting an inquiry into the planning and expansion of datacenters across the country. Lawmakers are examining how to balance digital infrastructure growth with resource sustainability, focusing on the potential impacts on local communities, energy grids, and the surrounding environment.",
+    "content_ta": "UK-ல் உள்ள MPs நாட்டின் Datacenter திட்டமிடல் மற்றும் விரிவாக்கம் குறித்து விசாரணையைத் தொடங்கியுள்ளனர். டிஜிட்டல் உள்கட்டமைப்பு வளர்ச்சியை வள நிலைத்தன்மையுடன் சமன் செய்வது எப்படி என்பதை சட்டமியற்றுபவர்கள் ஆராய்ந்து வருகின்றனர், இது உள்ளூர் சமூகங்கள், எரிசக்தி கட்டங்கள் மற்றும் சுற்றியுள்ள சுற்றுச்சூழலில் ஏற்படுத்தும் தாக்கம் குறித்து கவனம் செலுத்துகிறது.",
+    "slug": "mps-scrutinize-uk-s-datacenter-planning-amid-resource-concerns"
+  },
+  {
+    "id": "3a269b73c129277d",
+    "title": "Saudi Arabia cuts crude prices for Asia for third month to retain market share",
+    "summary": "Saudi Arabia's price cuts may stabilize its market share but could suppress global oil prices, affecting future investment and production strategies.\nThe post Saudi Arabia cuts crude prices for Asia for third month to retain market share appeared first on Crypto Briefing.",
+    "hasSummary": true,
+    "link": "https://cryptobriefing.com/saudi-arabia-cuts-crude-prices-for-asia-for-third-month-to-retain-market-share/",
+    "source": "CryptoBriefing",
+    "tags": [
+      "Saudi Arabia",
+      "Asia"
+    ],
+    "origin": "rss",
+    "pubDate": "2026-12-05T09:18:10.000Z",
+    "fetchedAt": "2026-12-05T12:01:28.957Z",
+    "isDuplicateOf": null,
+    "content": "Saudi Arabia has reduced its crude oil prices for Asian buyers for the third consecutive month in an effort to maintain its market share. This strategic price adjustment aims to protect its competitive position in the region, though analysts note it could potentially suppress broader global oil prices and influence future production strategies.",
+    "content_ta": "Saudi Arabia தனது மார்க்கெட் ஷேர்-ஐ தக்கவைத்துக்கொள்ளும் நோக்கில், ஆசிய வாடிக்கையாளர்களுக்கான கச்சா எண்ணெய் விலையை தொடர்ந்து மூன்றாவது மாதமாக குறைத்துள்ளது. பிராந்தியத்தில் தனது போட்டி நிலையை பாதுகாக்கும் வகையில் இந்த விலை குறைப்பு செய்யப்பட்டுள்ளது, இருப்பினும் இது ஒட்டுமொத்த உலகளாவிய எண்ணெய் விலையை பாதிக்கலாம் என்று ஆய்வாளர்கள் குறிப்பிடுகின்றனர்.",
+    "slug": "saudi-arabia-cuts-crude-prices-for-asia-for-third-month-to-retain-market-share"
+  },
+  {
+    "id": "1df530aa7dcd5138",
+    "title": "Italy urges firms to map encryption systems amid AI, quantum threats",
+    "summary": "Italy's cybersecurity push underscores the urgent need for global adaptation to post-quantum standards, impacting digital security strategies.\nThe post Italy urges firms to map encryption systems amid AI, quantum threats appeared first on Crypto Briefing.",
+    "hasSummary": true,
+    "link": "https://cryptobriefing.com/italy-urges-firms-to-map-encryption-systems-amid-ai-quantum-threats/",
+    "source": "CryptoBriefing",
+    "tags": [
+      "Italy"
+    ],
+    "origin": "rss",
+    "pubDate": "2026-12-05T09:12:28.000Z",
+    "fetchedAt": "2026-12-05T12:01:28.957Z",
+    "isDuplicateOf": null,
+    "content": "Italy has urged companies to map their encryption systems as part of a new cybersecurity push. This initiative highlights the growing threat that artificial intelligence and quantum computing pose to digital security. The move emphasizes the urgent need for organizations globally to adapt to post-quantum cryptographic standards to protect sensitive data against future technological advancements.",
+    "content_ta": "செயற்கை நுண்ணறிவு மற்றும் குவாண்டம் கணினி அச்சுறுத்தல்களுக்கு மத்தியில், தங்கள் என்கிரிப்ஷன் சிஸ்டம்களை பட்டியலிடுமாறு இத்தாலி நிறுவனங்களை வலியுறுத்தியுள்ளது. டிஜிட்டல் பாதுகாப்பை பலப்படுத்தும் இந்த முயற்சி, எதிர்கால தொழில்நுட்ப அச்சுறுத்தல்களிலிருந்து பாதுகாக்க போஸ்ட்-குவாண்டம் தரநிலைகளுக்கு உலகளாவிய நிறுவனங்கள் உடனடியாக மாற வேண்டிய அவசியத்தை வலியுறுத்துகிறது.",
+    "slug": "italy-urges-firms-to-map-encryption-systems-amid-ai-quantum-threats"
+  },
+  {
+    "id": "ab0c318a6e4df9d5",
+    "slug": "retailers-turn-christmas-countdowns-into-holiday-spending",
+    "title": "Retailers Turn Christmas Countdowns Into Holiday Spending",
     "tags": [
       "Cheese Brothers",
       "Mystery Tackle Box",
       "Dior"
     ],
+    "source": "PYMNTS",
     "origin": "rss",
-    "pubDate": "2026-12-05T09:00:53.000Z",
-    "fetchedAt": "2026-12-05T09:01:27.578Z",
-    "isDuplicateOf": null,
-    "content": "Retailers are transforming traditional Christmas countdowns into lucrative holiday spending opportunities by offering diverse Advent calendars. Companies like Cheese Brothers, Mystery Tackle Box, and Dior are selling themed countdown calendars featuring items ranging from specialty cheese and fishing lures to high-end beauty products, encouraging consumers to spend more during the holiday season.",
-    "content_ta": "சில்லறை விற்பனையாளர்கள் பல்வேறு அட்வென்ட் காலெண்டர்களை வழங்கி, பாரம்பரிய கிறிஸ்மஸ் கவுண்ட்டவுன்களை லாபகரமான விடுமுறை கால செலவின வாய்ப்புகளாக மாற்றி வருகின்றனர். Cheese Brothers, Mystery Tackle Box மற்றும் Dior போன்ற நிறுவனங்கள் பிரத்யேக சீஸ், மீன்பிடி உபகரணங்கள் மற்றும் அழகு சாதனப் பொருட்கள் அடங்கிய தீம் அடிப்படையிலான கவுண்ட்டவுன் காலெண்டர்களை விற்பனை செய்கின்றன.",
-    "slug": "retailers-turn-christmas-countdowns-into-holiday-spending"
+    "hasContent": true,
+    "pubDate": "2026-12-05T09:00:53.000Z"
   },
   {
     "id": "b9b280dffacfb6e4",
@@ -453,329 +808,5 @@
     "origin": "rss",
     "hasContent": true,
     "pubDate": "2026-12-04T20:52:40.000Z"
-  },
-  {
-    "id": "4ad217b6bcb5d955",
-    "slug": "strategy-s-preferred-stock-drops-below-88-amid-bitcoin-selloff",
-    "title": "Strategy’s preferred stock drops below $88 amid Bitcoin selloff",
-    "tags": [
-      "MicroStrategy",
-      "Bitcoin"
-    ],
-    "source": "CryptoBriefing",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-04T20:47:51.000Z"
-  },
-  {
-    "id": "9bcf8e6a5e621a85",
-    "slug": "memecoins-had-to-walk-so-tokenized-rwas-could-run-solana-exec",
-    "title": "‘Memecoins had to walk’ so tokenized RWAs could run: Solana exec",
-    "tags": [
-      "Solana",
-      "Solana Foundation",
-      "Nick Ducoff"
-    ],
-    "source": "Cointelegraph",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-04T20:39:45.000Z"
-  },
-  {
-    "id": "e4663d8ef9590117",
-    "slug": "democrats-push-to-block-world-liberty-financial-bank-charter-after-crypto-turmoil",
-    "title": "Democrats push to block World Liberty Financial bank charter after crypto turmoil",
-    "tags": [
-      "World Liberty Financial"
-    ],
-    "source": "The Block",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-04T20:37:43.000Z"
-  },
-  {
-    "id": "43903fd48c4497fe",
-    "slug": "snowflake-posts-43-revenue-growth-and-lifts-fiscal-2027-product-revenue-guidance-to-6-232-billion",
-    "title": "Snowflake posts 43% revenue growth and lifts fiscal 2027 product revenue guidance to $6.232 billion",
-    "tags": [],
-    "source": "CryptoBriefing",
-    "origin": "rss",
-    "hasContent": false,
-    "pubDate": "2026-12-04T20:37:07.000Z"
-  },
-  {
-    "id": "a9bbd0eb5d4c6653",
-    "slug": "minimax-m4-matches-kimi-k3-1-pro-on-the-artificial-analysis-intelligence-index-at-under-half-the",
-    "title": "MiniMax M4 matches Kimi K3.1 Pro on the Artificial Analysis Intelligence Index at under half the cost",
-    "tags": [
-      "MiniMax M4",
-      "Kimi K3.1 Pro"
-    ],
-    "source": "CryptoBriefing",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-04T20:36:09.000Z"
-  },
-  {
-    "id": "39a2e4bed73dc9b5",
-    "slug": "fidelity-reportedly-files-s-1-registration-for-a-near-fund",
-    "title": "Fidelity reportedly files S-1 registration for a NEAR fund",
-    "tags": [
-      "Fidelity",
-      "NEAR"
-    ],
-    "source": "CryptoBriefing",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-04T20:30:50.000Z"
-  },
-  {
-    "id": "d226f7ef00bf493f",
-    "slug": "tsmc-ties-100-billion-arizona-push-to-a-111-000-job-promise",
-    "title": "TSMC ties $100 billion Arizona push to a 111,000-job promise",
-    "tags": [
-      "TSMC",
-      "Arizona",
-      "United States"
-    ],
-    "source": "CryptoBriefing",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-04T20:28:19.000Z"
-  },
-  {
-    "id": "0096ee4dfe2c9f4b",
-    "slug": "bitcoin-sinks-below-49k-faces-worst-2-day-slide-in-4-years",
-    "title": "Bitcoin sinks below $49K, faces worst 2-day slide in 4 years",
-    "tags": [
-      "Bitcoin"
-    ],
-    "source": "CryptoBriefing",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-04T20:24:51.000Z"
-  },
-  {
-    "id": "a38550a9eb204493",
-    "slug": "paxos-gold-token-paxg-goes-live-on-xrp-ledger-through-axelar",
-    "title": "Paxos Gold Token PAXG Goes Live On XRP Ledger Through Axelar",
-    "tags": [
-      "Paxos",
-      "PAXG",
-      "XRP Ledger",
-      "Axelar"
-    ],
-    "source": "Coinpedia",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-04T20:20:37.000Z"
-  },
-  {
-    "id": "8fc3218ad2c23af0",
-    "slug": "tesla-spacex-ceo-elon-musk-hails-technological-singularity-as-ai-sparks-explosive-growth-in-math",
-    "title": "Tesla, SpaceX CEO Elon Musk Hails Technological Singularity as AI Sparks Explosive Growth in Math Breakthroughs and Cyber Threats",
-    "tags": [
-      "Elon Musk",
-      "Tesla",
-      "SpaceX"
-    ],
-    "source": "Crowdfund Insider",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-04T20:20:33.000Z"
-  },
-  {
-    "id": "898cb7cda930b9bc",
-    "slug": "quantum-computing-stocks-slide-on-unconfirmed-openai-report",
-    "title": "Quantum computing stocks slide on unconfirmed OpenAI report",
-    "tags": [
-      "OpenAI"
-    ],
-    "source": "CryptoBriefing",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-04T20:18:15.000Z"
-  },
-  {
-    "id": "c9d6dcaa7432904d",
-    "slug": "nvidia-shares-slide-as-openai-growth-worries-and-a-late-filing-rattle-investors",
-    "title": "Nvidia shares slide as OpenAI growth worries and a late filing rattle investors",
-    "tags": [
-      "Nvidia",
-      "OpenAI"
-    ],
-    "source": "CryptoBriefing",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-04T20:11:39.000Z"
-  },
-  {
-    "id": "d101febfec060457",
-    "slug": "base-to-integrate-post-quantum-signatures-by-q1-2027",
-    "title": "Base to integrate post-quantum signatures by Q1 2027",
-    "tags": [
-      "Base"
-    ],
-    "source": "CryptoBriefing",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-04T20:06:00.000Z"
-  },
-  {
-    "id": "5ac45cc532b8d003",
-    "slug": "anthropic-s-most-capable-ai-models-are-running-internally-and-some-staff-are-worried",
-    "title": "Anthropic’s most capable AI models are running internally, and some staff are worried",
-    "tags": [
-      "Anthropic"
-    ],
-    "source": "CryptoBriefing",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-04T20:03:50.000Z"
-  },
-  {
-    "id": "64da3cce33152038",
-    "slug": "shkreli-claims-openai-revealed-p-bqp-algorithm-potential-crypto-security-threat",
-    "title": "Shkreli claims OpenAI revealed P=BQP algorithm, potential crypto security threat",
-    "tags": [
-      "OpenAI",
-      "Martin Shkreli"
-    ],
-    "source": "CryptoBriefing",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-04T20:02:27.000Z"
-  },
-  {
-    "id": "2cd1b591b53cf9ac",
-    "slug": "morgan-stanley-adds-alphabet-to-fresh-money-buy-list-stock-jumps-about-6",
-    "title": "Morgan Stanley adds Alphabet to Fresh Money Buy List, stock jumps about 6%",
-    "tags": [
-      "Morgan Stanley",
-      "Alphabet"
-    ],
-    "source": "CryptoBriefing",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-04T20:02:24.000Z"
-  },
-  {
-    "id": "46dc3736f6112eb5",
-    "slug": "strategy-drops-out-of-the-top-300-us-companies-as-market-cap-slides-to-27-5-billion",
-    "title": "Strategy drops out of the top 300 US companies as market cap slides to $27.5 billion",
-    "tags": [
-      "Strategy",
-      "United States"
-    ],
-    "source": "CryptoBriefing",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-04T19:59:31.000Z"
-  },
-  {
-    "id": "ec371b0d55d35c16",
-    "slug": "tsmc-ceo-c-c-wei-presses-toolmakers-on-shortages-at-arizona-groundbreaking",
-    "title": "TSMC CEO C.C. Wei presses toolmakers on shortages at Arizona groundbreaking",
-    "tags": [
-      "TSMC",
-      "Arizona"
-    ],
-    "source": "CryptoBriefing",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-04T19:54:14.000Z"
-  },
-  {
-    "id": "0f5f2b410455f838",
-    "slug": "tesla-s-cap-on-elon-musk-s-loans-comes-with-loophole",
-    "title": "Tesla’s cap on Elon Musk’s loans comes with loophole",
-    "tags": [
-      "Tesla",
-      "Elon Musk"
-    ],
-    "source": "Protos",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-04T19:53:51.000Z"
-  },
-  {
-    "id": "31387fb759f99707",
-    "slug": "token-terminal-to-acquire-artemis-crypto-data-business",
-    "title": "Token Terminal to acquire Artemis’ crypto data business",
-    "tags": [
-      "Token Terminal",
-      "Artemis"
-    ],
-    "source": "Cointelegraph",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-04T19:52:10.000Z"
-  },
-  {
-    "id": "ce041437de922c6c",
-    "slug": "why-stealing-satoshi-s-1-1-million-bitcoin-could-require-cracking-22-000-separate-keys",
-    "title": "Why stealing Satoshi’s 1.1 million Bitcoin could require cracking 22,000 separate keys",
-    "tags": [
-      "Lightning Labs",
-      "Bitcoin"
-    ],
-    "source": "CryptoSlate",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-04T19:50:56.000Z"
-  },
-  {
-    "id": "542da06de0f88138",
-    "slug": "cognition-plugs-devin-into-aws-transform-as-nsa-pushes-post-quantum-upgrades",
-    "title": "Cognition plugs Devin into AWS Transform as NSA pushes post-quantum upgrades",
-    "tags": [
-      "Cognition",
-      "AWS Transform",
-      "NSA"
-    ],
-    "source": "CryptoBriefing",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-04T19:45:55.000Z"
-  },
-  {
-    "id": "15ac3f5a683b3406",
-    "slug": "vitalik-buterin-says-ethereum-s-quantum-safe-upgrade-is-now-relatively-simple",
-    "title": "Vitalik Buterin Says Ethereum’s Quantum-Safe Upgrade Is Now Relatively Simple",
-    "tags": [
-      "Ethereum",
-      "Vitalik Buterin"
-    ],
-    "source": "CryptoPotato",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-04T19:44:21.000Z"
-  },
-  {
-    "id": "1957a8b25aa9b075",
-    "slug": "did-cloudflare-ceo-intentionally-crash-bitcoin-to-pump-his-own-stock",
-    "title": "Did Cloudflare CEO Intentionally Crash Bitcoin To Pump His Own Stock?",
-    "tags": [
-      "Cloudflare",
-      "Matthew Prince",
-      "Bitcoin"
-    ],
-    "source": "BeInCrypto",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-04T19:44:06.000Z"
-  },
-  {
-    "id": "5d032e9db3982bef",
-    "slug": "fincen-extends-fund-transfer-prohibition-on-mexc-global-by-30-days",
-    "title": "FinCEN extends fund transfer prohibition on MEXC Global by 30 days",
-    "tags": [
-      "FinCEN",
-      "MEXC Global"
-    ],
-    "source": "CryptoBriefing",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-04T19:44:04.000Z"
   }
 ]
