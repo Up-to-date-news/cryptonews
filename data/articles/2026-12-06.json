@@ -1728,5 +1728,461 @@
     "content": "Apple has reportedly held discussions about building a dedicated App Store for AI agents. This potential new marketplace for software distribution could reshape industry dynamics, while also establishing new benchmarks for user privacy and security in the rapidly growing artificial intelligence sector.",
     "content_ta": "AI agents-களுக்காக பிரத்யேக App Store ஒன்றை உருவாக்குவது குறித்து Apple நிறுவனம் விவாதித்துள்ளதாக தகவல்கள் வெளியாகியுள்ளன. இந்த சாத்தியமான புதிய செயலி சந்தையானது மென்பொருள் விநியோக முறையை மாற்றியமைப்பதோடு, தனியுரிமை மற்றும் பாதுகாப்பிற்கான புதிய தரங்களையும் நிர்ணயிக்கக்கூடும்.",
     "slug": "apple-has-discussed-building-an-app-store-for-ai-agents-bloomberg-reports"
+  },
+  {
+    "id": "bfe90749afd23b93",
+    "title": "Unpacking the way AI threats to cryptography were disclosed: State of Crypto",
+    "summary": "For a few hours — twice — the sky was falling on encryption. Turns out digital armageddon may not be immediate, but it's still likely imminent. How should that have been communicated?",
+    "hasSummary": true,
+    "link": "https://www.coindesk.com/policy/2026/12/06/unpacking-the-way-ai-threats-to-cryptography-were-disclosed-state-of-crypto",
+    "source": "CoinDesk",
+    "tags": [
+      "Artificial Intelligence",
+      "Cryptography"
+    ],
+    "origin": "rss",
+    "pubDate": "2026-12-06T19:30:00.000Z",
+    "fetchedAt": "2026-12-06T20:48:37.623Z",
+    "isDuplicateOf": null,
+    "content": "Recent announcements regarding artificial intelligence threats to cryptography sparked intense discussions about how such critical security risks are disclosed to the public. While an immediate digital armageddon may not be here yet, experts warn that significant vulnerabilities remain imminent. The incident has raised important questions regarding communication strategies for handling severe technological threats to global encryption standards.",
+    "content_ta": "கிரிப்டோகிராஃபி மீதான AI அச்சுறுத்தல்கள் குறித்த சமீபத்திய தகவல்கள், இது போன்ற முக்கியமான பாதுகாப்பு ஆபத்துகள் எவ்வாறு பொதுமக்களுக்கு வெளியிடப்படுகின்றன என்பது பற்றிய தீவிர விவாதங்களை ஏற்படுத்தியுள்ளன. உடனடி டிஜிட்டல் ஆபத்து இப்போதைக்கு இல்லை என்றாலும், குறிப்பிடத்தக்க பாதிப்புகள் விரைவில் ஏற்படலாம் என்று வல்லுநர்கள் எச்சரிக்கின்றனர். உலகளாவிய என்கிரிப்ஷன் தரநிலைகளுக்கு எதிரான கடுமையான தொழில்நுட்ப அச்சுறுத்தல்களைக் கையாள்வதற்கான தகவல்தொடர்பு உத்திகள் குறித்து இந்தச் சம்பவம் முக்கியமான கேள்விகளை எழுப்பியுள்ளது.",
+    "slug": "unpacking-the-way-ai-threats-to-cryptography-were-disclosed-state-of-crypto"
+  },
+  {
+    "id": "616c14c8d0cd07e1",
+    "title": "Vitalik Buterin says cryptography behind Ethereum’s validators is ‘no longer comfortably safe’",
+    "summary": "Ethereum's cryptographic vulnerabilities highlight the urgent need for robust security upgrades to safeguard against potential nation-state threats.\nThe post Vitalik Buterin says Ethereum validator cryptography is no longer comfortably safe appeared first on Crypto Briefing.",
+    "hasSummary": true,
+    "link": "https://www.theblock.co/news/defi/2026-12-06-vitalik-buterin-says-cryptography-behind-ethereums-validators-is-no-longer-comfortably-safe-450816",
+    "source": "The Block",
+    "tags": [
+      "Ethereum",
+      "Vitalik Buterin"
+    ],
+    "origin": "rss",
+    "pubDate": "2026-12-06T20:13:40.000Z",
+    "fetchedAt": "2026-12-06T20:48:37.623Z",
+    "isDuplicateOf": null,
+    "content": "Ethereum co-founder Vitalik Buterin recently stated that the cryptography currently protecting Ethereum validators is no longer comfortably safe. This warning highlights growing security challenges within the blockchain network. Experts note that these cryptographic vulnerabilities emphasize the urgent need for robust security upgrades to protect the ecosystem against potential advanced threats.",
+    "content_ta": "Ethereum-ன் இணை-நிறுவனர் Vitalik Buterin, Ethereum-ன் validator-களைப் பாதுகாக்கும் cryptography தற்போது பாதுகாப்பாக இல்லை என்று கூறியுள்ளார். இந்த எச்சரிக்கை பிளாக்செயின் நெட்வொர்க்கில் வளர்ந்து வரும் பாதுகாப்பு சவால்களை வெளிச்சம் போட்டுக் காட்டுகிறது. சாத்தியமான மேம்பட்ட அச்சுறுத்தல்களுக்கு எதிராக சுற்றுச்சூழல் அமைப்பைப் பாதுகாக்க வலுவான பாதுகாப்பு மேம்பாடுகள் அவசியமாகிறது என்பதை இந்த பலவீனங்கள் வலியுறுத்துகின்றன.",
+    "slug": "vitalik-buterin-says-cryptography-behind-ethereum-s-validators-is-no-longer-comfortably-safe"
+  },
+  {
+    "id": "4128f9e23a83ca2d",
+    "title": "Bitcoin miners confirmed a quantum-resistant test payment without a network upgrade",
+    "summary": "Espresso’s SegWit spend went through ordinary relay, and its 17-second laptop benchmark came from a separate test of the legacy design.\nRead the full story on CryptoSlate\nUnderstand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
+    "hasSummary": true,
+    "link": "https://cryptoslate.com/bitcoin-miners-confirmed-a-quantum-resistant-test-payment-without-a-network-upgrade/",
+    "source": "CryptoSlate",
+    "tags": [
+      "Bitcoin"
+    ],
+    "origin": "rss",
+    "pubDate": "2026-12-06T20:40:07.000Z",
+    "fetchedAt": "2026-12-06T20:48:37.623Z",
+    "isDuplicateOf": null,
+    "content": "Bitcoin miners recently confirmed a quantum-resistant test payment without requiring a network upgrade. The SegWit-based transaction was successfully processed through ordinary relay mechanisms, showcasing potential new capabilities for legacy network designs tested from standard hardware.",
+    "content_ta": "Bitcoin மைனர்கள் நெட்வொர்க் மேம்படுத்தல் எதுவும் இல்லாமல் குவாண்டம்-எதிர்ப்பு சோதனைப் பரிமாற்றத்தை வெற்றிகரமாக உறுதிப்படுத்தியுள்ளனர். வழக்கமான ரிலே வழிமுறைகள் மூலம் SegWit பரிமாற்றம் செயலாக்கப்பட்டது, இது லெகசி நெட்வொர்க் வடிவமைப்புகளுக்கான புதிய சாத்தியக்கூறுகளைக் காட்டுகிறது.",
+    "slug": "bitcoin-miners-confirmed-a-quantum-resistant-test-payment-without-a-network-upgrade"
+  },
+  {
+    "id": "3a9cd0b4015c8653",
+    "title": "BitGo CEO says he found no evidence of a US government cryptography briefing",
+    "summary": "Mike Belshe said the offices BitGo contacted were unaware of a briefing, while OpenAI and Anthropic said they reported findings to US officials.\nRead the full story on CryptoSlate\nUnderstand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
+    "hasSummary": true,
+    "link": "https://cryptoslate.com/bitgo-ceo-says-he-found-no-evidence-of-a-us-government-cryptography-briefing/",
+    "source": "CryptoSlate",
+    "tags": [
+      "BitGo",
+      "OpenAI",
+      "Anthropic",
+      "United States"
+    ],
+    "origin": "rss",
+    "pubDate": "2026-12-06T20:10:56.000Z",
+    "fetchedAt": "2026-12-06T20:48:37.623Z",
+    "isDuplicateOf": null,
+    "content": "BitGo CEO Mike Belshe stated that his firm found no evidence of a specific US government cryptography briefing after contacting relevant offices. Meanwhile, other artificial intelligence companies, including OpenAI and Anthropic, reported that they had shared their findings with US officials. The situation highlights differing experiences among technology firms regarding interactions with government agencies on security and cryptography matters.",
+    "content_ta": "BitGo CEO Mike Belshe, தொடர்புடைய அலுவலகங்களைத் தொடர்புகொண்ட பிறகு, அமெரிக்க அரசாங்கத்தின் கிரிப்டோகிராபி briefings தொடர்பான எந்தவொரு ஆதாரமும் கிடைக்கவில்லை என்று தெரிவித்துள்ளார். இதற்கிடையில், OpenAI மற்றும் Anthropic உள்ளிட்ட பிற AI நிறுவனங்கள் தங்கள் கண்டுபிடிப்புகளை அமெரிக்க அதிகாரிகளிடம் பகிர்ந்து கொண்டதாகத் தெரிவித்துள்ளன.",
+    "slug": "bitgo-ceo-says-he-found-no-evidence-of-a-us-government-cryptography-briefing"
+  },
+  {
+    "id": "eeb9f5b1202115c1",
+    "title": "Rocket Pool’s staked Ether hit a 7% discount as Aave liquidators ran short of exits",
+    "summary": "One rETH-backed loan stayed eligible for liquidation for about five hours while a market maker helped clear far larger wrapped Ether trades.\nRead the full story on CryptoSlate\nUnderstand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
+    "hasSummary": true,
+    "link": "https://cryptoslate.com/rocket-pools-staked-ether-hit-a-7-discount-as-aave-liquidators-ran-short-of-exits/",
+    "source": "CryptoSlate",
+    "tags": [
+      "Rocket Pool",
+      "Aave",
+      "Ether"
+    ],
+    "origin": "rss",
+    "pubDate": "2026-12-06T19:10:17.000Z",
+    "fetchedAt": "2026-12-06T20:48:37.623Z",
+    "isDuplicateOf": null,
+    "content": "Rocket Pool's staked Ether, known as rETH, recently experienced a 7% discount as Aave liquidators faced a shortage of exit options. One rETH-backed loan remained eligible for liquidation for approximately five hours during the market event, while market makers focused on clearing much larger wrapped Ether trades, highlighting temporary liquidity stress in the decentralized finance sector.",
+    "content_ta": "Rocket Pool-ன் staked Ether எனப்படும் rETH, Aave லிக்விடேட்டர்களுக்கு வெளியேறும் வழிகள் சுருங்கியதால் 7% தள்ளுவடியைச் சந்தித்தது. சந்தையில் இந்த நிகழ்வு நடந்தபோது, rETH-ஆதரவு பெற்ற ஒரு கடன் சுமார் ஐந்து மணிநேரம் லிக்விடேஷனுக்கு உட்பட்டதாக இருந்தது, அதே நேரத்தில் மார்க்கெட் மேக்கர்கள் பெரிய அளவிலான wrapped Ether வர்த்தகங்களைத் தீர்ப்பதில் கவனம் செலுத்தினர்.",
+    "slug": "rocket-pool-s-staked-ether-hit-a-7-discount-as-aave-liquidators-ran-short-of-exits"
+  },
+  {
+    "id": "746482c034279dc4",
+    "title": "Bitcoin’s $8.6 billion Christmas options expiry carries a downside premium",
+    "summary": "Calls led open interest on Deribit, while puts about 20% below Bitcoin’s price carried 32 percentage points more implied volatility than comparable calls.\nRead the full story on CryptoSlate\nUnderstand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
+    "hasSummary": true,
+    "link": "https://cryptoslate.com/bitcoins-8-6-billion-christmas-options-expiry-carries-a-downside-premium/",
+    "source": "CryptoSlate",
+    "tags": [
+      "Bitcoin",
+      "Deribit"
+    ],
+    "origin": "rss",
+    "pubDate": "2026-12-06T18:10:07.000Z",
+    "fetchedAt": "2026-12-06T20:48:37.623Z",
+    "isDuplicateOf": null,
+    "content": "Bitcoin faces an $8.6 billion Christmas options expiry carrying a downside premium. According to data from Deribit, puts positioned about 20% below the current Bitcoin price showed significantly higher implied volatility compared to calls, reflecting caution among traders as the expiry date approaches.",
+    "content_ta": "Bitcoin-ன் 8.6 பில்லியன் டாலர் கிறிஸ்துமஸ் ஆப்ஷன்ஸ் காலாவதி தேதியானது இறங்குமுக பிரிமியத்தைக் கொண்டுள்ளது. Deribit தரவுகளின்படி, Bitcoin விலைக்கு கீழே சுமார் 20% அளவில் உள்ள புட்கள் (puts), கால்ஸ்களை (calls) விட அதிகimplied volatility-ஐக் கொண்டுள்ளன, இது வர்த்தகர்களிடையே எச்சரிக்கையைக் காட்டுகிறது.",
+    "slug": "bitcoin-s-8-6-billion-christmas-options-expiry-carries-a-downside-premium"
+  },
+  {
+    "id": "000a6d41ef40aa46",
+    "title": "Will XRP Recover? $20.5 Million Debt Cut Eases Liquidation Risk",
+    "summary": "A borrower cut its XRP-backed debt at Maple Finance by $20.5 million. Our analysis explains how that changes liquidation risk and what XRP needs to recover.",
+    "hasSummary": true,
+    "link": "https://www.newsbtc.com/altcoin-news/will-xrp-recover-maple-loans/",
+    "source": "NewsBTC",
+    "tags": [
+      "XRP",
+      "Maple Finance"
+    ],
+    "origin": "rss",
+    "pubDate": "2026-12-06T18:17:18.000Z",
+    "fetchedAt": "2026-12-06T20:48:37.623Z",
+    "isDuplicateOf": null,
+    "content": "A borrower at Maple Finance has reduced its XRP-backed debt by $20.5 million. This substantial payment has eased liquidation risks for the digital asset. Analysts are now evaluating how this reduction impacts the market and what price movements are necessary for XRP to achieve a full recovery moving forward.",
+    "content_ta": "Maple Finance தளத்தில் கடன் பெற்ற ஒருவர் தனது XRP-backed கடனை $20.5 மில்லியன் அளவுக்குக் குறைத்துள்ளார். இந்த முக்கிய நடவடிக்கையால் டிஜிட்டல் சொத்தான XRP-க்கான liquidation ஆபத்து குறைந்துள்ளது. இந்த குறைப்பு சந்தையை எவ்வாறு பாதிக்கிறது மற்றும் XRP மீண்டு வர என்ன தேவை என்பதை நிபுணர்கள் ஆராய்ந்து வருகின்றனர்.",
+    "slug": "will-xrp-recover-20-5-million-debt-cut-eases-liquidation-risk"
+  },
+  {
+    "id": "33032f7d7d9fee56",
+    "title": "Nexo Responds to Quantum Fears With New Bitcoin ‘Bunker Mode’",
+    "summary": "The company said its post-quantum upgrades are already underway and has revealed a Bitcoin security measure designed.",
+    "hasSummary": true,
+    "link": "https://cryptopotato.com/nexo-responds-to-quantum-fears-with-new-bitcoin-bunker-mode/",
+    "source": "CryptoPotato",
+    "tags": [
+      "Nexo",
+      "Bitcoin"
+    ],
+    "origin": "rss",
+    "pubDate": "2026-12-06T18:27:55.000Z",
+    "fetchedAt": "2026-12-06T20:48:37.623Z",
+    "isDuplicateOf": null,
+    "content": "Nexo has introduced a new Bitcoin security feature called Bunker Mode to address potential quantum computing threats. The company announced that its broader post-quantum security upgrades are already underway. This new measure is designed to enhance user asset protection against future technological advancements that could compromise current encryption standards.",
+    "content_ta": "குவாண்டம் கம்ப்யூட்டிங் அச்சுறுத்தல்களைச் சமாளிக்க Nexo நிறுவனம் புதிய Bitcoin பாதுகாப்பு அம்சமான Bunker Mode-ஐ அறிமுகப்படுத்தியுள்ளது. நிறுவனத்தின் போஸ்ட்-குவாண்டம் பாதுகாப்பு மேம்படுத்தல்கள் ஏற்கனவே நடந்து வருவதாக அறிவிக்கப்பட்டுள்ளது. தற்போதைய என்கிரிப்ஷன் தரநிலைகளை சமரசம் செய்யக்கூடிய எதிர்கால தொழில்நுட்ப முன்னேற்றங்களிலிருந்து பயனர் சொத்து பாதுகாப்பை மேம்படுத்த இந்த புதிய அம்சம் வடிவமைக்கப்பட்டுள்ளது.",
+    "slug": "nexo-responds-to-quantum-fears-with-new-bitcoin-bunker-mode"
+  },
+  {
+    "id": "d7b81788c5ff43f9",
+    "title": "Hut 8 Bitcoin Wallets Show $214 Million in Transfers Over Two Days",
+    "summary": "Hut 8’s Bitcoin wallets show $214 million in reported transfers, including activity involving FalconX. Its past share buybacks offer a clue, but new sales remain unconfirmed.",
+    "hasSummary": true,
+    "link": "https://bitcoinist.com/hut-8-bitcoin-transfers/",
+    "source": "Bitcoinist",
+    "tags": [
+      "Hut 8",
+      "Bitcoin",
+      "FalconX"
+    ],
+    "origin": "rss",
+    "pubDate": "2026-12-06T18:09:17.000Z",
+    "fetchedAt": "2026-12-06T20:48:37.624Z",
+    "isDuplicateOf": null,
+    "content": "Recent activity in Hut 8 Bitcoin wallets shows reported transfers totaling $214 million over a two-day period. This movement includes activity involving FalconX. While the company's past share buybacks offer some context, whether these recent transfers indicate new sales remains unconfirmed by official sources.",
+    "content_ta": "Hut 8 நிறுவனத்தின் Bitcoin வாலெட்களில் இரண்டு நாட்களில் மொத்தம் $214 மில்லியன் மதிப்பிலான பரிமாற்றங்கள் நடந்துள்ளதாகத் தகவல்கள் வெளியாகியுள்ளன. FalconX நிறுவனமும் இதில் ஈடுபட்டுள்ளது. முந்தைய பங்கு வாங்குதல்கள் சில குறிப்புகளை வழங்கினாலும், புதிய விற்பனை குறித்த தகவல்கள் இன்னும் உறுதிப்படுத்தப்படவில்லை.",
+    "slug": "hut-8-bitcoin-wallets-show-214-million-in-transfers-over-two-days"
+  },
+  {
+    "id": "c9177e98b7561ad7",
+    "title": "Bitcoin Climbs 8% as Trump Calls for a “Giant” Rate Cut: Will the Fed Comply?",
+    "summary": "Trump wants a giant Fed cut, but traders expect a hike Wednesday and another in January. Bitcoin futures lean bearish.\nThe post Bitcoin Climbs 8% as Trump Calls for a “Giant” Rate Cut: Will the Fed Comply? appeared first on BeInCrypto.",
+    "hasSummary": true,
+    "link": "https://beincrypto.com/trump-giant-rate-cut-fed-hike/",
+    "source": "BeInCrypto",
+    "tags": [
+      "Bitcoin",
+      "Federal Reserve"
+    ],
+    "origin": "rss",
+    "pubDate": "2026-12-06T20:00:00.000Z",
+    "fetchedAt": "2026-12-06T20:48:37.624Z",
+    "isDuplicateOf": null,
+    "content": "Bitcoin climbed 8% following calls for a significant interest rate cut. Despite these remarks, traders currently anticipate a rate hike on Wednesday and another in January, leaving Bitcoin futures leaning in a bearish direction as markets await the Federal Reserve's decision.",
+    "content_ta": "வட்டி விகிதத்தில் மிகப்பெரிய அளவில் குறைப்பு செய்யப்பட வேண்டும் என்ற கோரிக்கையை அடுத்து Bitcoin 8% உயர்ந்தது. இந்த கருத்துக்கள் இருந்தபோதிலும், புதன்கிழமை மற்றும் ஜனவரியில் வட்டி விகிதம் உயர்த்தப்படலாம் என்று வர்த்தகர்கள் எதிர்பார்க்கின்றனர், இதனால் Federal Reserve-ன் முடிவை சந்தைகள் எதிர்நோக்கியுள்ள நிலையில் Bitcoin எதிர்கால ஒப்பந்தங்கள் சரிவை நோக்கிச் செல்கின்றன.",
+    "slug": "bitcoin-climbs-8-as-trump-calls-for-a-giant-rate-cut-will-the-fed-comply"
+  },
+  {
+    "id": "6b819ea575a09b5a",
+    "title": "Bitcoin Fear Sinks Below FTX Crash Levels: Is the Bottom In?",
+    "summary": "Bitcoin's Fear and Greed Index hit 8, below FTX crash levels, as an NSA encryption warning deepened the sell-off.\nThe post Bitcoin Fear Sinks Below FTX Crash Levels: Is the Bottom In? appeared first on BeInCrypto.",
+    "hasSummary": true,
+    "link": "https://beincrypto.com/bitcoin-fear-index-below-ftx-crash/",
+    "source": "BeInCrypto",
+    "tags": [
+      "Bitcoin",
+      "FTX",
+      "NSA"
+    ],
+    "origin": "rss",
+    "pubDate": "2026-12-06T18:39:04.000Z",
+    "fetchedAt": "2026-12-06T20:48:37.624Z",
+    "isDuplicateOf": null,
+    "content": "Bitcoin's Fear and Greed Index dropped to 8, sinking below levels seen during the FTX crash. The sharp sell-off was intensified by an NSA encryption warning. This extreme market fear has led investors to question whether the current market cycle has reached its bottom.",
+    "content_ta": "Bitcoin-யின் Fear and Greed Index 8-க்கு சரிந்து, FTX crash-ன் போது இருந்த அளவிற்கும் கீழ் சென்றது. NSA-வின் encryption எச்சரிக்கை இந்த சரிவை மேலும் தீவிரப்படுத்தியது. இந்த கடுமையான சந்தை பயம், தற்போதைய சந்தை சுழற்சி அதன் அடிப்பகுதியை எட்டிவிட்டதா என்ற கேள்ியை முதலீட்டாளர்களிடையே எழுப்பியுள்ளது.",
+    "slug": "bitcoin-fear-sinks-below-ftx-crash-levels-is-the-bottom-in"
+  },
+  {
+    "id": "1aaa36c5a0d37cec",
+    "title": "NSA weighs security clearances for AI researchers working on encryption",
+    "summary": "The proposed NSA measures could hinder AI cryptography research, affecting innovation and international collaboration in encryption advancements.\nThe post NSA weighs security clearances for AI researchers working on encryption appeared first on Crypto Briefing.",
+    "hasSummary": true,
+    "link": "https://cryptobriefing.com/nsa-security-clearance-ai-encryption-researchers/",
+    "source": "CryptoBriefing",
+    "tags": [
+      "NSA"
+    ],
+    "origin": "rss",
+    "pubDate": "2026-12-06T20:27:34.000Z",
+    "fetchedAt": "2026-12-06T20:48:37.624Z",
+    "isDuplicateOf": null,
+    "content": "The National Security Agency is considering introducing security clearance requirements for artificial intelligence researchers focusing on encryption. Industry experts warn that these proposed measures could potentially hinder ongoing cryptographic research, thereby impacting technological innovation and slowing down important international collaborations in the field of advanced encryption developments.",
+    "content_ta": "NSA-ல் encryption துறையில் பணிபுரியும் AI ஆய்வாளர்களுக்கு security clearances வழங்குவது குறித்து ஆலோசிக்கப்பட்டு வருகிறது. இந்த நடவடிக்கையானது கிரிப்டோகிராபி தொடர்பான ஆராய்ச்சிகளைத் தடுப்பதோடு, கண்டுபிடிப்புகளையும் சர்வதேச அளவிலான ஒத்துழைப்புகளையும் பாதிக்கும் என எச்சரிக்கப்பட்டுள்ளது.",
+    "slug": "nsa-weighs-security-clearances-for-ai-researchers-working-on-encryption"
+  },
+  {
+    "id": "698b0e9557e2df5a",
+    "title": "IBM advances to Stage C of DARPA’s quantum benchmarking program",
+    "summary": "IBM's advancement in DARPA's program highlights the growing importance of fault-tolerant quantum systems for future technological breakthroughs.\nThe post IBM advances to Stage C of DARPA’s quantum benchmarking program appeared first on Crypto Briefing.",
+    "hasSummary": true,
+    "link": "https://cryptobriefing.com/ibm-darpa-quantum-benchmarking-stage-c/",
+    "source": "CryptoBriefing",
+    "tags": [
+      "IBM",
+      "DARPA"
+    ],
+    "origin": "rss",
+    "pubDate": "2026-12-06T20:19:08.000Z",
+    "fetchedAt": "2026-12-06T20:48:37.624Z",
+    "isDuplicateOf": null,
+    "content": "IBM has advanced to Stage C of DARPA's quantum benchmarking program. This milestone highlights the growing importance of developing fault-tolerant quantum systems, marking a significant step forward in quantum computing technology and its potential future applications.",
+    "content_ta": "DARPA-ன் குவாண்டம் பெஞ்ச்மார்க்கிங் திட்டத்தின் C நிலைக்கு IBM முன்னேறியுள்ளது. இந்த மைல்கல், எதிர்கால தொழில்நுட்ப முன்னேற்றங்களுக்கு பிழை தாங்கும் குவாண்டம் அமைப்புகளின் வளர்ந்து வரும் முக்கியத்துவத்தை எடுத்துக்காட்டுகிறது.",
+    "slug": "ibm-advances-to-stage-c-of-darpa-s-quantum-benchmarking-program"
+  },
+  {
+    "id": "559d645f1255dd38",
+    "title": "Massie warns AI could expose NSA encryption backdoors",
+    "summary": "AI's potential to reveal encryption vulnerabilities could challenge national security, prompting urgent shifts to post-quantum cryptography.\nThe post Massie warns AI could expose NSA encryption backdoors appeared first on Crypto Briefing.",
+    "hasSummary": true,
+    "link": "https://cryptobriefing.com/massie-ai-nsa-encryption-backdoors/",
+    "source": "CryptoBriefing",
+    "tags": [
+      "NSA",
+      "Thomas Massie"
+    ],
+    "origin": "rss",
+    "pubDate": "2026-12-06T20:05:49.000Z",
+    "fetchedAt": "2026-12-06T20:48:37.624Z",
+    "isDuplicateOf": null,
+    "content": "Representative Thomas Massie has warned that advancements in artificial intelligence could potentially expose NSA encryption backdoors. This capability poses significant challenges to national security, highlighting the urgent need for government agencies and industries to transition toward post-quantum cryptography to secure sensitive data against future decryption threats.",
+    "content_ta": "NSA-ன் encryption backdoors-களை AI தொழில்நுட்பம் வெளிப்படுத்தக்கூடும் என்று Representative Thomas Massie எச்சரித்துள்ளார். இந்த திறமையானது தேசிய பாதுகாப்பிற்கு மிகப்பெரிய சவால்களை ஏற்படுத்துவதோடு, எதிர்கால decryption அச்சுறுத்தல்களில் இருந்து முக்கியமான தரவுகளை பாதுகாக்க post-quantum cryptography-க்கு உடனடியாக மாற வேண்டிய அவசியத்தை வலியுறுத்துகிறது.",
+    "slug": "massie-warns-ai-could-expose-nsa-encryption-backdoors"
+  },
+  {
+    "id": "bac8702636f4fd8a",
+    "title": "Aptos unveils USDC Vault with a path to post-quantum security",
+    "summary": "Aptos' USDC Vault could enhance blockchain security and liquidity, but its success hinges on timely governance decisions and tech adoption.\nThe post Aptos unveils USDC Vault with a path to post-quantum security appeared first on Crypto Briefing.",
+    "hasSummary": true,
+    "link": "https://cryptobriefing.com/aptos-usdc-vault-post-quantum-security/",
+    "source": "CryptoBriefing",
+    "tags": [
+      "Aptos",
+      "USDC"
+    ],
+    "origin": "rss",
+    "pubDate": "2026-12-06T20:04:18.000Z",
+    "fetchedAt": "2026-12-06T20:48:37.624Z",
+    "isDuplicateOf": null,
+    "content": "Aptos has introduced a new USDC Vault designed to enhance both blockchain liquidity and overall security. The initiative includes a strategic path toward achieving post-quantum security to protect against future cryptographic threats. However, the long-term success and widespread adoption of this vault will depend heavily on timely governance decisions and broader technological integration within the ecosystem.",
+    "content_ta": "பளாக்செயின் லிக்யூடி மற்றும் பாதுகாப்பை மேம்படுத்தும் நோக்கில் Aptos நிறுவனம் புதிய USDC Vault-ஐ அறிமுகப்படுத்தியுள்ளது. எதிர்கால குவாண்டம் அச்சுறுத்தல்களிலிருந்து பாதுகாக்கும் வகையில் போஸ்ட்-குவாண்டம் பாதுகாப்புக்கான வழியையும் இந்த திட்டம் கொண்டுள்ளது. இருப்பினும், இதன் நீண்டகால வெற்றி சரியான நேரத்தில் எடுக்கப்படும் நிர்வாக முடிவுகள் மற்றும் தொழில்நுட்ப ஏற்பிதலைப் பொறுத்தே அமையும்.",
+    "slug": "aptos-unveils-usdc-vault-with-a-path-to-post-quantum-security"
+  },
+  {
+    "id": "75cc2978816fdbfe",
+    "title": "Texas Instruments posts 28% revenue growth as data center sales nearly double",
+    "summary": "Texas Instruments' growth highlights the increasing importance of power management in data centers, driven by AI and energy infrastructure demands.\nThe post Texas Instruments posts 28% revenue growth as data center sales nearly double appeared first on Crypto Briefing.",
+    "hasSummary": true,
+    "link": "https://cryptobriefing.com/texas-instruments-28-percent-revenue-growth-ai/",
+    "source": "CryptoBriefing",
+    "tags": [
+      "Texas Instruments"
+    ],
+    "origin": "rss",
+    "pubDate": "2026-12-06T20:03:57.000Z",
+    "fetchedAt": "2026-12-06T20:48:37.624Z",
+    "isDuplicateOf": null,
+    "content": "Texas Instruments reported a 28% increase in revenue, driven by a nearly twofold surge in data center sales. This strong performance highlights the growing demand for power management solutions, fueled by advancements in artificial intelligence and energy infrastructure. The company's recent financial results reflect broader technological trends emphasizing efficient power usage in modern data centers.",
+    "content_ta": "Texas Instruments நிறுவனத்தின் வருவாய் 28 சதவீதம் அதிகரித்துள்ளது. டேட்டா சென்டர் விற்பனை கிட்டத்தட்ட இருமடங்காக உயர்ந்ததே இதற்கு முக்கிய காரணமாகும். செயற்கை நுண்ணறிவு மற்றும் ஆற்றல் உள்கட்டமைப்பு தேவைகளால் சக்தி மேலாண்மை தீர்வுகளுக்கான தேவை அதிகரித்து வருவதை இந்த வலுவான செயல்பாடு காட்டுகிறது.",
+    "slug": "texas-instruments-posts-28-revenue-growth-as-data-center-sales-nearly-double"
+  },
+  {
+    "id": "c5f57ee2b58a11cd",
+    "title": "Sam Altman calls for limits on recursive self-improvement",
+    "summary": "Altman's call for RSI limits highlights the need for global AI oversight to prevent monopolies and ensure safe technological advancement.\nThe post Sam Altman calls for limits on recursive self-improvement appeared first on Crypto Briefing.",
+    "hasSummary": true,
+    "link": "https://cryptobriefing.com/sam-altman-limits-recursive-self-improvement/",
+    "source": "CryptoBriefing",
+    "tags": [
+      "Sam Altman"
+    ],
+    "origin": "rss",
+    "pubDate": "2026-12-06T20:02:28.000Z",
+    "fetchedAt": "2026-12-06T20:48:37.624Z",
+    "isDuplicateOf": null,
+    "content": "Sam Altman has highlighted the need for limits on recursive self-improvement in AI development. This call emphasizes the importance of global oversight to ensure safe technological advancement and prevent market monopolies as artificial intelligence continues to evolve rapidly.",
+    "content_ta": "AI வளர்ச்சியில் recursive self-improvement மீதான வரம்புகளின் அவசியத்தை Sam Altman வலியுறுத்தியுள்ளார். செயற்கை நுண்ணறிவு வேகமாக வளர்ந்து வரும் நிலையில், பாதுகாப்பான தொழில்நுட்ப வளர்ச்சியை உறுதிப்படுத்தவும் சந்தை ஏகபோகத்தைத் தடுக்கவும் உலகளாவிய கண்காணிப்பு முக்கியம் என்பதை இந்தக் கருத்து வலியுறுத்துகிறது.",
+    "slug": "sam-altman-calls-for-limits-on-recursive-self-improvement"
+  },
+  {
+    "id": "4ab34418e45437af",
+    "title": "Michael Saylor outlines Bitcoin’s quantum security strategy as price slides below $42,000",
+    "summary": "Saylor's strategy highlights the need for consensus in Bitcoin's evolution, emphasizing security and governance amid quantum computing threats.\nThe post Michael Saylor outlines Bitcoin’s quantum security strategy as price slides below $42,000 appeared first on Crypto Briefing.",
+    "hasSummary": true,
+    "link": "https://cryptobriefing.com/saylor-bitcoin-quantum-security-strategy/",
+    "source": "CryptoBriefing",
+    "tags": [
+      "Michael Saylor",
+      "Bitcoin"
+    ],
+    "origin": "rss",
+    "pubDate": "2026-12-06T19:43:39.000Z",
+    "fetchedAt": "2026-12-06T20:48:37.624Z",
+    "isDuplicateOf": null,
+    "content": "Michael Saylor has outlined a security strategy for Bitcoin to address potential threats from quantum computing as the cryptocurrency's price drops below $42,000. He emphasized that the evolution of Bitcoin requires strong community consensus, careful governance, and robust security measures to protect the digital asset against future technological advancements.",
+    "content_ta": "Bitcoin-இன் விலை 42,000 டாலருக்கும் கீழே சரிந்த நிலையில், குவாண்டம் கம்ப்யூட்டிங் அச்சுறுத்தல்களை எதிர்கொள்ளும் பாதுகாப்பு உத்தியை Michael Saylor விளக்கியுள்ளார். எதிர்கால தொழில்நுட்ப சவால்களிலிருந்து டிஜிட்டல் சொத்தைப் பாதுகாக்க, சமூகத்தின் ஒருமித்த கருத்து, முறையான நிர்வாகம் மற்றும் வலுவான பாதுகாப்பு நடவடிக்கைகள் அவசியమని அவர் வலியுறுத்தினார்.",
+    "slug": "michael-saylor-outlines-bitcoin-s-quantum-security-strategy-as-price-slides-below-42-000"
+  },
+  {
+    "id": "27db1ff3f3b81e74",
+    "title": "New Jersey residents sue Microsoft over noise from AI data center",
+    "summary": "The lawsuit highlights potential operational risks for tech giants and sets a precedent for community action against disruptive data centers.\nThe post New Jersey residents sue Microsoft over noise from AI data center appeared first on Crypto Briefing.",
+    "hasSummary": true,
+    "link": "https://cryptobriefing.com/new-jersey-residents-sue-microsoft-data-center-noise/",
+    "source": "CryptoBriefing",
+    "tags": [],
+    "origin": "rss",
+    "pubDate": "2026-12-06T19:04:14.000Z",
+    "fetchedAt": "2026-12-06T20:48:37.624Z",
+    "isDuplicateOf": null,
+    "content": null,
+    "slug": "new-jersey-residents-sue-microsoft-over-noise-from-ai-data-center"
+  },
+  {
+    "id": "afb5db63e37b6e2e",
+    "title": "AG Blanche says no evidence Nvidia CEO broke the law, but export probes continue",
+    "summary": "Ongoing probes and potential new findings could impact Nvidia's legal standing and influence future export control policies and investor confidence.\nThe post AG Blanche says no evidence Nvidia CEO broke the law, but export probes continue appeared first on Crypto Briefing.",
+    "hasSummary": true,
+    "link": "https://cryptobriefing.com/blanche-nvidia-export-control-investigations/",
+    "source": "CryptoBriefing",
+    "tags": [
+      "Nvidia"
+    ],
+    "origin": "rss",
+    "pubDate": "2026-12-06T18:32:19.000Z",
+    "fetchedAt": "2026-12-06T20:48:37.624Z",
+    "isDuplicateOf": null,
+    "content": "Investigations involving Nvidia continue, though authorities have stated there is currently no evidence that the company's CEO broke the law. These ongoing probes and potential new findings could impact Nvidia's legal standing, influence future export control policies, and affect investor confidence moving forward.",
+    "content_ta": "Nvidia தொடர்பான விசாரணைகள் தொடர்ந்து நடைபெற்று வருகின்றன. இருப்பினும், நிறுவனத்தின் CEO சட்டத்தை மீறியதற்கான எந்த ஆதாரமும் தற்போது இல்லை என்று அதிகாரிகள் தெரிவித்துள்ளனர். இந்த விசாரணைகளும் புதிய முடிவுகளும் Nvidia நிறுவனத்தின் சட்ட நிலை மற்றும் முதலீட்டாளர்களின் நம்பிக்கையைப் பாதிக்கக்கூடும்.",
+    "slug": "ag-blanche-says-no-evidence-nvidia-ceo-broke-the-law-but-export-probes-continue"
+  },
+  {
+    "id": "77284edeb91aa87e",
+    "title": "Premier League details financial fair play case against Manchester City",
+    "summary": "The case against Manchester City could reshape EPL dynamics, impacting team competitiveness and creating opportunities for rival clubs.\nThe post Premier League details financial fair play case against Manchester City appeared first on Crypto Briefing.",
+    "hasSummary": true,
+    "link": "https://cryptobriefing.com/premier-league-details-financial-fair-play-case-against-manchester-city/",
+    "source": "CryptoBriefing",
+    "tags": [
+      "Premier League",
+      "Manchester City"
+    ],
+    "origin": "rss",
+    "pubDate": "2026-12-06T18:31:03.000Z",
+    "fetchedAt": "2026-12-06T20:48:37.624Z",
+    "isDuplicateOf": null,
+    "content": "The Premier League has detailed its financial fair play case against Manchester City. This ongoing legal and regulatory process could significantly reshape the competitive dynamics of the Premier League, potentially altering team strategies and creating new opportunities for rival clubs in the future.",
+    "content_ta": "Manchester City-க்கு எதிரான நிதி நிலை நேர்மை வழக்கு தொடர்பான விவரங்களை Premier League வெளியிட்டுள்ளது. இந்த விவகாரம் Premier League போட்டியின் தன்மையை மாற்றியமைப்பதோடு, அணிகளின் உத்திகளைப் பாதித்து எதிரணிகளுக்கு புதிய வாய்ப்புகளை உருவாக்கக்கூடும்.",
+    "slug": "premier-league-details-financial-fair-play-case-against-manchester-city"
+  },
+  {
+    "id": "d41fdd96bd05530b",
+    "title": "Senator Kevin Cramer pitches China as the bipartisan glue in Nvidia probe",
+    "summary": "The bipartisan focus on China in the Nvidia probe could reshape US technology policy, emphasizing national security over business interests.\nThe post Senator Kevin Cramer pitches China as the bipartisan glue in Nvidia probe appeared first on Crypto Briefing.",
+    "hasSummary": true,
+    "link": "https://cryptobriefing.com/kevin-cramer-china-nvidia-jensen-huang-probe/",
+    "source": "CryptoBriefing",
+    "tags": [
+      "Kevin Cramer",
+      "Nvidia",
+      "China",
+      "United States"
+    ],
+    "origin": "rss",
+    "pubDate": "2026-12-06T18:14:41.000Z",
+    "fetchedAt": "2026-12-06T20:48:37.624Z",
+    "isDuplicateOf": null,
+    "content": "Senator Kevin Cramer suggests that concerns regarding China can serve as bipartisan glue in the ongoing Nvidia probe. This shared focus on national security and China's role may reshape United States technology policy, shifting priorities away from purely commercial business interests.",
+    "content_ta": "Nvidia probe-ல் China தொடர்பான கவலைகள் இரு கட்சிகளுக்கும் இடையே பொதுவான இணக்கத்தை ஏற்படுத்த உதவும் என்று Senator Kevin Cramer தெரிவித்துள்ளார். தேசிய பாதுகாப்பு மற்றும் China-வின் பங்கு மீதான இந்த கவனம் United States தொழில்நுட்ப கொள்கையை மாற்றியமைக்கலாம்.",
+    "slug": "senator-kevin-cramer-pitches-china-as-the-bipartisan-glue-in-nvidia-probe"
+  },
+  {
+    "id": "2561cbcf78011f6f",
+    "title": "Goldman Sachs says the US-China tech war has moved into the data center",
+    "summary": "The escalating US-China tech war over data centers and rare-earths could disrupt global supply chains, impacting tech markets and policies.\nThe post Goldman Sachs says the US-China tech war has moved into the data center appeared first on Crypto Briefing.",
+    "hasSummary": true,
+    "link": "https://cryptobriefing.com/goldman-sachs-us-china-compute-controls/",
+    "source": "CryptoBriefing",
+    "tags": [
+      "Goldman Sachs",
+      "United States",
+      "China"
+    ],
+    "origin": "rss",
+    "pubDate": "2026-12-06T18:10:02.000Z",
+    "fetchedAt": "2026-12-06T20:48:37.624Z",
+    "isDuplicateOf": null,
+    "content": "Goldman Sachs reports that the ongoing technology conflict between the United States and China has expanded into the data center sector. This escalation involving data centers and critical resources could potentially disrupt global supply chains, affecting international technology markets and trade policies.",
+    "content_ta": "United States மற்றும் China இடையேயான தொழில்நுட்ப மோதல் தற்போது data center துறையிலும் பரவியுள்ளதாக Goldman Sachs தெரிவித்துள்ளது. Data centers மற்றும் முக்கிய வளங்கள் தொடர்பான இந்த பதற்றம் உலகளாவிய விநியோக சங்கிலியைப் பாதிக்கக்கூடும் என்று எதிர்பார்க்கப்படுகிறது.",
+    "slug": "goldman-sachs-says-the-us-china-tech-war-has-moved-into-the-data-center"
+  },
+  {
+    "id": "a83b698221e1c0f2",
+    "title": "AirTrunk Plans $20b Japan Data Centre Expansion",
+    "summary": "Singapore-headquartered hyperscale data centre operator AirTrunk plans to invest about $20 billion in new data centre developments across Japan, according to an announcement. The new developments will add around 900 megawatts of IT capacity as demand for cloud computing and artificial intelligence infrastructure grows. the company... Read More",
+    "hasSummary": true,
+    "link": "https://www.crowdfundinsider.com/2026/12/327404-airtrunk-plans-20b-japan-data-centre-expansion/",
+    "source": "Crowdfund Insider",
+    "tags": [
+      "AirTrunk",
+      "Japan",
+      "Singapore"
+    ],
+    "origin": "rss",
+    "pubDate": "2026-12-06T18:32:40.000Z",
+    "fetchedAt": "2026-12-06T20:48:37.624Z",
+    "isDuplicateOf": null,
+    "content": "Singapore-headquartered hyperscale data centre operator AirTrunk has announced plans to invest approximately $20 billion to expand its operations in Japan. The major infrastructure development aims to add around 900 megawatts of IT capacity to support the rapidly growing demand for cloud computing and artificial intelligence services across the region.",
+    "content_ta": "சிங்கப்பூரைத் தலைமையிடமாகக் கொண்ட ஹைப்பர்ஸ்கேல் டேட்டா சென்டர் நிறுவனமான AirTrunk, ஜப்பானில் தனது செயல்பாடுகளை விரிவுபடுத்த சுமார் $20 பில்லியன் முதலீடு செய்யவுள்ளதாக அறிவித்துள்ளது. கிளவுட் கம்ப்யூட்டிங் மற்றும் செயற்கை நுண்ணறிவு சேவைகளுக்கான வளர்ந்து வரும் தேவையைப் பூர்த்தி செய்யும் வகையில், இந்த புதிய திட்டங்கள் மூலம் சுமார் 900 மெகாவாட் IT திறன் சேர்க்கப்படவுள்ளது.",
+    "slug": "airtrunk-plans-20b-japan-data-centre-expansion"
   }
 ]

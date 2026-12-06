@@ -1,5 +1,348 @@
 [
   {
+    "id": "4128f9e23a83ca2d",
+    "slug": "bitcoin-miners-confirmed-a-quantum-resistant-test-payment-without-a-network-upgrade",
+    "title": "Bitcoin miners confirmed a quantum-resistant test payment without a network upgrade",
+    "tags": [
+      "Bitcoin"
+    ],
+    "source": "CryptoSlate",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-06T20:40:07.000Z"
+  },
+  {
+    "id": "1aaa36c5a0d37cec",
+    "slug": "nsa-weighs-security-clearances-for-ai-researchers-working-on-encryption",
+    "title": "NSA weighs security clearances for AI researchers working on encryption",
+    "tags": [
+      "NSA"
+    ],
+    "source": "CryptoBriefing",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-06T20:27:34.000Z"
+  },
+  {
+    "id": "698b0e9557e2df5a",
+    "slug": "ibm-advances-to-stage-c-of-darpa-s-quantum-benchmarking-program",
+    "title": "IBM advances to Stage C of DARPA’s quantum benchmarking program",
+    "tags": [
+      "IBM",
+      "DARPA"
+    ],
+    "source": "CryptoBriefing",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-06T20:19:08.000Z"
+  },
+  {
+    "id": "616c14c8d0cd07e1",
+    "slug": "vitalik-buterin-says-cryptography-behind-ethereum-s-validators-is-no-longer-comfortably-safe",
+    "title": "Vitalik Buterin says cryptography behind Ethereum’s validators is ‘no longer comfortably safe’",
+    "tags": [
+      "Ethereum",
+      "Vitalik Buterin"
+    ],
+    "source": "The Block",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-06T20:13:40.000Z"
+  },
+  {
+    "id": "3a9cd0b4015c8653",
+    "slug": "bitgo-ceo-says-he-found-no-evidence-of-a-us-government-cryptography-briefing",
+    "title": "BitGo CEO says he found no evidence of a US government cryptography briefing",
+    "tags": [
+      "BitGo",
+      "OpenAI",
+      "Anthropic",
+      "United States"
+    ],
+    "source": "CryptoSlate",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-06T20:10:56.000Z"
+  },
+  {
+    "id": "559d645f1255dd38",
+    "slug": "massie-warns-ai-could-expose-nsa-encryption-backdoors",
+    "title": "Massie warns AI could expose NSA encryption backdoors",
+    "tags": [
+      "NSA",
+      "Thomas Massie"
+    ],
+    "source": "CryptoBriefing",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-06T20:05:49.000Z"
+  },
+  {
+    "id": "bac8702636f4fd8a",
+    "slug": "aptos-unveils-usdc-vault-with-a-path-to-post-quantum-security",
+    "title": "Aptos unveils USDC Vault with a path to post-quantum security",
+    "tags": [
+      "Aptos",
+      "USDC"
+    ],
+    "source": "CryptoBriefing",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-06T20:04:18.000Z"
+  },
+  {
+    "id": "75cc2978816fdbfe",
+    "slug": "texas-instruments-posts-28-revenue-growth-as-data-center-sales-nearly-double",
+    "title": "Texas Instruments posts 28% revenue growth as data center sales nearly double",
+    "tags": [
+      "Texas Instruments"
+    ],
+    "source": "CryptoBriefing",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-06T20:03:57.000Z"
+  },
+  {
+    "id": "c5f57ee2b58a11cd",
+    "slug": "sam-altman-calls-for-limits-on-recursive-self-improvement",
+    "title": "Sam Altman calls for limits on recursive self-improvement",
+    "tags": [
+      "Sam Altman"
+    ],
+    "source": "CryptoBriefing",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-06T20:02:28.000Z"
+  },
+  {
+    "id": "c9177e98b7561ad7",
+    "slug": "bitcoin-climbs-8-as-trump-calls-for-a-giant-rate-cut-will-the-fed-comply",
+    "title": "Bitcoin Climbs 8% as Trump Calls for a “Giant” Rate Cut: Will the Fed Comply?",
+    "tags": [
+      "Bitcoin",
+      "Federal Reserve"
+    ],
+    "source": "BeInCrypto",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-06T20:00:00.000Z"
+  },
+  {
+    "id": "4ab34418e45437af",
+    "slug": "michael-saylor-outlines-bitcoin-s-quantum-security-strategy-as-price-slides-below-42-000",
+    "title": "Michael Saylor outlines Bitcoin’s quantum security strategy as price slides below $42,000",
+    "tags": [
+      "Michael Saylor",
+      "Bitcoin"
+    ],
+    "source": "CryptoBriefing",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-06T19:43:39.000Z"
+  },
+  {
+    "id": "bfe90749afd23b93",
+    "slug": "unpacking-the-way-ai-threats-to-cryptography-were-disclosed-state-of-crypto",
+    "title": "Unpacking the way AI threats to cryptography were disclosed: State of Crypto",
+    "tags": [
+      "Artificial Intelligence",
+      "Cryptography"
+    ],
+    "source": "CoinDesk",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-06T19:30:00.000Z"
+  },
+  {
+    "id": "eeb9f5b1202115c1",
+    "slug": "rocket-pool-s-staked-ether-hit-a-7-discount-as-aave-liquidators-ran-short-of-exits",
+    "title": "Rocket Pool’s staked Ether hit a 7% discount as Aave liquidators ran short of exits",
+    "tags": [
+      "Rocket Pool",
+      "Aave",
+      "Ether"
+    ],
+    "source": "CryptoSlate",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-06T19:10:17.000Z"
+  },
+  {
+    "id": "27db1ff3f3b81e74",
+    "slug": "new-jersey-residents-sue-microsoft-over-noise-from-ai-data-center",
+    "title": "New Jersey residents sue Microsoft over noise from AI data center",
+    "tags": [],
+    "source": "CryptoBriefing",
+    "origin": "rss",
+    "hasContent": false,
+    "pubDate": "2026-12-06T19:04:14.000Z"
+  },
+  {
+    "id": "6b819ea575a09b5a",
+    "slug": "bitcoin-fear-sinks-below-ftx-crash-levels-is-the-bottom-in",
+    "title": "Bitcoin Fear Sinks Below FTX Crash Levels: Is the Bottom In?",
+    "tags": [
+      "Bitcoin",
+      "FTX",
+      "NSA"
+    ],
+    "source": "BeInCrypto",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-06T18:39:04.000Z"
+  },
+  {
+    "id": "a83b698221e1c0f2",
+    "title": "AirTrunk Plans $20b Japan Data Centre Expansion",
+    "summary": "Singapore-headquartered hyperscale data centre operator AirTrunk plans to invest about $20 billion in new data centre developments across Japan, according to an announcement. The new developments will add around 900 megawatts of IT capacity as demand for cloud computing and artificial intelligence infrastructure grows. the company... Read More",
+    "hasSummary": true,
+    "link": "https://www.crowdfundinsider.com/2026/12/327404-airtrunk-plans-20b-japan-data-centre-expansion/",
+    "source": "Crowdfund Insider",
+    "tags": [
+      "AirTrunk",
+      "Japan",
+      "Singapore"
+    ],
+    "origin": "rss",
+    "pubDate": "2026-12-06T18:32:40.000Z",
+    "fetchedAt": "2026-12-06T20:48:37.624Z",
+    "isDuplicateOf": null,
+    "content": "Singapore-headquartered hyperscale data centre operator AirTrunk has announced plans to invest approximately $20 billion to expand its operations in Japan. The major infrastructure development aims to add around 900 megawatts of IT capacity to support the rapidly growing demand for cloud computing and artificial intelligence services across the region.",
+    "content_ta": "சிங்கப்பூரைத் தலைமையிடமாகக் கொண்ட ஹைப்பர்ஸ்கேல் டேட்டா சென்டர் நிறுவனமான AirTrunk, ஜப்பானில் தனது செயல்பாடுகளை விரிவுபடுத்த சுமார் $20 பில்லியன் முதலீடு செய்யவுள்ளதாக அறிவித்துள்ளது. கிளவுட் கம்ப்யூட்டிங் மற்றும் செயற்கை நுண்ணறிவு சேவைகளுக்கான வளர்ந்து வரும் தேவையைப் பூர்த்தி செய்யும் வகையில், இந்த புதிய திட்டங்கள் மூலம் சுமார் 900 மெகாவாட் IT திறன் சேர்க்கப்படவுள்ளது.",
+    "slug": "airtrunk-plans-20b-japan-data-centre-expansion"
+  },
+  {
+    "id": "afb5db63e37b6e2e",
+    "title": "AG Blanche says no evidence Nvidia CEO broke the law, but export probes continue",
+    "summary": "Ongoing probes and potential new findings could impact Nvidia's legal standing and influence future export control policies and investor confidence.\nThe post AG Blanche says no evidence Nvidia CEO broke the law, but export probes continue appeared first on Crypto Briefing.",
+    "hasSummary": true,
+    "link": "https://cryptobriefing.com/blanche-nvidia-export-control-investigations/",
+    "source": "CryptoBriefing",
+    "tags": [
+      "Nvidia"
+    ],
+    "origin": "rss",
+    "pubDate": "2026-12-06T18:32:19.000Z",
+    "fetchedAt": "2026-12-06T20:48:37.624Z",
+    "isDuplicateOf": null,
+    "content": "Investigations involving Nvidia continue, though authorities have stated there is currently no evidence that the company's CEO broke the law. These ongoing probes and potential new findings could impact Nvidia's legal standing, influence future export control policies, and affect investor confidence moving forward.",
+    "content_ta": "Nvidia தொடர்பான விசாரணைகள் தொடர்ந்து நடைபெற்று வருகின்றன. இருப்பினும், நிறுவனத்தின் CEO சட்டத்தை மீறியதற்கான எந்த ஆதாரமும் தற்போது இல்லை என்று அதிகாரிகள் தெரிவித்துள்ளனர். இந்த விசாரணைகளும் புதிய முடிவுகளும் Nvidia நிறுவனத்தின் சட்ட நிலை மற்றும் முதலீட்டாளர்களின் நம்பிக்கையைப் பாதிக்கக்கூடும்.",
+    "slug": "ag-blanche-says-no-evidence-nvidia-ceo-broke-the-law-but-export-probes-continue"
+  },
+  {
+    "id": "77284edeb91aa87e",
+    "title": "Premier League details financial fair play case against Manchester City",
+    "summary": "The case against Manchester City could reshape EPL dynamics, impacting team competitiveness and creating opportunities for rival clubs.\nThe post Premier League details financial fair play case against Manchester City appeared first on Crypto Briefing.",
+    "hasSummary": true,
+    "link": "https://cryptobriefing.com/premier-league-details-financial-fair-play-case-against-manchester-city/",
+    "source": "CryptoBriefing",
+    "tags": [
+      "Premier League",
+      "Manchester City"
+    ],
+    "origin": "rss",
+    "pubDate": "2026-12-06T18:31:03.000Z",
+    "fetchedAt": "2026-12-06T20:48:37.624Z",
+    "isDuplicateOf": null,
+    "content": "The Premier League has detailed its financial fair play case against Manchester City. This ongoing legal and regulatory process could significantly reshape the competitive dynamics of the Premier League, potentially altering team strategies and creating new opportunities for rival clubs in the future.",
+    "content_ta": "Manchester City-க்கு எதிரான நிதி நிலை நேர்மை வழக்கு தொடர்பான விவரங்களை Premier League வெளியிட்டுள்ளது. இந்த விவகாரம் Premier League போட்டியின் தன்மையை மாற்றியமைப்பதோடு, அணிகளின் உத்திகளைப் பாதித்து எதிரணிகளுக்கு புதிய வாய்ப்புகளை உருவாக்கக்கூடும்.",
+    "slug": "premier-league-details-financial-fair-play-case-against-manchester-city"
+  },
+  {
+    "id": "33032f7d7d9fee56",
+    "slug": "nexo-responds-to-quantum-fears-with-new-bitcoin-bunker-mode",
+    "title": "Nexo Responds to Quantum Fears With New Bitcoin ‘Bunker Mode’",
+    "tags": [
+      "Nexo",
+      "Bitcoin"
+    ],
+    "source": "CryptoPotato",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-06T18:27:55.000Z"
+  },
+  {
+    "id": "000a6d41ef40aa46",
+    "slug": "will-xrp-recover-20-5-million-debt-cut-eases-liquidation-risk",
+    "title": "Will XRP Recover? $20.5 Million Debt Cut Eases Liquidation Risk",
+    "tags": [
+      "XRP",
+      "Maple Finance"
+    ],
+    "source": "NewsBTC",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-06T18:17:18.000Z"
+  },
+  {
+    "id": "d41fdd96bd05530b",
+    "title": "Senator Kevin Cramer pitches China as the bipartisan glue in Nvidia probe",
+    "summary": "The bipartisan focus on China in the Nvidia probe could reshape US technology policy, emphasizing national security over business interests.\nThe post Senator Kevin Cramer pitches China as the bipartisan glue in Nvidia probe appeared first on Crypto Briefing.",
+    "hasSummary": true,
+    "link": "https://cryptobriefing.com/kevin-cramer-china-nvidia-jensen-huang-probe/",
+    "source": "CryptoBriefing",
+    "tags": [
+      "Kevin Cramer",
+      "Nvidia",
+      "China",
+      "United States"
+    ],
+    "origin": "rss",
+    "pubDate": "2026-12-06T18:14:41.000Z",
+    "fetchedAt": "2026-12-06T20:48:37.624Z",
+    "isDuplicateOf": null,
+    "content": "Senator Kevin Cramer suggests that concerns regarding China can serve as bipartisan glue in the ongoing Nvidia probe. This shared focus on national security and China's role may reshape United States technology policy, shifting priorities away from purely commercial business interests.",
+    "content_ta": "Nvidia probe-ல் China தொடர்பான கவலைகள் இரு கட்சிகளுக்கும் இடையே பொதுவான இணக்கத்தை ஏற்படுத்த உதவும் என்று Senator Kevin Cramer தெரிவித்துள்ளார். தேசிய பாதுகாப்பு மற்றும் China-வின் பங்கு மீதான இந்த கவனம் United States தொழில்நுட்ப கொள்கையை மாற்றியமைக்கலாம்.",
+    "slug": "senator-kevin-cramer-pitches-china-as-the-bipartisan-glue-in-nvidia-probe"
+  },
+  {
+    "id": "746482c034279dc4",
+    "slug": "bitcoin-s-8-6-billion-christmas-options-expiry-carries-a-downside-premium",
+    "title": "Bitcoin’s $8.6 billion Christmas options expiry carries a downside premium",
+    "tags": [
+      "Bitcoin",
+      "Deribit"
+    ],
+    "source": "CryptoSlate",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-06T18:10:07.000Z"
+  },
+  {
+    "id": "2561cbcf78011f6f",
+    "title": "Goldman Sachs says the US-China tech war has moved into the data center",
+    "summary": "The escalating US-China tech war over data centers and rare-earths could disrupt global supply chains, impacting tech markets and policies.\nThe post Goldman Sachs says the US-China tech war has moved into the data center appeared first on Crypto Briefing.",
+    "hasSummary": true,
+    "link": "https://cryptobriefing.com/goldman-sachs-us-china-compute-controls/",
+    "source": "CryptoBriefing",
+    "tags": [
+      "Goldman Sachs",
+      "United States",
+      "China"
+    ],
+    "origin": "rss",
+    "pubDate": "2026-12-06T18:10:02.000Z",
+    "fetchedAt": "2026-12-06T20:48:37.624Z",
+    "isDuplicateOf": null,
+    "content": "Goldman Sachs reports that the ongoing technology conflict between the United States and China has expanded into the data center sector. This escalation involving data centers and critical resources could potentially disrupt global supply chains, affecting international technology markets and trade policies.",
+    "content_ta": "United States மற்றும் China இடையேயான தொழில்நுட்ப மோதல் தற்போது data center துறையிலும் பரவியுள்ளதாக Goldman Sachs தெரிவித்துள்ளது. Data centers மற்றும் முக்கிய வளங்கள் தொடர்பான இந்த பதற்றம் உலகளாவிய விநியோக சங்கிலியைப் பாதிக்கக்கூடும் என்று எதிர்பார்க்கப்படுகிறது.",
+    "slug": "goldman-sachs-says-the-us-china-tech-war-has-moved-into-the-data-center"
+  },
+  {
+    "id": "d7b81788c5ff43f9",
+    "slug": "hut-8-bitcoin-wallets-show-214-million-in-transfers-over-two-days",
+    "title": "Hut 8 Bitcoin Wallets Show $214 Million in Transfers Over Two Days",
+    "tags": [
+      "Hut 8",
+      "Bitcoin",
+      "FalconX"
+    ],
+    "source": "Bitcoinist",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-06T18:09:17.000Z"
+  },
+  {
     "id": "e325f44a8de060a9",
     "slug": "why-the-ethereum-foundation-wants-490-million-out-of-tornado-cash",
     "title": "Why the Ethereum Foundation Wants $490 Million Out of Tornado Cash",
@@ -228,21 +571,15 @@
   },
   {
     "id": "5a840bb5106fde00",
+    "slug": "ingram-micro-posts-15-2b-q3-sales-as-ai-infrastructure-demand-surges",
     "title": "Ingram Micro posts $15.2B Q3 sales as AI infrastructure demand surges",
-    "summary": "Ingram Micro's strong Q3 results highlight the growing influence of AI infrastructure on tech sales, despite pressure on profit margins.\nThe post Ingram Micro posts $15.2B Q3 sales as AI infrastructure demand surges appeared first on Crypto Briefing.",
-    "hasSummary": true,
-    "link": "https://cryptobriefing.com/ingram-micro-q3-sales-ai-infrastructure/",
-    "source": "CryptoBriefing",
     "tags": [
       "Ingram Micro"
     ],
+    "source": "CryptoBriefing",
     "origin": "rss",
-    "pubDate": "2026-12-06T15:27:04.000Z",
-    "fetchedAt": "2026-12-06T18:01:21.569Z",
-    "isDuplicateOf": null,
-    "content": "Ingram Micro reported strong Q3 sales of $15.2 billion, driven by surging demand for artificial intelligence infrastructure. While the impressive revenue highlights the growing market influence of AI technology, the company continues to navigate ongoing pressure on its profit margins.",
-    "content_ta": "Ingram Micro நிறுவனத்தின் Q3 விற்பனை $15.2 பில்லியன் அளவை எட்டியுள்ளது. AI இன்ஃப்ராஸ்ட்ரக்சர் தேவையின் உயர்வு இந்த வளர்ச்சிக்கு முக்கிய காரணமாகும். வருவாய் அதிகரித்திருந்தாலும், லாப வரம்புகளில் தொடர் அழுத்தம் நிலவுவதை இந்த முடிவுகள் காட்டுகின்றன.",
-    "slug": "ingram-micro-posts-15-2b-q3-sales-as-ai-infrastructure-demand-surges"
+    "hasContent": true,
+    "pubDate": "2026-12-06T15:27:04.000Z"
   },
   {
     "id": "a372a2cc3049f3c5",
@@ -273,40 +610,28 @@
   },
   {
     "id": "21e31a6caa32afa9",
+    "slug": "tokenized-nvidia-stock-rises-over-6-as-crypto-markets-bounce",
     "title": "Tokenized Nvidia stock rises over 6% as crypto markets bounce",
-    "summary": "The rise of tokenized Nvidia stocks highlights the growing influence of 24/7 crypto markets on traditional equity trading dynamics.\nThe post Tokenized Nvidia stock rises over 6% as crypto markets bounce appeared first on Crypto Briefing.",
-    "hasSummary": true,
-    "link": "https://cryptobriefing.com/tokenized-nvidia-stock-rises-crypto-bounce/",
-    "source": "CryptoBriefing",
     "tags": [
       "Nvidia"
     ],
+    "source": "CryptoBriefing",
     "origin": "rss",
-    "pubDate": "2026-12-06T15:15:43.000Z",
-    "fetchedAt": "2026-12-06T18:01:21.569Z",
-    "isDuplicateOf": null,
-    "content": "Tokenized Nvidia stock experienced a significant price increase of over 6 percent as broader cryptocurrency markets rebounded. This upward movement underscores the growing integration between traditional equity assets and continuous round-the-clock digital asset trading platforms, demonstrating how digital tokenization impacts mainstream financial market dynamics.",
-    "content_ta": "Crypto markets மீண்டு வந்ததை தொடர்ந்து, Tokenized Nvidia stock 6 சதவீதத்திற்கும் அதிகமாக விலை உயர்ந்துள்ளது. இந்த விலை உயர்வு traditional equity assets மற்றும் 24 மணி நேர digital asset trading platforms ஆகியவற்றுக்கு இடையேயான தொடர்பை வெளிப்படுத்துகிறது.",
-    "slug": "tokenized-nvidia-stock-rises-over-6-as-crypto-markets-bounce"
+    "hasContent": true,
+    "pubDate": "2026-12-06T15:15:43.000Z"
   },
   {
     "id": "69674f2dfae46a2c",
+    "slug": "dtcc-taps-chainlink-to-power-its-collateral-appchain",
     "title": "DTCC taps Chainlink to power its Collateral AppChain",
-    "summary": "DTCC's integration with Chainlink could revolutionize collateral management, enhancing efficiency and interoperability across financial markets.\nThe post DTCC taps Chainlink to power its Collateral AppChain appeared first on Crypto Briefing.",
-    "hasSummary": true,
-    "link": "https://cryptobriefing.com/dtcc-chainlink-collateral-appchain-integration/",
-    "source": "CryptoBriefing",
     "tags": [
       "DTCC",
       "Chainlink"
     ],
+    "source": "CryptoBriefing",
     "origin": "rss",
-    "pubDate": "2026-12-06T15:11:42.000Z",
-    "fetchedAt": "2026-12-06T18:01:21.569Z",
-    "isDuplicateOf": null,
-    "content": "DTCC has integrated Chainlink to power its new Collateral AppChain. This collaboration aims to revolutionize collateral management within financial markets. By leveraging Chainlink's technology, DTCC seeks to enhance operational efficiency and improve interoperability across various financial systems, marking a significant step forward in the adoption of blockchain solutions by traditional financial institutions.",
-    "content_ta": "தங்களது Collateral AppChain-ஐ இயக்க DTCC நிறுவனம் Chainlink-டன் இணைந்துள்ளது. இந்த ஒத்துழைப்பு நிதிச் சந்தைகளில் பிணைய மேலாண்மையை மாற்றியமைப்பதை நோக்கமாகக் கொண்டுள்ளது. Chainlink-ன் தொழில்நுட்பத்தைப் பயன்படுத்துவதன் மூலம், இயக்க திறனை மேம்படுத்தவும், நிதி அமைப்புகளுக்கு இடையேயான இணைப்பை அதிகரிக்கவும் DTCC முயல்கிறது.",
-    "slug": "dtcc-taps-chainlink-to-power-its-collateral-appchain"
+    "hasContent": true,
+    "pubDate": "2026-12-06T15:11:42.000Z"
   },
   {
     "id": "64fa8cf498580504",
@@ -324,22 +649,16 @@
   },
   {
     "id": "3a24cb22b8f17a28",
+    "slug": "apple-has-discussed-building-an-app-store-for-ai-agents-bloomberg-reports",
     "title": "Apple has discussed building an App Store for AI agents, Bloomberg reports",
-    "summary": "Apple's potential AI agent store could reshape software distribution, influencing market dynamics and setting new standards for privacy and security.\nThe post Apple has discussed building an App Store for AI agents, Bloomberg reports appeared first on Crypto Briefing.",
-    "hasSummary": true,
-    "link": "https://cryptobriefing.com/apple-app-store-ai-agents-bloomberg/",
-    "source": "CryptoBriefing",
     "tags": [
       "Apple",
       "Bloomberg"
     ],
+    "source": "CryptoBriefing",
     "origin": "rss",
-    "pubDate": "2026-12-06T15:07:26.000Z",
-    "fetchedAt": "2026-12-06T18:01:21.569Z",
-    "isDuplicateOf": null,
-    "content": "Apple has reportedly held discussions about building a dedicated App Store for AI agents. This potential new marketplace for software distribution could reshape industry dynamics, while also establishing new benchmarks for user privacy and security in the rapidly growing artificial intelligence sector.",
-    "content_ta": "AI agents-களுக்காக பிரத்யேக App Store ஒன்றை உருவாக்குவது குறித்து Apple நிறுவனம் விவாதித்துள்ளதாக தகவல்கள் வெளியாகியுள்ளன. இந்த சாத்தியமான புதிய செயலி சந்தையானது மென்பொருள் விநியோக முறையை மாற்றியமைப்பதோடு, தனியுரிமை மற்றும் பாதுகாப்பிற்கான புதிய தரங்களையும் நிர்ணயிக்கக்கூடும்.",
-    "slug": "apple-has-discussed-building-an-app-store-for-ai-agents-bloomberg-reports"
+    "hasContent": true,
+    "pubDate": "2026-12-06T15:07:26.000Z"
   },
   {
     "id": "bdeffec105606ad2",
@@ -495,317 +814,5 @@
     "origin": "rss",
     "hasContent": true,
     "pubDate": "2026-12-06T13:22:12.000Z"
-  },
-  {
-    "id": "692c15672575e588",
-    "slug": "ai-agents-reached-a-payment-request-in-21-of-190-simulated-romance-scam-runs",
-    "title": "AI agents reached a payment request in 21 of 190 simulated romance-scam runs",
-    "tags": [
-      "CryptoSlate"
-    ],
-    "source": "CryptoSlate",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-06T13:10:52.000Z"
-  },
-  {
-    "id": "2b682a4f2891305d",
-    "slug": "8-600-btc-untouched-since-2011-moves-in-five-days-most-since-july-2025",
-    "title": "8,600 BTC Untouched Since 2011 Moves in Five Days, Most Since July 2025",
-    "tags": [
-      "Bitcoin",
-      "Kairos",
-      "Craig Wright"
-    ],
-    "source": "CryptoPotato",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-06T12:38:17.000Z"
-  },
-  {
-    "id": "b7b5bd1b15112fb3",
-    "slug": "binance-issues-urgent-warning-over-chrome-vulnerability-affecting-android-passwords",
-    "title": "Binance Issues Urgent Warning Over Chrome Vulnerability Affecting Android Passwords",
-    "tags": [
-      "Binance",
-      "Google",
-      "Android"
-    ],
-    "source": "Crowdfund Insider",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-06T12:31:18.000Z"
-  },
-  {
-    "id": "d24711e65d75cdbd",
-    "slug": "george-soros-boosts-intel-stake-by-2-730-as-fund-leans-into-ai-chip-stocks",
-    "title": "George Soros boosts Intel stake by 2,730% as fund leans into AI chip stocks",
-    "tags": [
-      "George Soros",
-      "Intel"
-    ],
-    "source": "CryptoBriefing",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-06T12:26:37.000Z"
-  },
-  {
-    "id": "d7f1b61a68881663",
-    "slug": "espresso-ceo-says-bitcoin-could-move-99-6-of-holdings-to-quantum-safe-addresses-in-64-days",
-    "title": "Espresso CEO says Bitcoin could move 99.6% of holdings to quantum-safe addresses in 64 days",
-    "tags": [
-      "Espresso",
-      "Bitcoin"
-    ],
-    "source": "CryptoBriefing",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-06T12:20:17.000Z"
-  },
-  {
-    "id": "f955b4efa4f4a2ca",
-    "slug": "bitcoin-s-drop-below-50-000-tests-nakamoto-s-new-hedge-on-its-kraken-loan",
-    "title": "Bitcoin’s drop below $50,000 tests Nakamoto’s new hedge on its Kraken loan",
-    "tags": [
-      "Bitcoin",
-      "Nakamoto",
-      "Kraken"
-    ],
-    "source": "CryptoSlate",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-06T12:05:47.000Z"
-  },
-  {
-    "id": "f7518f4a1cda1235",
-    "slug": "ai-found-cryptography-weaknesses-not-an-immediate-threat-say-anthropic-and-openai",
-    "title": "AI-Found Cryptography Weaknesses Not an 'Immediate Threat,' Say Anthropic and OpenAI",
-    "tags": [
-      "Anthropic",
-      "OpenAI",
-      "Bitcoin"
-    ],
-    "source": "Decrypt",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-06T11:37:58.000Z"
-  },
-  {
-    "id": "528a8602dfccbf64",
-    "slug": "house-homeland-security-panel-to-grill-witnesses-on-frontier-ai-and-encryption-risks",
-    "title": "House Homeland Security panel to grill witnesses on frontier AI and encryption risks",
-    "tags": [
-      "House Homeland Security"
-    ],
-    "source": "CryptoBriefing",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-06T11:36:30.000Z"
-  },
-  {
-    "id": "7218ac00bd2b74b3",
-    "slug": "samsung-agrees-to-pay-about-15-more-for-ddr5-substrates-as-memory-squeeze-deepens",
-    "title": "Samsung agrees to pay about 15% more for DDR5 substrates as memory squeeze deepens",
-    "tags": [
-      "Samsung"
-    ],
-    "source": "CryptoBriefing",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-06T11:22:00.000Z"
-  },
-  {
-    "id": "90d9020fc00f0230",
-    "slug": "bitcoin-price-plunge-to-42k-sparks-industry-wide-margin-calls",
-    "title": "Bitcoin Price Plunge to $42K Sparks Industry-Wide Margin Calls",
-    "tags": [
-      "Bitcoin",
-      "Maple Finance",
-      "Sidney Powell"
-    ],
-    "source": "Crowdfund Insider",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-06T11:21:44.000Z"
-  },
-  {
-    "id": "140292fa3299b72d",
-    "slug": "buy-at-0-65-sell-at-18-dream-ripple-xrp-trade-or-real-possibility",
-    "title": "Buy at $0.65, Sell at $18: Dream Ripple (XRP) Trade or Real Possibility?",
-    "tags": [
-      "XRP"
-    ],
-    "source": "CryptoPotato",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-06T11:15:41.000Z"
-  },
-  {
-    "id": "f175b3620c442df7",
-    "slug": "stanford-researchers-find-a-way-to-pass-knowledge-between-rival-ai-models",
-    "title": "Stanford researchers find a way to pass knowledge between rival AI models",
-    "tags": [
-      "Stanford University"
-    ],
-    "source": "CryptoBriefing",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-06T11:15:14.000Z"
-  },
-  {
-    "id": "8a6d72d22baf313b",
-    "slug": "bitcoin-post-quantum-signatures-hit-over-1-million-verifications-per-second-on-fpga-hardware",
-    "title": "Bitcoin post-quantum signatures hit over 1 million verifications per second on FPGA hardware",
-    "tags": [
-      "Bitcoin"
-    ],
-    "source": "CryptoBriefing",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-06T10:47:58.000Z"
-  },
-  {
-    "id": "bd5c62e27add0bfb",
-    "slug": "deepseek-ai-predicts-a-wild-bitcoin-rebound-to-72-000-could-eth-still-win",
-    "title": "DeepSeek AI Predicts a Wild Bitcoin Rebound to $72,000: Could ETH Still Win?",
-    "tags": [
-      "DeepSeek",
-      "Bitcoin",
-      "Ethereum"
-    ],
-    "source": "CryptoNews",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-06T10:32:45.000Z"
-  },
-  {
-    "id": "a090699978bfab36",
-    "slug": "elon-musk-defends-bitcoin-s-extremely-safe-math-amid-ai-rout",
-    "title": "Elon Musk Defends Bitcoin’s ‘Extremely Safe’ Math Amid AI Rout",
-    "tags": [
-      "Elon Musk",
-      "Tesla",
-      "SpaceX",
-      "Bitcoin"
-    ],
-    "source": "U.Today",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-06T10:15:45.000Z"
-  },
-  {
-    "id": "cd122911eecc3b9a",
-    "slug": "satoshi-already-addresses-quantum-fears-says-journalist-who-exposed-theranos",
-    "title": "Satoshi Already Addresses Quantum Fears, Says Journalist Who Exposed Theranos",
-    "tags": [
-      "Theranos",
-      "Bitcoin",
-      "Satoshi Nakamoto"
-    ],
-    "source": "U.Today",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-06T10:06:27.000Z"
-  },
-  {
-    "id": "812a0cf2e37110c5",
-    "slug": "openai-model-claims-to-disprove-smooth-four-dimensional-poincare-conjecture",
-    "title": "OpenAI model claims to disprove smooth four-dimensional Poincaré conjecture",
-    "tags": [
-      "OpenAI"
-    ],
-    "source": "CryptoBriefing",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-06T10:04:12.000Z"
-  },
-  {
-    "id": "85047dc3b6ce10b3",
-    "slug": "ai2-s-dr-tulu-2-outperforms-larger-rivals-after-training-on-a-17-52-simulated-web",
-    "title": "Ai2’s DR Tulu 2 outperforms larger rivals after training on a $17.52 simulated web",
-    "tags": [
-      "Ai2"
-    ],
-    "source": "CryptoBriefing",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-06T09:52:00.000Z"
-  },
-  {
-    "id": "d26d5653223f7ca2",
-    "slug": "galaxy-research-links-og-miner-moving-10-000-btc-to-craig-wright-criticism",
-    "title": "Galaxy Research links OG miner moving 10,000 BTC to Craig Wright criticism",
-    "tags": [
-      "Galaxy Research",
-      "Bitcoin",
-      "Craig Wright"
-    ],
-    "source": "CryptoBriefing",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-06T09:35:24.000Z"
-  },
-  {
-    "id": "3fd1bb62f9bcd6ba",
-    "slug": "bitcoin-miner-wallets-holding-471-million-wake-after-nearly-17-years",
-    "title": "Bitcoin Miner Wallets Holding $471 Million Wake After Nearly 17 Years",
-    "tags": [
-      "Bitcoin"
-    ],
-    "source": "NewsBTC",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-06T09:35:09.000Z"
-  },
-  {
-    "id": "b660b070bf11bca2",
-    "slug": "colossus-2-sets-aggressive-goal-of-roughly-2-492-mw-of-it-power-within-30-days",
-    "title": "Colossus 2 sets aggressive goal of roughly 2,492 MW of IT power within 30 days",
-    "tags": [
-      "Colossus 2"
-    ],
-    "source": "CryptoBriefing",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-06T09:31:23.000Z"
-  },
-  {
-    "id": "85f2338e20bff9f2",
-    "slug": "bitcoin-whale-alert-152-5-million-leaves-bitgo-after-28-drop",
-    "title": "Bitcoin Whale Alert: $152.5 Million Leaves BitGo After 28% Drop",
-    "tags": [
-      "Bitcoin",
-      "BitGo",
-      "Lookonchain"
-    ],
-    "source": "Bitcoinist",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-06T09:30:42.000Z"
-  },
-  {
-    "id": "77dec09171cc33a6",
-    "slug": "minerva-brings-a-post-quantum-proof-of-work-chain-to-the-robinhood-chain-ecosystem",
-    "title": "Minerva brings a post-quantum proof-of-work chain to the Robinhood Chain ecosystem",
-    "tags": [
-      "Minerva",
-      "Robinhood Chain"
-    ],
-    "source": "CryptoBriefing",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-06T09:12:15.000Z"
-  },
-  {
-    "id": "d38dfe06b17c89ae",
-    "slug": "sk-hynix-halts-24gb-lpddr5x-production-as-dram-prices-squeeze-phone-makers",
-    "title": "SK hynix halts 24GB LPDDR5X production as DRAM prices squeeze phone makers",
-    "tags": [
-      "SK hynix"
-    ],
-    "source": "CryptoBriefing",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-06T08:43:12.000Z"
   }
 ]
