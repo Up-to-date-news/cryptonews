@@ -1,5 +1,633 @@
 [
   {
+    "id": "1638b4bff3297b41",
+    "slug": "altcoin-season-index-hits-60-will-the-end-of-2026-finally-see-a-recovery",
+    "title": "Altcoin season index hits 60 – Will the end of 2026 finally see a recovery?",
+    "tags": [
+      "Altcoin Season Index"
+    ],
+    "source": "AMBCrypto",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-07T12:00:57.000Z"
+  },
+  {
+    "id": "52aab71e91f474d3",
+    "slug": "tesla-ends-spacex-merger-talks-after-failing-to-agree-on-valuation-hyperliquid-tsla-perp-drops-9",
+    "title": "Tesla ends SpaceX merger talks after failing to agree on valuation; Hyperliquid TSLA perp drops 9%",
+    "tags": [],
+    "source": "CoinDesk",
+    "origin": "rss",
+    "hasContent": false,
+    "pubDate": "2026-12-07T12:00:36.000Z"
+  },
+  {
+    "id": "df853fd75cc19034",
+    "slug": "tech-giants-google-openai-and-anthropic-pause-cryptographic-research-report",
+    "title": "Tech Giants Google, OpenAI, and Anthropic Pause Cryptographic Research (Report)",
+    "tags": [
+      "Google",
+      "OpenAI",
+      "Anthropic"
+    ],
+    "source": "CryptoPotato",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-07T11:55:21.000Z"
+  },
+  {
+    "id": "b95102d2922a518a",
+    "slug": "live-news-bitcoin-recovers-from-weekend-rout-as-tesla-slides-8-after-spacex-merger-talks-end",
+    "title": "Live news: bitcoin recovers from weekend rout as Tesla slides 8% after Spacex merger talks end",
+    "tags": [
+      "Bitcoin",
+      "Tesla",
+      "Spacex",
+      "Nvidia",
+      "Anthropic",
+      "Federal Reserve",
+      "United States"
+    ],
+    "source": "CoinDesk",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-07T11:49:40.000Z"
+  },
+  {
+    "id": "4451d90b791de5e3",
+    "slug": "tesla-ends-talks-to-acquire-spacex-report-says",
+    "title": "Tesla ends talks to acquire SpaceX, report says",
+    "tags": [],
+    "source": "CryptoBriefing",
+    "origin": "rss",
+    "hasContent": false,
+    "pubDate": "2026-12-07T11:47:55.000Z"
+  },
+  {
+    "id": "21d9ed86dd182391",
+    "slug": "hyperliquid-books-record-32-8-million-in-weekly-revenue",
+    "title": "Hyperliquid books record $32.8 million in weekly revenue",
+    "tags": [
+      "Hyperliquid"
+    ],
+    "source": "CryptoBriefing",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-07T11:46:38.000Z"
+  },
+  {
+    "id": "505f96f3647b9d90",
+    "slug": "quantum-exposed-bitcoin-supply-falls-3-7-as-early-miner-moves-714m",
+    "title": "Quantum-exposed Bitcoin supply falls 3.7% as early miner moves $714M",
+    "tags": [
+      "Binance",
+      "Bitcoin"
+    ],
+    "source": "Cointelegraph",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-07T11:38:28.000Z"
+  },
+  {
+    "id": "a33dd1f20cfb4dd7",
+    "slug": "digitalbridge-ceo-marc-ganzi-warns-of-us-power-shortfall-by-2027",
+    "title": "DigitalBridge CEO Marc Ganzi warns of US power shortfall by 2027",
+    "tags": [],
+    "source": "CryptoBriefing",
+    "origin": "rss",
+    "hasContent": false,
+    "pubDate": "2026-12-07T11:35:06.000Z"
+  },
+  {
+    "id": "dd4bf40f7be93d6c",
+    "slug": "openai-anthropic-confirm-cryptographic-flaws-browsers-shift-from-p-256-standard",
+    "title": "OpenAI, Anthropic confirm cryptographic flaws; browsers shift from P-256 standard",
+    "tags": [],
+    "source": "CryptoBriefing",
+    "origin": "rss",
+    "hasContent": false,
+    "pubDate": "2026-12-07T11:26:37.000Z"
+  },
+  {
+    "id": "b7677b3bf2f50d43",
+    "slug": "nvidia-s-delayed-10-q-filing-sparks-asian-market-downturn-amid-ai-concerns",
+    "title": "Nvidia’s delayed 10-Q filing sparks Asian market downturn amid AI concerns",
+    "tags": [],
+    "source": "CryptoBriefing",
+    "origin": "rss",
+    "hasContent": false,
+    "pubDate": "2026-12-07T11:17:12.000Z"
+  },
+  {
+    "id": "d16c08ab326de7fc",
+    "slug": "bank-of-england-s-breeden-calls-for-large-scale-tokenization",
+    "title": "Bank of England’s Breeden calls for large-scale tokenization",
+    "tags": [],
+    "source": "CryptoBriefing",
+    "origin": "rss",
+    "hasContent": false,
+    "pubDate": "2026-12-07T11:13:28.000Z"
+  },
+  {
+    "id": "efa11a4ef7822300",
+    "slug": "fidelity-files-for-staking-etfs-tied-to-hyperliquid-and-near",
+    "title": "Fidelity files for staking ETFs tied to Hyperliquid and NEAR",
+    "tags": [],
+    "source": "CryptoBriefing",
+    "origin": "rss",
+    "hasContent": false,
+    "pubDate": "2026-12-07T11:07:34.000Z"
+  },
+  {
+    "id": "63448ff0006d2282",
+    "slug": "oil-rises-after-five-tanker-attacks-off-the-uae-as-bitcoin-faces-a-fed-test",
+    "title": "Oil rises after five tanker attacks off the UAE as Bitcoin faces a Fed test",
+    "tags": [],
+    "source": "CryptoSlate",
+    "origin": "rss",
+    "hasContent": false,
+    "pubDate": "2026-12-07T11:05:31.000Z"
+  },
+  {
+    "id": "7ec362f31e1672b6",
+    "slug": "coinbase-secures-extension-for-luxembourg-emi-license-to-consolidate-european-services",
+    "title": "Coinbase secures extension for Luxembourg EMI license to consolidate European services",
+    "tags": [
+      "Coinbase",
+      "Luxembourg",
+      "Europe"
+    ],
+    "source": "CryptoBriefing",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-07T10:54:03.000Z"
+  },
+  {
+    "id": "c9241118f6ef1e45",
+    "slug": "solana-dexs-log-2-04-billion-in-foreign-token-trading-volume",
+    "title": "Solana DEXs log $2.04 billion in foreign token trading volume",
+    "tags": [],
+    "source": "CryptoBriefing",
+    "origin": "rss",
+    "hasContent": false,
+    "pubDate": "2026-12-07T10:49:32.000Z"
+  },
+  {
+    "id": "74d1223a9fd25090",
+    "slug": "wlth-establishes-in-adgm-and-sets-out-to-build-private-markets-infrastructure-from-abu-dhabi",
+    "title": "WLTH establishes in ADGM and sets out to build private-markets infrastructure from Abu Dhabi",
+    "tags": [
+      "WLTH",
+      "Abu Dhabi Global Market",
+      "Abu Dhabi"
+    ],
+    "source": "BeInCrypto",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-07T10:49:15.000Z"
+  },
+  {
+    "id": "1c55bf7dee4802b8",
+    "slug": "gofaizen-sherle-ranked-in-chambers-fintech-2027",
+    "title": "Gofaizen & Sherle Ranked in Chambers FinTech 2027",
+    "tags": [],
+    "source": "BeInCrypto",
+    "origin": "rss",
+    "hasContent": false,
+    "pubDate": "2026-12-07T10:46:02.000Z"
+  },
+  {
+    "id": "715cdc7a9fb26907",
+    "slug": "nvidia-delays-quarterly-filing-over-internal-control-weaknesses-sets-dec-9-target",
+    "title": "Nvidia delays quarterly filing over internal control weaknesses, sets Dec. 9 target",
+    "tags": [
+      "Nvidia"
+    ],
+    "source": "CryptoBriefing",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-07T10:39:05.000Z"
+  },
+  {
+    "id": "1cd370c060607fe9",
+    "slug": "jeff-bezos-s-blue-origin-raises-10-billion-from-amazon-and-investors-at-140-billion-valuation-ft",
+    "title": "Jeff Bezos’s Blue Origin raises $10 billion from Amazon and investors at $140 billion valuation: FT",
+    "tags": [
+      "Blue Origin",
+      "Amazon",
+      "Jeff Bezos"
+    ],
+    "source": "CryptoBriefing",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-07T10:35:47.000Z"
+  },
+  {
+    "id": "94d0daae8009e197",
+    "slug": "bolttech-appoints-vinay-surana-to-advisory-board",
+    "title": "bolttech Appoints Vinay Surana to Advisory Board",
+    "tags": [
+      "bolttech",
+      "Vinay Surana",
+      "Allianz Partners",
+      "AIG"
+    ],
+    "source": "Financial IT",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-07T10:33:29.000Z"
+  },
+  {
+    "id": "65349cbb375f8f23",
+    "slug": "japan-s-sbi-joins-nasdaq-ventures-led-funding-round-for-european-tokenized-settlement-platform",
+    "title": "Japan’s SBI joins Nasdaq Ventures-led funding round for European tokenized settlement platform Seturion",
+    "tags": [
+      "SBI Holdings",
+      "Nasdaq Ventures",
+      "Seturion",
+      "Japan",
+      "Europe"
+    ],
+    "source": "The Block",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-07T10:32:16.000Z"
+  },
+  {
+    "id": "d956a7ab2faf6169",
+    "slug": "major-japanese-crypto-exchange-reveals-cardano-s-night-airdrop-date-for-xrp-holders",
+    "title": "Major Japanese Crypto Exchange Reveals Cardano's NIGHT Airdrop Date for XRP Holders",
+    "tags": [
+      "Cardano",
+      "XRP",
+      "Japan"
+    ],
+    "source": "U.Today",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-07T10:30:56.000Z"
+  },
+  {
+    "id": "30abcdc410dba52d",
+    "slug": "bitcoin-btc-nears-50k-this-meme-coin-soars-20-daily-market-watch",
+    "title": "Bitcoin (BTC) Nears $50K, This Meme Coin Soars 20% Daily: Market Watch",
+    "tags": [
+      "Bitcoin"
+    ],
+    "source": "CryptoPotato",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-07T10:28:04.000Z"
+  },
+  {
+    "id": "6e297c9988126e13",
+    "slug": "wise-platform-brings-its-international-payments-technology-to-national-bank-of-canada",
+    "title": "Wise Platform Brings Its International Payments Technology to National Bank of Canada",
+    "tags": [
+      "National Bank of Canada",
+      "Wise Platform",
+      "Canada"
+    ],
+    "source": "Financial IT",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-07T10:24:34.000Z"
+  },
+  {
+    "id": "6a311b3a49b0d7df",
+    "slug": "lloyds-launches-blockchain-wallet-for-tokenized-deposits-and-money-market-funds",
+    "title": "Lloyds launches blockchain wallet for tokenized deposits and money market funds",
+    "tags": [],
+    "source": "The Block",
+    "origin": "rss",
+    "hasContent": false,
+    "pubDate": "2026-12-07T10:21:59.000Z"
+  },
+  {
+    "id": "0b737557cd1c74ac",
+    "slug": "goldman-sachs-says-ai-swing-states-could-gain-geopolitical-leverage",
+    "title": "Goldman Sachs says AI ‘swing states’ could gain geopolitical leverage",
+    "tags": [
+      "Goldman Sachs",
+      "United States",
+      "China"
+    ],
+    "source": "CryptoBriefing",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-07T10:16:57.000Z"
+  },
+  {
+    "id": "1a71cfe022bf12ec",
+    "slug": "xrp-hits-60-in-order-cancellation-metric-explaining-why-it-is-bullish",
+    "title": "XRP Hits 60% in Order Cancellation Metric: Explaining Why It Is Bullish",
+    "tags": [
+      "XRP",
+      "XRP Ledger"
+    ],
+    "source": "U.Today",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-07T10:10:00.000Z"
+  },
+  {
+    "id": "8d511606875b3db9",
+    "slug": "uk-regulators-set-mid-2028-target-for-tokenized-securities-rules-as-digital-gilt-nears",
+    "title": "UK regulators set mid-2028 target for tokenized securities rules as digital gilt nears",
+    "tags": [],
+    "source": "CoinDesk",
+    "origin": "rss",
+    "hasContent": false,
+    "pubDate": "2026-12-07T10:09:20.000Z"
+  },
+  {
+    "id": "700d8fb23d8f8aea",
+    "slug": "adgm-s-wai-lum-kwok-says-institutions-need-integrity-before-entering-crypto",
+    "title": "ADGM’s Wai Lum Kwok says institutions need integrity before entering crypto",
+    "tags": [
+      "ADGM",
+      "Wai Lum Kwok"
+    ],
+    "source": "CryptoBriefing",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-07T10:08:58.000Z"
+  },
+  {
+    "id": "8b60a4649cc20e98",
+    "slug": "southeast-asia-becomes-an-ai-computing-hub-for-china-s-tech-giants",
+    "title": "Southeast Asia becomes an AI computing hub for China’s tech giants",
+    "tags": [
+      "Southeast Asia",
+      "China",
+      "United States"
+    ],
+    "source": "CryptoBriefing",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-07T10:08:41.000Z"
+  },
+  {
+    "id": "04a026f2855a42f4",
+    "slug": "nvidia-ai-server-suppliers-seek-up-to-100-upfront-payments-amid-export-delays",
+    "title": "Nvidia AI server suppliers seek up to 100% upfront payments amid export delays",
+    "tags": [],
+    "source": "CryptoBriefing",
+    "origin": "rss",
+    "hasContent": false,
+    "pubDate": "2026-12-07T10:05:40.000Z"
+  },
+  {
+    "id": "f780c366764529e3",
+    "slug": "ethereum-price-rebounds-after-1-9-million-eth-change-hands-on-binance",
+    "title": "Ethereum Price Rebounds After 1.9 Million ETH Change Hands on Binance",
+    "tags": [
+      "Ethereum",
+      "Binance"
+    ],
+    "source": "NewsBTC",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-07T10:04:31.000Z"
+  },
+  {
+    "id": "c27827b31d0956fc",
+    "slug": "ethereum-has-2-problems-now-weak-cryptography-and-departing-validators",
+    "title": "Ethereum has 2 problems now: Weak cryptography and departing validators",
+    "tags": [
+      "Ethereum"
+    ],
+    "source": "AMBCrypto",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-07T10:00:49.000Z"
+  },
+  {
+    "id": "9d4f96fd37083f40",
+    "slug": "bitcoin-is-creating-25-fewer-btc-every-day-but-that-could-change-on-december-12",
+    "title": "Bitcoin is creating 25 fewer BTC every day but that could change on December 12",
+    "tags": [
+      "Bitcoin"
+    ],
+    "source": "CryptoSlate",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-07T10:00:38.000Z"
+  },
+  {
+    "id": "588a4f4b61a23762",
+    "slug": "the-cost-of-running-a-retail-bank-branch-network",
+    "title": "The cost of running a retail bank branch network",
+    "tags": [
+      "JLL",
+      "United States"
+    ],
+    "source": "Banking Dive",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-07T10:00:00.000Z"
+  },
+  {
+    "id": "195852ff580ed243",
+    "slug": "payments-were-just-the-beginning-here-s-what-comes-next-for-platforms",
+    "title": "Payments were just the beginning. Here’s what comes next for platforms.",
+    "tags": [],
+    "source": "Payments Dive",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-07T10:00:00.000Z"
+  },
+  {
+    "id": "cf7b484851e24855",
+    "slug": "the-67-signal-why-card-issuers-should-act-on-flexible-credentials",
+    "title": "The 67% signal: Why card issuers should act on flexible credentials",
+    "tags": [],
+    "source": "Payments Dive",
+    "origin": "rss",
+    "hasContent": false,
+    "pubDate": "2026-12-07T10:00:00.000Z"
+  },
+  {
+    "id": "2d6af505dcc42156",
+    "slug": "nvidia-shares-fall-up-to-2-7-as-leadership-concerns-weigh-on-ai-stocks",
+    "title": "Nvidia shares fall up to 2.7% as leadership concerns weigh on AI stocks",
+    "tags": [
+      "Nvidia"
+    ],
+    "source": "CryptoBriefing",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-07T09:53:34.000Z"
+  },
+  {
+    "id": "57ec88d085438836",
+    "slug": "binance-co-ceo-richard-teng-dismisses-quantum-risk-fears-as-bitcoin-rebounds",
+    "title": "Binance co-CEO Richard Teng dismisses quantum risk fears as Bitcoin rebounds",
+    "tags": [
+      "Binance",
+      "Richard Teng",
+      "Bitcoin"
+    ],
+    "source": "CryptoBriefing",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-07T09:53:00.000Z"
+  },
+  {
+    "id": "d4e441a8b5df128e",
+    "slug": "dormant-bitcoin-wallets-move-43-079-btc-after-7-years-but-where-is-it-going",
+    "title": "Dormant Bitcoin Wallets Move 43,079 BTC After 7 Years, but Where Is It Going?",
+    "tags": [
+      "Bitcoin",
+      "Kairos Research"
+    ],
+    "source": "Coinpedia",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-07T09:48:46.000Z"
+  },
+  {
+    "id": "1e53dcb937cc23bd",
+    "slug": "lloyds-becomes-first-uk-bank-to-launch-a-private-digital-asset-wallet-on-public-blockchain",
+    "title": "Lloyds Becomes First UK Bank to Launch a Private Digital Asset Wallet on Public Blockchain",
+    "tags": [
+      "Lloyds",
+      "Archax",
+      "Canton Network",
+      "United Kingdom"
+    ],
+    "source": "Financial IT",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-07T09:48:22.000Z"
+  },
+  {
+    "id": "6a63b6b11a80a97c",
+    "slug": "web3auth-says-recovery-work-continues-for-wallets-hit-by-sdk-flaw",
+    "title": "Web3Auth says recovery work continues for wallets hit by SDK flaw",
+    "tags": [
+      "Web3Auth"
+    ],
+    "source": "CryptoBriefing",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-07T09:47:28.000Z"
+  },
+  {
+    "id": "b860a58728a8f05e",
+    "slug": "what-uk-investors-were-really-buying-in-2026",
+    "title": "What UK Investors Were Really Buying in 2026",
+    "tags": [
+      "UK",
+      "Wall Street",
+      "NVIDIA",
+      "Microsoft",
+      "Sharesight"
+    ],
+    "source": "Financial IT",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-07T09:43:13.000Z"
+  },
+  {
+    "id": "b8364c57b2d36454",
+    "slug": "bernstein-downgrades-micron-to-market-perform-cuts-price-target-to-760",
+    "title": "Bernstein downgrades Micron to market perform, cuts price target to $760",
+    "tags": [
+      "Bernstein",
+      "Micron"
+    ],
+    "source": "CryptoBriefing",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-07T09:40:05.000Z"
+  },
+  {
+    "id": "8fcdebb80db4f8ac",
+    "slug": "h100-group-loses-92-8-btc-after-forced-deribit-closures",
+    "title": "H100 Group loses 92.8 BTC after forced Deribit closures",
+    "tags": [
+      "H100 Group",
+      "Deribit",
+      "Bitcoin"
+    ],
+    "source": "CryptoBriefing",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-07T09:37:18.000Z"
+  },
+  {
+    "id": "6c1663efacbfd53c",
+    "slug": "opensea-launches-trading-card-pack-ripping",
+    "title": "OpenSea Launches Trading Card Pack Ripping",
+    "tags": [],
+    "source": "Financial IT",
+    "origin": "rss",
+    "hasContent": false,
+    "pubDate": "2026-12-07T09:18:00.000Z"
+  },
+  {
+    "id": "4f05f8c5581b08ad",
+    "slug": "not-theft-ripple-cto-emeritus-on-ai-lab-taking-satoshi-s-1-million-bitcoin",
+    "title": "'Not Theft': Ripple CTO Emeritus on AI Lab Taking Satoshi's 1 Million Bitcoin",
+    "tags": [
+      "Ripple",
+      "Cardano",
+      "Bitcoin",
+      "David Schwartz",
+      "Charles Hoskinson",
+      "Satoshi Nakamoto"
+    ],
+    "source": "U.Today",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-07T09:15:35.000Z"
+  },
+  {
+    "id": "3c3df82133820c94",
+    "title": "Lloyds Appoints Mid-Market Managing Director for London and the South East",
+    "summary": "Lloyds has appointed Laura Murray as Managing Director, Mid Market, London and the South East. She will lead the bank’s work to deepen relationships with Mid Market clients and support their growth plans.\nLaura brings more than 20 years’ commercial banking experience to the role, having worked with businesses across the UK, Malta and Hong Kong. Most recently, she was Managing Director, Head of Global Trade Solutions Sales at HSBC UK, where she led a team of 150 people that supported businesses, from SMEs to FTSE 100 companies, manage their working capital and trade internationally.\nLaura also served as Chair of the Invoice Finance and Asset Based Lending Product Board at UK Finance. In 2025, she launched a Women in Invoice Finance initiative to promote greater diversity and support career development across the industry.\nLaura will lead an experienced team supporting Mid Market businesses with annual turnover of £50 million to £500 million across multiple sectors, including professional services, manufacturing, healthcare, consumer, technology, media and telecommunications.\nPaul Kempster, Managing Director, Mid Market at Lloyds, said: “Mid Market businesses are a driving force in the UK economy, but even the most ambitious firms can face barriers to growth, whether that be finding skilled people and securing investment to adopting new technology and entering overseas markets.\n“At Lloyds, we want to champion these businesses. That means providing the right finance with the expertise to support them as they invest and grow. This appointment will help us bring that support to more businesses across London and the South East.”\nLaura Murray, Managing Director, Mid Market, London and the South East at Lloyds, said: “London and the South East are home to some of the UK’s most ambitious businesses. Having worked with firms across the region, I’ve seen first-hand how they innovate and turn new ideas into opportunities for growth.\n“One of my first priorities at Lloyds is to get out and meet clients, hear what they want to achieve and understand where we can help. I’m looking forward to working with the team to support those plans, both in the UK and overseas.”\nNoYesPeople Moves07 Dec, 2026",
+    "hasSummary": true,
+    "link": "https://financialit.net/news/people-moves/lloyds-appoints-mid-market-managing-director-london-and-south-east",
+    "source": "Financial IT",
+    "tags": [
+      "Lloyds",
+      "Laura Murray",
+      "HSBC UK",
+      "London",
+      "South East"
+    ],
+    "origin": "rss",
+    "pubDate": "2026-12-07T09:13:53.000Z",
+    "fetchedAt": "2026-12-07T12:01:34.545Z",
+    "isDuplicateOf": null,
+    "content": "Lloyds has appointed Laura Murray as Managing Director for Mid Market in London and the South East. Bringing over 20 years of commercial banking experience from institutions including HSBC UK, Murray will lead a team supporting businesses with turnovers between £50 million and £500 million. The bank aims to help ambitious firms overcome growth barriers, secure investment, and expand internationally across various sectors.",
+    "content_ta": "லண்டன் மற்றும் தென்கிழக்கு பிராந்தியத்தின் மிட் மார்க்கெட் நிர்வாக இயக்குநராக Laura Murray-ஐ Lloyds நியமித்துள்ளது. HSBC UK உள்ளிட்ட நிறுவனங்களில் 20 ஆண்டுகளுக்கு மேல் வணிக வங்கி அனுபவம் கொண்ட இவர், £50 மில்லியன் முதல் £500 மில்லியன் வரை வருவாய் ஈட்டும் வணிகங்களை ஆதரிக்கும் குழுவை வழிநடத்துவார். லட்சிய நிறுவனங்களின் வளர்ச்சித் தடைகளை நீக்கி, முதலீடுகளைப் பெற்றுத் தருவதே வங்கியின் நோக்கமாகும்.",
+    "slug": "lloyds-appoints-mid-market-managing-director-for-london-and-the-south-east"
+  },
+  {
+    "id": "109dc94f73686961",
+    "title": "ACI Worldwide and Aevi Partner to Unify In-Store and Online Payment Orchestration for Retailers Expanding Across Europe",
+    "summary": "ACI Worldwide, an original innovator in global payments technology, today announced a partnership with Aevi, an independent, open, cloud-native in-person payment orchestration platform, focused on retailers that run separate payment setups for their stores and websites, often assembled country by country as they expand. The companies plan to connect Aevi’s in-person payment orchestration with ACI’s omni-commerce orchestration platform, starting in continental Europe, so those retailers can use one omni-token to recognize the same customer across channels and, on the same point-of-sale system, add new countries through a single integration.\nStored payment credentials that work across web, mobile app and store topped the list of purchase and payment experiences in ACI’s Connected Payments: One Customer, Every Channel research, chosen by 73% of 102 payment operations leaders at US and UK retail organizations.\nMany European markets still come with their own in-store requirements. Entering one can mean connecting local acquirers, certifying terminals and, in some countries, supporting a domestic card scheme before the first in-store payment. The European Central Bank’s report on card schemes and processors found nine national card schemes active in the EU, each operating in a single member state.\nAevi’s cloud platform sits between a retailer’s in-store and unattended devices and its acquirers and processors, and connects them through one integration without tying the retailer to a single device maker or acquirer. It runs card terminals, Android smart terminals and unattended devices at fuel pumps, kiosks, parking machines and EV chargers, and it orchestrates more than 270,000 connected endpoints, according to Aevi. A retailer that expands into a new country on the same point-of-sale system keeps the same integration and the same in-store payment app, and where a country is new to Aevi, Aevi takes on the certification work.\nACI’s ecommerce orchestration, omni-tokens, fraud management, payments optimization and analytics cover the online and mobile app side. The integration is designed so transaction data from the store flows into ACI’s platform and is reported together with the retailer’s online payments, giving the retailer one view of how customers pay across its stores, website and app. The same data can inform fraud, operations and conversion decisions across channels. Richer payments performance data across all channels was the orchestration benefit selected most often, at 47%, in The Revenue Hidden in Plain Sight, a separate ACI study of 203 payments professionals at 148 retailers in 18 markets.\n“A retailer usually knows what its online customers prefer. When that same customer pays at a store checkout, the retailer often can’t tell it’s the same person,” said Adriana Iordan, SVP, Product Management and Payment Intelligence at ACI Worldwide. “In Europe, store payments are often set up country by country on separate systems, and the store data rarely meets the online data. Our plan with Aevi is to put store payments on the same omni-token and into the same ACI platform as online, so a retailer can recognize one customer at the checkout and in the app and see how they pay across both. Retailers growing across Europe pick their partners in every market. Our job is to make those partners work better together.”\nThe partnership is aimed at international retailers, grocers and fuel and mobility operators, including US and UK brands expanding into continental Europe. Aevi already has pre-built integrations for the major European markets, covering store checkouts, fuel pumps and other unattended devices, and the partners plan to extend the joint offering beyond Europe as demand builds. Retailers at NRF 2027: Retail’s Big Show in New York can meet the ACI and Aevi teams at booth #3457.\n“Large retailers want local processing and a free choice of technology in every market they enter, and in-store payments in Europe were never set up to make that easy,” said Sierra McMillen, Head of Partnerships at Aevi. “We built Aevi to give them that choice, open to any terminal and any acquirer and run from one cloud platform. What retailers keep asking us for is a way to connect their stores to their online payments and data, and that is what we are building with ACI. Together we want to give retailers one way of running payments, full use of their data, and the freedom to grow into new markets.”\nNoYesPayments07 Dec, 2026",
+    "hasSummary": true,
+    "link": "https://financialit.net/news/payments/aci-worldwide-and-aevi-partner-unify-store-and-online-payment-orchestration-retailers",
+    "source": "Financial IT",
+    "tags": [
+      "ACI Worldwide",
+      "Aevi",
+      "Europe",
+      "United States",
+      "United Kingdom"
+    ],
+    "origin": "rss",
+    "pubDate": "2026-12-07T09:08:11.000Z",
+    "fetchedAt": "2026-12-07T12:01:34.545Z",
+    "isDuplicateOf": null,
+    "content": "ACI Worldwide and Aevi have announced a partnership to unify in-store and online payment orchestration for retailers expanding across Europe. The collaboration connects Aevi's cloud-native in-person payment platform with ACI's omni-commerce orchestration platform. This integration aims to help retailers use a single omni-token to recognize customers across channels, streamline cross-border expansion, and combine transaction data from physical stores and digital platforms into one view.",
+    "content_ta": "ஐரோப்பிய நாடுகளில் விரிவடைந்து வரும் சில்லறை வர்த்தகர்களுக்காக ஸ்டோர் மற்றும் ஆன்லைன் கட்டண முறைகளை ஒருங்கிணைக்க ACI Worldwide மற்றும் Aevi நிறுவனங்கள் கூட்டமைப்பை அறிவித்துள்ளன. Aevi-யின் கிளவுட் அடிப்படையிலான நேரடி கட்டண தளத்தை ACI-யின் சர்வகால் வணிக மேலாண்மை தளத்துடன் இணைப்பதன் மூலம், வாடிக்கையாளர்களை ஒரே டோக்கன் மூலம் அடையாளம் காணவும், எல்லை தாண்டிய விரிவாக்கத்தை எளிதாக்கவும் இந்த ஒருங்கிணைப்பு உதவுகிறது.",
+    "slug": "aci-worldwide-and-aevi-partner-to-unify-in-store-and-online-payment-orchestration-for-retailers"
+  },
+  {
     "id": "7f2f00687727baee",
     "slug": "samsung-raises-dram-prices-by-20-in-q4-matching-q3-increase",
     "title": "Samsung raises DRAM prices by 20% in Q4, matching Q3 increase",
@@ -142,701 +770,5 @@
     "origin": "rss",
     "hasContent": true,
     "pubDate": "2026-12-07T08:05:02.000Z"
-  },
-  {
-    "id": "e2c0902762cdac1f",
-    "slug": "rapper-lil-pump-is-suddenly-bitcoin-btc-cryptography-expert",
-    "title": "Rapper Lil Pump Is Suddenly Bitcoin (BTC) Cryptography Expert",
-    "tags": [
-      "Bitcoin",
-      "Lil Pump",
-      "Satoshi Nakamoto"
-    ],
-    "source": "U.Today",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-07T08:05:00.000Z"
-  },
-  {
-    "id": "daa4d0a617c92c5d",
-    "title": "Crypto Regulations in South Korea 2026",
-    "summary": "The post Crypto Regulations in South Korea 2026 appeared first on Coinpedia Fintech News\nSouth Korea made major changes to its crypto rules in 2026, bringing exchanges, companies, and cross-border Bitcoin transfers under tighter government control. A major Bithumb error involving more than 600,000 BTC exposed serious safety problems at local exchanges, while new rules gave authorities more power to monitor crypto moving overseas. The country also proposed allowing banks …",
-    "hasSummary": true,
-    "link": "https://coinpedia.org/cryptocurrency-regulation/cryptocurrency-regulation-in-south-korea/",
-    "source": "Coinpedia",
-    "tags": [
-      "South Korea",
-      "Bitcoin",
-      "Bithumb"
-    ],
-    "origin": "rss",
-    "pubDate": "2026-12-07T08:00:51.000Z",
-    "fetchedAt": "2026-12-07T09:01:38.696Z",
-    "isDuplicateOf": null,
-    "content": "South Korea introduced major changes to its cryptocurrency regulations in 2026, implementing tighter government oversight on exchanges, companies, and cross-border Bitcoin transfers. A significant Bithumb error involving a large amount of Bitcoin highlighted security vulnerabilities at local platforms. Additionally, new regulations granted authorities increased powers to monitor overseas cryptocurrency movements, and the country proposed allowing banks to participate in the sector.",
-    "content_ta": "தென் கொரியா 2026 ஆம் ஆண்டில் தனது கிரிப்டோகரன்சி ஒழுங்குமுறைகளில் முக்கிய மாற்றங்களை அறிமுகப்படுத்தியது. இது எக்ஸ்சேஞ்சுகள், நிறுவனங்கள் மற்றும் நாடுகடந்த Bitcoin பரிமாற்றங்கள் மீது கடுமையான அரசாங்கக் கண்காணிப்பைக் கொண்டுவந்துள்ளது. Bithumb-ல் ஏற்பட்ட ஒரு பெரிய பிழை உள்ளூர் தளங்களின் பாதுகாப்பு குறைபாடுகளை வெளிச்சம் போட்டுக் காட்டியது. கூடுதலாக, வெளிநாட்டு கிரிப்டோகரன்சி நடமாட்டங்களைக் கண்காணிக்க அதிகாரிகளுக்கு புதிய விதிகள் கூடுதல் அதிகாரங்களை வழங்கின.",
-    "slug": "crypto-regulations-in-south-korea-2026"
-  },
-  {
-    "id": "1e68e0a70b29c17e",
-    "slug": "12m-bitcoin-in-loss-why-btc-s-capitulation-may-not-be-over",
-    "title": "12M Bitcoin in loss – Why BTC’s capitulation may not be over",
-    "tags": [
-      "Bitcoin"
-    ],
-    "source": "AMBCrypto",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-07T08:00:07.000Z"
-  },
-  {
-    "id": "adc5b8c42620c5b4",
-    "slug": "hong-kong-monetary-authority-to-hold-weekly-rmb-tenders-from-december-23",
-    "title": "Hong Kong Monetary Authority to hold weekly RMB tenders from December 23",
-    "tags": [
-      "Hong Kong Monetary Authority",
-      "Hong Kong"
-    ],
-    "source": "CryptoBriefing",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-07T07:56:51.000Z"
-  },
-  {
-    "id": "22f8f4301701ec9b",
-    "slug": "x1-ecochain-raises-1-1m-in-seed-funding-to-accelerate-its-decentralized-infrastructure",
-    "title": "X1 EcoChain Raises $1.1M in Seed Funding to Accelerate Its Decentralized Infrastructure",
-    "tags": [
-      "X1 EcoChain",
-      "Quantix Capital",
-      "Evolution DAO",
-      "Oddiyana Ventures"
-    ],
-    "source": "BeInCrypto",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-07T07:40:09.000Z"
-  },
-  {
-    "id": "37709510a69af9c7",
-    "slug": "bitcoin-etfs-saw-second-worst-week-in-history",
-    "title": "Bitcoin ETFs Saw Second-Worst Week in History",
-    "tags": [
-      "Bitcoin"
-    ],
-    "source": "CryptoPotato",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-07T07:35:38.000Z"
-  },
-  {
-    "id": "30ae8396af5739df",
-    "slug": "remixpoint-adds-127-5-bitcoin-to-treasury-in-1b-purchase",
-    "title": "Remixpoint adds 127.5 Bitcoin to treasury in ¥1B purchase",
-    "tags": [
-      "Remixpoint",
-      "Bitcoin"
-    ],
-    "source": "CryptoBriefing",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-07T07:10:50.000Z"
-  },
-  {
-    "id": "265ef6a937ed83d7",
-    "title": "SNDK Stock Ranking 2027: Growth Outlook",
-    "summary": "The post SNDK Stock Ranking 2027: Growth Outlook appeared first on Coinpedia Fintech News\nSandisk ($SNDK) is attracting attention as its contracted revenue and long-term storage agreements highlight significant business commitments. The company has $93.9 billion in signed long-term storage agreements at minimum contract pricing, with $88.9 billion in remaining contracted revenue as of October 2. It also announced $16.5 billion in financial guarantees in August, supported by eight …",
-    "hasSummary": true,
-    "link": "https://coinpedia.org/crypto-live-news/sndk-stock-ranking-2027-growth-outlook/",
-    "source": "Coinpedia",
-    "tags": [
-      "Sandisk"
-    ],
-    "origin": "rss",
-    "pubDate": "2026-12-07T07:00:59.000Z",
-    "fetchedAt": "2026-12-07T09:01:38.696Z",
-    "isDuplicateOf": null,
-    "content": "Sandisk stock is drawing attention due to its strong growth outlook and major business commitments. The company has secured significant long-term storage agreements and remaining contracted revenue, highlighting solid financial backing and ongoing market interest.",
-    "content_ta": "Sandisk-யின் பங்கு அதன் வலிமையான வளர்ச்சி நோக்குநிலை மற்றும் முக்கிய வணிக ஒப்பந்தங்கள் காரணமாக கவனத்தை ஈர்த்து வருகிறது. இந்நிறுவனம் குறிப்பிடத்தக்க நீண்டகால சேமிப்பு ஒப்பந்தங்களையும் மீதமுள்ள ஒப்பந்த வருவாயையும் பெற்றுள்ளது, இது உறுதியான நிதி ஆதரவையும் சந்தையின் தொடர்ச்சியான ஆர்வத்தையும் காட்டுகிறது.",
-    "slug": "sndk-stock-ranking-2027-growth-outlook"
-  },
-  {
-    "id": "e145f89fc3862e96",
-    "slug": "samsung-reportedly-shelves-plans-to-enter-sic-and-gan-power-chip-markets",
-    "title": "Samsung reportedly shelves plans to enter SiC and GaN power chip markets",
-    "tags": [
-      "Samsung"
-    ],
-    "source": "CryptoBriefing",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-07T06:52:31.000Z"
-  },
-  {
-    "id": "78349ec78b200cb9",
-    "title": "Aztec open sources Oxide to add a TEE safety net for onchain privacy",
-    "summary": "Aztec's open-sourcing of Oxide highlights a shift towards enhanced security in blockchain privacy, balancing cryptographic and hardware trust.\nThe post Aztec open sources Oxide to add a TEE safety net for onchain privacy appeared first on Crypto Briefing.",
-    "hasSummary": true,
-    "link": "https://cryptobriefing.com/aztec-open-sources-oxide-privacy-protocol/",
-    "source": "CryptoBriefing",
-    "tags": [
-      "Aztec",
-      "Oxide"
-    ],
-    "origin": "rss",
-    "pubDate": "2026-12-07T06:40:08.000Z",
-    "fetchedAt": "2026-12-07T09:01:38.696Z",
-    "isDuplicateOf": null,
-    "content": "Aztec has open-sourced Oxide to introduce a Trusted Execution Environment safety net designed to enhance onchain privacy. This move marks a significant development in blockchain security by combining cryptographic protocols with hardware-based trust mechanisms, helping to secure decentralized transactions.",
-    "content_ta": "Aztec நிறுவனம் ஆன்கெயின் பிரைவசியை மேம்படுத்தும் நோக்கில் Oxide-ஐ ஓப்பன் சோர்ஸ் செய்துள்ளது. இந்த நடவடிக்கை கிரிப்டோகிராஃபிக் மற்றும் ஹார்டுவேர் நம்பிக்கையை இணைப்பதன் மூலம் பிளாக்செயின் பாதுகாப்பில் ஒரு முக்கியமான மாற்றத்தைக் குறிக்கிறது.",
-    "slug": "aztec-open-sources-oxide-to-add-a-tee-safety-net-for-onchain-privacy"
-  },
-  {
-    "id": "aa8b1c38ff79beb6",
-    "slug": "bitcoin-holders-ramp-up-quantum-defenses-galaxy-digital-says",
-    "title": "Bitcoin Holders Ramp Up Quantum Defenses, Galaxy Digital Says",
-    "tags": [
-      "Bitcoin",
-      "Galaxy Digital"
-    ],
-    "source": "U.Today",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-07T06:35:28.000Z"
-  },
-  {
-    "id": "9b10fd342629320d",
-    "title": "Indian rupee gains as Fed rate hike expectations cool",
-    "summary": "The rupee's gain amid cooling Fed hike expectations may signal shifting global economic dynamics and influence future monetary policies.\nThe post Indian rupee gains as Fed rate hike expectations cool appeared first on Crypto Briefing.",
-    "hasSummary": true,
-    "link": "https://cryptobriefing.com/indian-rupee-gains-as-fed-rate-hike-expectations-cool/",
-    "source": "CryptoBriefing",
-    "tags": [
-      "India",
-      "United States"
-    ],
-    "origin": "rss",
-    "pubDate": "2026-12-07T06:22:30.000Z",
-    "fetchedAt": "2026-12-07T09:01:38.696Z",
-    "isDuplicateOf": null,
-    "content": "The Indian rupee recently strengthened against the US dollar as expectations for further Federal Reserve interest rate hikes began to cool. This shift in global economic sentiment influenced regional currency markets, reflecting changing investor outlooks on future monetary policy decisions.",
-    "content_ta": "Fed-ன் வட்டி உயர்வு குறித்த எதிர்பார்ப்புகள் தணிந்ததை அடுத்து, Indian rupee மதிப்பு உயர்ந்தது. உலகளாவிய பொருளாதார மாற்றங்கள் மற்றும் எதிர்கால நாணய கொள்கைகள் குறித்த முதலீட்டாளர்களின் பார்வையை இந்த நகர்வு பிரதிபலிக்கிறது.",
-    "slug": "indian-rupee-gains-as-fed-rate-hike-expectations-cool"
-  },
-  {
-    "id": "c7342dac6d0a36b7",
-    "title": "Rupee, bond yields to react to Fed rate decision and portfolio flows",
-    "summary": "The Fed's rate decision could shift global financial dynamics, impacting India's borrowing costs, currency stability, and investment flows.\nThe post Rupee, bond yields to react to Fed rate decision and portfolio flows appeared first on Crypto Briefing.",
-    "hasSummary": true,
-    "link": "https://cryptobriefing.com/rupee-bond-yields-to-react-to-fed-rate-decision-and-portfolio-flows/",
-    "source": "CryptoBriefing",
-    "tags": [],
-    "origin": "rss",
-    "pubDate": "2026-12-07T06:15:28.000Z",
-    "fetchedAt": "2026-12-07T09:01:38.696Z",
-    "isDuplicateOf": null,
-    "content": null,
-    "slug": "rupee-bond-yields-to-react-to-fed-rate-decision-and-portfolio-flows"
-  },
-  {
-    "id": "8688edbf62bb07e4",
-    "title": "Singulus Technologies could rise 249% on SpaceX solar deal, Deutsche Bank says",
-    "summary": "Singulus Technologies' SpaceX deal highlights the strategic importance of non-Chinese suppliers amid geopolitical tensions, potentially reshaping market dynamics.\nThe post Singulus Technologies could rise 249% on SpaceX solar deal, Deutsche Bank says appeared first on Crypto Briefing.",
-    "hasSummary": true,
-    "link": "https://cryptobriefing.com/singulus-technologies-spacex-solar-deutsche-bank/",
-    "source": "CryptoBriefing",
-    "tags": [
-      "Singulus Technologies",
-      "SpaceX",
-      "Deutsche Bank",
-      "China"
-    ],
-    "origin": "rss",
-    "pubDate": "2026-12-07T06:11:38.000Z",
-    "fetchedAt": "2026-12-07T09:01:38.696Z",
-    "isDuplicateOf": null,
-    "content": "Deutsche Bank reports that Singulus Technologies could see a significant rise following a solar deal with SpaceX. This agreement underscores the growing strategic value of non-Chinese suppliers in the current geopolitical climate, which may lead to broader shifts in market dynamics across the industry.",
-    "content_ta": "Deutsche Bank-ன் கூற்றுப்படி, SpaceX நிறுவனத்துடனான சோலார் ஒப்பந்தத்தால் Singulus Technologies நிறுவனத்தின் பங்கு மதிப்பு உயர்வதற்கான வாய்ப்புள்ளது. இந்த ஒப்பந்தமானது தற்போதைய புவிசார் அரசியல் சூழலில் சீனா அல்லாத சப்ளையர்களின் முக்கியத்துவத்தை எடுத்துக்காட்டுகிறது.",
-    "slug": "singulus-technologies-could-rise-249-on-spacex-solar-deal-deutsche-bank-says"
-  },
-  {
-    "id": "14c43699fc09ba5f",
-    "title": "Droplinked launches cross-border trade finance on Avalanche",
-    "summary": "Droplinked's initiative could revolutionize SME financing by enhancing cross-border trust and asset verification, potentially boosting global trade.\nThe post Droplinked launches cross-border trade finance on Avalanche appeared first on Crypto Briefing.",
-    "hasSummary": true,
-    "link": "https://cryptobriefing.com/droplinked-cross-border-trade-finance-avalanche/",
-    "source": "CryptoBriefing",
-    "tags": [
-      "Droplinked",
-      "Avalanche"
-    ],
-    "origin": "rss",
-    "pubDate": "2026-12-07T06:04:28.000Z",
-    "fetchedAt": "2026-12-07T09:01:38.696Z",
-    "isDuplicateOf": null,
-    "content": "Droplinked has launched cross-border trade finance on the Avalanche blockchain. This initiative aims to transform SME financing by improving cross-border trust and asset verification. By leveraging blockchain technology, the platform has the potential to significantly boost global trade efficiency and security for businesses worldwide.",
-    "content_ta": "Avalanche பு록செயினில் Droplinked நிறுவனம் எல்லை தாண்டிய வர்த்தக நிதியுதவியை அறிமுகப்படுத்தியுள்ளது. SME நிதியுதவியை மேம்படுத்துதல், எல்லை தாண்டிய நம்பகத்தன்மை மற்றும் சொத்து சரிபார்ப்பை அதிகரிப்பது போன்றவற்றை இந்த முயற்சி நோக்கமாகக் கொண்டுள்ளது. பிளாக்செயின் தொழில்நுட்பத்தைப் பயன்படுத்துவதன் மூலம், உலகளாவிய வர்த்தக செயல்திறனை இது உயர்த்தக்கூடும்.",
-    "slug": "droplinked-launches-cross-border-trade-finance-on-avalanche"
-  },
-  {
-    "id": "d3f5428c2184210d",
-    "slug": "tornado-cash-leads-27-million-in-net-outflows-after-ethereum-warning",
-    "title": "Tornado Cash Leads $27 Million in Net Outflows After Ethereum Warning",
-    "tags": [
-      "Ethereum",
-      "Tornado Cash",
-      "Railgun"
-    ],
-    "source": "Bitcoinist",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-07T05:45:18.000Z"
-  },
-  {
-    "id": "9ddc1fa8fb3bf265",
-    "slug": "moody-s-mark-zandi-warns-of-a-serious-mistake-ahead-of-an-expected-fed-hike",
-    "title": "Moody's Mark Zandi Warns of a “Serious Mistake” Ahead of an Expected Fed Hike",
-    "tags": [
-      "Moody's Analytics",
-      "Federal Reserve",
-      "Bitcoin",
-      "Mark Zandi"
-    ],
-    "source": "BeInCrypto",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-07T05:37:55.000Z"
-  },
-  {
-    "id": "e56de7ced2797006",
-    "slug": "dormant-bitcoin-is-waking-up-but-only-9-7-has-reached-exchanges",
-    "title": "Dormant Bitcoin Is Waking Up, but Only 9.7% Has Reached Exchanges",
-    "tags": [
-      "Bitcoin",
-      "Kairos"
-    ],
-    "source": "BeInCrypto",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-07T05:37:33.000Z"
-  },
-  {
-    "id": "c45f74657ff88fcf",
-    "slug": "ethereum-accelerates-shift-to-quantum-resistant-security-vitalik-buterin-says",
-    "title": "Ethereum accelerates shift to quantum-resistant security, Vitalik Buterin says",
-    "tags": [
-      "Ethereum",
-      "Vitalik Buterin"
-    ],
-    "source": "CryptoBriefing",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-07T05:33:45.000Z"
-  },
-  {
-    "id": "e0db1d0ec7c04d24",
-    "slug": "bitcoin-jumps-2-after-steepest-weekly-slide-since-three-arrows-collapse",
-    "title": "Bitcoin jumps 2% after steepest weekly slide since Three Arrows' collapse",
-    "tags": [
-      "Bitcoin",
-      "Three Arrows"
-    ],
-    "source": "CoinDesk",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-07T05:27:16.000Z"
-  },
-  {
-    "id": "10315c3037bd9c46",
-    "slug": "u-k-highstreet-lender-lloyds-bank-joins-the-fca-s-crypto-asset-register",
-    "title": "U.K. Highstreet lender Lloyds Bank joins the FCA’s crypto asset register",
-    "tags": [
-      "Lloyds Bank",
-      "FCA",
-      "United Kingdom"
-    ],
-    "source": "CoinDesk",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-07T05:15:43.000Z"
-  },
-  {
-    "id": "2c107148ba70e6e7",
-    "slug": "ai-finds-a-sub-n-log-n-multiplication-algorithm-but-it-only-works-at-galactic-scale",
-    "title": "AI finds a sub-n-log-n multiplication algorithm, but it only works at galactic scale",
-    "tags": [
-      "Crypto Briefing"
-    ],
-    "source": "CryptoBriefing",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-07T05:15:21.000Z"
-  },
-  {
-    "id": "327b7ec24e7abf66",
-    "slug": "wrapped-xrp-battle-coinbase-s-cbxrp-pulls-ahead-of-flare-s-fxrp-with-164m-tokens",
-    "title": "Wrapped XRP Battle: Coinbase’s cbXRP Pulls Ahead of Flare’s FXRP With 164M Tokens",
-    "tags": [
-      "Coinbase",
-      "Flare",
-      "Morpho",
-      "Base",
-      "XRP"
-    ],
-    "source": "CryptoPotato",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-07T05:15:14.000Z"
-  },
-  {
-    "id": "f14d8984c8cff51e",
-    "slug": "ai-neoclouds-to-cut-data-center-spending-by-40-through-2030-bloomberg",
-    "title": "AI neoclouds to cut data center spending by 40% through 2030: Bloomberg",
-    "tags": [
-      "Bloomberg"
-    ],
-    "source": "CryptoBriefing",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-07T05:08:49.000Z"
-  },
-  {
-    "id": "4eddc25280dcb7fc",
-    "slug": "suspected-cyberattack-disrupts-lg-electronics-halts-lg-energy-solution-factories-worldwide",
-    "title": "Suspected cyberattack disrupts LG Electronics, halts LG Energy Solution factories worldwide",
-    "tags": [
-      "LG Electronics",
-      "LG Energy Solution"
-    ],
-    "source": "CryptoBriefing",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-07T05:03:19.000Z"
-  },
-  {
-    "id": "dca772bed5e1c5da",
-    "slug": "the-fintech-times-abu-dhabi-finance-week-2026-special-edition",
-    "title": "The Fintech Times: Abu Dhabi Finance Week 2026 Special Edition",
-    "tags": [
-      "Abu Dhabi Finance Week",
-      "The Fintech Times",
-      "Abu Dhabi"
-    ],
-    "source": "The Fintech Times",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-07T05:00:00.000Z"
-  },
-  {
-    "id": "06fe33d9991ede90",
-    "slug": "credit-agricole-flags-treasury-equity-substitution-trap-as-foreign-ai-stock-buying-props-up-us",
-    "title": "Crédit Agricole Flags Treasury-Equity Substitution Trap as Foreign AI Stock Buying Props Up US Deficits",
-    "tags": [
-      "Crédit Agricole",
-      "United States"
-    ],
-    "source": "Crowdfund Insider",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-07T04:44:59.000Z"
-  },
-  {
-    "id": "a75db2103fa1ca4f",
-    "slug": "binance-moves-248-600-bitcoin-worth-11-billion-to-new-wallets-after-ai-warnings",
-    "title": "Binance moves 248,600 bitcoin, worth $11 billion, to new wallets after AI warnings",
-    "tags": [
-      "Binance",
-      "Bitcoin",
-      "Galaxy"
-    ],
-    "source": "CoinDesk",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-07T04:39:32.000Z"
-  },
-  {
-    "id": "52e5fc2d3dd615d8",
-    "slug": "oil-prices-fall-for-third-session-amid-supply-concerns-us-economic-worries",
-    "title": "Oil prices fall for third session amid supply concerns, US economic worries",
-    "tags": [
-      "United States"
-    ],
-    "source": "CryptoBriefing",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-07T04:32:32.000Z"
-  },
-  {
-    "id": "95128667c1d10e90",
-    "slug": "ucla-study-finds-coding-agents-follow-false-user-claims-about-code",
-    "title": "UCLA study finds coding agents follow false user claims about code",
-    "tags": [
-      "UCLA"
-    ],
-    "source": "CryptoBriefing",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-07T04:25:07.000Z"
-  },
-  {
-    "id": "9bb3b22eec4c4a82",
-    "slug": "forward-industries-chairman-s-mega-long-solana-stance-meets-a-53m-wallet-trail",
-    "title": "Forward Industries Chairman's “Mega Long” Solana Stance Meets a $53M Wallet Trail",
-    "tags": [
-      "Forward Industries",
-      "Kyle Samani",
-      "Solana"
-    ],
-    "source": "BeInCrypto",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-07T04:19:06.000Z"
-  },
-  {
-    "id": "e88834a36b8d8363",
-    "slug": "bitcoin-options-still-favor-downside-protection-near-47-000",
-    "title": "Bitcoin Options Still Favor Downside Protection Near $47,000",
-    "tags": [
-      "Bitcoin",
-      "Deribit",
-      "United States"
-    ],
-    "source": "NewsBTC",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-07T04:17:32.000Z"
-  },
-  {
-    "id": "0e0bf3555cb4f9fb",
-    "slug": "crypto-volatility-index-drops-from-143-bitcoin-etf-options-face-a-test",
-    "title": "Crypto Volatility Index Drops From 143. Bitcoin ETF Options Face a Test",
-    "tags": [
-      "Bitcoin",
-      "BlackRock",
-      "United States"
-    ],
-    "source": "Bitcoinist",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-07T04:13:59.000Z"
-  },
-  {
-    "id": "ba690b38500d4a91",
-    "slug": "ark-invest-joins-layerzero-s-zero-chain-as-a-genesis-validator",
-    "title": "ARK Invest joins LayerZero’s Zero chain as a genesis validator",
-    "tags": [
-      "ARK Invest",
-      "LayerZero"
-    ],
-    "source": "CryptoBriefing",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-07T04:13:47.000Z"
-  },
-  {
-    "id": "7b2c3d2584272b96",
-    "slug": "layerzero-launches-zero-mainnet-with-atlas-onchain-trading-engine",
-    "title": "LayerZero launches Zero mainnet with ATLAS onchain trading engine",
-    "tags": [
-      "LayerZero",
-      "ATLAS"
-    ],
-    "source": "CryptoBriefing",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-07T04:12:08.000Z"
-  },
-  {
-    "id": "9715a6448c8e15e7",
-    "slug": "xrp-news-today-sec-hosted-xrp-plan-is-a-public-filing-not-a-government-proposal",
-    "title": "XRP News Today: SEC-Hosted XRP Plan Is a Public Filing, Not a Government Proposal",
-    "tags": [
-      "XRP",
-      "SEC",
-      "United States"
-    ],
-    "source": "Coinpedia",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-07T04:10:33.000Z"
-  },
-  {
-    "id": "1fd93c063fc78255",
-    "slug": "tesla-and-gm-battery-supplier-lg-energy-shuts-all-factories-after-hack",
-    "title": "Tesla And GM Battery Supplier LG Energy Shuts All Factories After Hack",
-    "tags": [
-      "LG Energy Solution",
-      "Tesla",
-      "GM",
-      "South Korea"
-    ],
-    "source": "Coinpedia",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-07T03:58:18.000Z"
-  },
-  {
-    "id": "89ffe3760afe158b",
-    "slug": "bb84-launches-qaddress-a-quantum-resistant-address-system-for-solana",
-    "title": "BB84 launches QAddress, a quantum-resistant address system for Solana",
-    "tags": [
-      "BB84",
-      "Solana",
-      "QAddress"
-    ],
-    "source": "CryptoBriefing",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-07T03:15:40.000Z"
-  },
-  {
-    "id": "4b15cfb53911048d",
-    "slug": "goldman-sachs-sees-limited-impact-from-us-remote-access-chip-curbs-on-china",
-    "title": "Goldman Sachs sees limited impact from US remote-access chip curbs on China",
-    "tags": [
-      "Goldman Sachs",
-      "United States",
-      "China"
-    ],
-    "source": "CryptoBriefing",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-07T03:13:29.000Z"
-  },
-  {
-    "id": "481ecaba37df5775",
-    "slug": "us-expands-chip-export-restrictions-to-brazil-indonesia-taiwan-may-align",
-    "title": "US expands chip export restrictions to Brazil, Indonesia; Taiwan may align",
-    "tags": [
-      "United States",
-      "Brazil",
-      "Indonesia",
-      "Taiwan"
-    ],
-    "source": "CryptoBriefing",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-07T03:11:07.000Z"
-  },
-  {
-    "id": "1a40937c29bca6f9",
-    "slug": "us-government-wants-oversight-of-ai-cryptography-work-altman-says",
-    "title": "US government wants oversight of AI cryptography work, Altman says",
-    "tags": [
-      "OpenAI",
-      "Sam Altman",
-      "United States"
-    ],
-    "source": "CryptoBriefing",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-07T02:59:17.000Z"
-  },
-  {
-    "id": "0a1f140aaa2c87e0",
-    "slug": "taiwan-joins-us-probe-into-ai-servers-allegedly-rerouted-to-china",
-    "title": "Taiwan joins US probe into AI servers allegedly rerouted to China",
-    "tags": [
-      "Taiwan",
-      "United States",
-      "China"
-    ],
-    "source": "CryptoBriefing",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-07T02:24:32.000Z"
-  },
-  {
-    "id": "e5f7ca39d76deb88",
-    "slug": "binance-moves-15b-in-bitcoin-to-new-segwit-addresses",
-    "title": "Binance moves $15B in Bitcoin to new SegWit addresses",
-    "tags": [
-      "Binance",
-      "Bitcoin"
-    ],
-    "source": "CryptoBriefing",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-07T02:15:00.000Z"
-  },
-  {
-    "id": "1a3b8ab08d22bd1e",
-    "slug": "doge-makes-payment-codes-mandatory-musk-claims-100-200-billion-in-annual-savings",
-    "title": "DOGE makes payment codes mandatory, Musk claims $100–$200 billion in annual savings",
-    "tags": [
-      "Elon Musk",
-      "United States"
-    ],
-    "source": "CryptoBriefing",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-07T02:10:48.000Z"
-  },
-  {
-    "id": "08834d9bfbd05222",
-    "slug": "openai-and-anthropic-set-2027-deadline-for-post-quantum-cryptography-shift",
-    "title": "OpenAI and Anthropic set 2027 deadline for post-quantum cryptography shift",
-    "tags": [
-      "OpenAI",
-      "Anthropic"
-    ],
-    "source": "CryptoBriefing",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-07T02:07:35.000Z"
-  },
-  {
-    "id": "2257d4c229fba3f1",
-    "slug": "softbank-credit-risk-highest-since-2009-amid-openai-revenue-concerns",
-    "title": "SoftBank credit risk highest since 2009 amid OpenAI revenue concerns",
-    "tags": [
-      "SoftBank",
-      "OpenAI"
-    ],
-    "source": "CryptoBriefing",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-07T02:00:34.000Z"
-  },
-  {
-    "id": "e3f92922fd4e7c05",
-    "slug": "new-york-times-shuts-down-apis-after-content-scraping-suits",
-    "title": "New York Times Shuts Down APIs After Content Scraping Suits",
-    "tags": [
-      "The New York Times"
-    ],
-    "source": "PYMNTS",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-07T01:40:45.000Z"
-  },
-  {
-    "id": "ef019b33e3a3eb14",
-    "slug": "doj-probes-former-megaspeed-executive-as-nvidia-faces-congressional-scrutiny",
-    "title": "DOJ probes former Megaspeed executive as Nvidia faces congressional scrutiny",
-    "tags": [
-      "Megaspeed",
-      "Nvidia",
-      "United States"
-    ],
-    "source": "CryptoBriefing",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-07T01:34:51.000Z"
-  },
-  {
-    "id": "480a7500c1d0efd2",
-    "slug": "bitcoin-breaks-below-cathie-wood-s-bottom-call-is-a-20-000-low-next",
-    "title": "Bitcoin Breaks Below Cathie Wood's Bottom Call: Is a $20,000 Low Next?",
-    "tags": [
-      "Bitcoin",
-      "Haipo Yang",
-      "Cathie Wood",
-      "BeInCrypto"
-    ],
-    "source": "BeInCrypto",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-07T01:30:00.000Z"
   }
 ]
