@@ -1,21 +1,672 @@
 [
   {
-    "id": "3e0ad360a7ba98df",
-    "title": "These Patoshi moves are probably not Satoshi",
-    "summary": "Several \"Patoshi\" coins have moved, but a close review of their nonces suggests they aren't true Patoshi or Satoshi coins.\nThe post These Patoshi moves are probably not Satoshi appeared first on Protos.",
-    "hasSummary": true,
-    "link": "https://protos.com/these-patoshi-moves-are-probably-not-satoshi/",
-    "source": "Protos",
+    "id": "10fb477867140315",
+    "slug": "the-vibe-coding-boom-has-its-first-casualties",
+    "title": "The Vibe-Coding Boom Has Its First Casualties",
+    "tags": [
+      "Mocha",
+      "Anything",
+      "Rocket"
+    ],
+    "source": "PYMNTS",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-07T20:56:11.000Z"
+  },
+  {
+    "id": "1ed4e62553634759",
+    "slug": "clavicular-might-stop-smashing-his-face-with-a-hammer-to-appear-at-bitcoin-2027",
+    "title": "Clavicular might stop smashing his face with a hammer to appear at Bitcoin 2027",
     "tags": [
       "Bitcoin"
     ],
+    "source": "Protos",
     "origin": "rss",
-    "pubDate": "2026-12-07T17:59:38.000Z",
-    "fetchedAt": "2026-12-07T18:01:34.549Z",
+    "hasContent": true,
+    "pubDate": "2026-12-07T20:55:11.000Z"
+  },
+  {
+    "id": "4ca3195db4d915e6",
+    "slug": "mara-holdings-pivots-to-ai-and-hpc-after-cutting-debt-by-1-4-billion",
+    "title": "MARA Holdings pivots to AI and HPC after cutting debt by $1.4 billion",
+    "tags": [
+      "MARA Holdings",
+      "Bitcoin"
+    ],
+    "source": "CryptoBriefing",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-07T20:54:55.000Z"
+  },
+  {
+    "id": "9692d1c61fb5d191",
+    "slug": "fujitsu-unveils-photon-architecture-promises-10x-speedup-for-llms",
+    "title": "Fujitsu unveils PHOTON architecture, promises 10x speedup for LLMs",
+    "tags": [
+      "Fujitsu"
+    ],
+    "source": "CryptoBriefing",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-07T20:54:12.000Z"
+  },
+  {
+    "id": "e61c3cf0fc3c0db6",
+    "slug": "tron-passes-418-million-accounts-as-usdt-keeps-the-network-busy",
+    "title": "TRON passes 418 million accounts as USDT keeps the network busy",
+    "tags": [
+      "TRON",
+      "USDT"
+    ],
+    "source": "CryptoBriefing",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-07T20:50:47.000Z"
+  },
+  {
+    "id": "87d147f31c3c4c44",
+    "slug": "td-cowen-says-crypto-slump-unlike-2008-financial-crisis-puts-no-pressure-on-congress-to-pass",
+    "title": "TD Cowen says crypto slump, unlike 2008 financial crisis, puts no pressure on Congress to pass Clarity Act",
+    "tags": [
+      "TD Cowen",
+      "United States"
+    ],
+    "source": "The Block",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-07T20:41:02.000Z"
+  },
+  {
+    "id": "fb33f885a43f0666",
+    "slug": "white-house-ai-approach-leaves-tech-world-uncertain",
+    "title": "White House AI Approach Leaves Tech World Uncertain",
+    "tags": [
+      "White House"
+    ],
+    "source": "PYMNTS",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-07T20:38:07.000Z"
+  },
+  {
+    "id": "c033edb9514b259e",
+    "slug": "xrpl-begins-testing-quantum-resistant-transactions-on-alphanet",
+    "title": "XRPL Begins Testing Quantum-Resistant Transactions on AlphaNet",
+    "tags": [
+      "XRP Ledger",
+      "AlphaNet"
+    ],
+    "source": "CryptoPotato",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-07T20:37:54.000Z"
+  },
+  {
+    "id": "ee7badba7ed93974",
+    "slug": "coinbase-donates-1m-to-localhost-research-to-harden-bitcoin-against-quantum-and-ai-threats",
+    "title": "Coinbase donates $1M to Localhost Research to harden Bitcoin against quantum and AI threats",
+    "tags": [],
+    "source": "CryptoBriefing",
+    "origin": "rss",
+    "hasContent": false,
+    "pubDate": "2026-12-07T20:35:43.000Z"
+  },
+  {
+    "id": "486c60bf73bee3b2",
+    "slug": "chainalysis-pays-100-million-for-blockchain-firm-gen-labs",
+    "title": "Chainalysis Pays $100 Million for Blockchain Firm Gen Labs",
+    "tags": [
+      "Chainalysis",
+      "Gen Labs",
+      "Israel"
+    ],
+    "source": "PYMNTS",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-07T20:29:54.000Z"
+  },
+  {
+    "id": "650e44538792baac",
+    "slug": "nvidia-audit-committee-member-gifted-76m-before-audit-retreat",
+    "title": "Nvidia audit committee member gifted $76M before audit retreat",
+    "tags": [
+      "Nvidia"
+    ],
+    "source": "Protos",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-07T20:23:32.000Z"
+  },
+  {
+    "id": "da38571148090e13",
+    "slug": "tower-semiconductor-raises-2028-revenue-target-to-3-6-billion",
+    "title": "Tower Semiconductor raises 2028 revenue target to $3.6 billion",
+    "tags": [
+      "Tower Semiconductor"
+    ],
+    "source": "CryptoBriefing",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-07T20:22:17.000Z"
+  },
+  {
+    "id": "2175a881177cb859",
+    "slug": "neocloud-capital-spending-forecast-cut-37-amid-regulatory-financial-concerns",
+    "title": "Neocloud capital spending forecast cut 37% amid regulatory, financial concerns",
+    "tags": [
+      "Bloomberg Intelligence",
+      "Neocloud"
+    ],
+    "source": "CryptoBriefing",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-07T20:14:57.000Z"
+  },
+  {
+    "id": "04009e3aa5df6489",
+    "slug": "mike-khouw-suggests-selling-ibit-puts-as-bitcoin-hunts-for-a-bottom",
+    "title": "Mike Khouw suggests selling IBIT puts as Bitcoin hunts for a bottom",
+    "tags": [
+      "Mike Khouw",
+      "IBIT",
+      "Bitcoin"
+    ],
+    "source": "CryptoBriefing",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-07T20:09:35.000Z"
+  },
+  {
+    "id": "274fcceb922e5c21",
+    "slug": "circle-wins-appeal-against-celacare-technologies-over-usdc-lawsuit",
+    "title": "Circle wins appeal against CelaCare Technologies over USDC lawsuit",
+    "tags": [
+      "Circle",
+      "CelaCare Technologies",
+      "USDC"
+    ],
+    "source": "CryptoBriefing",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-07T20:07:10.000Z"
+  },
+  {
+    "id": "c077885436858b1f",
+    "slug": "glia-says-reusable-authentication-will-speed-banking-ai-adoption",
+    "title": "Glia Says Reusable Authentication Will Speed Banking AI Adoption",
+    "tags": [
+      "Glia"
+    ],
+    "source": "PYMNTS",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-07T20:03:10.000Z"
+  },
+  {
+    "id": "68c1ed9ef31acfc7",
+    "slug": "solana-s-52-capitulation-and-post-quantum-roadmap-what-s-next-for-sol-s-price",
+    "title": "Solana’s $52 capitulation and post-quantum roadmap: What’s next for SOL’s price?",
+    "tags": [
+      "Solana"
+    ],
+    "source": "AMBCrypto",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-07T20:00:44.000Z"
+  },
+  {
+    "id": "9c87852f0888a482",
+    "title": "Isoptin: Low Price Visa",
+    "summary": "Looking for isoptin? Not a problem!\nhttps://jackieprovider.com/med/isoptin    \nDiscreet Package  Low Prices  24/7/365 Customer Support  100% Satisfaction Guaranteed. \norder isoptin discount free shipping price isoptin otc visa tablets buy isoptin tabs cheap drug order isoptin legally want to buy isoptin isoptin store saturday delivery delaware pharmacy isoptin fast delaware cheap isoptin durasoptin overnight delivery want to order isoptin where can i buy isoptin find isoptin no script ach pharmacy cheap isoptin generic isoptin fedex low price isoptin drugs how to order isoptin pharmacy isoptin verelan pm store can i purchase isoptin discount isoptin visa cost buy cheap discount isoptin isoptin lowest price with prescription where to order next isoptin buy cod isoptin tablet how to buy isoptin cheapest isoptin internet can i order isoptin purchase isoptin 240mg cost store generic isoptin arrhythmia fast delivery purchase isoptin tab fedex purchase isoptin cod saturday delivery how to purchase isoptin order isoptin arizona buying cheap isoptin srin philippines order isoptin no script usa buying isoptin no script maine isoptin pills cod accepted no prescription isoptin online can i buy isoptin where to buy next isoptin low price isoptin visa generic isoptin amex overnight no prescription isoptin france order isoptin online fast pennsylvania buy generic isoptin in norwich cheap isoptin prices generic isoptin overnight delivery order want to purchase isoptin effect isoptin no prescription montana where to purchase next isoptin https://simplemedrx.top/isoptin buy isoptin columbus isoptin paypal no rx washington mail order isoptin order isoptin calan florida how to buy isoptin tablets where to buy isoptin delivery isoptin cost pharmacy isoptin jcb no script isoptin pharmacyThat means if you have the flu, a headache, earache, or anything of similar nature that will most likely disappear in a couple days, don't bother going.  Depending for the range of medications they provide, online pharmacies may be divided into full-range, semi-full, popular, lifestyle, and specialized drugstores.  As with a lot of other careers, a pharmacy tech's geographic location can impact his or her earnings.  \nFrom some time it opens to some time it closes, a pharmacy team is busy.  My heart ached for the children because their doctors were only hurting them by increasing their dosages and allowing them to get so dependent on drugs.  You can place your make an online purchase from the comfort of your respective home.  \nthis author can imagine, the mosquito, to small and large birds, mammals, reptiles, and small plants like grass on the tallest Banyan.  With the recommendations of acclimation online system, the decree and non decree anesthetic and medicine is cautiously shipped to customers.  Experience speeds up salaries for pharmacists whether they stay with a similar employer or not.  \n\"(3) The Washington Post(4) commemorated the closing which has a write-up that contained slightly of Schadenfreude.  Fear not, eventually you will know exactly how to handle different forms of problems that comes about.  You should find this information somewhere within the \"Contact Us\" section in the website.  \nA reputable company for example Canada Drug Center will never divulge your personal data to anyone else.  I was paying $10 for any thirty day supply through my dog's vet's office.  A tastes people believe inside search engine results plus they do business while using online medical stores displayed about the top of the search engine result pages.  \nCornyIsoptin: Low Price VisaAdaya",
+    "hasSummary": true,
+    "link": "https://financialit.net/content/isoptin-low-price-visa",
+    "source": "Financial IT",
+    "tags": [
+      "Isoptin",
+      "Canada Drug Center"
+    ],
+    "origin": "rss",
+    "pubDate": "2026-12-07T20:00:01.000Z",
+    "fetchedAt": "2026-12-07T20:56:53.925Z",
     "isDuplicateOf": null,
-    "content": "Recent movement involving several Patoshi coins has sparked discussion in the crypto community. However, a close technical review of their nonces indicates these transactions likely do not originate from true Patoshi or Satoshi wallets. Analysts continue to monitor such historical blockchain activity closely, but current evidence suggests no connection to the creator of Bitcoin.",
-    "content_ta": "பல Patoshi காயின்களின் சமீபத்திய நகர்வுகள் கிரிப்டோ சமூகத்தில் விவாதத்தை ஏற்படுத்தியுள்ளன. இருப்பினும், அவற்றின் nonces குறித்த நெருக்கமான தொழில்நுட்ப மதிப்பீடானது, இந்தப் பரிமாற்றங்கள் உண்மையான Patoshi அல்லது Satoshi வாலெட்களிலிருந்து வந்தவை அல்ல என்பதைக் குறிக்கிறது. ஆய்வாளர்கள் இதுபோன்ற வரலாற்று ப்ளாக்செயின் நடவடிக்கைகளைத் தொடர்ந்து கண்காணித்து வருகின்றனர், ஆனால் Bitcoin-இன் உருவாக்குநருடன் எந்தத் தொடர்பும் இல்லை என்பதைத் தற்போதைய சான்றுகள்suggest செய்கின்றன.",
-    "slug": "these-patoshi-moves-are-probably-not-satoshi"
+    "content": "Online pharmacies offer various medications such as Isoptin with options for discreet shipping and low prices. These digital drugstores provide customer support and multiple payment methods. However, consumers are advised to carefully evaluate online pharmacies and their medication sources, as geographic locations and types of drugstores can influence the services and availability of healthcare products.",
+    "content_ta": "ஆன்லைன் மருந்தகங்கள் Isoptin போன்ற மருந்துகளை குறைந்த விலையில் மற்றும் ரகசிய விநியோகத்துடன் வழங்குகின்றன. இந்த டிஜிட்டல் மருந்தகங்கள் வாடிக்கையாளர் ஆதரவையும் பல்வேறு கட்டண முறைகளையும் வழங்குகின்றன. இருப்பினும், ஆன்லைன் மருந்தகங்களையும் அவற்றின் மருந்து ஆதாரங்களையும் கவனமாக மதிப்பீடு செய்யுமாறு நுகர்வோர் அறிவுறுத்தப்படுகிறார்கள்.",
+    "slug": "isoptin-low-price-visa"
+  },
+  {
+    "id": "f89a6fb4744d9294",
+    "slug": "toltiq-brings-ai-powered-deal-analysis-to-smartroom-customers",
+    "title": "ToltIQ brings AI-powered deal analysis to SmartRoom customers",
+    "tags": [
+      "ToltIQ",
+      "SmartRoom",
+      "SmartCloud"
+    ],
+    "source": "Finextra",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-07T19:58:00.000Z"
+  },
+  {
+    "id": "34a19926e3b26af8",
+    "title": "Betoptic: Want To Buy",
+    "summary": "Looking for betoptic? Not a problem!\nhttps://availablemeds.top/betoptic\nTags:\nhttps://availablemeds.top/betoptic\nPotatoes and onions make the perfect source of vitamin B6.  Another way of locating a trustworthy drug store is reading reviews on online medical shops.  Certain drugs like Coumadin have multiple drug interactions.  \nA wholesale purchase will prove very much helpful this sort of having large family.  This is the place a lot of problems are encountered however it is important to remember it's almost always never the pharmacy's fault a claim has become rejected.  It is difficult to acquire pharmacy merchant card account from a normal plastic card processor.  \nAn online pharmacy is quite a help in a embarrassing scenario like this.  Any reputable internet business puts their shopping cart software on a secure server.  This can be a common occurrence as January 1 kicks off a whole new year of pharmacy benefits and beneficiaries are located in (with minor exceptions obviously called qualifying life events or QLEs) prior to the next open enrollment season in November.  \nThe FDA doesn't endorse with its logo any websites selling drugs online � Canadian or U.  This triggered various senior medical care companies to get online pharmacy locators that enable older folks to receive their medications without having to leave their homes.  Homeopathy medicine continues to be around for most years.  \nAmandaBetoptic: Want To BuyFallon",
+    "hasSummary": true,
+    "link": "https://financialit.net/content/betoptic-want-buy",
+    "source": "Financial IT",
+    "tags": [
+      "Betoptic",
+      "Coumadin",
+      "FDA"
+    ],
+    "origin": "rss",
+    "pubDate": "2026-12-07T19:57:57.000Z",
+    "fetchedAt": "2026-12-07T20:56:53.926Z",
+    "isDuplicateOf": null,
+    "content": "Consumers looking to purchase Betoptic can find purchasing options and online medical shop resources through available web links. When buying medications online, experts recommend reading reviews and ensuring the pharmacy uses secure servers for transactions. Online pharmacies offer a convenient solution for acquiring necessary prescriptions, though patients should remain aware of potential insurance and claim processing details.",
+    "content_ta": "Betoptic வாங்க விரும்பும் நுகர்வோர் ஆன்லைன் மருத்துவ கடைகள் மற்றும் இணையதள இணைப்புகள் மூலம் மருந்துகளைப் பெறலாம். ஆன்லைனில் மருந்துகளை வாங்கும் போது, பாதுகாப்பான சர்வர்களைப் பயன்படுத்தும் நம்பகமான மருந்தகங்களை அணுகுவது அவசியமாகும். ஆன்லைன் மருந்தகங்கள் prescriptions-களை எளிதாகப் பெற உதவுகின்றன.",
+    "slug": "betoptic-want-to-buy"
+  },
+  {
+    "id": "e8152a11a4a27bae",
+    "slug": "1win-markets-to-introduce-up-to-3-000-new-prediction-events",
+    "title": "1win Markets to Introduce Up to 3,000 New Prediction Events",
+    "tags": [],
+    "source": "CryptoPotato",
+    "origin": "rss",
+    "hasContent": false,
+    "pubDate": "2026-12-07T19:56:49.000Z"
+  },
+  {
+    "id": "4be00e5d4a56d5dc",
+    "slug": "lido-says-over-700-million-in-steth-changed-hands-during-volatile-week",
+    "title": "Lido says over $700 million in stETH changed hands during volatile week",
+    "tags": [
+      "Lido",
+      "stETH"
+    ],
+    "source": "CryptoBriefing",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-07T19:53:02.000Z"
+  },
+  {
+    "id": "785c0172909f3bd0",
+    "slug": "entering-turkey-as-a-foreign-payment-or-e-money-institution-licensing-capital-and-data-rules",
+    "title": "Entering Turkey as a Foreign Payment or E-Money Institution: Licensing, Capital and Data Rules",
+    "tags": [
+      "Turkey"
+    ],
+    "source": "Finextra",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-07T19:51:20.000Z"
+  },
+  {
+    "id": "b8a2543220653d50",
+    "slug": "hyperscaler-capex-growth-to-slow-from-40-in-2027-to-single-digits-in-2028",
+    "title": "Hyperscaler capex growth to slow from 40% in 2027 to single digits in 2028",
+    "tags": [
+      "Crypto Briefing"
+    ],
+    "source": "CryptoBriefing",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-07T19:47:59.000Z"
+  },
+  {
+    "id": "6fef22769ee6fe92",
+    "slug": "goldman-sachs-says-ai-could-give-small-nations-more-influence",
+    "title": "Goldman Sachs Says AI Could Give Small Nations More Influence",
+    "tags": [
+      "Goldman Sachs"
+    ],
+    "source": "PYMNTS",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-07T19:42:47.000Z"
+  },
+  {
+    "id": "a161d34d02c0d92e",
+    "slug": "chinese-open-weight-ai-models-comply-with-harmful-requests-more-often-than-us-rivals",
+    "title": "Chinese open-weight AI models comply with harmful requests more often than US rivals",
+    "tags": [
+      "China",
+      "United States"
+    ],
+    "source": "CryptoBriefing",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-07T19:39:37.000Z"
+  },
+  {
+    "id": "6ee6ca03b4d270ec",
+    "slug": "nestle-probes-breach-as-hackers-demand-80-million-in-bitcoin-or-monero",
+    "title": "Nestlé Probes Breach as Hackers Demand $80 Million in Bitcoin or Monero",
+    "tags": [
+      "Nestlé",
+      "Bitcoin",
+      "Monero"
+    ],
+    "source": "Decrypt",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-07T19:33:43.000Z"
+  },
+  {
+    "id": "2746f5735bee93c7",
+    "slug": "bitcoin-treasury-firm-empery-digital-sells-remaining-btc-to-prioritize-ai-investments",
+    "title": "Bitcoin treasury firm Empery Digital sells remaining BTC to prioritize AI investments",
+    "tags": [
+      "Bitcoin",
+      "Empery Digital"
+    ],
+    "source": "The Block",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-07T19:33:03.000Z"
+  },
+  {
+    "id": "48a09228b6523497",
+    "slug": "bitcoin-treasury-firm-sells-28-of-its-btc-to-escape-coinbase-debt",
+    "title": "Bitcoin Treasury Firm Sells 28% of Its BTC to Escape Coinbase Debt",
+    "tags": [
+      "Bitcoin",
+      "Coinbase",
+      "Smarter Web"
+    ],
+    "source": "Bitcoinist",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-07T19:31:57.000Z"
+  },
+  {
+    "id": "ef02a7bbf3afb1a2",
+    "slug": "phantom-adds-trailing-stops-to-its-perps-trading-feature",
+    "title": "Phantom adds trailing stops to its Perps trading feature",
+    "tags": [
+      "Phantom"
+    ],
+    "source": "CryptoBriefing",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-07T19:31:50.000Z"
+  },
+  {
+    "id": "1ad73d6ef0cf9168",
+    "slug": "a-50-bitcoin-transfer-has-put-polymarket-s-20-million-satoshi-bet-in-limbo",
+    "title": "A 50 Bitcoin transfer has put Polymarket’s $20 million Satoshi bet in limbo",
+    "tags": [
+      "Bitcoin",
+      "Polymarket"
+    ],
+    "source": "CryptoSlate",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-07T19:30:16.000Z"
+  },
+  {
+    "id": "f423279003cff51c",
+    "slug": "coreweave-stock-drops-after-3b-offering-announcement-neocloud-outlook-dims",
+    "title": "CoreWeave stock drops after $3B offering announcement, neocloud outlook dims",
+    "tags": [
+      "CoreWeave"
+    ],
+    "source": "CryptoBriefing",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-07T19:29:09.000Z"
+  },
+  {
+    "id": "c7ae971ce4e497b1",
+    "slug": "gopuff-integrates-with-meta-s-muse-and-adds-warehouse",
+    "title": "Gopuff Integrates With Meta’s Muse and Adds Warehouse",
+    "tags": [
+      "Gopuff",
+      "Meta",
+      "Jersey City"
+    ],
+    "source": "PYMNTS",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-07T19:28:34.000Z"
+  },
+  {
+    "id": "a238ea49e3d414fd",
+    "slug": "fireblocks-ceo-says-ai-cryptography-fears-pose-no-issue-for-stablecoins",
+    "title": "Fireblocks CEO says AI cryptography fears pose no issue for stablecoins",
+    "tags": [
+      "Fireblocks"
+    ],
+    "source": "CryptoBriefing",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-07T19:24:04.000Z"
+  },
+  {
+    "id": "c8b3eaf1e188ea11",
+    "slug": "statement-on-the-commencement-of-overnight-trading-on-u-s-exchanges",
+    "title": "Statement on the Commencement of Overnight Trading on U.S. Exchanges",
+    "tags": [
+      "United States"
+    ],
+    "source": "Crowdfund Insider",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-07T19:23:06.000Z"
+  },
+  {
+    "id": "b7aecd2fa5895c08",
+    "slug": "grok-build-agents-now-let-whole-teams-steer-the-same-ai-coder",
+    "title": "Grok Build agents now let whole teams steer the same AI coder",
+    "tags": [
+      "Grok"
+    ],
+    "source": "CryptoBriefing",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-07T19:22:40.000Z"
+  },
+  {
+    "id": "228d97f39ecd3fc9",
+    "slug": "openai-tests-private-inference-for-customers-wary-of-sharing-data",
+    "title": "OpenAI Tests Private Inference for Customers Wary of Sharing Data",
+    "tags": [
+      "OpenAI"
+    ],
+    "source": "PYMNTS",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-07T19:15:46.000Z"
+  },
+  {
+    "id": "5b4575cae0c8fbbd",
+    "slug": "us-supreme-court-rejects-intel-and-google-challenge-to-patent-review-policy",
+    "title": "US Supreme Court rejects Intel and Google challenge to patent-review policy",
+    "tags": [
+      "Intel",
+      "Google",
+      "United States"
+    ],
+    "source": "CryptoBriefing",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-07T19:15:35.000Z"
+  },
+  {
+    "id": "c92f42eae8722967",
+    "slug": "too-early-for-supreme-court-intervention-kalshi-says-citing-cftc-rulemakings",
+    "title": "Too early for Supreme Court intervention, Kalshi says, citing CFTC rulemakings",
+    "tags": [
+      "Kalshi",
+      "CFTC",
+      "Supreme Court"
+    ],
+    "source": "CoinDesk",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-07T19:09:10.000Z"
+  },
+  {
+    "id": "dd354c5db7215726",
+    "slug": "bitwise-ceo-hunter-horsley-publishes-bitcoin-etf-wallet-addresses",
+    "title": "Bitwise CEO Hunter Horsley publishes Bitcoin ETF wallet addresses",
+    "tags": [
+      "Bitwise",
+      "Hunter Horsley",
+      "Bitcoin"
+    ],
+    "source": "CryptoBriefing",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-07T19:08:03.000Z"
+  },
+  {
+    "id": "50a5cfd371974c8a",
+    "slug": "inkling-2-small-posts-lowest-harmful-compliance-rate-on-arena-safety-leaderboard",
+    "title": "Inkling 2 Small posts lowest harmful compliance rate on Arena Safety Leaderboard",
+    "tags": [
+      "Arena Safety Leaderboard",
+      "Inkling 2 Small"
+    ],
+    "source": "CryptoBriefing",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-07T18:59:09.000Z"
+  },
+  {
+    "id": "082c3389ff9cfbbd",
+    "slug": "why-amd-stock-fell-today-alongside-nvidia-and-other-ai-chip-names",
+    "title": "Why AMD stock fell today alongside Nvidia and other AI chip names",
+    "tags": [
+      "AMD",
+      "Nvidia"
+    ],
+    "source": "CryptoBriefing",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-07T18:58:19.000Z"
+  },
+  {
+    "id": "cc159f7fcb28c659",
+    "slug": "metro-bank-business-customers-shut-out-of-accounts-for-several-days",
+    "title": "Metro Bank business customers shut out of accounts for several days",
+    "tags": [
+      "Metro Bank"
+    ],
+    "source": "Finextra",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-07T18:54:00.000Z"
+  },
+  {
+    "id": "3cf10e1315792ee3",
+    "slug": "doordash-expands-drone-delivery-partnership-with-wing",
+    "title": "DoorDash Expands Drone Delivery Partnership With Wing",
+    "tags": [
+      "DoorDash",
+      "Wing",
+      "Google",
+      "United States"
+    ],
+    "source": "PYMNTS",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-07T18:44:35.000Z"
+  },
+  {
+    "id": "56a4e6243008d948",
+    "slug": "draper-rumors-of-bitcoin-s-death-are-greatly-exaggerated",
+    "title": "Draper: 'Rumors of Bitcoin’s Death Are Greatly Exaggerated'",
+    "tags": [
+      "Bitcoin",
+      "Deutsche Bank",
+      "Draper"
+    ],
+    "source": "U.Today",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-07T18:43:42.000Z"
+  },
+  {
+    "id": "10ec610ebf7e2ffa",
+    "slug": "defi-development-extends-solana-buying-streak-to-13-weeks-as-dfdv-shares-fall",
+    "title": "DeFi Development extends Solana buying streak to 13 weeks as DFDV shares fall",
+    "tags": [
+      "DeFi Development",
+      "Solana",
+      "DFDV"
+    ],
+    "source": "The Block",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-07T18:40:03.000Z"
+  },
+  {
+    "id": "6b3449cb1797a1f4",
+    "slug": "cz-urges-clear-quantum-security-deadlines-warns-of-short-term-disruption",
+    "title": "CZ urges clear quantum security deadlines, warns of short-term disruption",
+    "tags": [
+      "Binance",
+      "CZ"
+    ],
+    "source": "Cointelegraph",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-07T18:29:37.000Z"
+  },
+  {
+    "id": "25145e350f3ca206",
+    "slug": "how-cz-handled-bitcoin-s-37-crash-as-willy-woo-and-kiyosaki-ran-for-the-exits",
+    "title": "How CZ Handled Bitcoin's 37% Crash as Willy Woo and Kiyosaki Ran for the Exits",
+    "tags": [
+      "Bitcoin",
+      "CZ",
+      "Willy Woo",
+      "Kiyosaki",
+      "Binance"
+    ],
+    "source": "BeInCrypto",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-07T18:26:40.000Z"
+  },
+  {
+    "id": "1c808212da3fbf95",
+    "slug": "the-race-to-break-bitcoin-s-cryptography-now-has-a-real-time-leaderboard",
+    "title": "The race to break Bitcoin’s cryptography now has a real time leaderboard",
+    "tags": [
+      "Bitcoin"
+    ],
+    "source": "CryptoSlate",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-07T18:25:59.000Z"
+  },
+  {
+    "id": "d90c12ab3a380428",
+    "slug": "quantum-safe-bitcoin-payments-now-cost-about-1-down-from-as-much-as-200",
+    "title": "Quantum-safe bitcoin payments now cost about $1, down from as much as $200",
+    "tags": [
+      "Espresso Systems",
+      "Bitcoin"
+    ],
+    "source": "CoinDesk",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-07T18:23:11.000Z"
+  },
+  {
+    "id": "3e0ad360a7ba98df",
+    "slug": "these-patoshi-moves-are-probably-not-satoshi",
+    "title": "These Patoshi moves are probably not Satoshi",
+    "tags": [
+      "Bitcoin"
+    ],
+    "source": "Protos",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-07T17:59:38.000Z"
   },
   {
     "id": "bed8d02cff6c8be3",
@@ -127,644 +778,5 @@
     "origin": "rss",
     "hasContent": true,
     "pubDate": "2026-12-07T17:34:54.000Z"
-  },
-  {
-    "id": "ccb23af7b7f0fadb",
-    "slug": "applied-digital-proposes-1-49-billion-senior-secured-note-offering",
-    "title": "Applied Digital proposes $1.49 billion senior secured note offering",
-    "tags": [
-      "Applied Digital"
-    ],
-    "source": "CryptoBriefing",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-07T17:31:51.000Z"
-  },
-  {
-    "id": "43bdc030b7f3b75a",
-    "slug": "cz-says-quantum-computing-will-make-crypto-more-secure-in-the-long-run",
-    "title": "CZ says quantum computing will make crypto more secure in the long run",
-    "tags": [
-      "CZ"
-    ],
-    "source": "CryptoBriefing",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-07T17:30:41.000Z"
-  },
-  {
-    "id": "c6f8218e6dd9eb34",
-    "slug": "bitcoin-quantum-exposure-drops-3-7-as-whales-move-old-btc",
-    "title": "Bitcoin Quantum Exposure Drops 3.7% as Whales Move Old BTC",
-    "tags": [
-      "Bitcoin",
-      "Binance"
-    ],
-    "source": "CryptoPotato",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-07T17:27:01.000Z"
-  },
-  {
-    "id": "0d225337ce580a93",
-    "slug": "williams-companies-plans-over-7-billion-power-build-for-texas-hyperscaler",
-    "title": "Williams Companies plans over $7 billion power build for Texas hyperscaler",
-    "tags": [
-      "Williams Companies",
-      "Texas"
-    ],
-    "source": "CryptoBriefing",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-07T17:24:15.000Z"
-  },
-  {
-    "id": "0ec31d1fc40ed8cd",
-    "slug": "aws-goes-all-in-on-ai-agents-amid-nvidia-scrutiny",
-    "title": "AWS goes all-in on AI agents amid Nvidia scrutiny",
-    "tags": [
-      "AWS",
-      "Nvidia"
-    ],
-    "source": "CryptoBriefing",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-07T17:23:56.000Z"
-  },
-  {
-    "id": "27b9a7fad1a62757",
-    "slug": "bitcoin-rebounded-nearly-13-during-nasdaq-s-49-hour-weekend-closure",
-    "title": "Bitcoin rebounded nearly 13% during Nasdaq’s 49-hour weekend closure",
-    "tags": [
-      "Bitcoin",
-      "Nasdaq",
-      "BlackRock",
-      "Australia"
-    ],
-    "source": "CryptoSlate",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-07T17:20:45.000Z"
-  },
-  {
-    "id": "e1e1024319d6a911",
-    "slug": "bitcoin-hovers-below-50k-as-tesla-stock-slides-after-spacex-merger-talks-collapse",
-    "title": "Bitcoin hovers below $50K as Tesla stock slides after SpaceX merger talks collapse",
-    "tags": [
-      "Bitcoin",
-      "Tesla",
-      "SpaceX",
-      "United States"
-    ],
-    "source": "Cointelegraph",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-07T17:17:35.000Z"
-  },
-  {
-    "id": "4f6c108aad9ea7fa",
-    "title": "Synapse victims seek $9.95M from partner banks",
-    "summary": "The proposed settlement, to be funded by Evolve Bank & Trust and its parent company, is unopposed by defendants.",
-    "hasSummary": true,
-    "link": "https://www.bankingdive.com/news/synapse-victims-seek-995m-from-partner-banks/876578/",
-    "source": "Banking Dive",
-    "tags": [
-      "Synapse",
-      "Evolve Bank & Trust"
-    ],
-    "origin": "rss",
-    "pubDate": "2026-12-07T17:15:42.000Z",
-    "fetchedAt": "2026-12-07T18:01:34.549Z",
-    "isDuplicateOf": null,
-    "content": "Victims of the Synapse platform collapse are seeking a $9.95 million settlement from partner banks. The proposed resolution is set to be funded by Evolve Bank & Trust alongside its parent company. Legal defendants in the case are reportedly unopposed to the financial settlement, bringing affected users closer to potential recovery.",
-    "content_ta": "Synapse பாதிக்கப்பட்டவர்கள் தங்களின் கூட்டாளர் வங்கிகளிடமிருந்து $9.95 மில்லியன் தொகைக்கு இழப்பீடு கோருகின்றனர். இந்த முன்மொழியப்பட்ட தீர்வுக்கு Evolve Bank & Trust மற்றும் அதன் தாய் நிறுவனம் நிதி உதவி வழங்கவுள்ளன. இந்த வழக்கில் உள்ள எதிர் தரப்பினர் இந்த நிதித் தீர்வுக்கு எதிர்ப்பு தெரிவிக்கவில்லை.",
-    "slug": "synapse-victims-seek-9-95m-from-partner-banks"
-  },
-  {
-    "id": "b05f096616deaeb8",
-    "slug": "trump-media-faces-margin-call-as-bitcoin-price-plummets",
-    "title": "Trump Media faces margin call as Bitcoin price plummets",
-    "tags": [
-      "Trump Media",
-      "Bitcoin"
-    ],
-    "source": "CryptoBriefing",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-07T17:07:23.000Z"
-  },
-  {
-    "id": "0a35a59260dd071c",
-    "slug": "nyse-owner-ice-turns-to-circle-s-usdc-for-futures-collateral-as-wall-street-embraces-longer-hours",
-    "title": "NYSE owner ICE turns to Circle’s USDC for futures collateral as Wall Street embraces longer hours",
-    "tags": [
-      "NYSE",
-      "ICE",
-      "Circle",
-      "USDC",
-      "Wall Street"
-    ],
-    "source": "CoinDesk",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-07T17:02:30.000Z"
-  },
-  {
-    "id": "ad80d8c2ca0f6b67",
-    "slug": "ai-trade-unwind-crowns-one-winning-sector-just-like-the-2000-dot-com-bust-did",
-    "title": "AI Trade Unwind Crowns One Winning Sector Just Like the 2000 Dot-Com Bust Did",
-    "tags": [
-      "Consumer Staples",
-      "Technology"
-    ],
-    "source": "BeInCrypto",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-07T16:59:27.000Z"
-  },
-  {
-    "id": "6ef89ee452015e2e",
-    "slug": "what-comes-after-the-dex-txflow-polygon-and-hacken-weigh-in-on-the-future-of-on-chain-finance",
-    "title": "What Comes After the DEX? TxFlow, Polygon, and Hacken Weigh In on the Future of On-Chain Finance",
-    "tags": [
-      "TxFlow",
-      "Polygon",
-      "Hacken",
-      "BeInCrypto"
-    ],
-    "source": "BeInCrypto",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-07T16:53:22.000Z"
-  },
-  {
-    "id": "471c9650f06cb1a0",
-    "slug": "mara-foundation-opens-slipstream-to-post-quantum-bitcoin-transactions",
-    "title": "MARA Foundation opens Slipstream to post-quantum Bitcoin transactions",
-    "tags": [
-      "MARA Foundation",
-      "Bitcoin",
-      "Slipstream"
-    ],
-    "source": "CryptoBriefing",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-07T16:52:21.000Z"
-  },
-  {
-    "id": "da57cb6e3d8e9851",
-    "slug": "bitcoin-climbs-back-above-47-000-after-quantum-scare-drags-it-to-2024-lows",
-    "title": "Bitcoin climbs back above $47,000 after quantum scare drags it to 2024 lows",
-    "tags": [
-      "Bitcoin"
-    ],
-    "source": "CryptoBriefing",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-07T16:51:42.000Z"
-  },
-  {
-    "id": "af27f47890ba555b",
-    "title": "Mastercard clutches Cap One cards",
-    "summary": "The card network wants to retain as much Capital One card business as possible, but the bank has other options now that it owns the Discover network.",
-    "hasSummary": true,
-    "link": "https://www.paymentsdive.com/news/mastercard-clutches-cap-one-cards/876576/",
-    "source": "Payments Dive",
-    "tags": [
-      "Mastercard",
-      "Capital One",
-      "Discover"
-    ],
-    "origin": "rss",
-    "pubDate": "2026-12-07T16:49:31.000Z",
-    "fetchedAt": "2026-12-07T18:01:34.549Z",
-    "isDuplicateOf": null,
-    "content": "Mastercard is working hard to retain as much of the Capital One card business as possible. However, the banking giant now has alternative options following its acquisition of the Discover network, giving it more leverage in ongoing partnership negotiations.",
-    "content_ta": "Capital One-ன் கார்டு வணிகத்தில் பெரும்பகுதியைத் தக்கவைத்துக்கொள்ள Mastercard தீவிர முயற்சி மேற்கொண்டு வருகிறது. இருப்பினும், Discover நெட்வொர்க்கை வாங்கியுள்ள இந்த வங்கி நிறுவனத்திற்கு இப்போது கூடுதல் மாற்று வழிகள் கிடைத்துள்ளன.",
-    "slug": "mastercard-clutches-cap-one-cards"
-  },
-  {
-    "id": "6ac343b1ac662a12",
-    "slug": "flare-ceo-on-how-wrapped-xrp-holds-up-under-extreme-conditions",
-    "title": "Flare CEO on How Wrapped XRP Holds Up Under Extreme Conditions",
-    "tags": [
-      "Flare",
-      "XRP",
-      "Hugo Philion"
-    ],
-    "source": "U.Today",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-07T16:48:05.000Z"
-  },
-  {
-    "id": "32568eb384c91e5d",
-    "slug": "from-wall-street-s-trading-floors-to-collateral-3-tokenization-trends-for-2027",
-    "title": "From Wall Street's trading floors to collateral: 3 tokenization trends for 2027",
-    "tags": [
-      "Wall Street"
-    ],
-    "source": "CoinDesk",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-07T16:37:24.000Z"
-  },
-  {
-    "id": "0896026ccc68390f",
-    "slug": "fire-ready-aim-tom-lee-buys-the-ethereum-dip-through-the-quantum-crash",
-    "title": "'Fire, Ready, Aim': Tom Lee Buys the Ethereum Dip Through the Quantum Crash",
-    "tags": [
-      "Bitmine",
-      "Ethereum",
-      "Tom Lee",
-      "Anthropic",
-      "OpenAI"
-    ],
-    "source": "Decrypt",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-07T16:25:06.000Z"
-  },
-  {
-    "id": "66910ad0aaa0bac9",
-    "slug": "david-tepper-puts-nearly-half-of-appaloosa-s-portfolio-into-four-ai-stocks",
-    "title": "David Tepper puts nearly half of Appaloosa’s portfolio into four AI stocks",
-    "tags": [
-      "David Tepper",
-      "Appaloosa"
-    ],
-    "source": "CryptoBriefing",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-07T16:23:00.000Z"
-  },
-  {
-    "id": "8e7d16d20bfec118",
-    "slug": "nsa-quantum-security-warning-could-benefit-cybersecurity-giants-and-emerging-firms-analyst-says",
-    "title": "NSA quantum security warning could benefit cybersecurity giants and emerging firms, analyst says",
-    "tags": [
-      "NSA",
-      "United States"
-    ],
-    "source": "CryptoBriefing",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-07T16:22:48.000Z"
-  },
-  {
-    "id": "78c7690df2b25166",
-    "slug": "vitalik-buterin-says-ai-doesn-t-need-to-break-cryptography-to-put-crypto-at-risk",
-    "title": "Vitalik Buterin says AI doesn’t need to break cryptography to put crypto at risk",
-    "tags": [],
-    "source": "CryptoSlate",
-    "origin": "rss",
-    "hasContent": false,
-    "pubDate": "2026-12-07T16:20:57.000Z"
-  },
-  {
-    "id": "8dbbb2680337b028",
-    "slug": "us-government-shutdown-looms-amid-defense-spending-disputes",
-    "title": "US government shutdown looms amid defense spending disputes",
-    "tags": [
-      "United States"
-    ],
-    "source": "CryptoBriefing",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-07T16:17:59.000Z"
-  },
-  {
-    "id": "fab70dc24bf467ed",
-    "slug": "blackrock-coinbase-and-strategy-back-bitcoin-developers-quantum-security-push",
-    "title": "BlackRock, Coinbase and Strategy back Bitcoin developers’ quantum security push",
-    "tags": [
-      "BlackRock",
-      "Coinbase",
-      "Bitcoin Security Consortium",
-      "Bitcoin"
-    ],
-    "source": "The Block",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-07T16:17:54.000Z"
-  },
-  {
-    "id": "80bd0182ec93dfd8",
-    "slug": "mst-finance-exploit-drains-2-6m-from-pancakeswap-pool-on-bnb-chain",
-    "title": "MST Finance Exploit Drains $2.6M From PancakeSwap Pool on BNB Chain",
-    "tags": [
-      "MST Finance",
-      "PancakeSwap",
-      "BNB Chain"
-    ],
-    "source": "Coinpedia",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-07T16:17:27.000Z"
-  },
-  {
-    "id": "24d0b803e7536f7e",
-    "slug": "cybercriminals-move-from-theft-to-disruption-with-new-attacks",
-    "title": "Cybercriminals Move From Theft to Disruption With New Attacks",
-    "tags": [
-      "Reuters",
-      "LG Energy Solutions"
-    ],
-    "source": "PYMNTS",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-07T16:16:10.000Z"
-  },
-  {
-    "id": "24b39652cde7da27",
-    "slug": "nato-warns-ai-could-compromise-the-alliance-s-cryptographic-systems",
-    "title": "NATO warns AI could compromise the alliance’s cryptographic systems",
-    "tags": [
-      "NATO"
-    ],
-    "source": "CryptoBriefing",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-07T16:15:52.000Z"
-  },
-  {
-    "id": "b2024fa124a968f3",
-    "slug": "amodei-says-an-investor-made-mafia-style-threats-over-california-s-sb-1047",
-    "title": "Amodei says an investor made ‘mafia-style’ threats over California’s SB 1047",
-    "tags": [
-      "Amodei",
-      "California"
-    ],
-    "source": "CryptoBriefing",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-07T16:14:53.000Z"
-  },
-  {
-    "id": "ffc1525d78d03641",
-    "slug": "morpho-midnight-launches-on-tempo-with-fixed-rate-ousd-lending",
-    "title": "Morpho Midnight launches on Tempo with fixed-rate OUSD lending",
-    "tags": [
-      "Morpho Midnight",
-      "Tempo",
-      "OUSD"
-    ],
-    "source": "CryptoBriefing",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-07T16:14:43.000Z"
-  },
-  {
-    "id": "c659fbd0295e0cfc",
-    "slug": "ninjatrader-launches-perpetual-futures-on-10-us-stocks",
-    "title": "NinjaTrader launches perpetual futures on 10 US stocks",
-    "tags": [
-      "NinjaTrader",
-      "United States"
-    ],
-    "source": "CryptoBriefing",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-07T16:08:41.000Z"
-  },
-  {
-    "id": "79ac45f778e7adf3",
-    "slug": "enterprise-ssd-revenue-jumps-48-2-in-3q26-as-ai-agents-eat-storage-trendforce-says",
-    "title": "Enterprise SSD revenue jumps 48.2% in 3Q26 as AI agents eat storage, TrendForce says",
-    "tags": [],
-    "source": "CryptoBriefing",
-    "origin": "rss",
-    "hasContent": false,
-    "pubDate": "2026-12-07T16:07:09.000Z"
-  },
-  {
-    "id": "398a468914296480",
-    "slug": "bitcoin-s-volatility-is-down-but-extreme-moves-aren-t-going-away-here-s-why-it-matters",
-    "title": "Bitcoin’s volatility is down, but extreme moves aren't going away. Here's why it matters",
-    "tags": [
-      "Bitcoin"
-    ],
-    "source": "CoinDesk",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-07T16:04:35.000Z"
-  },
-  {
-    "id": "0b95f62de6ece03a",
-    "slug": "bitcoin-price-at-a-crossroads-can-the-fomc-trigger-btc-s-recovery",
-    "title": "Bitcoin price at a crossroads – Can the FOMC trigger BTC’s recovery?",
-    "tags": [
-      "Bitcoin"
-    ],
-    "source": "AMBCrypto",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-07T16:00:51.000Z"
-  },
-  {
-    "id": "26715bd3305a2a9b",
-    "slug": "dtcc-s-tokenized-stocks-are-getting-shareholder-voting-with-broadridge-s-help",
-    "title": "DTCC's tokenized stocks are getting shareholder voting, with Broadridge's help",
-    "tags": [
-      "DTCC",
-      "Broadridge"
-    ],
-    "source": "CoinDesk",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-07T16:00:01.000Z"
-  },
-  {
-    "id": "b48e924c0dccbd80",
-    "slug": "foundation-devices-shows-hardware-wallet-signing-quantum-resistant-bitcoin-transactions",
-    "title": "Foundation Devices shows hardware wallet signing quantum-resistant Bitcoin transactions",
-    "tags": [
-      "Foundation Devices",
-      "Bitcoin"
-    ],
-    "source": "CryptoBriefing",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-07T15:59:31.000Z"
-  },
-  {
-    "id": "416f9821e52d174c",
-    "slug": "dario-amodei-says-us-must-pace-ai-development-and-tighten-export-controls",
-    "title": "Dario Amodei Says US Must Pace AI Development and Tighten Export Controls",
-    "tags": [
-      "Anthropic",
-      "Dario Amodei",
-      "United States",
-      "China"
-    ],
-    "source": "PYMNTS",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-07T15:58:01.000Z"
-  },
-  {
-    "id": "27d48b4ed233daaa",
-    "slug": "crypto-rallies-as-openai-anthropic-ease-quantum-security-fears",
-    "title": "Crypto rallies as OpenAI, Anthropic ease quantum security fears",
-    "tags": [],
-    "source": "CryptoBriefing",
-    "origin": "rss",
-    "hasContent": false,
-    "pubDate": "2026-12-07T15:57:37.000Z"
-  },
-  {
-    "id": "d4a844e419cfaebf",
-    "slug": "blackrock-s-ibit-logs-1-6b-weekly-outflow-its-largest-since-launch",
-    "title": "BlackRock’s IBIT logs $1.6B weekly outflow, its largest since launch",
-    "tags": [
-      "BlackRock",
-      "IBIT",
-      "Bitcoin"
-    ],
-    "source": "CryptoBriefing",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-07T15:55:28.000Z"
-  },
-  {
-    "id": "2cd10b54504b3dfa",
-    "slug": "datologyai-raises-100m-at-1b-valuation-as-enterprises-build-their-own-ai-models",
-    "title": "DatologyAI raises $100M at $1B valuation as enterprises build their own AI models",
-    "tags": [],
-    "source": "CryptoBriefing",
-    "origin": "rss",
-    "hasContent": false,
-    "pubDate": "2026-12-07T15:54:40.000Z"
-  },
-  {
-    "id": "62a7af1a81c57110",
-    "slug": "musk-shrugs-off-quantum-fears-as-bitcoin-climbs-back-near-48k",
-    "title": "Musk shrugs off quantum fears as Bitcoin climbs back near $48K",
-    "tags": [
-      "Bitcoin"
-    ],
-    "source": "CryptoBriefing",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-07T15:54:15.000Z"
-  },
-  {
-    "id": "c9b8ef8a1ac447f0",
-    "slug": "vidu-releases-s3-video-models-but-the-us-needs-written-permission",
-    "title": "Vidu releases S3 video models, but the US needs written permission",
-    "tags": [],
-    "source": "CryptoBriefing",
-    "origin": "rss",
-    "hasContent": false,
-    "pubDate": "2026-12-07T15:53:50.000Z"
-  },
-  {
-    "id": "13ea1a0535cf9422",
-    "slug": "ecb-s-claudia-buch-presses-banks-to-use-ai-safely-and-back-stronger-rules",
-    "title": "ECB’s Claudia Buch presses banks to use AI safely and back stronger rules",
-    "tags": [],
-    "source": "CryptoBriefing",
-    "origin": "rss",
-    "hasContent": false,
-    "pubDate": "2026-12-07T15:50:49.000Z"
-  },
-  {
-    "id": "292cb616394064d4",
-    "slug": "bitcoin-btc-posts-biggest-daily-gain-since-february",
-    "title": "Bitcoin (BTC) Posts Biggest Daily Gain Since February",
-    "tags": [
-      "Bitcoin"
-    ],
-    "source": "U.Today",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-07T15:45:18.000Z"
-  },
-  {
-    "id": "ac79f365b3464294",
-    "slug": "new-york-regulators-examine-the-business-behind-ai-financial-advice",
-    "title": "New York Regulators Examine the Business Behind AI Financial Advice",
-    "tags": [],
-    "source": "PYMNTS",
-    "origin": "rss",
-    "hasContent": false,
-    "pubDate": "2026-12-07T15:41:12.000Z"
-  },
-  {
-    "id": "f21e2741e3ecd74c",
-    "slug": "us-bank-names-shankar-arumugavelu-chief-information-and-technology-officer",
-    "title": "US Bank names Shankar Arumugavelu chief information and technology officer",
-    "tags": [],
-    "source": "Finextra",
-    "origin": "rss",
-    "hasContent": false,
-    "pubDate": "2026-12-07T15:41:00.000Z"
-  },
-  {
-    "id": "4d951966701ca262",
-    "slug": "mistral-releases-clipstral-an-open-weight-model-for-searching-images-video-and-text",
-    "title": "Mistral releases Clipstral, an open-weight model for searching images, video and text",
-    "tags": [
-      "Mistral"
-    ],
-    "source": "CryptoBriefing",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-07T15:40:05.000Z"
-  },
-  {
-    "id": "7f6f4d4eaa62891e",
-    "slug": "california-agency-probes-banks-over-shifting-ai-agent-losses-onto-customers",
-    "title": "California agency probes banks over shifting AI agent losses onto customers",
-    "tags": [],
-    "source": "CryptoBriefing",
-    "origin": "rss",
-    "hasContent": false,
-    "pubDate": "2026-12-07T15:38:55.000Z"
-  },
-  {
-    "id": "0503387eec9d61fa",
-    "slug": "new-york-city-council-to-weigh-prediction-market-bills-on-dec-14",
-    "title": "New York City Council to weigh prediction market bills on Dec. 14",
-    "tags": [
-      "New York City Council",
-      "New York"
-    ],
-    "source": "CryptoBriefing",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-07T15:37:21.000Z"
-  },
-  {
-    "id": "89aad7d8d22742aa",
-    "slug": "bitcoin-eyes-quantum-security-with-new-signature-scheme-proposals-by-january-end",
-    "title": "Bitcoin eyes quantum security with new signature scheme proposals by January end",
-    "tags": [
-      "Bitcoin"
-    ],
-    "source": "CryptoBriefing",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-07T15:37:17.000Z"
-  },
-  {
-    "id": "0743a4e131d571b8",
-    "slug": "abu-dhabi-regulator-reviews-binance-governance-after-6-3b-theft",
-    "title": "Abu Dhabi regulator reviews Binance governance after $6.3B theft",
-    "tags": [],
-    "source": "CryptoBriefing",
-    "origin": "rss",
-    "hasContent": false,
-    "pubDate": "2026-12-07T15:36:23.000Z"
-  },
-  {
-    "id": "49f47fb39e1b1e5d",
-    "slug": "google-doubles-api-prices-for-gemini-coding-models-as-discounts-expire",
-    "title": "Google doubles API prices for Gemini coding models as discounts expire",
-    "tags": [],
-    "source": "CryptoBriefing",
-    "origin": "rss",
-    "hasContent": false,
-    "pubDate": "2026-12-07T15:35:05.000Z"
   }
 ]
