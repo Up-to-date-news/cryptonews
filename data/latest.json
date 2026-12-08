@@ -1,825 +1,805 @@
 [
   {
-    "id": "7ddeee214ab2134d",
-    "title": "Saviynt Launches Agent Identity Authority, an Identity Provider for Agents and Non-Human Identities",
-    "summary": "Saviynt, the leader in identity security for AI, today announced the general availability of Agent Identity Authority, an identity provider (IDP) purpose-built for AI agents and non-human identities, within Saviynt Zuma.\nUnlike traditional IDPs that are designed to authenticate human identities, Agent Identity Authority establishes verifiable identities for AI agents, connects their actions to the humans or systems authorising them, and preserves that delegated authority as tasks move across multiple agents and systems.\nSecuring AI Agents Requires More Than Authentication\nThe identity providers most enterprises run today were designed around human users: authenticate once, issue a session, and assume the same accountable user is behind every request until it ends. But AI agents operate differently. They act autonomously, delegate tasks to other agents, and interact with enterprise systems at machine speed.\nAuthenticating an agent doesn't establish whether it has the authority to perform a specific action, especially when that authority has passed through multiple agents.\nAgent Identity Authority addresses this gap through three differentiated capabilities:\nVerifiable agent identity: Establishes trusted identities for AI agents and connects them to the humans or systems behind their actions.\nSecure multi-agent delegation: Preserves delegated authority across human-to-agent and agent-to-agent interactions, ensuring downstream agents operate within defined permissions.\nIntent-aware runtime authorisation: Evaluates agent actions against delegated authority, task intent, and contextual policies at runtime to prevent unauthorised actions and privilege escalation.\n\"Every AI agent is acting on someone's authority, and enterprises need to know whose,\" said Vibhuti Sinha, Chief Product Officer at Saviynt. \"Agent Identity Authority gives each agent an identity it can prove and carries the authority behind it through every handoff. That means the decision to allow an action happens when the agent acts, with full knowledge of who delegated what.\"\nMost approaches stop at authenticating the agent or depend on periodic access reviews. Agent Identity Authority connects identity to delegated authority and makes the authorisation decision at runtime.\n\"Take a financial-close agent that delegates reconciliation to another agent. It can do that without granting the second agent authority to change payment instructions,\" added Sinha. \"Zuma preserves that boundary across the chain and reassesses risk as the workflow unfolds.\"\nContinuous Trust with Identity Trust Center\nAgent Identity Authority works alongside Identity Trust Center, another new Zuma capability that continuously scores agent risk across six dimensions: behaviour, posture, access, cost, authority chain, and compliance. \nIdentity Trust Center translates signals into explainable trust scores and enables policy-driven responses, including access restrictions and reviews to quarantine or a governed kill switch. Together, these capabilities help enterprises establish agent identity, govern delegated authority, and continuously evaluate trust as agents operate. \nExtend Identity Security Through Existing AI Gateways \nSaviynt is also extending Zuma's runtime authorisation to the AI gateways enterprises already use.\nZuma serves as a centralised decision point, evaluating delegated authority, trust signals, and contextual policies. Organisations can enforce these decisions through their existing gateways or through Saviynt's Agent Access Gateway.Integrations include Amazon Bedrock AgentCore, Kong, MuleSoft, Microsoft Azure API Management and Databricks Unity Catalog. This allows enterprises to strengthen agent security without replacing their existing AI infrastructure.\nAttendees at Gartner Identity & Access Management Summit 2026 can see live demos at Saviynt booth 519. Read more here. \nNoYesArtificial Intelligence08 Dec, 2026",
-    "hasSummary": true,
-    "link": "https://financialit.net/news/artificial-intelligence/saviynt-launches-agent-identity-authority-identity-provider-agents-and",
+    "id": "0bb1ad5eb82335f6",
+    "slug": "eu-proposes-ban-on-kucoin-in-new-russia-sanctions-package-report",
+    "title": "EU Proposes Ban on KuCoin in New Russia Sanctions Package: Report",
+    "tags": [
+      "European Union",
+      "KuCoin",
+      "Russia"
+    ],
+    "source": "Decrypt",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-08T11:59:29.000Z"
+  },
+  {
+    "id": "4e6ef843f0ebeff6",
+    "slug": "five-us-states-urge-nasdaq-ftse-russell-to-delay-anthropic-index-addition",
+    "title": "Five US states urge Nasdaq, FTSE Russell to delay Anthropic index addition",
+    "tags": [
+      "United States",
+      "Nasdaq",
+      "FTSE Russell",
+      "Anthropic"
+    ],
+    "source": "CryptoBriefing",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-08T11:57:41.000Z"
+  },
+  {
+    "id": "033c2ab14e94e236",
+    "slug": "nvidia-chip-sellers-prioritize-us-data-center-deals-after-new-export-rule",
+    "title": "Nvidia chip sellers prioritize US data center deals after new export rule",
+    "tags": [
+      "Nvidia",
+      "United States"
+    ],
+    "source": "CryptoBriefing",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-08T11:56:39.000Z"
+  },
+  {
+    "id": "24d3ae9b88f4f9dc",
+    "slug": "tesla-downgraded-to-underperform-by-bnp-paribas-exane-after-spacex-merger-talks-end",
+    "title": "Tesla downgraded to underperform by BNP Paribas Exane after SpaceX merger talks end",
+    "tags": [
+      "Tesla",
+      "BNP Paribas Exane",
+      "SpaceX"
+    ],
+    "source": "CryptoBriefing",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-08T11:51:31.000Z"
+  },
+  {
+    "id": "9b11af215812ca6a",
+    "slug": "kla-cfo-projects-2027-chip-equipment-spending-will-top-200-billion",
+    "title": "KLA CFO projects 2027 chip equipment spending will top $200 billion",
+    "tags": [
+      "KLA"
+    ],
+    "source": "CryptoBriefing",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-08T11:49:50.000Z"
+  },
+  {
+    "id": "b91e5f1ae4f6e67e",
+    "slug": "xrp-ledger-s-quantum-security-push-reaches-third-signature-system-in-five-days",
+    "title": "XRP Ledger's quantum-security push reaches third signature system in five days",
+    "tags": [
+      "XRP Ledger"
+    ],
+    "source": "CoinDesk",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-08T11:39:43.000Z"
+  },
+  {
+    "id": "ea732f13a1c0eb56",
+    "slug": "glassnode-latency-data-shows-tokyo-leading-crypto-trading-speed",
+    "title": "Glassnode latency data shows Tokyo leading crypto trading speed",
+    "tags": [
+      "Glassnode",
+      "Tokyo"
+    ],
+    "source": "CryptoBriefing",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-08T11:37:59.000Z"
+  },
+  {
+    "id": "d9184c73cbe29d6c",
+    "slug": "bitcoin-little-changed-as-etf-inflows-return-and-fear-lingers-in-options-before-fed-decision",
+    "title": "Bitcoin little changed as ETF inflows return and fear lingers in options before Fed decision",
+    "tags": [
+      "Bitcoin",
+      "Federal Reserve"
+    ],
+    "source": "CoinDesk",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-08T11:37:00.000Z"
+  },
+  {
+    "id": "45658912f32ea6df",
+    "slug": "analyst-upgrades-smh-to-hold-as-nvidia-s-delayed-10-q-nears",
+    "title": "Analyst upgrades SMH to Hold as Nvidia’s delayed 10-Q nears",
+    "tags": [
+      "Nvidia",
+      "SMH"
+    ],
+    "source": "CryptoBriefing",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-08T11:36:07.000Z"
+  },
+  {
+    "id": "819bb748520092e3",
+    "slug": "dell-expects-its-engineers-to-write-very-little-code-by-january-31-2027",
+    "title": "Dell expects its engineers to write very little code by January 31, 2027",
+    "tags": [],
+    "source": "CryptoBriefing",
+    "origin": "rss",
+    "hasContent": false,
+    "pubDate": "2026-12-08T11:28:32.000Z"
+  },
+  {
+    "id": "e3d7530af3bfc5e8",
+    "slug": "netapp-ceo-says-data-center-nand-demand-still-far-outpaces-supply",
+    "title": "NetApp CEO says data center NAND demand still far outpaces supply",
+    "tags": [
+      "NetApp"
+    ],
+    "source": "CryptoBriefing",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-08T11:27:32.000Z"
+  },
+  {
+    "id": "5da26cbbfaa19690",
+    "slug": "tracking-currency-trends-how-to-read-and-interpret-the-gbp-usd-chart",
+    "title": "Tracking Currency Trends: How to Read and Interpret the GBP/USD Chart",
+    "tags": [],
+    "source": "ZyCrypto",
+    "origin": "rss",
+    "hasContent": false,
+    "pubDate": "2026-12-08T11:24:24.000Z"
+  },
+  {
+    "id": "b1c9bf32dd01b486",
+    "slug": "privacy-coins-quietly-outperform-as-quantum-fears-rattle-bitcoin-and-ethereum",
+    "title": "Privacy Coins Quietly Outperform as Quantum Fears Rattle Bitcoin and Ethereum",
+    "tags": [
+      "Bitcoin",
+      "Ethereum",
+      "ZEC",
+      "XMR"
+    ],
+    "source": "CryptoPotato",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-08T11:21:32.000Z"
+  },
+  {
+    "id": "29101981a35391c6",
+    "slug": "cadence-says-its-custom-ai-model-beat-a-frontier-model-at-fixing-chip-errors",
+    "title": "Cadence says its custom AI model beat a frontier model at fixing chip errors",
+    "tags": [
+      "Cadence"
+    ],
+    "source": "CryptoBriefing",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-08T11:20:02.000Z"
+  },
+  {
+    "id": "21127df2ec1b378c",
+    "slug": "prediction-market-gives-sam-altman-a-13-shot-at-super-voting-openai-shares",
+    "title": "Prediction market gives Sam Altman a 13% shot at super-voting OpenAI shares",
+    "tags": [
+      "Sam Altman",
+      "OpenAI"
+    ],
+    "source": "CryptoBriefing",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-08T11:19:55.000Z"
+  },
+  {
+    "id": "0898a4271f975cf5",
+    "slug": "while-bitcoin-races-to-address-quantum-risk-only-8-of-european-banks-have-a-plan-in-motion",
+    "title": "While bitcoin races to address quantum risk , only 8% of European banks have a plan in motion",
+    "tags": [],
+    "source": "CoinDesk",
+    "origin": "rss",
+    "hasContent": false,
+    "pubDate": "2026-12-08T11:15:07.000Z"
+  },
+  {
+    "id": "384ee1ca46a76685",
+    "slug": "gamestop-earnings-can-ryan-cohen-deliver-a-new-growth-story-for-gme-stock",
+    "title": "GameStop Earnings: Can Ryan Cohen Deliver a New Growth Story for GME Stock?",
+    "tags": [
+      "GameStop",
+      "Ryan Cohen",
+      "GME"
+    ],
+    "source": "Coinpedia",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-08T11:14:34.000Z"
+  },
+  {
+    "id": "2b04c0dcbc8bcfd6",
+    "slug": "google-s-nano-banana-3-model-surfaces-on-cloud-quotas-and-skus-pages-before-any-announcement",
+    "title": "Google’s Nano Banana 3 model surfaces on Cloud quotas and SKUs pages before any announcement",
+    "tags": [
+      "Google"
+    ],
+    "source": "CryptoBriefing",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-08T11:11:40.000Z"
+  },
+  {
+    "id": "76d2aa0c8b7d827b",
+    "slug": "data-center-coalition-makes-sustainability-pledges-mandatory-for-members",
+    "title": "Data Center Coalition makes sustainability pledges mandatory for members",
+    "tags": [
+      "Data Center Coalition"
+    ],
+    "source": "CryptoBriefing",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-08T11:10:35.000Z"
+  },
+  {
+    "id": "5316656c3e1322cf",
+    "slug": "invesco-warns-bitcoin-could-fall-further-after-66-crash",
+    "title": "Invesco warns Bitcoin could fall further after 66% crash",
+    "tags": [
+      "Invesco",
+      "Bitcoin"
+    ],
+    "source": "CryptoBriefing",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-08T11:08:15.000Z"
+  },
+  {
+    "id": "403729754c87982b",
+    "slug": "ava-labs-publishes-proof-of-concept-for-quantum-resistant-signatures",
+    "title": "Ava Labs publishes proof of concept for quantum-resistant signatures",
+    "tags": [
+      "Ava Labs"
+    ],
+    "source": "CryptoBriefing",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-08T11:01:17.000Z"
+  },
+  {
+    "id": "30a362dd5088ebdb",
+    "slug": "bitcoin-s-long-term-holders-need-to-prepare-to-stay-underwater-here-s-why",
+    "title": "Bitcoin’s long-term holders need to prepare to stay underwater – Here’s why",
+    "tags": [
+      "Bitcoin",
+      "Federal Open Market Committee"
+    ],
+    "source": "AMBCrypto",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-08T11:00:58.000Z"
+  },
+  {
+    "id": "354c0023fd4fa3ed",
+    "slug": "apechain-plans-restart-after-9-9m-exploit-and-openai-security-checks",
+    "title": "ApeChain plans restart after $9.9M exploit and OpenAI security checks",
+    "tags": [
+      "ApeChain",
+      "Yuga Labs"
+    ],
+    "source": "Cointelegraph",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-08T11:00:47.000Z"
+  },
+  {
+    "id": "1a606f2b2d6397c4",
+    "slug": "goldfish-connects-ggbr-to-chainlink-wccip",
+    "title": "Goldfish connects GGBR to Chainlink wCCIP.",
+    "tags": [
+      "Goldfish",
+      "GGBR",
+      "Chainlink",
+      "Ethereum",
+      "Base"
+    ],
+    "source": "BeInCrypto",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-08T11:00:00.000Z"
+  },
+  {
+    "id": "f44680205a4fa9cd",
+    "slug": "why-did-bitcoin-miner-ionic-digital-sell-all-its-btc",
+    "title": "Why Did Bitcoin Miner Ionic Digital Sell All Its BTC?",
+    "tags": [
+      "Ionic Digital",
+      "Bitcoin"
+    ],
+    "source": "BeInCrypto",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-08T10:57:29.000Z"
+  },
+  {
+    "id": "1d7965b47c09714b",
+    "slug": "kicb-goes-live-with-in-house-processing-centre-powered-by-compass-plus-technologies",
+    "title": "KICB Goes Live With In-House Processing Centre Powered by Compass Plus Technologies",
+    "tags": [
+      "KICB",
+      "Compass Plus Technologies",
+      "Kyrgyzstan",
+      "Visa",
+      "Mastercard"
+    ],
     "source": "Financial IT",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-08T10:57:07.000Z"
+  },
+  {
+    "id": "26ac3da0ec9ca717",
+    "slug": "adobe-stock-heads-for-a-third-straight-losing-year-down-about-38-in-2026",
+    "title": "Adobe stock heads for a third straight losing year, down about 38% in 2026",
+    "tags": [
+      "Adobe"
+    ],
+    "source": "CryptoBriefing",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-08T10:54:54.000Z"
+  },
+  {
+    "id": "1c0ddd8961fd5004",
+    "slug": "jack-dorsey-backed-bitcoin-wallet-bitkey-hit-by-shipping-partner-data-breach",
+    "title": "Jack Dorsey-Backed Bitcoin Wallet Bitkey Hit by Shipping Partner Data Breach",
+    "tags": [
+      "Bitkey",
+      "Jack Dorsey",
+      "Bitcoin"
+    ],
+    "source": "Decrypt",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-08T10:52:16.000Z"
+  },
+  {
+    "id": "c75ed0f767897b2e",
+    "slug": "ai-labs-identify-potential-ecc-vulnerability-sparking-crypto-divestment-rumors",
+    "title": "AI labs identify potential ECC vulnerability, sparking crypto divestment rumors",
+    "tags": [],
+    "source": "CryptoBriefing",
+    "origin": "rss",
+    "hasContent": false,
+    "pubDate": "2026-12-08T10:51:50.000Z"
+  },
+  {
+    "id": "54eece19e4deaf88",
+    "slug": "wall-street-sees-only-a-modest-ipo-bump-in-2027-after-a-record-2026",
+    "title": "Wall Street sees only a modest IPO bump in 2027 after a record 2026",
+    "tags": [
+      "Wall Street"
+    ],
+    "source": "CryptoBriefing",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-08T10:47:42.000Z"
+  },
+  {
+    "id": "c66f6267ad38c6ee",
+    "slug": "kalshi-launches-market-for-betting-on-when-ai-scores-above-80-on-intelligence-index",
+    "title": "Kalshi launches market for betting on when AI scores above 80 on intelligence index",
+    "tags": [
+      "Kalshi"
+    ],
+    "source": "CryptoBriefing",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-08T10:45:01.000Z"
+  },
+  {
+    "id": "a1cf1830b4e69600",
+    "slug": "special-forces-soldier-goes-on-trial-over-400-000-polymarket-bets-on-maduro-raid",
+    "title": "Special forces soldier goes on trial over $400,000 Polymarket bets on Maduro raid",
+    "tags": [
+      "Polymarket",
+      "Maduro"
+    ],
+    "source": "CryptoBriefing",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-08T10:36:15.000Z"
+  },
+  {
+    "id": "a84a7e5e4a26a487",
+    "slug": "no-one-speaks-for-dogecoin-doge-contributor-says-who-controls-development",
+    "title": "'No One Speaks for Dogecoin': DOGE Contributor Says Who Controls Development",
+    "tags": [
+      "Dogecoin"
+    ],
+    "source": "U.Today",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-08T10:35:13.000Z"
+  },
+  {
+    "id": "cb9634256d1d1d19",
+    "slug": "brickken-develops-ethereum-standards-for-ai-agent-authorization",
+    "title": "Brickken develops Ethereum standards for AI agent authorization",
+    "tags": [
+      "Brickken",
+      "Ethereum"
+    ],
+    "source": "CryptoBriefing",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-08T10:34:35.000Z"
+  },
+  {
+    "id": "e1620e9d3a44b29f",
+    "slug": "anthropic-s-claude-ai-predicts-a-monster-xrp-bull-run-could-it-really-happen",
+    "title": "Anthropic’s Claude AI Predicts a Monster XRP Bull Run: Could It Really Happen?",
+    "tags": [
+      "Anthropic",
+      "Claude",
+      "XRP"
+    ],
+    "source": "CryptoNews",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-08T10:33:15.000Z"
+  },
+  {
+    "id": "26c8f57b6d2fe58b",
+    "slug": "singapore-s-largest-bank-opens-its-gold-vault-to-retail-with-1-gram-tokens",
+    "title": "Singapore’s largest bank opens its gold vault to retail with 1-gram tokens",
+    "tags": [
+      "DBS",
+      "POSB",
+      "Singapore"
+    ],
+    "source": "Cointelegraph",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-08T10:31:57.000Z"
+  },
+  {
+    "id": "5cf4fff4966844e3",
+    "slug": "bitmine-raised-280-million-to-expand-its-ethereum-empire-and-could-spend-385-million-unwinding-the",
+    "title": "BitMine raised $280 million to expand its Ethereum empire and could spend $385 million unwinding the deal",
+    "tags": [
+      "BitMine",
+      "Ethereum"
+    ],
+    "source": "CryptoSlate",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-08T10:30:46.000Z"
+  },
+  {
+    "id": "6b1e76e22aa59b8d",
+    "slug": "gnosis-gno-price-prediction-2026-2027-2030-long-term-forecast-key-levels",
+    "title": "Gnosis (GNO) Price Prediction 2026, 2027–2030: Long-Term Forecast & Key Levels",
+    "tags": [
+      "Gnosis"
+    ],
+    "source": "Coinpedia",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-08T10:27:00.000Z"
+  },
+  {
+    "id": "07fc86fc7c7d1de5",
+    "slug": "lexisnexis-risk-solutions-detects-ai-agent-activity-without-relying-on-agent-self-identification",
+    "title": "LexisNexis Risk Solutions Detects AI Agent Activity Without Relying on Agent Self-Identification",
+    "tags": [
+      "LexisNexis Risk Solutions",
+      "Muse",
+      "Anthropic",
+      "Grok",
+      "OpenAI",
+      "El Corte Inglés"
+    ],
+    "source": "Financial IT",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-08T10:19:52.000Z"
+  },
+  {
+    "id": "4525c6eafb0cbf76",
+    "title": "Paysafe Research: Rising Fan Engagement Creates New Opportunities for Businesses Across the Experience Economy",
+    "summary": "Fan communities are becoming an increasingly powerful force in the experience economy, driving spending across entertainment, gaming, sports, travel and live events. New research from Paysafe, a global payments platform built for the experience economy, reveals that 44% of fans now participate in more types of fan communities than they did five years ago, while nearly a quarter (23%) spend $250 or more each month on the interests and experiences they are most passionate about.\nWith fan engagement creating new opportunities for businesses, payment experiences remain a critical factor in converting that interest into sales. Two-thirds (66%) of fans have abandoned a purchase because paying was too difficult.\nPaysafe's The Experience Economy Report 2026: The New Era of Fandom, based on a survey of 4,000 consumers across the U.S., U.K., Greece, Romania, Spain and Bulgaria, examines how fandom is evolving, what drives fans to spend and how payment experiences influence purchasing decisions. The findings also explore AI’s growing role in the shopping experience, with fans increasingly open to using AI to discover, compare and purchase experiences while retaining control over how they spend.\nFandom is expanding beyond entertainment into everyday spending\nFrom movies and video games to sports and music, fandom is increasingly shaping how consumers spend their time and money. Nearly two-thirds (65%) agree technology has made them more active fans, while 58% say being a fan is part of their social lives and identities.\nThe research highlights how this engagement translates into spending across the experience economy:\nFan participation extends beyond watching: Movies, TV and entertainment franchises are the most popular communities (66%), followed by video gaming (43%), music artists and bands (39%) and creator communities (38%). Across all communities, 86% of fans participate in activities beyond simply consuming content, from attending events to sharing recommendations and purchasing related experiences.\nSpending reaches across industries: Nearly all fans (96%) have spent on their interests in the past year, including food and beverage (57%), travel (44%) and event tickets (34%). Spending is also growing, with more fans increasing than decreasing spending across every category surveyed.\nNiche communities are home to some of the biggest spenders: While 23% of fans spend $250 or more monthly on their passions, that rises to 37% among collectibles enthusiasts, 36% among fantasy sports fans and 35% among esports fans.\nKey moments drive additional spending: Nearly two-thirds (62%) of fans are likely to spend more than usual during holidays or vacations, while 57% anticipate higher spending during major shopping periods and 51% around major tournaments and marquee events.\nPayment experience is critical to capturing fan spending\nThe research also reveals where payment friction is interrupting fan spending. Two-thirds (66%) of respondents have abandoned at least one type of purchase because paying was too difficult, most commonly for event tickets (18%), travel (17%) and food and beverage (16%).\nWhen paying for experiences they care about, fans prioritize staying within budget (47%), using their preferred payment method (36%) and strong fraud protection (30%). Nearly a quarter (24%) also expect payments to be seamless enough that they do not have to think about the process.\nPayment expectations also vary by audience. Regular sports bettors are nearly twice as likely as non-bettors to prioritize instantaneous payments (29% versus 15%), reflecting the importance of speed for consumers engaging with time-sensitive experiences.\n“Fandom is creating new opportunities for businesses as consumers increasingly spend on the communities, events and experiences they care about,” said Bob Legters, Chief Product Officer at Paysafe. “But our research also shows how easily that opportunity can be lost when payments get in the way. Whether someone is buying tickets to a major event, booking travel or making an in-game purchase, they want to pay in a way that is familiar, secure and convenient. For businesses, providing that choice and removing unnecessary friction is essential to turning fan engagement into sales.”\nAI is changing how fans discover experiences, but trust remains critical at checkout\nAs fans explore new ways to connect with their interests, AI is emerging as a potential tool for discovering and planning experiences. More than four in ten respondents (43%) say they are likely to use AI to discover or compare sports, entertainment and gaming experiences over the next two to three years.\nConsumers are open to AI taking a more active role in shopping, while retaining control over the final purchase. Nearly two-thirds (63%) would allow an AI assistant to make purchases under certain conditions, with 57% of that group wanting to approve transactions beforehand. Only 4% would allow unrestricted purchasing.\nAs AI plays a greater role in how fans discover and purchase experiences, the findings underscore the importance of payment experiences that balance convenience and security with the choice and control consumers expect.\nFrom live entertainment and sports to gaming and travel, Paysafe's research underscores the growing commercial importance of fan communities. For businesses serving these audiences, understanding when fans engage, what motivates their spending and how they prefer to pay will be central to capturing opportunities across the experience economy.\nTo explore the full findings from Paysafe's The Experience Economy Report 2026: The New Era of Fandom, including fan spending habits, payment preferences and attitudes toward AI-powered purchasing, download the report here.\nNoYesPayments08 Dec, 2026",
+    "hasSummary": true,
+    "link": "https://financialit.net/news/payments/paysafe-research-rising-fan-engagement-creates-new-opportunities-businesses-across",
+    "source": "Financial IT",
+    "tags": [],
+    "origin": "rss",
+    "pubDate": "2026-12-08T10:17:38.000Z",
+    "fetchedAt": "2026-12-08T12:01:32.306Z",
+    "isDuplicateOf": null,
+    "content": null,
+    "slug": "paysafe-research-rising-fan-engagement-creates-new-opportunities-for-businesses-across-the"
+  },
+  {
+    "id": "9c533f1d717b5ffc",
+    "slug": "argentina-s-peso-hits-a-record-low-as-milei-confirms-his-2027-reelection-bid",
+    "title": "Argentina's Peso Hits a Record Low as Milei Confirms His 2027 Reelection Bid",
+    "tags": [
+      "Argentina",
+      "Javier Milei"
+    ],
+    "source": "BeInCrypto",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-08T10:11:28.000Z"
+  },
+  {
+    "id": "f5cdc823aa6ea6a8",
+    "slug": "status-price-prediction-2026-2027-2030-is-snt-crypto-a-good-buy",
+    "title": "Status Price Prediction 2026, 2027 – 2030: Is SNT Crypto A Good Buy?",
+    "tags": [
+      "Status",
+      "Ethereum"
+    ],
+    "source": "Coinpedia",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-08T10:09:00.000Z"
+  },
+  {
+    "id": "b1f11840d31f629c",
+    "slug": "bond-pros-prefer-buying-treasury-notes-with-the-10-year-yield-above-5",
+    "title": "Bond pros prefer buying Treasury notes with the 10-year yield above 5%",
+    "tags": [
+      "United States"
+    ],
+    "source": "CoinDesk",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-08T10:06:51.000Z"
+  },
+  {
+    "id": "a6e8badc100d0c00",
+    "slug": "bittorrent-creator-proposes-41-smaller-post-quantum-bitcoin-signatures",
+    "title": "BitTorrent creator proposes 41% smaller post-quantum Bitcoin signatures",
+    "tags": [
+      "BitTorrent",
+      "Bitcoin",
+      "Bram Cohen"
+    ],
+    "source": "Cointelegraph",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-08T10:03:06.000Z"
+  },
+  {
+    "id": "65304dd225cf4b8b",
+    "title": "Prednisone: Can I Buy",
+    "summary": "Looking for prednisone? Not a problem!\nhttps://jackieprovider.com/med/prednisone    \nDiscreet Package  Low Prices  24/7/365 Customer Support  100% Satisfaction Guaranteed. \nhow to buy prednisone order prednisone shop store cheap want to buy prednisone https://drugmedsmedia.top/prednisone discounted prednisone pharmacy visa pills price apo-prednisone 5mg solution barnsley apo-prednisone generic cambridge purchase sterapred prednisone without prescription purchase prednisone tabs in arun buy sodium prednisone online chesapeake buy apo-prednisone low price can i order prednisone prednisone 40mg price wipro e how to order prednisone generic prednisone check can i buy prednisone buying prednisone generic low price buy prednisone rx sale prednisone drug_side_effects prescription buy prednisone india online how to purchase prednisone online prednisone purchase find where can i buy prednisone buy prednisone no prescription tablets want to purchase prednisone low cost apo-prednisone sefton effect prednisone discounts tablets order order apo-prednisone online saturday delivery cost prednisone overnight purchase where to purchase next prednisone can i buy prednisone tablet where to order next prednisone order prednisone tablet find buy prednisone for biopsy mastercard cheap generic buy prednisone zr65o order prednisone 5 mg cheap buy canadian prednisone buy prednisone shipped c prednisone xr discount card  cheap prednisone arun lowest price prednisone side effects nonprescription online prednisone buying medication prednisone deltacortene ach no script india generic prednisone legal can i purchase prednisone prednisone money order uk want to order prednisone price prednisone amex wealden get prednisone buy cost buy discount prednisone ezp87 where to buy next prednisone buy need prednisone store buy fedex prednisone drug prednisone easy to buy acheter generic name apo-prednisone cheapest price prednisone website donde comprar apo-prednisone cheap prednisone cod without dr approval buy online purchase prednisone njkoc lactation and prednisone price kit audit prednisone pharmacy prednisone orders cod 2goi8 cost of prednisone monthly without prescription prednisone delivery discount prednisone ulcerative colitis pills order apo-prednisone order utah pharmacy sterapred prednisone jcb prednisone purchase cod brand name find prednisone cost discountsCorticosteroids generally work rather rapidly, while hydroxychloroquine will take weeks and even months before showing any improvement.  Every trip to the bathroom would be a 30 to 45 minute ordeal, many times with virtually no results.  While hunting for a prescription of mine on Walmart's $4 dollar generic list, I came across one that my dog was taking.  Once your colonoscopy starts, the person is sedated and doesn't remember a thing.  \nI know when I sweat my body's looking to cool itself off, but I feel so sick and hot.  Blood tasks are required frequently to ensure no harm emanates from using the medication, of course, if you are actually vomiting or become dehydrated, blood and urine will be tested.  6 mm Hg variation in comparison with untreated patients with 11 mm Hg variation.  Their diseases and several medications, including disease-modifying drugs and corticosteroids, can weaken the immune system, making it harder to battle off harmful bacteria.  \nA printout showed 56 different prescriptions have been filled in 3 months.  Reduce causes of allergens and pollutants inside your life.  I believe the placebo effect is really a very real energetic effect that we have been not able to properly measure and characterize.  \nI got a horrible attack all at once that caused it to be very clear if you ask me that this wasn't going being something little that might just go away on its own.  Sweeney, \"So we had arrived able to conclude that IGF-1 could prevent all in the hallmarks of age-related atrophy and loss of skeletal muscle function in mammalian aging, a minimum of based for the rodent model, and after this we're trying to pursue this in larger animal models.  I also have seen people who have chronic illnesses will no longer suffer (again, see my website).  \nLoss of visual acuity with central retinal vein occlusion is sudden but generalized, unless only a branch is affected.  Drugs like prednisone, Imuran, cyclosporin, Embrel and Humira all cause this immunosuppressive response.  Imagine my personal horror when doctors ordered bone strength and density scans to check the negative effects from my constant Prednisone use.  \nBrihannaPrednisone: Can I BuyTess",
+    "hasSummary": true,
+    "link": "https://financialit.net/content/prednisone-can-i-buy",
+    "source": "Financial IT",
+    "tags": [],
+    "origin": "rss",
+    "pubDate": "2026-12-08T09:55:08.000Z",
+    "fetchedAt": "2026-12-08T12:01:32.306Z",
+    "isDuplicateOf": null,
+    "content": null,
+    "slug": "prednisone-can-i-buy"
+  },
+  {
+    "id": "c4718365698f9dde",
+    "slug": "aptos-targets-quantum-resistant-wallets-by-year-end-as-crypto-grapples-with-encryption-fears",
+    "title": "Aptos targets quantum-resistant wallets by year-end as crypto grapples with encryption fears",
+    "tags": [
+      "Aptos"
+    ],
+    "source": "CoinDesk",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-08T09:54:03.000Z"
+  },
+  {
+    "id": "2c3ed15ce7dd33af",
+    "title": "Digoxin:  Us Price",
+    "summary": "Looking for digoxin? Not a problem!\nhttps://jackieprovider.com/med/digoxin    \nDiscreet Package  Low Prices  24/7/365 Customer Support  100% Satisfaction Guaranteed. \neurope generic digoxin digoxin canada internet pharmacy digoxin prescription from doctors online buy safety digoxin in singapore order digoxin cheap generic digoxin online express courier delivery buy digoxin lanoxin find buying digoxin drugstore digoxin buy online cheap digoxin store without script buy cheap digoxin line gannachy cheap digoxin missouri digoxin overnight delivery fedex digoxin for buy indulkana order novo-digoxin internet digoxin no prescription uk want to buy digoxin low price digoxin drug fast name generic digoxin order digoxin saturday del how to buy digoxin where can i buy digoxin https://drugmedsgroup.top/digoxin compare digoxin generic digoxin buy paypal fedex can i purchase digoxin discount novo-digoxin lanoxin where to order next digoxin can i buy digoxin want to order digoxin how to order digoxin purchase digoxin lanoxicaps no rx how to purchase digoxin cheapest digoxin with mastercard pharmacy novo-digoxin lanoxin uk check digoxin us price want to purchase digoxin digoxin digitek online no rx generic digoxin order by mail buy digoxin 80mg buy digoxin advanced digoxin generic capsule cheapest digoxin brand where to purchase next digoxin cheap digoxin next day shipping can i order digoxin digoxin without prescription fast shipping digoxin worldwide fast delivery generic drug names for digoxin where to buy next digoxin cheap liquid digoxin purchase novo-digoxin mastercard buying digoxin in internet tablets order digoxin online no script buying digoxin pills pills purchase digoxin online  purchase digoxin cash deliveryThe POI Factory features a rating system based on popularity, plus it lists these categories.  Questions in regards to the prescriptions are referred to the pharmacist, though the pharmacy technician handles other duties like filling the prescriptions, stocking the shelves, cashiering, delivering medical devices, reviewing information to stop drug interactions and verifying received prescriptions.  The big databases give you different questions some other time you undertake the sample pharmacy technician exam.  \nIn this information, we will discuss about some with the benefits from the same and how it makes medications simpler to use.  You use a primary care doctor you trust with your health care concerns, right.  You also can switch shifts just a little, recommendations what you'd prefer.  \n'\tRam Eesh Institute of Vocational and Technical Education,.  Don't feel that you have no entry to fresh medicinal herbs.  These online drug dealers bypass government safeguards that need uniformity of quality, a prescription coming from a licensed doctor that says the drug is intended particularly to suit your needs, and that the drug just isn't counterfeit, meets manufacturing standards and it is safe and effective for the prescribed use.  \n\"(3) The Washington Post(4) commemorated the closing using a write-up that contained just a little of Schadenfreude.  Fear not, eventually you will know precisely how to handle different kinds of problems that will come about.  If you receive prescriptions monthly make sure your pharmacy has your most up-to-date prescription insurance information.  \nPeople ought to know its benefits as well as the one thing they have to do first before giving their plastic card details is always to close the deal.  If you are after the financial gains, then Hospital Pharmacy is the place you will quickly realize the financial benefits.  Consumers also have expressed their approval over the reviews regarding how fast it takes the online drugstores to mail the packages in one country to an alternative and deliver these phones their customers.  \nErickaDigoxin:  Us PriceKimberlyn",
+    "hasSummary": true,
+    "link": "https://financialit.net/content/digoxin-us-price",
+    "source": "Financial IT",
+    "tags": [
+      "Digoxin"
+    ],
+    "origin": "rss",
+    "pubDate": "2026-12-08T09:52:34.000Z",
+    "fetchedAt": "2026-12-08T12:01:32.306Z",
+    "isDuplicateOf": null,
+    "content": "Online pharmacies offer various purchasing options for the heart medication Digoxin, often highlighting low prices and discreet shipping. However, health experts warn that unregulated online drug sellers may bypass safety standards and government safeguards, lacking requirements for licensed prescriptions, quality uniformity, and protection against counterfeit products. Consumers are advised to exercise caution and consult healthcare professionals regarding prescription medications.",
+    "content_ta": "Digoxin போன்ற இதய நோய்க்கான மருங்குகளை ஆன்லைன் மருந்தகங்கள் குறைந்த விலையில் வழங்குவதாகவும் இரகசிய விநியோகம் செய்வதாகவும் விளம்பரப்படுத்துகின்றன. இருப்பினும், உரிமம் பெற்ற மருத்துவரின் பரிந்துரை சீட்டு மற்றும் தரமான சோதனைகள் இல்லாத ஆபத்தான போலி மருந்துகளை இந்த ஆன்லைன் விற்பனையாளர்கள் விற்க வாய்ப்புள்ளதாக சுகாதார நிபுணர்கள் எச்சரிக்கின்றனர். மருந்து வாங்குவோர் எப்போதும் எச்சரிக்கையுடன் இருக்க வேண்டும் என்றும் பரிந்துரைக்கப்பட்ட மருந்துகள் குறித்து மருத்துவ நிபுணர்களை அணுக வேண்டும் என்றும் அறிவுறுத்தப்படுகிறார்கள்.",
+    "slug": "digoxin-us-price"
+  },
+  {
+    "id": "4e1d37c484767f45",
+    "slug": "bitcoin-btc-stabilizes-above-47k-algorand-algo-plunges-12-market-watch",
+    "title": "Bitcoin (BTC) Stabilizes Above $47K, Algorand (ALGO) Plunges 12%: Market Watch",
+    "tags": [
+      "Bitcoin",
+      "Algorand"
+    ],
+    "source": "CryptoPotato",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-08T09:42:24.000Z"
+  },
+  {
+    "id": "bbbbfd0420627fa4",
+    "slug": "intelligent-finance-measure-the-impact-not-the-adoption-rate",
+    "title": "Intelligent finance: measure the impact, not the adoption rate",
+    "tags": [],
+    "source": "The Fintech Times",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-08T09:37:12.000Z"
+  },
+  {
+    "id": "9ebb5b1e85141aa4",
+    "title": "GoCardless Brings Agentic Payments to UK Household Bills in Partnership With AI Startup helloBill",
+    "summary": "Bank payment company GoCardless has announced a partnership with helloBill, the British AI company launching an end-to-end platform that helps consumers research providers, manage their bills and pay them. helloBill is the first business to integrate GoCardless' agentic payment capability directly into its platform, enabling its AI assistant, Bill, to make payments on a customer's behalf, with their authorisation.\nCustomers instruct Bill to pay a household bill and the AI assistant brings the necessary payment steps into the conversation, requesting the customer's authorisation before any payment is made. The customer then approves the payment through their own bank using GoCardless' Pay by Bank capability, an open banking payment method that moves money directly from one bank account to another.\nFor helloBill, the GoCardless integration means Bill can take payments directly in the conversation and go beyond just offering recommendations. For customers, it removes the need to set up payments themselves, enabling them to complete the entire flow within the AI conversation. Customers simply ask, Bill guides, and they remain in control of their money.\nBill will start with household energy and eventually extend to broadband and other household services. Over time, and with customers' permission, Bill will be able to monitor bills, identify potential errors, and interact with suppliers on a user's behalf. \nAI becoming more commonplace\nThe news comes as new research from GoCardless, conducted by YouGov, reveals nearly one in five (19%) UK adults have used an AI assistant in the past three months to find the best deal when shopping around.\nAlready, 21% of consumers say they would allow an AI assistant to pay a regular bill, such as for utilities, if they can set limits or approve each payment. Three in 10 (30%) are comfortable an AI assistant switching them to a cheaper energy provider\nBuilding on the UK's first live agentic payment\nThe partnership follows GoCardless's September 2026 launch of the UK's first live agentic account-to-account payment, a recurring donation to the anti-poverty charity Trussell. That payment was made through an AI-driven checkout on GoCardless's own website, built within the FCA's AI Live Testing programme. helloBill builds on this and takes the technology into a different setting: a consumer business building agentic payments directly into its own service.\nPat Phelan, Chief Revenue Officer at GoCardless, said: \"Our work with Trussell demonstrated the potential for AI to help people make payments through a conversation. Partnering with helloBill is an exciting next step, showing how this technology can be built into a consumer service and used to make an everyday financial task easier. We believe agentic payments have the potential to change how people interact with businesses, making transactions simpler while ensuring customers stay in control of their money. This partnership is an important step towards that future.\"\nElliott Herrod-Taylor, founder and CEO of helloBill, said: \"For years, managing household bills has meant spending your own time comparing deals, contacting suppliers, understanding complicated charges and sorting out payments. AI gives us the opportunity to change that. Instead of having to work out what needs doing and then do it yourself, you can increasingly ask an assistant to take care of it. \n“Payments are an important part of making that possible and it’s why we’ve chosen to partner with GoCardless, given its expertise in bank payments and leadership in agentic. There's a big difference between an AI that tells you how to pay a bill and one that can help you actually get it done. This brings us closer to our ambition of creating something that means that consumers never have to speak to a provider ever again.\"\nNoYesArtificial Intelligence08 Dec, 2026",
+    "hasSummary": true,
+    "link": "https://financialit.net/news/artificial-intelligence/gocardless-brings-agentic-payments-uk-household-bills-partnership-ai",
+    "source": "Financial IT",
+    "tags": [],
+    "origin": "rss",
+    "pubDate": "2026-12-08T09:36:07.000Z",
+    "fetchedAt": "2026-12-08T12:01:32.306Z",
+    "isDuplicateOf": null,
+    "content": null,
+    "slug": "gocardless-brings-agentic-payments-to-uk-household-bills-in-partnership-with-ai-startup-hellobill"
+  },
+  {
+    "id": "a50652cdb9fe42e7",
+    "title": "Only One in Five Consumers Open to AI Shopping Would Let an Agent Purchase Independently, The Payments Association Report Highlights",
+    "summary": "The Payments Association, a trade association representing the payments sector, has published a new report examining the maturity of agentic commerce and its commercial, operational and regulatory implications for banks, card schemes, payment service providers, merchants and emerging AI platforms. \n \n\n\nThe State of Agentic Commerce 2026 report highlights the challenges of assessing market demand and industry readiness. An absence of consistent transaction-level reporting makes it difficult to distinguish commercial adoption from experimentation. \nThe report highlights a considerable decline in consumer willingness as purchasing autonomy increases. A May 2026 survey by Global Payments of 8,027 consumers across seven markets, including the UK, found that among those open to AI shopping, 74% would let an agent compare prices, but only 21% would let it complete a purchase independently.  \nThe report identifies regulatory clarity and liability allocation as key factors shaping commercial confidence and wider adoption. In the UK, the response to HM Treasury's consultation on whether consent, authentication and liability rules suit agentic payments is pending, and the FCA will work with industry on an agentic finance framework. \nWhile AI is increasingly shaping product discovery, recommendations and checkout, publicly available evidence of agents independently completing payments within delegated authority remains limited. The report distinguishes between the emergence of technical capabilities and evidence of commercial adoption.  \nThe report also examines the commercial implications of agentic commerce, including ownership of the customer relationship, payment selection, revenue opportunities and infrastructure investment. An interactive assessment framework enables payments businesses to evaluate their commercial proposition against six considerations: demand, revenue, cost, differentiation, scalability and risk.  \nThe report concludes that the payments industry's immediate priority is to establish the infrastructure, commercial arrangements, and governance frameworks that could support future adoption, rather than respond to established transaction volumes at scale.  \nEmma Banymandhub, CEO of The Payments Association, said: \"The immediate challenge for payments isn't scale and it's foundations. Agentic commerce needs the right infrastructure, commercial arrangements and governance before adoption can grow, so leaders should be asking not whether it's coming, but how ready they are. That means understanding how delegated purchasing authority is established and evidenced, testing authentication and fraud controls against agent-initiated transactions, and finding gaps in merchant acceptance and dispute management. Those who build these capabilities now and base their investment decisions on evidence rather than headlines will be better positioned as the market develops.\" \nThe report identifies five unresolved barriers to wider adoption: authentication, liability, merchant acceptance, consumer trust and interoperability. It also assesses the commercial availability of agentic commerce solutions, levels of purchasing autonomy and readiness across the payment ecosystem.  \nBringing together expertise from across the payments, legal, technology and fraud prevention sectors, Payments Association's Agentic Commerce Working Group is tackling four core focuses: identity and mandates; liability, disputes and consumer redress; fraud, security and resilience; and interoperability and industry readiness. Its findings will be presented at Payments Week 2027. \nThe State of Agentic Commerce Report 2026, published in Payments Intelligence, The Payments Association’s research and insights function, is available to read online at: https://paymentsintelligence.foleon.com/payments-intelligence/state-of-a...\n \n\nNoYesArtificial Intelligence08 Dec, 2026",
+    "hasSummary": true,
+    "link": "https://financialit.net/news/artificial-intelligence/only-one-five-consumers-open-ai-shopping-would-let-agent-purchase",
+    "source": "Financial IT",
+    "tags": [],
+    "origin": "rss",
+    "pubDate": "2026-12-08T09:31:27.000Z",
+    "fetchedAt": "2026-12-08T12:01:32.306Z",
+    "isDuplicateOf": null,
+    "content": null,
+    "slug": "only-one-in-five-consumers-open-to-ai-shopping-would-let-an-agent-purchase-independently-the"
+  },
+  {
+    "id": "65a8866172530c5b",
+    "title": "iProov Tackles the Human Accountability Gap as AI Agents Make Payments",
+    "summary": "iProov, the biometric identity verification company, has launched a new capability in the iProov Workforce Solution Suite enabling a verified human to approve high-risk actions taken by AI agents.\nEach approval creates independently verifiable proof that a specific, authorised person approved a specific action, so enterprises can give agents more autonomy without giving up security or accountability.\nThe proportion of enterprises actively using agents in production rising from 40% in 2025 to 71% in 2026. Yet as AI agents evolve from making recommendations to independently executing tasks, organisations face a challenge of how to unlock the benefits of greater autonomy and operational efficiency without exposing themselves to unauthorised or potentially damaging actions.\nRecent Deloitte research found that only 21% of organisations have mature governance for agentic AI, including controls that define which decisions agents can make on their own and which require human sign-off.\n\"Enterprises shouldn't have to choose between the productivity of AI agents and the security of their business,\" said Andrew Bud, founder and CEO, iProov. \"iProov Workforce for Agentic AI gives organisations proof that a real, authorised person has approved a high-risk action, a proof that an agent can’t fake. This outcome is more freedom to operate for agents, while consequential decisions remain under human control.\"\nWorkforce for Agentic AI provides high-assurance human-in-the-loop approval at critical decision points. When an AI agent attempts an action that an organisation's security policy identifies as requiring human authorization, the action pauses until an authorised employee verifies their identity and genuine presence and approves that specific action.\nFor example, an AI agent could retrieve and review supplier invoices without interruption. But when instructed to make a payment based on policy criteria, the transaction is held until an authorised employee reviews the payment details and completes an iProov biometric genuine presence check. Once approved, the agent can proceed.\nPasswords prove knowledge of a credential, while one-time codes and push notifications prove that someone had access to a device. None of these prove who approved the action, or that the person was actually there. iProov Workforce for Agentic AI uses  Genuine Presence™ technology to secure biometric face verification, confirming that the authorised person is real, present, and approving that exact action. The approval is cryptographically tied to the action in a signed record that an agent can't create or alter. Every approval is logged with a record of what was approved and why, giving security and compliance teams a full audit trail.\nThe solution is built on iProov's open Human Approval and Presence Specification (HAPS) and integrates with compatible AI gateways and policy engines, which determine when human approval is required. As employees are already enrolled in the iProov Workforce platform, organisations can route approval requests to the right individuals based on identity and role privileges, even when they are not operating the agent.\nFor organisations with existing AI gateways and policy engines, Workforce for Agentic AI adds an additional verification layer without replacing their infrastructure. Where these capabilities are not already deployed, iProov can work with approved technology partners to deliver a complete solution.\niProov Workforce for Agentic AI is part of the iProov Workforce Solution Suite, which helps organisations securely verify employee identities throughout the workforce lifecycle, from onboarding and access to account recovery. The platform enables HR and identity teams to initiate identity verification at scale, manage sessions from initiation to completion, and access usage reporting and comprehensive audit trails to support compliance and security oversight.\nBy building on employees' existing biometric enrolment and role privileges, Workforce for Agentic AI extends these capabilities to autonomous AI workflows, enabling organizations to introduce high-assurance human approval without creating a separate identity infrastructure.\nNoYesArtificial Intelligence08 Dec, 2026",
+    "hasSummary": true,
+    "link": "https://financialit.net/news/artificial-intelligence/iproov-tackles-human-accountability-gap-ai-agents-make-payments",
+    "source": "Financial IT",
+    "tags": [
+      "iProov"
+    ],
+    "origin": "rss",
+    "pubDate": "2026-12-08T09:28:25.000Z",
+    "fetchedAt": "2026-12-08T12:01:32.306Z",
+    "isDuplicateOf": null,
+    "content": "Biometric identity verification company iProov has launched a new capability within the iProov Workforce Solution Suite designed to address accountability as AI agents begin making payments. The solution enables verified humans to approve high-risk actions taken by autonomous AI agents, creating independently verifiable proof. This allows enterprises to safely increase agent autonomy without compromising security, ensuring critical decisions remain under human control.",
+    "content_ta": "செயற்கை நுண்ணறிவு முகவர்கள் பணம் செலுத்தும் நடவடிக்கைகளில் ஈடுபடும்போது எழும் பொறுப்புக்கூறல் சவாலை எதிர்கொள்ளும் வகையில் iProov நிறுவனம் புதிய வசதியை அறிமுகப்படுத்தியுள்ளது. iProov Workforce Solution Suite-இன் கீழ் வந்துள்ள இந்த புதிய தொழில்நுட்பம், AI முகவர்களின் உயர் ஆபத்துடைய பணிகளுக்கு அங்கீகரிக்கப்பட்ட மனிதர்களின் ஒப்புதலைப் பெற உதவுகிறது. இதன் மூலம் நிறுவனங்கள் பாதுகாப்பை சமரசம் செய்யாமல் AI முகவர்களுக்கு கூடுதல் தன்னாட்சி அதிகாரத்தை வழங்க முடியும்.",
+    "slug": "iproov-tackles-the-human-accountability-gap-as-ai-agents-make-payments"
+  },
+  {
+    "id": "1693402b39196d26",
+    "title": "Temenos Named a Leader in Digital Wealth Management Platforms",
+    "summary": "Temenos, a global leader in banking technology, today announced it has been named a Leader in The Forrester Wave™: Digital Wealth Management Platforms, Q4 2026. \nThe report scored vendors against 22 criteria relating to both their current offering and strategy. Temenos received the highest possible score in 11 criteria, including automated digital client onboarding, digital experience, financial planning and forecasting, investment portfolio management, and data and analytics.  \nThe report stated: “Temenos shines at digital onboarding, channels, experience, financial planning, portfolio management, and data analytics. Advisor tooling combines analytics with explainable AI coaching, grounded in institutional knowledge.” \nThe report, authored by Tom Mouhsian, Principal Analyst at Forrester, commented: “Temenos is best suited to wealth managers seeking a broad, open, front-to-back-office platform that supports multiple client segments and functions while integrating with complex legacy architectures.” \nCormac Flanagan, Chief Product Officer at Temenos, said: “We are proud to be recognized as a Leader in this Forrester Wave for Digital Wealth Management Platforms. To us, it reflects Temenos’ continued investment in innovation and commitment to the wealth management market. As demand for personalized investment services grows, a strong digital customer experience remains a key differentiator for wealth managers. With Temenos Wealth, financial institutions have the functionality and flexibility to enhance advisor productivity, improve operational efficiency and deliver personalized wealth management services at scale.” \nTemenos Wealth is a front-to-back-office platform with an open, API-driven architecture, designed to support financial institutions serving multiple client segments, from mass-affluent to high-net-worth individuals. Its capabilities span the wealth management lifecycle, including digital onboarding, financial planning, portfolio management and trading. \nTemenos’ recent acquisition of additiv accelerates its wealth management strategy, expanding its reach in the mass-affluent segment and strengthening its AI-enabled financial services capabilities. \nWith approximately 20% of revenue invested in R&D each year, Temenos continues to drive innovation in wealth management. Its investment in agentic AI, data quality and governance will help financial institutions unlock new growth opportunities and deliver more sophisticated, personalized wealth management services at scale. \nNoYesInfrastructure08 Dec, 2026",
+    "hasSummary": true,
+    "link": "https://financialit.net/news/infrastructure/temenos-named-leader-digital-wealth-management-platforms",
+    "source": "Financial IT",
+    "tags": [],
+    "origin": "rss",
+    "pubDate": "2026-12-08T09:21:07.000Z",
+    "fetchedAt": "2026-12-08T12:01:32.306Z",
+    "isDuplicateOf": null,
+    "content": null,
+    "slug": "temenos-named-a-leader-in-digital-wealth-management-platforms"
+  },
+  {
+    "id": "080bafdd92c2938f",
+    "title": "PingPong Partners With Mastercard to Extend PingPong Card-to-Account Payments to Commercial Cardholders",
+    "summary": "PingPong, the intelligent payments infrastructure for businesses, today announced that its Card-to-Account Payment Solution is now available to eligible Mastercard commercial card holders, under Mastercard's Business Payment Service Provider (BPSP) framework. \nFollowing the solution's launch earlier this year, the expansion gives finance teams greater flexibility to pay suppliers and optimise working capital using Mastercard commercial cards.\nPingPong’s Card-to-Account Solution is available in the EU, UK, Singapore and Hong Kong with further markets scheduled across 2026 and 2027.\nRemoving the acceptance barrier in B2B card payments\nCommercial card programmes have never been short of buyers willing to use them.  \nIn fact, Mastercard research found that nearly half of suppliers expect buyers to ask to pay by card more often over the next five years. The constraint has often been on the other side of the invoice. Large parts of B2B supply chains have limited B2B card acceptance, meaning a substantial share of corporate spend sits outside the card programme by default rather than by choice.\nPingPong’s Card-to-Account solution resolves this without touching the supplier's side of the transaction.\nThe buyer pays using a Mastercard commercial card, and PingPong settles the supplier via bank transfer. This typically takes place within one to two business days, in the same way the supplier would receive funds through a standard bank transfer. The solution works seamlessly with suppliers' existing payment and reconciliation processes, while buyers can preserve liquidity for an additional 45 days or more on average through the agreed card payment terms.\nReach. Suppliers can be paid across 170+ countries and 25+ currencies, with no enrolment required.\nImproved working capital. Buyers can extend payment timing by 45+ days while suppliers continue to receive predictable, on-time payments.\nDeployment to suit the finance function. Live through PingPong's web portal with no build, or connected by API into ERP and treasury management systems.\nOne provider across the payments flow. PingPong holds the licences and operates the payments flow from card acquiring to supplier payout. Buyers benefit from a streamlined payment experience, while suppliers continue to receive and reconcile payments through familiar processes.\nAaron Xu, General Manager, Europe and Americas, at PingPong said: \"This partnership is about extending what our Card-to-Account solution can do for businesses. By bringing the solution to Mastercard commercial cards, we are giving finance teams access to Mastercard's broad issuer network. Buyers can use the cards they already hold to pay suppliers who do not accept card payments, while suppliers continue to be paid through the familiar processes they already rely on. Ultimately, this partnership gives businesses greater choice and flexibility in how they pay, while enabling access to funding solutions from a wider range of Mastercard issuers.\"\nMarc Pettican, Global Head of Corporate Solutions, at Mastercard, said: \"Businesses want payment solutions that deliver value for both sides of a transaction. Through our collaboration with PingPong, we're enabling more ways for businesses to use Mastercard commercial cards within their supplier payment processes, while allowing suppliers to continue receiving payments in their preferred way. The result is greater flexibility, choice and efficiency for both buyers and suppliers.\"\nNoYesPayments08 Dec, 2026",
+    "hasSummary": true,
+    "link": "https://financialit.net/news/payments/pingpong-partners-mastercard-extend-pingpong-card-account-payments-commercial",
+    "source": "Financial IT",
+    "tags": [
+      "PingPong",
+      "Mastercard",
+      "EU",
+      "UK",
+      "Singapore",
+      "Hong Kong"
+    ],
+    "origin": "rss",
+    "pubDate": "2026-12-08T09:18:28.000Z",
+    "fetchedAt": "2026-12-08T12:01:32.306Z",
+    "isDuplicateOf": null,
+    "content": "PingPong has partnered with Mastercard to make its Card-to-Account Payment Solution available to eligible Mastercard commercial cardholders under the BPSP framework. The expansion allows businesses in the EU, UK, Singapore, and Hong Kong to pay suppliers using Mastercard commercial cards while settling funds via bank transfer, helping finance teams optimize working capital and extend payment terms.",
+    "content_ta": "PingPong நிறுவனம் Mastercard-டன் இணைந்து தனது Card-to-Account Payment Solution சேவையை Mastercard வர்த்தக கார்டு வைத்திருப்பவர்களுக்கு வழங்குவதாக அறிவித்துள்ளது. இந்த விரிவாக்கத்தின் மூலம் EU, UK, Singapore மற்றும் Hong Kong ஆகிய பகுதிகளைச் சேர்ந்த வணிகங்கள் Mastercard வர்த்தக கார்டுகளைப் பயன்படுத்தி சப்ளையர்களுக்கு பணம் செலுத்தவும், மூலதனத்தை மேம்படுத்தவும் முடியும்.",
+    "slug": "pingpong-partners-with-mastercard-to-extend-pingpong-card-to-account-payments-to-commercial"
+  },
+  {
+    "id": "efe8e14764ce7a94",
+    "slug": "liquidity-warning-for-xrp-holders-binance-order-books-thin-out-to-2019-levels",
+    "title": "Liquidity Warning for XRP Holders: Binance Order Books Thin Out to 2019 Levels",
+    "tags": [
+      "XRP",
+      "Binance"
+    ],
+    "source": "U.Today",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-08T09:08:05.000Z"
+  },
+  {
+    "id": "7ddeee214ab2134d",
+    "slug": "saviynt-launches-agent-identity-authority-an-identity-provider-for-agents-and-non-human-identities",
+    "title": "Saviynt Launches Agent Identity Authority, an Identity Provider for Agents and Non-Human Identities",
     "tags": [
       "Saviynt",
       "Amazon Bedrock",
       "Microsoft",
       "Gartner"
     ],
+    "source": "Financial IT",
     "origin": "rss",
-    "pubDate": "2026-12-08T08:51:40.000Z",
-    "fetchedAt": "2026-12-08T09:01:35.813Z",
-    "isDuplicateOf": null,
-    "content": "Saviynt has announced the general availability of Agent Identity Authority within Saviynt Zuma, an identity provider purpose-built for AI agents and non-human identities. The new solution establishes verifiable identities, secures multi-agent delegation, and provides intent-aware runtime authorization. Operating alongside the Identity Trust Center, it helps enterprises continuously evaluate risk and govern delegated authority across complex AI workflows without replacing existing infrastructure.",
-    "content_ta": "Saviynt நிறுவனம் AI ஏஜென்ட்கள் மற்றும் மனிதரல்லாத அடையாளங்களுக்காக பிரத்யேகமாக உருவாக்கப்பட்ட Agent Identity Authority சேவையை அறிமுகப்படுத்தியுள்ளது. இந்த புதிய தீர்வு சரிபார்க்கக்கூடிய அடையாளங்களை உருவாக்குதல், ஏஜென்ட் கூட்டாண்மைப் பாதுகாப்பை உறுதிசெய்தல் மற்றும் இயக்கநேர அங்கீகாரத்தை வழங்குதல் போன்ற முக்கியப் பணிகளைச் செய்கிறது. Identity Trust Center உடன் இணைந்து செயல்படும் இது, நிறுவனங்களின் AI வேலைப்பாய்வுகளில் ஆபத்துகளைத் தொடர்ந்து மதிப்பிட உதவுகிறது.",
-    "slug": "saviynt-launches-agent-identity-authority-an-identity-provider-for-agents-and-non-human-identities"
+    "hasContent": true,
+    "pubDate": "2026-12-08T08:51:40.000Z"
   },
   {
     "id": "397976d127476a1b",
+    "slug": "shiba-inu-shib-reaches-the-top-3-reasons-why-this-recovery-might-flop",
     "title": "Shiba Inu (SHIB) Reaches the Top: 3 Reasons Why This Recovery Might Flop",
-    "summary": "Shiba Inu's latest recovery is facing growing resistance as fading trading volume, rising exchange inflows and bearish technical indicators raise questions about the sustainability of its rebound.",
-    "hasSummary": true,
-    "link": "https://u.today/shiba-inu-shib-reaches-the-top-3-reasons-why-this-recovery-might-flop",
-    "source": "U.Today",
     "tags": [
       "Shiba Inu"
     ],
+    "source": "U.Today",
     "origin": "rss",
-    "pubDate": "2026-12-08T08:45:00.000Z",
-    "fetchedAt": "2026-12-08T09:01:35.813Z",
-    "isDuplicateOf": null,
-    "content": "Shiba Inu (SHIB) has staged a notable recovery, but analysts warn the rebound may face a downturn. Three primary factors threaten its sustainability: declining trading volume, increasing exchange inflows, and bearish technical indicators. These challenges suggest the current upward momentum might struggle to hold, raising concerns among investors regarding the cryptocurrency's near-term outlook.",
-    "content_ta": "Shiba Inu (SHIB) ஒரு குறிப்பிடத்தக்க மீட்சியைப் பெற்றுள்ள போதிலும், இந்த முன்னேற்றம் தொடர்வதில் சந்தேகம் எழுந்துள்ளது என்று ஆய்வாளர்கள் எச்சரிக்கின்றனர். குறைந்த வர்த்தக அளவு, பரிமாற்றங்களுக்கு அதிகரிக்கும் வரவு மற்றும் எதிர்மறையான தொழில்நுட்ப குறிப்பான்கள் ஆகியவை இதன் நிலைத்தன்மைக்கு அச்சுறுத்தலாக உள்ளன. இந்த சவால்கள் முதலீட்டாளர்களிடையே கவலையை ஏற்படுத்தியுள்ளன.",
-    "slug": "shiba-inu-shib-reaches-the-top-3-reasons-why-this-recovery-might-flop"
+    "hasContent": true,
+    "pubDate": "2026-12-08T08:45:00.000Z"
   },
   {
     "id": "248f08ca082bf7f8",
+    "slug": "3-signals-put-bitcoin-in-bottom-territory-but-one-chart-says-not-yet",
     "title": "3 Signals Put Bitcoin in Bottom Territory, but One Chart Says Not Yet",
-    "summary": "Bitcoin (BTC) holders have absorbed a 21% drop in a single week. On-chain data now shows three readings that past Bitcoin bottoms had in common. However, one chart suggests the cycle low may still lie ahead. That leaves holders without a clear answer on whether losses have peaked. Why Trading Below Cost Points to a\nThe post 3 Signals Put Bitcoin in Bottom Territory, but One Chart Says Not Yet appeared first on BeInCrypto.",
-    "hasSummary": true,
-    "link": "https://beincrypto.com/bitcoin-bottom-three-signals-cycle/",
-    "source": "BeInCrypto",
     "tags": [
       "Bitcoin"
     ],
+    "source": "BeInCrypto",
     "origin": "rss",
-    "pubDate": "2026-12-08T08:25:05.000Z",
-    "fetchedAt": "2026-12-08T09:01:35.813Z",
-    "isDuplicateOf": null,
-    "content": "Bitcoin holders recently absorbed a significant 21 percent drop in just a single week. While on-chain data currently highlights three distinct readings that historical Bitcoin bottoms have shared, another chart suggests the cycle low might still be ahead. This conflicting market data leaves investors uncertain about whether prices have truly hit rock bottom or if further losses are approaching.",
-    "content_ta": "Bitcoin holders சமீபத்தில் ஒரே வாரத்தில் 21 சதவிகித வீழ்ச்சியைச் சந்தித்தனர். ஆன்-செயின் தரவுகள் கடந்த கால Bitcoin பாட்டம்களில் இருந்த மூன்று முக்கிய அறிகுறிகளைக் காட்டினாலும், மற்றொரு சார்ட் சுழற்சியின் குறைந்த நிலை இன்னும் வரவில்லை என்று கூறுகிறது. இந்த முரண்பட்ட தகவல்கள் முதலீட்டாளர்களுக்கு குழப்பத்தை ஏற்படுத்தியுள்ளன.",
-    "slug": "3-signals-put-bitcoin-in-bottom-territory-but-one-chart-says-not-yet"
+    "hasContent": true,
+    "pubDate": "2026-12-08T08:25:05.000Z"
   },
   {
     "id": "f1e9d56d6ed8c734",
+    "slug": "dbs-launches-tokenized-physical-gold-from-as-little-as-1-gram",
     "title": "DBS launches tokenized physical gold from as little as 1 gram",
-    "summary": "DBS has launched the Physical Gold Token, becoming the first bank in Singapore to offer tokenized physical gold.",
-    "hasSummary": true,
-    "link": "https://www.theblock.co/news/business/2026-12-08-dbs-tokenized-physical-gold-451224",
-    "source": "The Block",
     "tags": [
       "DBS",
       "Singapore"
     ],
+    "source": "The Block",
     "origin": "rss",
-    "pubDate": "2026-12-08T08:15:56.000Z",
-    "fetchedAt": "2026-12-08T09:01:35.813Z",
-    "isDuplicateOf": null,
-    "content": "DBS has launched a new Physical Gold Token, enabling customers to invest in tokenized physical gold starting from as little as one gram. With this rollout, DBS becomes the first bank in Singapore to offer a tokenized physical gold product, expanding digital asset investment opportunities for its clients.",
-    "content_ta": "DBS நிறுவனம் Physical Gold Token-ஐ அறிமுகப்படுத்தியுள்ளது. இதன் மூலம் வாடிக்கையாளர்கள் குறைந்தபட்சம் ஒரு கிராம் அளவிலிருந்து டோக்கன் செய்யப்பட்ட தங்கம் மீது முதலீடு செய்ய முடியும். சிங்கப்பூரில் டோக்கன் செய்யப்பட்ட தங்கம் சார்ந்த தயாரிப்பை வழங்கும் முதல் வங்கி என்ற பெருமையை DBS பெற்றுள்ளது.",
-    "slug": "dbs-launches-tokenized-physical-gold-from-as-little-as-1-gram"
+    "hasContent": true,
+    "pubDate": "2026-12-08T08:15:56.000Z"
   },
   {
     "id": "8ed680cf8d95f6e1",
+    "slug": "bank-of-england-and-fca-set-out-18-initiative-roadmap-to-tokenise-uk-markets",
     "title": "Bank of England and FCA set out 18-initiative roadmap to tokenise UK markets",
-    "summary": "The FCA and Bank of England set out 18 initiatives to tokenise UK wholesale markets, with a permanent regime targeted for mid-2028.\nThe post Bank of England and FCA set out 18-initiative roadmap to tokenise UK markets appeared first on Cryptonews.",
-    "hasSummary": true,
-    "link": "https://cryptonews.com/news/boe-fca-tokenised-markets-roadmap/",
-    "source": "CryptoNews",
     "tags": [
       "Bank of England",
       "FCA",
       "United Kingdom"
     ],
-    "origin": "rss",
-    "pubDate": "2026-12-08T08:15:14.000Z",
-    "fetchedAt": "2026-12-08T09:01:35.813Z",
-    "isDuplicateOf": null,
-    "content": "The Bank of England and the Financial Conduct Authority (FCA) have outlined an 18-initiative roadmap aimed at tokenising UK wholesale markets. This strategic plan features a target of establishing a permanent regulatory regime by mid-2028, signaling a major step toward modernizing the country's financial infrastructure using digital asset and tokenisation technology.",
-    "content_ta": "UK சந்தைகளை tokenise செய்வதற்காக Bank of England மற்றும் FCA ஆகியவை 18 அம்சங்களைக் கொண்ட ஒரு திட்டத்தை வெளியிட்டுள்ளன. இந்தத் திட்டமானது mid-2028-க்குள் ஒரு நிரந்தர ஒழுங்குமுறை ஆட்சியை ஏற்படுத்துவதை இலக்காகக் கொண்டுள்ளது.",
-    "slug": "bank-of-england-and-fca-set-out-18-initiative-roadmap-to-tokenise-uk-markets"
-  },
-  {
-    "id": "79bec9dffbe70a9b",
-    "title": "Solana Treasury Giant Moves $38.65 Million to FalconX Days Before Earnings",
-    "summary": "Forward Industries reportedly transferred $38.65 million in SOL to FalconX ahead of its December 17 earnings call. The company says it is not selling SOL involved in its treasury-management deposits.",
-    "hasSummary": true,
-    "link": "https://bitcoinist.com/solana-treasury-forward-industries-falconx-transfer/",
-    "source": "Bitcoinist",
-    "tags": [
-      "Forward Industries",
-      "FalconX",
-      "Solana"
-    ],
-    "origin": "rss",
-    "pubDate": "2026-12-08T08:12:23.000Z",
-    "fetchedAt": "2026-12-08T09:01:35.813Z",
-    "isDuplicateOf": null,
-    "content": "Forward Industries has transferred $38.65 million worth of SOL to FalconX just days before its scheduled earnings call on December 17. Despite the significant movement, the company clarified that the SOL involved in these treasury-management deposits is not being sold.",
-    "content_ta": "டிசம்பர் 17 அன்று நடைபெறவுள்ள வருவாய் அறிக்கைக்கு சில நாட்களுக்கு முன்பு, Forward Industries நிறுவனம் 38.65 மில்லியன் டாலர் மதிப்பிலான SOL தொகையை FalconX நிறுவனத்திற்கு மாற்றியுள்ளது. இந்த கருவூல மேலாண்மை வைப்புத்தொகையில் உள்ள SOL விற்கப்படவில்லை என்று நிறுவனம் தெளிவுபடுத்தியுள்ளது.",
-    "slug": "solana-treasury-giant-moves-38-65-million-to-falconx-days-before-earnings"
-  },
-  {
-    "id": "24165c0dd834b41e",
-    "title": "Situational Awareness hedge fund loses 65% in Q3 2026 as AI stocks slide",
-    "summary": "The fund's collapse highlights the risks of high leverage and lack of diversification, prompting a shift towards more conservative strategies.\nThe post Situational Awareness hedge fund loses 65% in Q3 2026 as AI stocks slide appeared first on Crypto Briefing.",
-    "hasSummary": true,
-    "link": "https://cryptobriefing.com/situational-awareness-hedge-fund-q3-loss/",
-    "source": "CryptoBriefing",
-    "tags": [
-      "Situational Awareness"
-    ],
-    "origin": "rss",
-    "pubDate": "2026-12-08T08:04:49.000Z",
-    "fetchedAt": "2026-12-08T09:01:35.813Z",
-    "isDuplicateOf": null,
-    "content": "The Situational Awareness hedge fund suffered a massive 65% loss during the third quarter of 2026 amid a sharp downturn in artificial intelligence stocks. This severe decline underscores the significant risks associated with heavy leverage and insufficient market diversification. In response to the collapse, industry observers note a growing investor shift toward more cautious and conservative investment strategies moving forward.",
-    "content_ta": "Situational Awareness hedge fund தனது AI stocks சரிவு காரணமாக Q3 2026-ல் 65% மிகப்பெரிய இழப்பை சந்தித்தது. இந்த கடுமையான சரிவு அதிக leverage மற்றும் diversification இல்லாததன் ஆபத்துகளை வெளிச்சம் போட்டுக் காட்டுகிறது. இதன் காரணமாக, முதலீட்டாளர்கள் மிகவும் conservative-ஆன strategies-ஐ நோக்கி மாறத் தொடங்கியுள்ளனர்.",
-    "slug": "situational-awareness-hedge-fund-loses-65-in-q3-2026-as-ai-stocks-slide"
-  },
-  {
-    "id": "a98642e406d8adea",
-    "slug": "bitcoin-og-miner-moves-879-million-in-btc-then-pauses-onchain-analysts",
-    "title": "Bitcoin OG miner moves $879 million in BTC then pauses: onchain analysts",
-    "tags": [
-      "Bitcoin"
-    ],
-    "source": "The Block",
+    "source": "CryptoNews",
     "origin": "rss",
     "hasContent": true,
-    "pubDate": "2026-12-08T07:38:25.000Z"
-  },
-  {
-    "id": "141ba01b8a5627fa",
-    "slug": "avamigran-500mg-with-no-prescription",
-    "title": "Avamigran:  500Mg With No Prescription",
-    "tags": [
-      "Avamigran",
-      "Mohali",
-      "Punjab"
-    ],
-    "source": "Financial IT",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-08T07:09:02.000Z"
-  },
-  {
-    "id": "6d6d8421598783ef",
-    "slug": "plendil-buy-pill",
-    "title": "Plendil: Buy Pill",
-    "tags": [
-      "Walmart",
-      "Food and Drug Administration"
-    ],
-    "source": "Financial IT",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-08T07:07:39.000Z"
-  },
-  {
-    "id": "bb10921806689dc3",
-    "slug": "cleanview-only-2-gw-of-90-gw-planned-ai-power-operational-by-mid-2026",
-    "title": "Cleanview: Only 2 GW of 90 GW planned AI power operational by mid-2026",
-    "tags": [
-      "Cleanview"
-    ],
-    "source": "CryptoBriefing",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-08T06:15:54.000Z"
-  },
-  {
-    "id": "df7890227e99e2ee",
-    "slug": "uk-unveils-18-point-tokenization-roadmap-but-what-does-it-mean-for-crypto-adoption",
-    "title": "UK unveils 18-point tokenization roadmap but what does it mean for crypto adoption?",
-    "tags": [
-      "UK"
-    ],
-    "source": "AMBCrypto",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-08T06:00:26.000Z"
-  },
-  {
-    "id": "8aeb2a8f6b5fcf66",
-    "slug": "claude-opus-5-5-plans-ml-experiments-2-30x-more-efficiently-than-top-human-experts",
-    "title": "Claude Opus 5.5 plans ML experiments 2.30x more efficiently than top human experts",
-    "tags": [
-      "Claude Opus 5.5"
-    ],
-    "source": "CryptoBriefing",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-08T05:50:40.000Z"
-  },
-  {
-    "id": "fd7b49241a7c676a",
-    "slug": "germany-s-far-right-afd-aims-to-lead-state-government-testing-merz-s-cdu-stance",
-    "title": "Germany’s far-right AfD aims to lead state government, testing Merz’s CDU stance",
-    "tags": [
-      "Germany",
-      "AfD",
-      "CDU",
-      "Merz"
-    ],
-    "source": "CryptoBriefing",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-08T05:33:07.000Z"
-  },
-  {
-    "id": "db66ad7007b4551b",
-    "slug": "fed-s-december-rate-hike-is-priced-in-projections-for-2027-are-the-real-test",
-    "title": "Fed's December rate hike is priced in. Projections for 2027 are the real test",
-    "tags": [
-      "Federal Reserve",
-      "Wall Street",
-      "Kevin Warsh"
-    ],
-    "source": "CoinDesk",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-08T05:29:43.000Z"
-  },
-  {
-    "id": "6a6c38dff1b900e5",
-    "slug": "bitcoin-crash-prompted-four-firms-to-sell-or-hand-over-1-100-btc-to-repay-loans",
-    "title": "Bitcoin crash prompted four firms to sell or hand over 1,100 BTC to repay loans",
-    "tags": [
-      "Bitcoin"
-    ],
-    "source": "CoinDesk",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-08T05:21:11.000Z"
-  },
-  {
-    "id": "983397a67709365e",
-    "slug": "here-is-why-td-cowen-raised-amazon-stock-price-target-for-12-months",
-    "title": "Here is Why TD Cowen Raised Amazon Stock Price Target for 12 Months",
-    "tags": [
-      "Amazon",
-      "TD Cowen",
-      "John Blackledge"
-    ],
-    "source": "Coinpedia",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-08T05:19:36.000Z"
-  },
-  {
-    "id": "3c5c423403641149",
-    "slug": "anthropic-openai-discover-serious-weakness-in-elliptic-curve-cryptography-nyt",
-    "title": "Anthropic, OpenAI discover ‘serious’ weakness in elliptic-curve cryptography: NYT",
-    "tags": [
-      "Anthropic",
-      "OpenAI",
-      "The New York Times"
-    ],
-    "source": "The Block",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-08T05:13:03.000Z"
-  },
-  {
-    "id": "ed4c944bd940f55d",
-    "slug": "bitcoin-developers-detail-post-quantum-upgrade-as-industry-giants-pledge-support-for-security",
-    "title": "Bitcoin developers detail post-quantum upgrade as industry giants pledge support for security efforts",
-    "tags": [
-      "Bitcoin"
-    ],
-    "source": "The Block",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-08T05:11:37.000Z"
-  },
-  {
-    "id": "86082b50a3492406",
-    "slug": "ecb-wants-europeans-to-spend-digital-euros-without-draining-their-bank-deposits",
-    "title": "ECB wants Europeans to spend digital euros without draining their bank deposits",
-    "tags": [
-      "ECB",
-      "Europe"
-    ],
-    "source": "CryptoSlate",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-08T05:10:16.000Z"
-  },
-  {
-    "id": "a55f22259a4751c0",
-    "slug": "is-amd-stock-facing-a-china-problem-like-nvidia-analysts-say-no",
-    "title": "Is AMD Stock Facing a China Problem Like Nvidia? Analysts Say No",
-    "tags": [
-      "AMD",
-      "Nvidia",
-      "China"
-    ],
-    "source": "BeInCrypto",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-08T05:04:00.000Z"
-  },
-  {
-    "id": "8418eaa3d7e03530",
-    "slug": "why-did-bitcoin-fall-harder-than-ethereum-on-quantum-fears-tom-lee-explains",
-    "title": "Why Did Bitcoin Fall Harder Than Ethereum on Quantum Fears? Tom Lee Explains",
-    "tags": [
-      "Bitcoin",
-      "Ethereum",
-      "Tom Lee",
-      "BitMine"
-    ],
-    "source": "BeInCrypto",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-08T05:01:12.000Z"
-  },
-  {
-    "id": "633fc36662f2fdc9",
-    "slug": "bitcoin-devs-pitch-high-level-design-for-upgrading-bitcoin-s-cryptography",
-    "title": "Bitcoin devs pitch high-level design for upgrading Bitcoin’s cryptography",
-    "tags": [
-      "Bitcoin"
-    ],
-    "source": "Cointelegraph",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-08T04:57:35.000Z"
-  },
-  {
-    "id": "e3069aa4c0396684",
-    "slug": "bitcoin-and-xrp-traders-down-over-30-can-the-crypto-market-recover",
-    "title": "Bitcoin and XRP Traders Down Over 30%. Can the Crypto Market Recover?",
-    "tags": [
-      "Bitcoin",
-      "Ethereum",
-      "XRP",
-      "Dogecoin"
-    ],
-    "source": "Bitcoinist",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-08T04:40:25.000Z"
-  },
-  {
-    "id": "4bf2d53f6bfd3dac",
-    "slug": "which-altcoins-are-quantum-resistant",
-    "title": "Which Altcoins Are Quantum Resistant?",
-    "tags": [
-      "Zcash",
-      "Sui",
-      "Hyperliquid",
-      "Ethereum",
-      "XRP"
-    ],
-    "source": "Coinpedia",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-08T04:38:52.000Z"
-  },
-  {
-    "id": "c2084893a45f143c",
-    "slug": "bitcoin-price-three-red-flags-behind-bitfinex-s-36-000-bear-case",
-    "title": "Bitcoin Price: Three Red Flags Behind Bitfinex’s $36,000 Bear Case",
-    "tags": [
-      "Bitcoin",
-      "Bitfinex"
-    ],
-    "source": "NewsBTC",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-08T04:36:29.000Z"
-  },
-  {
-    "id": "3461406444be1a8b",
-    "slug": "bitcoin-developers-propose-cryptography-overhaul-won-t-address-satoshi-coins",
-    "title": "Bitcoin Developers Propose Cryptography Overhaul, Won’t Address Satoshi Coins",
-    "tags": [
-      "Bitcoin",
-      "Satoshi Nakamoto"
-    ],
-    "source": "CryptoPotato",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-08T04:20:15.000Z"
-  },
-  {
-    "id": "0cad08a60d24a078",
-    "slug": "charles-hoskinson-plans-to-make-cardano-quantum-immune-this-december",
-    "title": "Charles Hoskinson Plans To Make Cardano Quantum Immune This December",
-    "tags": [
-      "Cardano",
-      "Charles Hoskinson"
-    ],
-    "source": "Coinpedia",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-08T04:20:03.000Z"
-  },
-  {
-    "id": "1e85e5291b434025",
-    "slug": "google-deepmind-paper-shows-ai-agents-can-police-their-own-ranks",
-    "title": "Google DeepMind paper shows AI agents can police their own ranks",
-    "tags": [
-      "Google DeepMind"
-    ],
-    "source": "CryptoBriefing",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-08T04:19:40.000Z"
-  },
-  {
-    "id": "22d5eb2670c58e30",
-    "slug": "could-an-ai-take-satoshi-s-bitcoin-starknet-founder-says-yes-but-there-s-a-catch",
-    "title": "Could an AI Take Satoshi’s Bitcoin? Starknet Founder Says Yes, but There’s a Catch",
-    "tags": [
-      "Bitcoin",
-      "Starknet",
-      "Satoshi Nakamoto"
-    ],
-    "source": "CryptoPotato",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-08T04:15:53.000Z"
-  },
-  {
-    "id": "6cb9c24cf705d91a",
-    "slug": "okx-founder-rejects-turning-satoshi-s-bitcoin-into-mining-rewards",
-    "title": "OKX Founder Rejects Turning Satoshi’s Bitcoin Into Mining Rewards",
-    "tags": [
-      "OKX",
-      "Bitcoin",
-      "Satoshi Nakamoto"
-    ],
-    "source": "Bitcoinist",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-08T04:07:29.000Z"
-  },
-  {
-    "id": "2009d844cc134966",
-    "slug": "quantum-fud-wakes-up-bitcoin-s-oldest-holders-while-ethereum-gains-11-against-btc",
-    "title": "Quantum FUD wakes up Bitcoin’s oldest holders – While Ethereum gains 11% against BTC",
-    "tags": [
-      "Bitcoin",
-      "Ethereum",
-      "Satoshi"
-    ],
-    "source": "AMBCrypto",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-08T04:00:32.000Z"
-  },
-  {
-    "id": "e293aed5853f419d",
-    "slug": "why-the-tesla-spacex-merger-failed-and-what-comes-next-for-both",
-    "title": "Why the Tesla-SpaceX Merger Failed and What Comes Next for Both",
-    "tags": [
-      "Tesla",
-      "SpaceX"
-    ],
-    "source": "BeInCrypto",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-08T04:00:00.000Z"
-  },
-  {
-    "id": "e9ecf3df9bdc11a9",
-    "slug": "anthropic-mathematician-says-claude-cracked-a-40-year-old-puzzle-that-unlocks-dozens-of-math-s",
-    "title": "Anthropic mathematician says Claude cracked a 40-year-old puzzle that unlocks dozens of math’s biggest results",
-    "tags": [
-      "Anthropic",
-      "Claude"
-    ],
-    "source": "CryptoBriefing",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-08T03:42:14.000Z"
-  },
-  {
-    "id": "45c5d2fe4010382f",
-    "slug": "tempo-forms-post-quantum-readiness-group-with-coinbase-stripe-for-2027-upgrades",
-    "title": "Tempo forms post-quantum readiness group with Coinbase, Stripe for 2027 upgrades",
-    "tags": [
-      "Tempo",
-      "Coinbase",
-      "Stripe"
-    ],
-    "source": "CryptoBriefing",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-08T03:41:21.000Z"
-  },
-  {
-    "id": "9eb72195de3ac4d5",
-    "slug": "sen-elissa-slotkin-calls-for-moratorium-on-advanced-ai-projects",
-    "title": "Sen. Elissa Slotkin calls for moratorium on advanced AI projects",
-    "tags": [
-      "Elissa Slotkin"
-    ],
-    "source": "CryptoBriefing",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-08T03:31:12.000Z"
-  },
-  {
-    "id": "e753ebd0acd08f35",
-    "slug": "tsinghua-study-finds-ai-agents-spot-danger-then-do-the-harmful-task-anyway",
-    "title": "Tsinghua study finds AI agents spot danger, then do the harmful task anyway",
-    "tags": [
-      "Tsinghua University"
-    ],
-    "source": "CryptoBriefing",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-08T02:59:59.000Z"
-  },
-  {
-    "id": "72273492cfdd2be1",
-    "slug": "who-actually-panicked-when-bitcoin-s-cryptography-came-under-threat",
-    "title": "Who actually panicked when Bitcoin’s cryptography came under threat?",
-    "tags": [
-      "Bitcoin",
-      "Grok",
-      "CryptoSlate"
-    ],
-    "source": "CryptoSlate",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-08T02:40:38.000Z"
-  },
-  {
-    "id": "1417050eb50094a5",
-    "slug": "sequoia-closes-london-office-and-ends-its-scouts-and-arc-programs",
-    "title": "Sequoia closes London office and ends its Scouts and Arc programs",
-    "tags": [
-      "Sequoia",
-      "London"
-    ],
-    "source": "CryptoBriefing",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-08T02:29:03.000Z"
-  },
-  {
-    "id": "46c427a9ff8f44d8",
-    "slug": "blackrock-coinbase-galaxy-back-bitcoin-post-quantum-signature-push",
-    "title": "BlackRock, Coinbase, Galaxy Back Bitcoin Post-Quantum Signature Push",
-    "tags": [],
-    "source": "The Daily Hodl",
-    "origin": "rss",
-    "hasContent": false,
-    "pubDate": "2026-12-08T02:27:52.000Z"
-  },
-  {
-    "id": "343ab68d4b5cb1b0",
-    "slug": "trump-warns-of-global-troop-pullback-if-federal-shutdown-occurs",
-    "title": "Trump warns of global troop pullback if federal shutdown occurs",
-    "tags": [
-      "Trump",
-      "United States"
-    ],
-    "source": "CryptoBriefing",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-08T02:21:53.000Z"
-  },
-  {
-    "id": "c209f4561cf59854",
-    "slug": "eli-lilly-stock-barely-moves-on-30-billion-buyback-after-33-rally",
-    "title": "Eli Lilly Stock Barely Moves on $30 Billion Buyback After 33% Rally",
-    "tags": [
-      "Eli Lilly",
-      "BeInCrypto"
-    ],
-    "source": "BeInCrypto",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-08T02:15:29.000Z"
-  },
-  {
-    "id": "a74ab80006c60b8b",
-    "slug": "us-government-faces-potential-shutdown-if-funding-deal-isn-t-reached-by-saturday",
-    "title": "US government faces potential shutdown if funding deal isn’t reached by Saturday",
-    "tags": [
-      "United States"
-    ],
-    "source": "CryptoBriefing",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-08T02:01:35.000Z"
-  },
-  {
-    "id": "642c847746c80b64",
-    "slug": "starknet-strk-rides-post-quantum-hype-with-86-rally-but-these-warn-of-pullback",
-    "title": "Starknet [STRK] rides post quantum hype with 86% rally – But THESE warn of pullback",
-    "tags": [
-      "Starknet"
-    ],
-    "source": "AMBCrypto",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-08T02:00:21.000Z"
-  },
-  {
-    "id": "241faa77c9d9414c",
-    "slug": "michael-burry-admits-valuation-error-finds-just-one-stock-below-his-buy-price",
-    "title": "Michael Burry Admits Valuation Error, Finds Just One Stock Below His Buy Price",
-    "tags": [
-      "Michael Burry"
-    ],
-    "source": "BeInCrypto",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-08T01:55:43.000Z"
-  },
-  {
-    "id": "045af8c3372218ae",
-    "slug": "zoomex-launches-app-v3-11-27-with-a-redesigned-home-screen",
-    "title": "Zoomex Launches App v3.11.27 With A Redesigned Home Screen",
-    "tags": [],
-    "source": "BeInCrypto",
-    "origin": "rss",
-    "hasContent": false,
-    "pubDate": "2026-12-08T01:55:30.000Z"
-  },
-  {
-    "id": "3966ee1142ff88e6",
-    "slug": "tesla-and-spacex-halt-merger-talks-remain-separate-entities",
-    "title": "Tesla and SpaceX halt merger talks, remain separate entities",
-    "tags": [
-      "Tesla",
-      "SpaceX"
-    ],
-    "source": "CryptoBriefing",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-08T01:52:05.000Z"
-  },
-  {
-    "id": "51187ba80aa920b9",
-    "slug": "openai-s-proof-against-a-major-four-dimensional-math-conjecture-passes-independent-verification",
-    "title": "OpenAI’s proof against a major four-dimensional math conjecture passes independent verification",
-    "tags": [
-      "OpenAI",
-      "CryptoSlate"
-    ],
-    "source": "CryptoSlate",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-08T01:30:23.000Z"
-  },
-  {
-    "id": "e8047861b11d7ef4",
-    "slug": "bitcoin-developers-propose-new-security-upgrade-as-cryptography-fears-rock-markets",
-    "title": "Bitcoin developers propose new security upgrade as cryptography fears rock markets",
-    "tags": [
-      "Bitcoin"
-    ],
-    "source": "CoinDesk",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-08T01:27:08.000Z"
-  },
-  {
-    "id": "f89b194392bba40c",
-    "slug": "s-p-500-futures-hold-flat-after-two-straight-losses-as-nvidia-slides",
-    "title": "S&P 500 futures hold flat after two straight losses as Nvidia slides",
-    "tags": [],
-    "source": "CryptoBriefing",
-    "origin": "rss",
-    "hasContent": false,
-    "pubDate": "2026-12-08T01:23:53.000Z"
-  },
-  {
-    "id": "d2377c7d5f7cd20f",
-    "slug": "github-s-copilot-cli-ties-for-first-on-hugging-face-s-harness-leaderboard",
-    "title": "GitHub’s Copilot CLI ties for first on Hugging Face’s Harness Leaderboard",
-    "tags": [
-      "GitHub",
-      "Hugging Face",
-      "Crypto Briefing"
-    ],
-    "source": "CryptoBriefing",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-08T01:22:08.000Z"
-  },
-  {
-    "id": "a40943aedb31842f",
-    "slug": "is-bitcoin-really-in-danger-from-quantum-breakthrough-coinbase-sets-the-record-straight",
-    "title": "Is Bitcoin Really in Danger From Quantum Breakthrough? Coinbase Sets the Record Straight",
-    "tags": [
-      "Anthropic",
-      "Coinbase",
-      "Bitcoin",
-      "Ethereum"
-    ],
-    "source": "CryptoPotato",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-08T01:15:59.000Z"
-  },
-  {
-    "id": "757dfea9e3d1b916",
-    "slug": "tempo-forms-post-quantum-readiness-group-with-bitgo-as-a-founding-member",
-    "title": "Tempo forms Post-Quantum Readiness Group with BitGo as a founding member",
-    "tags": [
-      "Tempo",
-      "BitGo"
-    ],
-    "source": "CryptoBriefing",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-08T01:10:23.000Z"
-  },
-  {
-    "id": "431b0860cfe136f8",
-    "slug": "nvidia-turmoil-pressures-asian-ai-stocks-msci-index-down-for-third-day",
-    "title": "Nvidia turmoil pressures Asian AI stocks, MSCI index down for third day",
-    "tags": [
-      "Nvidia",
-      "MSCI"
-    ],
-    "source": "CryptoBriefing",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-08T00:57:32.000Z"
-  },
-  {
-    "id": "e46aefcdcf7553fb",
-    "slug": "princeton-and-uc-berkeley-researchers-find-ai-agents-can-crack-custom-app-encryption",
-    "title": "Princeton and UC Berkeley researchers find AI agents can crack custom app encryption",
-    "tags": [
-      "Princeton",
-      "UC Berkeley"
-    ],
-    "source": "CryptoBriefing",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-08T00:51:00.000Z"
-  },
-  {
-    "id": "e018fd7e1379e3a0",
-    "slug": "ai-agents-made-under-1-of-black-friday-purchases-accenture-s-oteh-expects-10-by-next-cyber-monday",
-    "title": "AI agents made under 1% of Black Friday purchases, Accenture’s Oteh expects 10% by next Cyber Monday",
-    "tags": [
-      "Accenture"
-    ],
-    "source": "CryptoBriefing",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-08T00:49:45.000Z"
-  },
-  {
-    "id": "c53f45c9355da08a",
-    "slug": "is-the-ai-boom-fueling-the-strong-dollar-now-squeezing-markets",
-    "title": "Is the AI Boom Fueling the Strong Dollar Now Squeezing Markets?",
-    "tags": [],
-    "source": "BeInCrypto",
-    "origin": "rss",
-    "hasContent": false,
-    "pubDate": "2026-12-08T00:46:50.000Z"
-  },
-  {
-    "id": "3b4104403fb1c412",
-    "slug": "trump-government-shutdown-halts-funds-for-ukraine-japan-south-korea",
-    "title": "Trump: government shutdown halts funds for Ukraine, Japan, South Korea",
-    "tags": [
-      "Donald Trump",
-      "Ukraine",
-      "Japan",
-      "South Korea",
-      "United States"
-    ],
-    "source": "CryptoBriefing",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-08T00:44:29.000Z"
-  },
-  {
-    "id": "342036267c4cb490",
-    "slug": "are-there-already-too-many-blockchains-crypto-s-infrastructure-dilemma",
-    "title": "Are There Already Too Many Blockchains? Crypto's Infrastructure Dilemma",
-    "tags": [
-      "BankChain Alliance",
-      "Polygon",
-      "Coinbase",
-      "Base",
-      "Polygon Labs"
-    ],
-    "source": "BeInCrypto",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-08T00:33:30.000Z"
-  },
-  {
-    "id": "57b60d7334245eb7",
-    "slug": "nvidia-falls-5-7-after-delayed-10-q-filing-reveals-internal-control-weaknesses",
-    "title": "Nvidia falls 5.7% after delayed 10-Q filing reveals internal-control weaknesses",
-    "tags": [
-      "Nvidia"
-    ],
-    "source": "CryptoBriefing",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-08T00:18:30.000Z"
+    "pubDate": "2026-12-08T08:15:14.000Z"
   }
 ]
