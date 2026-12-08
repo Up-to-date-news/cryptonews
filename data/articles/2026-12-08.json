@@ -498,5 +498,490 @@
     "isDuplicateOf": null,
     "content": null,
     "slug": "blackrock-coinbase-galaxy-back-bitcoin-post-quantum-signature-push"
+  },
+  {
+    "id": "db66ad7007b4551b",
+    "title": "Fed's December rate hike is priced in. Projections for 2027 are the real test",
+    "summary": "With a December rate increase fully priced into futures markets, digital-asset desks and Wall Street are turning their focus to Chair Kevin Warsh’s press conference and the Summary of Economic Projections for signals on how far monetary tightening will go.",
+    "hasSummary": true,
+    "link": "https://www.coindesk.com/markets/2026/12/08/fed-s-december-rate-hike-is-priced-in-projections-for-2027-are-the-real-test",
+    "source": "CoinDesk",
+    "tags": [
+      "Federal Reserve",
+      "Wall Street",
+      "Kevin Warsh"
+    ],
+    "origin": "rss",
+    "pubDate": "2026-12-08T05:29:43.000Z",
+    "fetchedAt": "2026-12-08T06:01:25.929Z",
+    "isDuplicateOf": null,
+    "content": "Markets have fully priced in a December interest rate hike by the Federal Reserve, shifting Wall Street and digital-asset investor focus toward future monetary policy projections. Attention is now turning to Federal Reserve Chair Kevin Warsh’s upcoming press conference and the Summary of Economic Projections to gauge how long tightening measures will continue.",
+    "content_ta": "பெடரல் ரிசர்வ் வங்கியின் டிசம்பர் மாத வட்டி விகித உயர்வு ஏற்கனவே சந்தையில் கணக்கிடப்பட்டுள்ளது. இதனால் Wall Street மற்றும் டிஜிட்டல் சொத்து முதலீட்டாளர்களின் கவனம் எதிர்கால பணவியல் கொள்கை கணிப்புகள் மீது திரும்பியுள்ளது. குறிப்பாக Fed தலைவர் Kevin Warsh-ன் செய்தியாளர் சந்திப்பு மற்றும் பொருளாதார கணிப்புகள் மீதான எதிர்பார்ப்பு அதிகரித்துள்ளது.",
+    "slug": "fed-s-december-rate-hike-is-priced-in-projections-for-2027-are-the-real-test"
+  },
+  {
+    "id": "6a6c38dff1b900e5",
+    "title": "Bitcoin crash prompted four firms to sell or hand over 1,100 BTC to repay loans",
+    "summary": "A bitcoin crash to about $40,800 forced publicly traded companies to sell holdings to repay loans, adding supply pressure to an already weak market.",
+    "hasSummary": true,
+    "link": "https://www.coindesk.com/markets/2026/12/08/bitcoin-crash-prompted-four-firms-to-sell-or-hand-over-1-100-btc-to-repay-loans",
+    "source": "CoinDesk",
+    "tags": [
+      "Bitcoin"
+    ],
+    "origin": "rss",
+    "pubDate": "2026-12-08T05:21:11.000Z",
+    "fetchedAt": "2026-12-08T06:01:25.929Z",
+    "isDuplicateOf": null,
+    "content": "A sharp Bitcoin crash to about $40,800 forced four publicly traded firms to sell or hand over 1,100 BTC to repay their loans. This forced liquidation added further supply pressure to an already weak and volatile cryptocurrency market, highlighting the risks faced by corporate holders during severe market downturns.",
+    "content_ta": "Bitcoin விலை சுமார் $40,800 ஆக சரிந்ததை அடுத்து, நான்கு பொது வர்த்தக நிறுவனங்கள் தங்கள் கடன்களை அடைப்பதற்காக 1,100 BTC அளவிலான சொத்துக்களை விற்கவோ அல்லது ஒப்படைக்கவோ கட்டாயப்படுத்தப்பட்டன. இந்த அவசர விற்பனை ஏற்கனவே பலவீனமாக இருந்த சந்தையில் மேலும் அழுத்தத்தை ஏற்படுத்தியது.",
+    "slug": "bitcoin-crash-prompted-four-firms-to-sell-or-hand-over-1-100-btc-to-repay-loans"
+  },
+  {
+    "id": "633fc36662f2fdc9",
+    "title": "Bitcoin devs pitch high-level design for upgrading Bitcoin’s cryptography",
+    "summary": "The proposal would introduce two new signature schemes and introduce a “tripwire” that disables one of them should its related elliptic curve also be broken.",
+    "hasSummary": true,
+    "link": "https://cointelegraph.com/news/bitcoin-devs-pitch-high-level-design-for-upgrading-bitcoins-cryptography?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "source": "Cointelegraph",
+    "tags": [
+      "Bitcoin"
+    ],
+    "origin": "rss",
+    "pubDate": "2026-12-08T04:57:35.000Z",
+    "fetchedAt": "2026-12-08T06:01:25.929Z",
+    "isDuplicateOf": null,
+    "content": "Bitcoin developers have proposed a high-level design to upgrade Bitcoin's cryptography. The new proposal suggests introducing two innovative signature schemes alongside a protective tripwire mechanism. This tripwire is designed to automatically disable one of the signature schemes if its associated elliptic curve is ever compromised in the future, enhancing the overall security of the network.",
+    "content_ta": "Bitcoin-ன் கிரிப்டோகிராஃபியை மேம்படுத்துவதற்கான உயர் மட்ட வடிவமைப்பை Bitcoin டெவலப்பர்கள் முன்மொழிந்துள்ளனர். இந்த புதிய முன்மொழிவு இரண்டு புதிய சிக்னேச்சர் முறைகளையும், அவற்றுடன் தொடர்புடைய எலிப்டிக் கர்வ் பாதிக்கப்படும் பட்சத்தில் ஒன்றை தானாகவே முடக்கும் பாதுகாப்பு அமைப்பையும் அறிமுகப்படுத்துகிறது.",
+    "slug": "bitcoin-devs-pitch-high-level-design-for-upgrading-bitcoin-s-cryptography"
+  },
+  {
+    "id": "3c5c423403641149",
+    "title": "Anthropic, OpenAI discover ‘serious’ weakness in elliptic-curve cryptography: NYT",
+    "summary": "The NYT report said the severity of the flaw had not been determined, while some sources said it posed a practical threat.",
+    "hasSummary": true,
+    "link": "https://www.theblock.co/news/web3/2026-12-08-anthropic-openai-weakness-elliptic-curve-cryptography-nyt-451185",
+    "source": "The Block",
+    "tags": [
+      "Anthropic",
+      "OpenAI",
+      "The New York Times"
+    ],
+    "origin": "rss",
+    "pubDate": "2026-12-08T05:13:03.000Z",
+    "fetchedAt": "2026-12-08T06:01:25.929Z",
+    "isDuplicateOf": null,
+    "content": "Anthropic and OpenAI have reportedly discovered a serious weakness in elliptic-curve cryptography, according to a New York Times report. While the exact severity of the flaw remains undetermined, some sources suggest it could pose a practical threat. Investigations and discussions regarding the potential impact on digital security are currently ongoing across the tech industry.",
+    "content_ta": "Anthropic மற்றும் OpenAI நிறுவனங்கள் elliptic-curve cryptography-ல் ஒரு தீவிரமான பலவீனத்தைக் கண்டறிந்துள்ளதாக The New York Times செய்தி வெளியிட்டுள்ளது. இந்தத் தடையின் தீவிரத்தன்மை இன்னும் முழுமையாக நிர்ணயிக்கப்படவில்லை என்றாலும், இது நடைமுறையில் அச்சுறுத்தலாக அமையலாம் என்று சில வட்டாரங்கள் தெரிவிக்கின்றன.",
+    "slug": "anthropic-openai-discover-serious-weakness-in-elliptic-curve-cryptography-nyt"
+  },
+  {
+    "id": "ed4c944bd940f55d",
+    "title": "Bitcoin developers detail post-quantum upgrade as industry giants pledge support for security efforts",
+    "summary": "The design would be built around the SHRINCS signature scheme, with the P-521 elliptic curve as an option to ease adoption.",
+    "hasSummary": true,
+    "link": "https://www.theblock.co/news/ecosystems/2026-12-08-bitcoin-developers-post-quantum-upgrade-proposal-451186",
+    "source": "The Block",
+    "tags": [
+      "Bitcoin"
+    ],
+    "origin": "rss",
+    "pubDate": "2026-12-08T05:11:37.000Z",
+    "fetchedAt": "2026-12-08T06:01:25.929Z",
+    "isDuplicateOf": null,
+    "content": "Bitcoin developers have outlined a new post-quantum security upgrade designed to protect the network against future quantum computing threats. The proposed design centers on the SHRINCS signature scheme, while also offering the P-521 elliptic curve as an alternative option to facilitate smoother adoption. Meanwhile, prominent industry leaders have pledged their support for these ongoing security enhancement efforts.",
+    "content_ta": "எதிர்கால குவாண்டம் கணினி அச்சுறுத்தல்களில் இருந்து பாதுகாப்பதற்காக புதிய குவாண்டம்-பிந்தைய பாதுகாப்பு மேம்படுத்தல் திட்டத்தை Bitcoin டெவலப்பர்கள் விவரித்துள்ளனர். இந்த வடிவமைப்பானது SHRINCS கையெழுத்து முறையை மையமாகக் கொண்டுள்ளது, மேலும் எளிதாக ஏற்றுக்கொள்ள P-521 நீள்வட்ட வளைவையும் ஒரு விருப்பமாக வழங்குகிறது. இதற்கிடையில், இந்த பாதுகாப்பு முயற்சிகளுக்கு முன்னணி industry நிறுவனங்கள் தங்கள் ஆதரவை உறுதியளித்துள்ளன.",
+    "slug": "bitcoin-developers-detail-post-quantum-upgrade-as-industry-giants-pledge-support-for-security"
+  },
+  {
+    "id": "86082b50a3492406",
+    "title": "ECB wants Europeans to spend digital euros without draining their bank deposits",
+    "summary": "The 2027 trial will test payments that draw on linked bank accounts and sweep excess beta balances back into those accounts.\nRead the full story on CryptoSlate\nUnderstand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
+    "hasSummary": true,
+    "link": "https://cryptoslate.com/ecb-wants-europeans-to-spend-digital-euros-without-draining-their-bank-deposits/",
+    "source": "CryptoSlate",
+    "tags": [
+      "ECB",
+      "Europe"
+    ],
+    "origin": "rss",
+    "pubDate": "2026-12-08T05:10:16.000Z",
+    "fetchedAt": "2026-12-08T06:01:25.929Z",
+    "isDuplicateOf": null,
+    "content": "The ECB plans to launch a trial in 2027 to test digital euro payments. The system aims to allow Europeans to spend digital euros easily while preventing a drain on commercial bank deposits by automatically sweeping excess balances back into linked accounts.",
+    "content_ta": "டிஜிட்டல் euro பணப்பரிவர்த்தனைகளைச் சோதிக்க 2027-ல் ஒரு பரிசோதனை முயற்சியைத் தொடங்க ECB திட்டமிட்டுள்ளது. வங்கிக் கணக்குகளில் உள்ள டெபாசிட்டுகளுக்குப் பாதிப்பு ஏற்படாமல் இருக்க, கூடுதல் தொகையைத் தானாகவே இணைக்கப்பட்ட வங்கிக் கணக்குகளுக்கு மாற்றும் வகையில் இந்த அமைப்பு வடிவமைக்கப்பட்டுள்ளது.",
+    "slug": "ecb-wants-europeans-to-spend-digital-euros-without-draining-their-bank-deposits"
+  },
+  {
+    "id": "c2084893a45f143c",
+    "title": "Bitcoin Price: Three Red Flags Behind Bitfinex’s $36,000 Bear Case",
+    "summary": "Bitcoin has recovered to nearly $47,000, but elevated futures positions, weak ETF demand and historical bear market data suggest the recovery may be premature.",
+    "hasSummary": true,
+    "link": "https://www.newsbtc.com/bitcoin-news/bitcoin-price-36000-bitfinex-warning/",
+    "source": "NewsBTC",
+    "tags": [
+      "Bitcoin",
+      "Bitfinex"
+    ],
+    "origin": "rss",
+    "pubDate": "2026-12-08T04:36:29.000Z",
+    "fetchedAt": "2026-12-08T06:01:25.929Z",
+    "isDuplicateOf": null,
+    "content": "Bitcoin has recently recovered to nearly $47,000, prompting optimism among investors. However, analysts warn that a potential bear case remains possible. Key concerns include elevated futures positions, weak demand for exchange-traded funds, and historical market data which suggest the recent price recovery might be premature.",
+    "content_ta": "Bitcoin விலை தற்போது சுமார் $47,000 ஆக மீண்டுள்ளது. எனினும், அதிகப்படியான futures நிலைகள், ETF-க்கான குறைந்த தேவை மற்றும் கடந்த கால சந்தை தரவுகள் ஆகியவை இந்த மீட்சி தற்காலிகமானதாக இருக்கலாம் என்று எச்சரிக்கின்றன.",
+    "slug": "bitcoin-price-three-red-flags-behind-bitfinex-s-36-000-bear-case"
+  },
+  {
+    "id": "3461406444be1a8b",
+    "title": "Bitcoin Developers Propose Cryptography Overhaul, Won’t Address Satoshi Coins",
+    "summary": "Bitcoin’s proposed security upgrade leaves Satoshi’s dormant coins in limbo.",
+    "hasSummary": true,
+    "link": "https://cryptopotato.com/bitcoin-developers-propose-cryptography-overhaul-wont-address-satoshi-coins/",
+    "source": "CryptoPotato",
+    "tags": [
+      "Bitcoin",
+      "Satoshi Nakamoto"
+    ],
+    "origin": "rss",
+    "pubDate": "2026-12-08T04:20:15.000Z",
+    "fetchedAt": "2026-12-08T06:01:25.929Z",
+    "isDuplicateOf": null,
+    "content": "Bitcoin developers have proposed a major cryptography overhaul to enhance the network's security. However, the upgrade will not address the dormant coins originally mined by Satoshi Nakamoto, leaving those early holdings untouched.",
+    "content_ta": "Bitcoin நெட்வொர்க்கின் பாதுகாப்பை மேம்படுத்த டெவலப்பர்கள் ஒரு புதிய கிரிப்டோகிராபி சீர்திருத்தத்தை முன்மொழிந்துள்ளனர். இருப்பினும், இந்த மேம்படுத்தல் Satoshi Nakamoto-ஆல் உருவாக்கப்பட்ட செயலற்ற காயின்களைப் பாதிக்காது, இதனால் அந்த ஆரம்பகால கையிருப்புக்கள் அப்படியே இருக்கும்.",
+    "slug": "bitcoin-developers-propose-cryptography-overhaul-won-t-address-satoshi-coins"
+  },
+  {
+    "id": "22d5eb2670c58e30",
+    "title": "Could an AI Take Satoshi’s Bitcoin? Starknet Founder Says Yes, but There’s a Catch",
+    "summary": "A proposed rescue of Satoshi Nakamoto's BTC by an AI company could turn into a dispute over ownership, consent, and vigilantism.",
+    "hasSummary": true,
+    "link": "https://cryptopotato.com/could-an-ai-take-satoshis-bitcoin-starknet-founder-says-yes-but-theres-a-catch/",
+    "source": "CryptoPotato",
+    "tags": [
+      "Bitcoin",
+      "Starknet",
+      "Satoshi Nakamoto"
+    ],
+    "origin": "rss",
+    "pubDate": "2026-12-08T04:15:53.000Z",
+    "fetchedAt": "2026-12-08T06:01:25.929Z",
+    "isDuplicateOf": null,
+    "content": "A Starknet founder recently discussed the possibility of an artificial intelligence attempting to take control of Satoshi Nakamoto's Bitcoin holdings. While the rescue could technically be feasible, it raises significant concerns regarding digital ownership, user consent, and unauthorized interference in the cryptocurrency ecosystem.",
+    "content_ta": "Satoshi Nakamoto-ന്റെ Bitcoin ஹோல்டிங்ஸை ஒரு AI கைப்பற்ற முயற்சிக்கும் சாத்தியக்கூறுகள் குறித்து Starknet நிறுவனர் விவாதித்துள்ளார். இது தொழில்நுட்ப ரீதியில் சாத்தியமாக இருக்கக்கூடும் என்றாலும், டிஜிட்டல் உரிமை, பயனர்களின் ஒப்புதல் மற்றும் கிரிப்டோகரன்சி சூழலில் நடக்கும் தலையீடு போன்ற முக்கிய கவலைகளை இது எழுப்புகிறது.",
+    "slug": "could-an-ai-take-satoshi-s-bitcoin-starknet-founder-says-yes-but-there-s-a-catch"
+  },
+  {
+    "id": "e3069aa4c0396684",
+    "title": "Bitcoin and XRP Traders Down Over 30%. Can the Crypto Market Recover?",
+    "summary": "Bitcoin, Ethereum, XRP and Dogecoin are in historically depressed MVRV zones. Deep paper losses may favor a relief rally, but weak demand could limit the recovery.",
+    "hasSummary": true,
+    "link": "https://bitcoinist.com/crypto-market-recovery-bitcoin-xrp-trader-losses/",
+    "source": "Bitcoinist",
+    "tags": [
+      "Bitcoin",
+      "Ethereum",
+      "XRP",
+      "Dogecoin"
+    ],
+    "origin": "rss",
+    "pubDate": "2026-12-08T04:40:25.000Z",
+    "fetchedAt": "2026-12-08T06:01:25.929Z",
+    "isDuplicateOf": null,
+    "content": "Bitcoin, Ethereum, XRP, and Dogecoin traders are currently facing steep declines of over 30%, pushing these major digital assets into historically depressed MVRV zones. While these deep paper losses suggest potential conditions for a relief rally, analysts note that weak overall market demand could ultimately limit any meaningful recovery in the near term.",
+    "content_ta": "Bitcoin, Ethereum, XRP மற்றும் Dogecoin வர்த்தகர்கள் தற்போது 30 சதவீதத்திற்கும் அதிகமான சரிவை சந்தித்துள்ளனர், இதனால் இந்த முக்கிய டிஜிட்டல் சொத்துக்கள் வரலாற்று ரீதியாக குறைந்த MVRV நிலைகளுக்கு தள்ளப்பட்டுள்ளன. இந்த கடுமையான காகித இழப்புகள் ஒரு நிவாரண பேரணிக்கு சாத்தியமான சூழ்நிலைகளை பரிந்துரைக்கின்றன என்றாலும், பலவீனமான ஒட்டுமொத்த சந்தை தேவையானது விரைவில் எந்தவொரு அர்த்தமுள்ள மீட்சியையும் கட்டுப்படுத்தக்கூடும் என்று ஆய்வாளர்கள் குறிப்பிடுகின்றனர்.",
+    "slug": "bitcoin-and-xrp-traders-down-over-30-can-the-crypto-market-recover"
+  },
+  {
+    "id": "6cb9c24cf705d91a",
+    "title": "OKX Founder Rejects Turning Satoshi’s Bitcoin Into Mining Rewards",
+    "summary": "OKX founder Star Xu opposes redistributing Bitcoin attributed to Satoshi Nakamoto to miners, raising a bigger question about ownership and Bitcoin’s quantum upgrade.",
+    "hasSummary": true,
+    "link": "https://bitcoinist.com/satoshi-bitcoin-mining-rewards-okx/",
+    "source": "Bitcoinist",
+    "tags": [
+      "OKX",
+      "Bitcoin",
+      "Satoshi Nakamoto"
+    ],
+    "origin": "rss",
+    "pubDate": "2026-12-08T04:07:29.000Z",
+    "fetchedAt": "2026-12-08T06:01:25.929Z",
+    "isDuplicateOf": null,
+    "content": "OKX founder Star Xu has publicly opposed any potential redistribution of Bitcoin attributed to Satoshi Nakamoto as mining rewards. This proposal has sparked broader industry debates surrounding asset ownership, governance, and the future quantum security upgrades for the Bitcoin network. As discussions continue, stakeholders remain divided on how to handle foundational digital assets.",
+    "content_ta": "OKX நிறுவனத்தின் நிறுவனர் Star Xu, Satoshi Nakamoto-க்கு சொந்தமான Bitcoin-களை மைனிங் ரிவார்டுகளாக மாற்றுவதற்கு வெளிப்படையாக எதிர்ப்பு தெரிவித்துள்ளார். இந்த விவகாரம் பிட்காயின் நெட்வொர்க்கின் உரிமையாளர் உரிமை மற்றும் குவாண்டம் பாதுகாப்பு மேம்பாடுகள் குறித்த விவாதங்களை எழுப்பியுள்ளது.",
+    "slug": "okx-founder-rejects-turning-satoshi-s-bitcoin-into-mining-rewards"
+  },
+  {
+    "id": "df7890227e99e2ee",
+    "title": "UK unveils 18-point tokenization roadmap but what does it mean for crypto adoption?",
+    "summary": "With 54 major firms backing its tokenization push, can the UK become a global leader in blockchain-powered finance?",
+    "hasSummary": true,
+    "link": "https://ambcrypto.com/uk-unveils-18-point-tokenization-roadmap-but-what-does-it-mean-for-crypto-adoption/",
+    "source": "AMBCrypto",
+    "tags": [
+      "UK"
+    ],
+    "origin": "rss",
+    "pubDate": "2026-12-08T06:00:26.000Z",
+    "fetchedAt": "2026-12-08T06:01:25.929Z",
+    "isDuplicateOf": null,
+    "content": "The UK has unveiled a new 18-point tokenization roadmap backed by 54 major firms, aiming to boost blockchain-powered finance. This initiative raises important questions about how the strategy will impact broader crypto adoption and whether the country can establish itself as a global leader in digital asset innovation.",
+    "content_ta": "blockchain-powered finance-ஐ மேம்படுத்தும் நோக்கில், 54 முக்கிய நிறுவனங்களின் ஆதரவுடன் புதிய 18-பள்ளி tokenization roadmap-ஐ UK வெளியிட்டுள்ளது. இந்தத் திட்டம் crypto adoption-ல் எத்தகைய தாக்கத்தை ஏற்படுத்தும் என்பதும், digital asset துறையில் global leader-ஆக UK உருவெடுக்க முடியுமா என்பதும் குறித்த கேள்விகளை எழுப்பியுள்ளது.",
+    "slug": "uk-unveils-18-point-tokenization-roadmap-but-what-does-it-mean-for-crypto-adoption"
+  },
+  {
+    "id": "2009d844cc134966",
+    "title": "Quantum FUD wakes up Bitcoin’s oldest holders – While Ethereum gains 11% against BTC",
+    "summary": "Bitcoin's dormant supply and Satoshi's 1.1 million BTC are raising fresh quantum concerns, while ETH/BTC gains over 11% in December.",
+    "hasSummary": true,
+    "link": "https://ambcrypto.com/quantum-fud-wakes-up-bitcoins-oldest-holders-while-ethereum-gains-11-against-btc/",
+    "source": "AMBCrypto",
+    "tags": [
+      "Bitcoin",
+      "Ethereum",
+      "Satoshi"
+    ],
+    "origin": "rss",
+    "pubDate": "2026-12-08T04:00:32.000Z",
+    "fetchedAt": "2026-12-08T06:01:25.929Z",
+    "isDuplicateOf": null,
+    "content": "Quantum computing fears are drawing attention to Bitcoin's oldest dormant supply, including early holdings associated with Satoshi. At the same time, Ethereum has seen notable market gains against Bitcoin, rising over 11 percent during December as market dynamics shift between the leading cryptocurrencies.",
+    "content_ta": "குவாண்டம் கம்ப்யூட்டிங் குறித்த அச்சங்கள் Bitcoin-ன் பழமையான மற்றும் செயலற்ற இருப்புகளின் மீது கவனத்தைத் திருப்பியுள்ளன. அதே நேரத்தில், டிசம்பர் மாதத்தில் Bitcoin-க்கு எதிராக Ethereum சுமார் 11 சதவீதத்திற்கும் அதிகமான லாபத்தைப் பதிவு செய்துள்ளது.",
+    "slug": "quantum-fud-wakes-up-bitcoin-s-oldest-holders-while-ethereum-gains-11-against-btc"
+  },
+  {
+    "id": "a55f22259a4751c0",
+    "title": "Is AMD Stock Facing a China Problem Like Nvidia? Analysts Say No",
+    "summary": "AMD stock faces China questions, but analysts say its export control risk looks far narrower than Nvidia's.\nThe post Is AMD Stock Facing a China Problem Like Nvidia? Analysts Say No appeared first on BeInCrypto.",
+    "hasSummary": true,
+    "link": "https://beincrypto.com/amd-stock-china-risk-nvidia/",
+    "source": "BeInCrypto",
+    "tags": [
+      "AMD",
+      "Nvidia",
+      "China"
+    ],
+    "origin": "rss",
+    "pubDate": "2026-12-08T05:04:00.000Z",
+    "fetchedAt": "2026-12-08T06:01:25.929Z",
+    "isDuplicateOf": null,
+    "content": "AMD stock is facing questions regarding its exposure to China, but analysts report that its export control risks are much narrower compared to Nvidia. While regulatory scrutiny impacts semiconductor companies operating in the region, experts believe AMD is in a different position and does not face the exact same magnitude of challenges as its competitor.",
+    "content_ta": "AMD பங்குகள் சீனாவின் வர்த்தகப் பிரச்சினைகளை எதிர்கொண்டாலும், Nvidia-வுடன் ஒப்பிடும்போது அதன் ஏற்றுமதி கட்டுப்பாட்டு ஆபத்துகள் மிகவும் குறைவாகவே இருப்பதாக ஆய்வாளர்கள் தெரிவிக்கின்றனர். இந்தப் பிராந்தியத்தில் செயல்படும் செமி கண்டக்டர் நிறுவனங்களை ஒழுங்குமுறை சோதனைகள் பாதித்தாலும், AMD தனது போட்டியாளரைப் போன்ற பெரிய சவால்களை எதிர்கொள்ளவில்லை என்று வல்லுநர்கள் நம்புகின்றனர்.",
+    "slug": "is-amd-stock-facing-a-china-problem-like-nvidia-analysts-say-no"
+  },
+  {
+    "id": "8418eaa3d7e03530",
+    "title": "Why Did Bitcoin Fall Harder Than Ethereum on Quantum Fears? Tom Lee Explains",
+    "summary": "A warning about quantum computers sent crypto tumbling last week. Bitcoin (BTC) took the harder hit, and the chairman of Ethereum’s (ETH) biggest corporate holder thinks he knows why. Tom Lee, who chairs BitMine, says Ethereum began preparing for quantum threats early. He suggests that may explain why the ETH/BTC ratio hit its highest level\nThe post Why Did Bitcoin Fall Harder Than Ethereum on Quantum Fears? Tom Lee Explains appeared first on BeInCrypto.",
+    "hasSummary": true,
+    "link": "https://beincrypto.com/tom-lee-ethereum-bitcoin-quantum-fears/",
+    "source": "BeInCrypto",
+    "tags": [
+      "Bitcoin",
+      "Ethereum",
+      "Tom Lee",
+      "BitMine"
+    ],
+    "origin": "rss",
+    "pubDate": "2026-12-08T05:01:12.000Z",
+    "fetchedAt": "2026-12-08T06:01:25.929Z",
+    "isDuplicateOf": null,
+    "content": "Recent quantum computer warnings caused a sharp decline in the cryptocurrency market, with Bitcoin dropping harder than Ethereum. Tom Lee, chairman of Ethereum's largest corporate holder BitMine, explained that Ethereum prepared for quantum threats much earlier. This proactive approach may explain why the ETH/BTC ratio recently reached its highest level following the market downturn.",
+    "content_ta": "சமீபத்திய குவாண்டம் கணினி எச்சரிக்கைகள் கிரிப்டோகரன்சி சந்தையில் கடுமையான சரிவை ஏற்படுத்தின, இதில் Ethereum-ஐ விட Bitcoin அதிக வீழ்ச்சியைச் சந்தித்தது. Ethereum-ன் மிகப்பெரிய கார்ப்பரேட் நிறுவனமான BitMine-ன் தலைவரான Tom Lee, குவாண்டம் அச்சுறுத்தல்களுக்கு Ethereum முன்கூட்டியே தயாரானதாக விளக்கினார். இந்த முன்கூட்டிய நடவடிக்கையே ETH/BTC விகிதம் உயர்ந்துகொள்ளக் காரணம் என அவர் கூறுகிறார்.",
+    "slug": "why-did-bitcoin-fall-harder-than-ethereum-on-quantum-fears-tom-lee-explains"
+  },
+  {
+    "id": "e293aed5853f419d",
+    "title": "Why the Tesla-SpaceX Merger Failed and What Comes Next for Both",
+    "summary": "The Tesla-SpaceX merger stalled over price. Here is what went wrong and what it means for both companies next.\nThe post Why the Tesla-SpaceX Merger Failed and What Comes Next for Both appeared first on BeInCrypto.",
+    "hasSummary": true,
+    "link": "https://beincrypto.com/why-tesla-spacex-merger-failed/",
+    "source": "BeInCrypto",
+    "tags": [
+      "Tesla",
+      "SpaceX"
+    ],
+    "origin": "rss",
+    "pubDate": "2026-12-08T04:00:00.000Z",
+    "fetchedAt": "2026-12-08T06:01:25.929Z",
+    "isDuplicateOf": null,
+    "content": "A proposed merger between Tesla and SpaceX has ultimately failed after the companies could not agree on the proper valuation and pricing terms. The breakdown of this major deal leaves both industry-leading companies to chart their own separate paths forward, raising questions among investors and analysts about their future strategic plans in the electric vehicle and aerospace sectors.",
+    "content_ta": "Tesla மற்றும் SpaceX நிறுவனங்களுக்கு இடையிலான முன்மொழியப்பட்ட இணைப்பானது, சரியான விலை நிர்ணயம் குறித்து உடன்பாடு எட்டப்படாததால் இறுதியில் தோல்வியடைந்துள்ளது. இந்த முக்கிய ஒப்பந்தம் முறிவடைந்துள்ளதால், இந்த இரண்டு முன்னணி நிறுவனங்களும் தங்களது தனித்தனி பாதைகளைத் தொடர வேண்டிய நிலை ஏற்பட்டுள்ளது, இது முதலீட்டாளர்கள் மத்தியில் எதிர்கால திட்டங்கள் குறித்த கேள்விகளை எழுப்பியுள்ளது.",
+    "slug": "why-the-tesla-spacex-merger-failed-and-what-comes-next-for-both"
+  },
+  {
+    "id": "8aeb2a8f6b5fcf66",
+    "title": "Claude Opus 5.5 plans ML experiments 2.30x more efficiently than top human experts",
+    "summary": "AI's growing efficiency in planning ML experiments could reshape research dynamics, potentially reducing costs and accelerating innovation.\nThe post Claude Opus 5.5 plans ML experiments 2.30x more efficiently than top human experts appeared first on Crypto Briefing.",
+    "hasSummary": true,
+    "link": "https://cryptobriefing.com/claude-opus-5-5-tasteval-benchmark/",
+    "source": "CryptoBriefing",
+    "tags": [
+      "Claude Opus 5.5"
+    ],
+    "origin": "rss",
+    "pubDate": "2026-12-08T05:50:40.000Z",
+    "fetchedAt": "2026-12-08T06:01:25.929Z",
+    "isDuplicateOf": null,
+    "content": "Claude Opus 5.5 has demonstrated remarkable capabilities by planning machine learning experiments 2.30x more efficiently than top human experts. This significant advancement in artificial intelligence efficiency could profoundly reshape research dynamics, potentially reducing costs and accelerating innovation across the technology sector.",
+    "content_ta": "Claude Opus 5.5 ஆனது தலைசிறந்த மனித நிபுணர்களை விட 2.30 மடங்கு அதிகத் திறனுடன் மெஷின் லேர்னிங் பரிசோதனைகளைத் திட்டமிடும் திறனைக் காட்டியுள்ளது. செயற்கை நுண்ணறிவின் இந்த குறிப்பிடத்தக்க முன்னேற்றம் ஆராய்ச்சி முறைகளை மாற்றியமைக்கலாம், செலவுகளைக் குறைக்கலாம் மற்றும் தொழில்நுட்பத் துறையில் புதுமைகளை விரைவுபடுத்தலாம்.",
+    "slug": "claude-opus-5-5-plans-ml-experiments-2-30x-more-efficiently-than-top-human-experts"
+  },
+  {
+    "id": "fd7b49241a7c676a",
+    "title": "Germany’s far-right AfD aims to lead state government, testing Merz’s CDU stance",
+    "summary": "AfD's bid to lead a state government could destabilize Germany's political landscape, challenging CDU's anti-extremist stance and Merz's leadership.\nThe post Germany’s far-right AfD aims to lead state government, testing Merz’s CDU stance appeared first on Crypto Briefing.",
+    "hasSummary": true,
+    "link": "https://cryptobriefing.com/germanys-far-right-afd-aims-to-lead-state-government-testing-merzs-cdu-stance/",
+    "source": "CryptoBriefing",
+    "tags": [
+      "Germany",
+      "AfD",
+      "CDU",
+      "Merz"
+    ],
+    "origin": "rss",
+    "pubDate": "2026-12-08T05:33:07.000Z",
+    "fetchedAt": "2026-12-08T06:01:25.929Z",
+    "isDuplicateOf": null,
+    "content": "Germany's far-right AfD party is aiming to lead a state government, posing a major political challenge. This development tests the anti-extremist stance of the CDU and its leader Merz, potentially reshaping the country's political landscape and regional governance dynamics.",
+    "content_ta": "ஜெர்மனியின் தீவிர வலதுசாரி கட்சியான AfD ஒரு மாநில அரசாங்கத்திற்கு தலைமை தாங்குவதை நோக்கமாகக் கொண்டுள்ளது, இது ஒரு பெரிய அரசியல் சவாலாக உள்ளது. இந்த வளர்ச்சி CDU மற்றும் அதன் தலைவர் Merz இன் தீவிரவாத எதிர்ப்பு நிலைப்பாட்டை சோதிக்கிறது.",
+    "slug": "germany-s-far-right-afd-aims-to-lead-state-government-testing-merz-s-cdu-stance"
+  },
+  {
+    "id": "1e85e5291b434025",
+    "title": "Google DeepMind paper shows AI agents can police their own ranks",
+    "summary": "AI self-governance could revolutionize autonomous systems, but coalition vulnerabilities highlight the need for robust jury design.\nThe post Google DeepMind paper shows AI agents can police their own ranks appeared first on Crypto Briefing.",
+    "hasSummary": true,
+    "link": "https://cryptobriefing.com/google-deepmind-ai-agents-self-govern/",
+    "source": "CryptoBriefing",
+    "tags": [
+      "Google DeepMind"
+    ],
+    "origin": "rss",
+    "pubDate": "2026-12-08T04:19:40.000Z",
+    "fetchedAt": "2026-12-08T06:01:25.929Z",
+    "isDuplicateOf": null,
+    "content": "A new Google DeepMind research paper demonstrates that AI agents can effectively police their own ranks through self-governance. While this approach could revolutionize autonomous systems, potential coalition vulnerabilities highlight the critical need for robust jury design in decentralized artificial intelligence environments.",
+    "content_ta": "Google DeepMind-ன் புதிய ஆய்வு அறிக்கை, AI ஏஜெண்டுகள் தங்களை தாமே கட்டுப்படுத்தும் சுய-ஆளுமை திறனைக் கொண்டுள்ளதாகக் காட்டுகிறது. இந்த அணுகுமுறை தன்னாட்சி அமைப்புகளில் புரட்சியை ஏற்படுத்தக்கூடும் என்றாலும், சாத்தியமான கூட்டணி பலவீனங்கள் வலுவான நடுவர் குழு வடிவமைப்பின் தேவையை வலியுறுத்துகின்றன.",
+    "slug": "google-deepmind-paper-shows-ai-agents-can-police-their-own-ranks"
+  },
+  {
+    "id": "e9ecf3df9bdc11a9",
+    "title": "Anthropic mathematician says Claude cracked a 40-year-old puzzle that unlocks dozens of math’s biggest results",
+    "summary": "AI's potential to revolutionize mathematical research is highlighted, suggesting a future where AI accelerates breakthroughs beyond human capacity.\nThe post Anthropic mathematician says Claude cracked a 40-year-old puzzle that unlocks dozens of math’s biggest results appeared first on Crypto Briefing.",
+    "hasSummary": true,
+    "link": "https://cryptobriefing.com/abc-conjecture-breakthrough-anthropic-claude/",
+    "source": "CryptoBriefing",
+    "tags": [
+      "Anthropic",
+      "Claude"
+    ],
+    "origin": "rss",
+    "pubDate": "2026-12-08T03:42:14.000Z",
+    "fetchedAt": "2026-12-08T06:01:25.929Z",
+    "isDuplicateOf": null,
+    "content": "An Anthropic mathematician announced that the Claude AI model successfully solved a 40-year-old mathematical puzzle. This achievement has the potential to unlock numerous major mathematical results and highlights artificial intelligence's growing capacity to accelerate complex research breakthroughs far beyond traditional human limitations.",
+    "content_ta": "Anthropic-ன் கணிதவியலாளர் ஒருவர், Claude AI மாடல் 40 ஆண்டுகள் பழமையான கணிதப் புதிரை வெற்றிகரமாகத் தீர்த்துள்ளதாக அறிவித்துள்ளார். இந்த சாதனை பல முக்கிய கணித முடிவுகளை வெளிக்கொணர வழிவகுக்கும் திறனைக் கொண்டுள்ளதுடன், பாரம்பரிய மனித எல்லைகளைத் தாண்டி சிக்கலான ஆராய்ச்சி முன்னேற்றங்களை விரைவுபடுத்துவதில் AI-யின் வளர்ந்துவரும் திறனை அடிக்கோடிட்டுக் காட்டுகிறது.",
+    "slug": "anthropic-mathematician-says-claude-cracked-a-40-year-old-puzzle-that-unlocks-dozens-of-math-s"
+  },
+  {
+    "id": "45c5d2fe4010382f",
+    "title": "Tempo forms post-quantum readiness group with Coinbase, Stripe for 2027 upgrades",
+    "summary": "The initiative highlights a pivotal industry shift towards quantum-resistant tech, potentially accelerating timelines for blockchain security upgrades.\nThe post Tempo forms post-quantum readiness group with Coinbase, Stripe for 2027 upgrades appeared first on Crypto Briefing.",
+    "hasSummary": true,
+    "link": "https://cryptobriefing.com/tempo-forms-post-quantum-readiness-group-with-coinbase-stripe-for-2027-upgrades/",
+    "source": "CryptoBriefing",
+    "tags": [
+      "Tempo",
+      "Coinbase",
+      "Stripe"
+    ],
+    "origin": "rss",
+    "pubDate": "2026-12-08T03:41:21.000Z",
+    "fetchedAt": "2026-12-08T06:01:25.929Z",
+    "isDuplicateOf": null,
+    "content": "Tempo has partnered with major companies like Coinbase and Stripe to establish a post-quantum readiness group. This initiative focuses on preparing for future technological upgrades by 2027. The collaboration highlights a growing industry-wide shift toward quantum-resistant security measures, which could accelerate critical blockchain security enhancements as the threat of quantum computing draws closer.",
+    "content_ta": "Tempo நிறுவனம் Coinbase மற்றும் Stripe போன்ற முன்னணி நிறுவனங்களுடன் இணைந்து போஸ்ட்-குவாண்டம் தயார்நிலை குழுவை உருவாக்கியுள்ளது. இந்த முயற்சி 2027-க்குள் தொழில்நுட்ப மேம்பாடுகளுக்கு தயாராகுவதை நோக்கமாகக் கொண்டுள்ளது. குவாண்டம்-எதிர்ப்பு பாதுகாப்பு தொழில்நுட்பங்களை நோக்கி துறை மாறுவதை இந்த ஒத்துகாப்பு எடுத்துக்காட்டுகிறது.",
+    "slug": "tempo-forms-post-quantum-readiness-group-with-coinbase-stripe-for-2027-upgrades"
+  },
+  {
+    "id": "9eb72195de3ac4d5",
+    "title": "Sen. Elissa Slotkin calls for moratorium on advanced AI projects",
+    "summary": "Slotkin's AI moratorium highlights urgent need for robust regulatory frameworks to address potential risks and ensure ethical AI development.\nThe post Sen. Elissa Slotkin calls for moratorium on advanced AI projects appeared first on Crypto Briefing.",
+    "hasSummary": true,
+    "link": "https://cryptobriefing.com/slotkin-moratorium-advanced-ai-projects/",
+    "source": "CryptoBriefing",
+    "tags": [
+      "Elissa Slotkin"
+    ],
+    "origin": "rss",
+    "pubDate": "2026-12-08T03:31:12.000Z",
+    "fetchedAt": "2026-12-08T06:01:25.929Z",
+    "isDuplicateOf": null,
+    "content": "Senator Elissa Slotkin has called for a temporary halt on advanced artificial intelligence projects. This proposed moratorium highlights the growing concerns among lawmakers regarding potential risks associated with rapidly developing AI technologies. The discussion emphasizes the urgent need for comprehensive regulatory frameworks to ensure safe, ethical, and responsible AI development moving forward.",
+    "content_ta": "மேம்படுத்தப்பட்ட ஆர்ட்டிஃபிஷியல் இன்டெல்லிஜென்ஸ் திட்டங்களுக்கு தற்காலிக தடை விதிக்க வேண்டும் என்று செனட்டர் Elissa Slotkin கோரிக்கை விடுத்துள்ளார். இந்த திட்டமிடப்பட்ட தடை, வேகமாக வளர்ந்து வரும் AI தொழில்நுட்பங்களால் ஏற்படக்கூடிய சாத்தியமான ஆபத்துகள் குறித்த lawmakers களின் வளர்ந்து வரும் கவலைகளை வெளிச்சம் போட்டுக் காட்டுகிறது.",
+    "slug": "sen-elissa-slotkin-calls-for-moratorium-on-advanced-ai-projects"
+  },
+  {
+    "id": "983397a67709365e",
+    "title": "Here is Why TD Cowen Raised Amazon Stock Price Target for 12 Months",
+    "summary": "The post Here is Why TD Cowen Raised Amazon Stock Price Target for 12 Months appeared first on Coinpedia Fintech News\nDespite Amazon.com, Inc. (NASDAQ: AMZN) stock having gained around 12% over the past 12 months, John Blackledge, a Wall Street analyst at TD Cowen, believes that the company is ‘the best idea for 2027’. On December 7, 2026, Blackledge assigned a ‘Buy’ rating for Amazon stock. The analyst also raised the firm’s 12-month price target …",
+    "hasSummary": true,
+    "link": "https://coinpedia.org/stock-market-news/here-is-why-td-cowen-raised-amazon-stock-price-target-for-12-months/",
+    "source": "Coinpedia",
+    "tags": [
+      "Amazon",
+      "TD Cowen",
+      "John Blackledge"
+    ],
+    "origin": "rss",
+    "pubDate": "2026-12-08T05:19:36.000Z",
+    "fetchedAt": "2026-12-08T06:01:25.929Z",
+    "isDuplicateOf": null,
+    "content": "TD Cowen analyst John Blackledge has assigned a Buy rating for Amazon and raised the firm's 12-month price target. Despite Amazon.com, Inc. stock gaining around 12% over the past year, the analyst highlighted the company as a top investment idea for the future, maintaining a positive outlook on its market performance.",
+    "content_ta": "TD Cowen அமைப்பின் ஆய்வாளர் John Blackledge, Amazon நிறுவனத்தின் பங்குகளுக்கு 'Buy' மதிப்பீட்டை வழங்கி, அதன் 12 மாத இலக்கு விலையை உயர்த்தியுள்ளார். கடந்த ஆண்டில் Amazon.com, Inc. பங்குகள் சுமார் 12% லாபம் ஈட்டியுள்ள போதிலும், இந்நிறுவனம் எதிர்காலத்திற்கான சிறந்த முதலீட்டு யோசனையாக இருக்கும் என்று ஆய்வாளர் குறிப்பிட்டுள்ளார்.",
+    "slug": "here-is-why-td-cowen-raised-amazon-stock-price-target-for-12-months"
+  },
+  {
+    "id": "4bf2d53f6bfd3dac",
+    "title": "Which Altcoins Are Quantum Resistant?",
+    "summary": "The post Which Altcoins Are Quantum Resistant? appeared first on Coinpedia Fintech News\nEighteen crypto networks have now announced dates for adding post-quantum security, and 11 of them are aiming for the first quarter of 2027, according to a tracker circulating online. Projects on the list include Zcash, Sui, Hyperliquid, Ethereum and XRP, though such timelines often slip. Among coins ranked by market value as already quantum resistant, …",
+    "hasSummary": true,
+    "link": "https://coinpedia.org/crypto-live-news/which-altcoins-are-quantum-resistant/",
+    "source": "Coinpedia",
+    "tags": [
+      "Zcash",
+      "Sui",
+      "Hyperliquid",
+      "Ethereum",
+      "XRP"
+    ],
+    "origin": "rss",
+    "pubDate": "2026-12-08T04:38:52.000Z",
+    "fetchedAt": "2026-12-08T06:01:25.929Z",
+    "isDuplicateOf": null,
+    "content": "Eighteen crypto networks have announced dates to implement post-quantum security measures, with several aiming for the first quarter of 2027. Prominent projects such as Zcash, Sui, Hyperliquid, Ethereum, and XRP are included on the tracking list, although timeline adjustments are common in the industry as developers work to secure digital assets against future quantum computing threats.",
+    "content_ta": "குவாண்டம் கணினி அச்சுறுத்தல்களிலிருந்து பாதுகாப்பு பெறுவதற்காக பதினெட்டு கிரிப்டோ நெட்வொர்க்குகள் பிந்தைய குவாண்டம் பாதுகாப்பு நடவடிக்கைகளைச் செயல்படுத்தும் தேதிகளை அறிவித்துள்ளன. இதில் பல திட்டங்கள் 2027 ஆம் ஆண்டின் முதல் காலாண்டை இலக்காகக் கொண்டுள்ளன. Zcash, Sui, Hyperliquid, Ethereum மற்றும் XRP போன்ற முக்கிய திட்டங்கள் இந்த கண்காணிப்புப் பட்டியலில் இடம்பெற்றுள்ளன, இருப்பினும் தொழில்நுட்ப மேம்பாடுகளில் காலக்கெடு மாறுவது இயல்பானதே.",
+    "slug": "which-altcoins-are-quantum-resistant"
+  },
+  {
+    "id": "0cad08a60d24a078",
+    "title": "Charles Hoskinson Plans To Make Cardano Quantum Immune This December",
+    "summary": "The post Charles Hoskinson Plans To Make Cardano Quantum Immune This December appeared first on Coinpedia Fintech News\nCardano founder Charles Hoskinson says December will be a key month for the network as he pushes to make it fully resistant to quantum attacks. Hoskinson said Cardano already knows how to achieve this and will draw on 11 years of research to rally its community around the effort. He said all of the technology …",
+    "hasSummary": true,
+    "link": "https://coinpedia.org/crypto-live-news/charles-hoskinson-plans-to-make-cardano-quantum-immune-this-december/",
+    "source": "Coinpedia",
+    "tags": [
+      "Cardano",
+      "Charles Hoskinson"
+    ],
+    "origin": "rss",
+    "pubDate": "2026-12-08T04:20:03.000Z",
+    "fetchedAt": "2026-12-08T06:01:25.929Z",
+    "isDuplicateOf": null,
+    "content": "Cardano founder Charles Hoskinson announced that December will be a key month for the network. He plans to make Cardano fully resistant to quantum attacks. Drawing on eleven years of research, the network aims to rally its community to implement this crucial technology and secure the blockchain against future threats.",
+    "content_ta": "Cardano நிறுவனரான Charles Hoskinson நெட்வொர்க்கிற்கு டிசம்பர் மாதம் மிக முக்கியமான மாதமாக இருக்கும் என்று அறிவித்துள்ளார். கார்டனோவை குவாண்டம் தாக்குதல்களில் இருந்து முழுமையாகப் பாதுகாக்க அவர் திட்டமிட்டுள்ளார். பதினொரு வருட ஆராய்ச்சியின் அடிப்படையில், எதிர்கால அச்சுறுத்தல்களிலிருந்து பிளாக்செயினைப் பாதுகாக்க இந்த முக்கிய தொழில்நுட்பத்தை செயல்படுத்த சமூகத்தை ஒன்று திரட்ட திட்டமிடப்பட்டுள்ளது.",
+    "slug": "charles-hoskinson-plans-to-make-cardano-quantum-immune-this-december"
   }
 ]
