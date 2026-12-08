@@ -1,60 +1,176 @@
 [
   {
-    "id": "a98642e406d8adea",
-    "title": "Bitcoin OG miner moves $879 million in BTC then pauses: onchain analysts",
-    "summary": "Analysts say the miner moved the bitcoin from legacy addresses to new ones to protect holdings against quantum threats.",
+    "id": "7ddeee214ab2134d",
+    "title": "Saviynt Launches Agent Identity Authority, an Identity Provider for Agents and Non-Human Identities",
+    "summary": "Saviynt, the leader in identity security for AI, today announced the general availability of Agent Identity Authority, an identity provider (IDP) purpose-built for AI agents and non-human identities, within Saviynt Zuma.\nUnlike traditional IDPs that are designed to authenticate human identities, Agent Identity Authority establishes verifiable identities for AI agents, connects their actions to the humans or systems authorising them, and preserves that delegated authority as tasks move across multiple agents and systems.\nSecuring AI Agents Requires More Than Authentication\nThe identity providers most enterprises run today were designed around human users: authenticate once, issue a session, and assume the same accountable user is behind every request until it ends. But AI agents operate differently. They act autonomously, delegate tasks to other agents, and interact with enterprise systems at machine speed.\nAuthenticating an agent doesn't establish whether it has the authority to perform a specific action, especially when that authority has passed through multiple agents.\nAgent Identity Authority addresses this gap through three differentiated capabilities:\nVerifiable agent identity: Establishes trusted identities for AI agents and connects them to the humans or systems behind their actions.\nSecure multi-agent delegation: Preserves delegated authority across human-to-agent and agent-to-agent interactions, ensuring downstream agents operate within defined permissions.\nIntent-aware runtime authorisation: Evaluates agent actions against delegated authority, task intent, and contextual policies at runtime to prevent unauthorised actions and privilege escalation.\n\"Every AI agent is acting on someone's authority, and enterprises need to know whose,\" said Vibhuti Sinha, Chief Product Officer at Saviynt. \"Agent Identity Authority gives each agent an identity it can prove and carries the authority behind it through every handoff. That means the decision to allow an action happens when the agent acts, with full knowledge of who delegated what.\"\nMost approaches stop at authenticating the agent or depend on periodic access reviews. Agent Identity Authority connects identity to delegated authority and makes the authorisation decision at runtime.\n\"Take a financial-close agent that delegates reconciliation to another agent. It can do that without granting the second agent authority to change payment instructions,\" added Sinha. \"Zuma preserves that boundary across the chain and reassesses risk as the workflow unfolds.\"\nContinuous Trust with Identity Trust Center\nAgent Identity Authority works alongside Identity Trust Center, another new Zuma capability that continuously scores agent risk across six dimensions: behaviour, posture, access, cost, authority chain, and compliance. \nIdentity Trust Center translates signals into explainable trust scores and enables policy-driven responses, including access restrictions and reviews to quarantine or a governed kill switch. Together, these capabilities help enterprises establish agent identity, govern delegated authority, and continuously evaluate trust as agents operate. \nExtend Identity Security Through Existing AI Gateways \nSaviynt is also extending Zuma's runtime authorisation to the AI gateways enterprises already use.\nZuma serves as a centralised decision point, evaluating delegated authority, trust signals, and contextual policies. Organisations can enforce these decisions through their existing gateways or through Saviynt's Agent Access Gateway.Integrations include Amazon Bedrock AgentCore, Kong, MuleSoft, Microsoft Azure API Management and Databricks Unity Catalog. This allows enterprises to strengthen agent security without replacing their existing AI infrastructure.\nAttendees at Gartner Identity & Access Management Summit 2026 can see live demos at Saviynt booth 519. Read more here. \nNoYesArtificial Intelligence08 Dec, 2026",
     "hasSummary": true,
-    "link": "https://www.theblock.co/news/web3/2026-12-08-bitcoin-og-miner-pauses-transfers-after-moving-879-million-451216",
-    "source": "The Block",
+    "link": "https://financialit.net/news/artificial-intelligence/saviynt-launches-agent-identity-authority-identity-provider-agents-and",
+    "source": "Financial IT",
+    "tags": [
+      "Saviynt",
+      "Amazon Bedrock",
+      "Microsoft",
+      "Gartner"
+    ],
+    "origin": "rss",
+    "pubDate": "2026-12-08T08:51:40.000Z",
+    "fetchedAt": "2026-12-08T09:01:35.813Z",
+    "isDuplicateOf": null,
+    "content": "Saviynt has announced the general availability of Agent Identity Authority within Saviynt Zuma, an identity provider purpose-built for AI agents and non-human identities. The new solution establishes verifiable identities, secures multi-agent delegation, and provides intent-aware runtime authorization. Operating alongside the Identity Trust Center, it helps enterprises continuously evaluate risk and govern delegated authority across complex AI workflows without replacing existing infrastructure.",
+    "content_ta": "Saviynt நிறுவனம் AI ஏஜென்ட்கள் மற்றும் மனிதரல்லாத அடையாளங்களுக்காக பிரத்யேகமாக உருவாக்கப்பட்ட Agent Identity Authority சேவையை அறிமுகப்படுத்தியுள்ளது. இந்த புதிய தீர்வு சரிபார்க்கக்கூடிய அடையாளங்களை உருவாக்குதல், ஏஜென்ட் கூட்டாண்மைப் பாதுகாப்பை உறுதிசெய்தல் மற்றும் இயக்கநேர அங்கீகாரத்தை வழங்குதல் போன்ற முக்கியப் பணிகளைச் செய்கிறது. Identity Trust Center உடன் இணைந்து செயல்படும் இது, நிறுவனங்களின் AI வேலைப்பாய்வுகளில் ஆபத்துகளைத் தொடர்ந்து மதிப்பிட உதவுகிறது.",
+    "slug": "saviynt-launches-agent-identity-authority-an-identity-provider-for-agents-and-non-human-identities"
+  },
+  {
+    "id": "397976d127476a1b",
+    "title": "Shiba Inu (SHIB) Reaches the Top: 3 Reasons Why This Recovery Might Flop",
+    "summary": "Shiba Inu's latest recovery is facing growing resistance as fading trading volume, rising exchange inflows and bearish technical indicators raise questions about the sustainability of its rebound.",
+    "hasSummary": true,
+    "link": "https://u.today/shiba-inu-shib-reaches-the-top-3-reasons-why-this-recovery-might-flop",
+    "source": "U.Today",
+    "tags": [
+      "Shiba Inu"
+    ],
+    "origin": "rss",
+    "pubDate": "2026-12-08T08:45:00.000Z",
+    "fetchedAt": "2026-12-08T09:01:35.813Z",
+    "isDuplicateOf": null,
+    "content": "Shiba Inu (SHIB) has staged a notable recovery, but analysts warn the rebound may face a downturn. Three primary factors threaten its sustainability: declining trading volume, increasing exchange inflows, and bearish technical indicators. These challenges suggest the current upward momentum might struggle to hold, raising concerns among investors regarding the cryptocurrency's near-term outlook.",
+    "content_ta": "Shiba Inu (SHIB) ஒரு குறிப்பிடத்தக்க மீட்சியைப் பெற்றுள்ள போதிலும், இந்த முன்னேற்றம் தொடர்வதில் சந்தேகம் எழுந்துள்ளது என்று ஆய்வாளர்கள் எச்சரிக்கின்றனர். குறைந்த வர்த்தக அளவு, பரிமாற்றங்களுக்கு அதிகரிக்கும் வரவு மற்றும் எதிர்மறையான தொழில்நுட்ப குறிப்பான்கள் ஆகியவை இதன் நிலைத்தன்மைக்கு அச்சுறுத்தலாக உள்ளன. இந்த சவால்கள் முதலீட்டாளர்களிடையே கவலையை ஏற்படுத்தியுள்ளன.",
+    "slug": "shiba-inu-shib-reaches-the-top-3-reasons-why-this-recovery-might-flop"
+  },
+  {
+    "id": "248f08ca082bf7f8",
+    "title": "3 Signals Put Bitcoin in Bottom Territory, but One Chart Says Not Yet",
+    "summary": "Bitcoin (BTC) holders have absorbed a 21% drop in a single week. On-chain data now shows three readings that past Bitcoin bottoms had in common. However, one chart suggests the cycle low may still lie ahead. That leaves holders without a clear answer on whether losses have peaked. Why Trading Below Cost Points to a\nThe post 3 Signals Put Bitcoin in Bottom Territory, but One Chart Says Not Yet appeared first on BeInCrypto.",
+    "hasSummary": true,
+    "link": "https://beincrypto.com/bitcoin-bottom-three-signals-cycle/",
+    "source": "BeInCrypto",
     "tags": [
       "Bitcoin"
     ],
     "origin": "rss",
-    "pubDate": "2026-12-08T07:38:25.000Z",
-    "fetchedAt": "2026-12-08T07:49:19.447Z",
+    "pubDate": "2026-12-08T08:25:05.000Z",
+    "fetchedAt": "2026-12-08T09:01:35.813Z",
     "isDuplicateOf": null,
-    "content": "A long-dormant Bitcoin miner recently moved $879 million worth of BTC to new addresses. Onchain analysts observed the activity and noted that the significant transfer involved shifting funds from older legacy addresses. According to experts, the move was likely a precautionary measure designed to protect the substantial holdings against potential future quantum computing threats.",
-    "content_ta": "நீண்ட காலமாக இயக்கத்தில் இல்லாத ஒரு Bitcoin மைனர், $879 மில்லியன் மதிப்பிலான BTC-ஐ புதிய முகவரிகளுக்கு மாற்றியுள்ளார். ஆன்செயின் ஆய்வாளர்கள் இந்த நடவடிக்கையைக் கவனித்து, பழைய லெகசி முகவரிகளிலிருந்து புதிய முகவரிகளுக்கு நிதி மாற்றப்பட்டுள்ளதாகத் தெரிவித்துள்ளனர். எதிர்கால குவாண்டம் கம்ப்யூட்டிங் அச்சுறுத்தல்களிலிருந்து பெரிய அளவிலான ஹோல்டிங்குகப் பாதுகாப்பதற்காக இந்த நடவடிக்கை எடுக்கப்பட்டிருக்கலாம் என்று நிபுணர்கள் கருதுகின்றனர்.",
-    "slug": "bitcoin-og-miner-moves-879-million-in-btc-then-pauses-onchain-analysts"
+    "content": "Bitcoin holders recently absorbed a significant 21 percent drop in just a single week. While on-chain data currently highlights three distinct readings that historical Bitcoin bottoms have shared, another chart suggests the cycle low might still be ahead. This conflicting market data leaves investors uncertain about whether prices have truly hit rock bottom or if further losses are approaching.",
+    "content_ta": "Bitcoin holders சமீபத்தில் ஒரே வாரத்தில் 21 சதவிகித வீழ்ச்சியைச் சந்தித்தனர். ஆன்-செயின் தரவுகள் கடந்த கால Bitcoin பாட்டம்களில் இருந்த மூன்று முக்கிய அறிகுறிகளைக் காட்டினாலும், மற்றொரு சார்ட் சுழற்சியின் குறைந்த நிலை இன்னும் வரவில்லை என்று கூறுகிறது. இந்த முரண்பட்ட தகவல்கள் முதலீட்டாளர்களுக்கு குழப்பத்தை ஏற்படுத்தியுள்ளன.",
+    "slug": "3-signals-put-bitcoin-in-bottom-territory-but-one-chart-says-not-yet"
+  },
+  {
+    "id": "f1e9d56d6ed8c734",
+    "title": "DBS launches tokenized physical gold from as little as 1 gram",
+    "summary": "DBS has launched the Physical Gold Token, becoming the first bank in Singapore to offer tokenized physical gold.",
+    "hasSummary": true,
+    "link": "https://www.theblock.co/news/business/2026-12-08-dbs-tokenized-physical-gold-451224",
+    "source": "The Block",
+    "tags": [
+      "DBS",
+      "Singapore"
+    ],
+    "origin": "rss",
+    "pubDate": "2026-12-08T08:15:56.000Z",
+    "fetchedAt": "2026-12-08T09:01:35.813Z",
+    "isDuplicateOf": null,
+    "content": "DBS has launched a new Physical Gold Token, enabling customers to invest in tokenized physical gold starting from as little as one gram. With this rollout, DBS becomes the first bank in Singapore to offer a tokenized physical gold product, expanding digital asset investment opportunities for its clients.",
+    "content_ta": "DBS நிறுவனம் Physical Gold Token-ஐ அறிமுகப்படுத்தியுள்ளது. இதன் மூலம் வாடிக்கையாளர்கள் குறைந்தபட்சம் ஒரு கிராம் அளவிலிருந்து டோக்கன் செய்யப்பட்ட தங்கம் மீது முதலீடு செய்ய முடியும். சிங்கப்பூரில் டோக்கன் செய்யப்பட்ட தங்கம் சார்ந்த தயாரிப்பை வழங்கும் முதல் வங்கி என்ற பெருமையை DBS பெற்றுள்ளது.",
+    "slug": "dbs-launches-tokenized-physical-gold-from-as-little-as-1-gram"
+  },
+  {
+    "id": "8ed680cf8d95f6e1",
+    "title": "Bank of England and FCA set out 18-initiative roadmap to tokenise UK markets",
+    "summary": "The FCA and Bank of England set out 18 initiatives to tokenise UK wholesale markets, with a permanent regime targeted for mid-2028.\nThe post Bank of England and FCA set out 18-initiative roadmap to tokenise UK markets appeared first on Cryptonews.",
+    "hasSummary": true,
+    "link": "https://cryptonews.com/news/boe-fca-tokenised-markets-roadmap/",
+    "source": "CryptoNews",
+    "tags": [
+      "Bank of England",
+      "FCA",
+      "United Kingdom"
+    ],
+    "origin": "rss",
+    "pubDate": "2026-12-08T08:15:14.000Z",
+    "fetchedAt": "2026-12-08T09:01:35.813Z",
+    "isDuplicateOf": null,
+    "content": "The Bank of England and the Financial Conduct Authority (FCA) have outlined an 18-initiative roadmap aimed at tokenising UK wholesale markets. This strategic plan features a target of establishing a permanent regulatory regime by mid-2028, signaling a major step toward modernizing the country's financial infrastructure using digital asset and tokenisation technology.",
+    "content_ta": "UK சந்தைகளை tokenise செய்வதற்காக Bank of England மற்றும் FCA ஆகியவை 18 அம்சங்களைக் கொண்ட ஒரு திட்டத்தை வெளியிட்டுள்ளன. இந்தத் திட்டமானது mid-2028-க்குள் ஒரு நிரந்தர ஒழுங்குமுறை ஆட்சியை ஏற்படுத்துவதை இலக்காகக் கொண்டுள்ளது.",
+    "slug": "bank-of-england-and-fca-set-out-18-initiative-roadmap-to-tokenise-uk-markets"
+  },
+  {
+    "id": "79bec9dffbe70a9b",
+    "title": "Solana Treasury Giant Moves $38.65 Million to FalconX Days Before Earnings",
+    "summary": "Forward Industries reportedly transferred $38.65 million in SOL to FalconX ahead of its December 17 earnings call. The company says it is not selling SOL involved in its treasury-management deposits.",
+    "hasSummary": true,
+    "link": "https://bitcoinist.com/solana-treasury-forward-industries-falconx-transfer/",
+    "source": "Bitcoinist",
+    "tags": [
+      "Forward Industries",
+      "FalconX",
+      "Solana"
+    ],
+    "origin": "rss",
+    "pubDate": "2026-12-08T08:12:23.000Z",
+    "fetchedAt": "2026-12-08T09:01:35.813Z",
+    "isDuplicateOf": null,
+    "content": "Forward Industries has transferred $38.65 million worth of SOL to FalconX just days before its scheduled earnings call on December 17. Despite the significant movement, the company clarified that the SOL involved in these treasury-management deposits is not being sold.",
+    "content_ta": "டிசம்பர் 17 அன்று நடைபெறவுள்ள வருவாய் அறிக்கைக்கு சில நாட்களுக்கு முன்பு, Forward Industries நிறுவனம் 38.65 மில்லியன் டாலர் மதிப்பிலான SOL தொகையை FalconX நிறுவனத்திற்கு மாற்றியுள்ளது. இந்த கருவூல மேலாண்மை வைப்புத்தொகையில் உள்ள SOL விற்கப்படவில்லை என்று நிறுவனம் தெளிவுபடுத்தியுள்ளது.",
+    "slug": "solana-treasury-giant-moves-38-65-million-to-falconx-days-before-earnings"
+  },
+  {
+    "id": "24165c0dd834b41e",
+    "title": "Situational Awareness hedge fund loses 65% in Q3 2026 as AI stocks slide",
+    "summary": "The fund's collapse highlights the risks of high leverage and lack of diversification, prompting a shift towards more conservative strategies.\nThe post Situational Awareness hedge fund loses 65% in Q3 2026 as AI stocks slide appeared first on Crypto Briefing.",
+    "hasSummary": true,
+    "link": "https://cryptobriefing.com/situational-awareness-hedge-fund-q3-loss/",
+    "source": "CryptoBriefing",
+    "tags": [
+      "Situational Awareness"
+    ],
+    "origin": "rss",
+    "pubDate": "2026-12-08T08:04:49.000Z",
+    "fetchedAt": "2026-12-08T09:01:35.813Z",
+    "isDuplicateOf": null,
+    "content": "The Situational Awareness hedge fund suffered a massive 65% loss during the third quarter of 2026 amid a sharp downturn in artificial intelligence stocks. This severe decline underscores the significant risks associated with heavy leverage and insufficient market diversification. In response to the collapse, industry observers note a growing investor shift toward more cautious and conservative investment strategies moving forward.",
+    "content_ta": "Situational Awareness hedge fund தனது AI stocks சரிவு காரணமாக Q3 2026-ல் 65% மிகப்பெரிய இழப்பை சந்தித்தது. இந்த கடுமையான சரிவு அதிக leverage மற்றும் diversification இல்லாததன் ஆபத்துகளை வெளிச்சம் போட்டுக் காட்டுகிறது. இதன் காரணமாக, முதலீட்டாளர்கள் மிகவும் conservative-ஆன strategies-ஐ நோக்கி மாறத் தொடங்கியுள்ளனர்.",
+    "slug": "situational-awareness-hedge-fund-loses-65-in-q3-2026-as-ai-stocks-slide"
+  },
+  {
+    "id": "a98642e406d8adea",
+    "slug": "bitcoin-og-miner-moves-879-million-in-btc-then-pauses-onchain-analysts",
+    "title": "Bitcoin OG miner moves $879 million in BTC then pauses: onchain analysts",
+    "tags": [
+      "Bitcoin"
+    ],
+    "source": "The Block",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-08T07:38:25.000Z"
   },
   {
     "id": "141ba01b8a5627fa",
+    "slug": "avamigran-500mg-with-no-prescription",
     "title": "Avamigran:  500Mg With No Prescription",
-    "summary": "Looking for avamigran? Not a problem!\nhttps://availablemeds.top/avamigran\nTags:\nhttps://availablemeds.top/avamigran avamigran no next day delivery without script avamigran get discount where to purchase next avamigran\nIn this informative article, we intend to discuss about some in the benefits with the same and the way it makes medications simpler to use.  Please carry on and Page 2 for more on What Kind of Job a Biology Major Gets.  Check the business's Frequently Asked Questions to see whether they charge separately for this service.  \nGiven this work load, pharmacists can make lucrative and steadfast annual salary cover anything from $77, 310 up to $131,440 or more.  Even so, you'll need the appropriate pharmacy technician preparations with regard as a way to succeed.  The forms of medicine you will get in Canadian medications include the same you'll receive should you purchased in your country.  \nTo get the most out from the card, use it every visit and track of coupon restrictions and expiration dates.  These would be the pharmacist who works as a professor or lecture in almost any medical college; they spend around 50 per cent of the time inside the other areas of pharmacy.  If possible try to use exactly the same pharmacy up to possible.  \nPharmacists also are employed in close connection with pharmacy technicians and pharmacy aides who help them within the dispensing of medication.  In case from a losses or expiry they will be the ones to carry the loss.  This institute is situated in Mohali, Punjab and is also completely dedicated towards advanced studies and new researches on pharmaceutical science.  \nMadalynnAvamigran:  500Mg With No PrescriptionEmory",
-    "hasSummary": true,
-    "link": "https://financialit.net/content/avamigran-500mg-no-prescription",
-    "source": "Financial IT",
     "tags": [
       "Avamigran",
       "Mohali",
       "Punjab"
     ],
+    "source": "Financial IT",
     "origin": "rss",
-    "pubDate": "2026-12-08T07:09:02.000Z",
-    "fetchedAt": "2026-12-08T07:49:19.447Z",
-    "isDuplicateOf": null,
-    "content": "An online advertisement promotes purchasing Avamigran 500mg without a prescription through an external website link. The text also discusses the profession of pharmacy, detailing the responsibilities, career training, and competitive salaries for pharmacists and pharmacy technicians in the medical field.",
-    "content_ta": "ஒரு ஆன்லைன் விளம்பரம் மருத்துவரின் பரிந்துரை சீட்டு இல்லாமல் Avamigran 500mg மருந்துகளை வாங்கத் தூண்டுகிறது. மேலும், இக்கட்டுரை மருந்தாளுநர்களின் (pharmacists) பணிகள், பயிற்சிகள் மற்றும் அவர்களின் சம்பளம் பற்றிய தகவல்களை விவரிக்கிறது.",
-    "slug": "avamigran-500mg-with-no-prescription"
+    "hasContent": true,
+    "pubDate": "2026-12-08T07:09:02.000Z"
   },
   {
     "id": "6d6d8421598783ef",
+    "slug": "plendil-buy-pill",
     "title": "Plendil: Buy Pill",
-    "summary": "Looking for plendil? Not a problem!\nhttps://availablemeds.top/plendil\nTags:\nhttps://availablemeds.top/plendil how to purchase plendil about cheap generic plendil pills can i order plendil cheapest plendil in arkansas canada online order pharmacy plendil where to buy next plendil cheapest prices generic plendil order felodipine plendil ach cost for plendil online legally generic plendil availability buy generic plendil in colorado buy online plendil sale discounts plendil generic brand discount or cheap plendil fedex buy plendil in england buy cheapest plendil with maste order plendil cod overnight buy something like plendil best price on plendil buy plendil kansas generic plendil australia\nI use Walmart just as one example because this is where I get my prescriptions, nevertheless the same could be done at any pharmacy which offers discounted generics.  More importantly, detecting early-stage NSCLC has now become easier with all the help of malignancy-risk gene signatures.  People may consider utilising homeopathic treatments just because they're quite low-cost.  \nthis author can think of, the mosquito, to big and small birds, mammals, reptiles, and small plants like grass to the tallest Banyan.  These forms of pharmacies seem to have more staff, so seem to acquire your prescriptions filled faster.  Experience helps increase salaries for pharmacists whether or not they stay with the same employer or not.  \nTo maximum benefit out with the card, apply it every visit and make track of coupon restrictions and expiration dates.  The above image shows that the secure protocol ( has used with the fraudster.  So as a buyer, you need to identify a geniune online pharmacy that's licensed and sells only Food and Drug Administration (FDA) approved medicines.  \nHowever, please be guided through the average hourly and annual salary data provided.  In case from a losses or expiry they include the ones on bearing the loss.  You spot the drug name and strength and go grab the medication.  \nAmmyPlendil: Buy PillKaryn",
-    "hasSummary": true,
-    "link": "https://financialit.net/content/plendil-buy-pill",
-    "source": "Financial IT",
     "tags": [
       "Walmart",
       "Food and Drug Administration"
     ],
+    "source": "Financial IT",
     "origin": "rss",
-    "pubDate": "2026-12-08T07:07:39.000Z",
-    "fetchedAt": "2026-12-08T07:49:19.447Z",
-    "isDuplicateOf": null,
-    "content": "Consumers seeking to purchase the medication Plendil can find various online purchasing options and generic alternatives. While discounted generics are available at many pharmacies, buyers are advised to exercise caution and ensure they purchase only FDA-approved medicines from licensed online pharmacies to avoid potential fraud and risks.",
-    "content_ta": "Plendil மருந்துகளை வாங்க விரும்பும் நுகர்வோர் பல்வேறு ஆன்லைன் முறைகளையும் பொதுவான மாற்று வழிகளையும் கண்டறியலாம். பல மருந்து கடைகளில் தள்ளுபடி விலையில் பொதுவான மருந்துகள் கிடைத்தாலும், வாடிக்கையாளர்கள் உரிமம் பெற்ற ஆன்லைன் மருந்தகங்களில் FDA ஒப்புதல் பெற்ற மருந்துகளை மட்டுமே வாங்குவதுடன், சாத்தியமான மோசடிகளைத் தவிர்க்க எச்சரிக்கையுடன் இருக்குமாறு அறிவுறுத்தப்படுகிறார்கள்.",
-    "slug": "plendil-buy-pill"
+    "hasContent": true,
+    "pubDate": "2026-12-08T07:07:39.000Z"
   },
   {
     "id": "bb10921806689dc3",
@@ -705,95 +821,5 @@
     "origin": "rss",
     "hasContent": true,
     "pubDate": "2026-12-08T00:18:30.000Z"
-  },
-  {
-    "id": "dda22390cb8191b8",
-    "slug": "recursive-ceo-richard-socher-argues-ai-self-improvement-fears-are-overstated",
-    "title": "Recursive CEO Richard Socher argues AI self-improvement fears are overstated",
-    "tags": [
-      "Recursive",
-      "Richard Socher"
-    ],
-    "source": "CryptoBriefing",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-08T00:17:37.000Z"
-  },
-  {
-    "id": "85e10bce19239abb",
-    "slug": "chainlink-advances-post-quantum-protections-amid-growing-ai-security-concerns",
-    "title": "Chainlink advances post-quantum protections amid growing AI security concerns",
-    "tags": [
-      "Chainlink"
-    ],
-    "source": "CryptoBriefing",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-08T00:15:59.000Z"
-  },
-  {
-    "id": "91b907e688648991",
-    "slug": "brian-armstrong-says-bitcoin-will-be-quantum-and-ai-ready-before-it-needs-to-be",
-    "title": "Brian Armstrong says Bitcoin will be quantum and AI ready before it needs to be",
-    "tags": [
-      "Bitcoin",
-      "Coinbase",
-      "Brian Armstrong"
-    ],
-    "source": "CryptoBriefing",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-08T00:06:41.000Z"
-  },
-  {
-    "id": "10fb477867140315",
-    "slug": "the-vibe-coding-boom-has-its-first-casualties",
-    "title": "The Vibe-Coding Boom Has Its First Casualties",
-    "tags": [
-      "Mocha",
-      "Anything",
-      "Rocket"
-    ],
-    "source": "PYMNTS",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-07T20:56:11.000Z"
-  },
-  {
-    "id": "1ed4e62553634759",
-    "slug": "clavicular-might-stop-smashing-his-face-with-a-hammer-to-appear-at-bitcoin-2027",
-    "title": "Clavicular might stop smashing his face with a hammer to appear at Bitcoin 2027",
-    "tags": [
-      "Bitcoin"
-    ],
-    "source": "Protos",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-07T20:55:11.000Z"
-  },
-  {
-    "id": "4ca3195db4d915e6",
-    "slug": "mara-holdings-pivots-to-ai-and-hpc-after-cutting-debt-by-1-4-billion",
-    "title": "MARA Holdings pivots to AI and HPC after cutting debt by $1.4 billion",
-    "tags": [
-      "MARA Holdings",
-      "Bitcoin"
-    ],
-    "source": "CryptoBriefing",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-07T20:54:55.000Z"
-  },
-  {
-    "id": "9692d1c61fb5d191",
-    "slug": "fujitsu-unveils-photon-architecture-promises-10x-speedup-for-llms",
-    "title": "Fujitsu unveils PHOTON architecture, promises 10x speedup for LLMs",
-    "tags": [
-      "Fujitsu"
-    ],
-    "source": "CryptoBriefing",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-07T20:54:12.000Z"
   }
 ]
