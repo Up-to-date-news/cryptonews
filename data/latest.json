@@ -1,5 +1,725 @@
 [
   {
+    "id": "9beaa8a003d28633",
+    "slug": "mathematician-claims-claude-assisted-discovery-of-a-rosetta-stone-for-numbers",
+    "title": "Mathematician claims Claude-assisted discovery of a Rosetta Stone for numbers",
+    "tags": [
+      "Levent Alpöge",
+      "Claude",
+      "CryptoSlate"
+    ],
+    "source": "CryptoSlate",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-08T18:00:35.000Z"
+  },
+  {
+    "id": "4dd6e05634bde18b",
+    "slug": "defi-value-locked-falls-17-to-56-3b-in-crash-week",
+    "title": "DeFi value locked falls 17% to $56.3B in crash week",
+    "tags": [
+      "DeFi"
+    ],
+    "source": "CryptoBriefing",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-08T17:57:12.000Z"
+  },
+  {
+    "id": "07b8306b66171589",
+    "slug": "ai-chip-demand-could-add-300-to-new-car-costs-by-2027-mobility-global-says",
+    "title": "AI chip demand could add $300 to new car costs by 2027, Mobility Global says",
+    "tags": [],
+    "source": "CryptoBriefing",
+    "origin": "rss",
+    "hasContent": false,
+    "pubDate": "2026-12-08T17:56:14.000Z"
+  },
+  {
+    "id": "4a1d423f162acbaa",
+    "slug": "eth-hype-btc-silver-nvda-most-traded-perps-on-decrypt",
+    "title": "ETH, HYPE, BTC, SILVER, NVDA: Most Traded Perps On Decrypt",
+    "tags": [
+      "Bitcoin",
+      "Ethereum",
+      "Nvidia"
+    ],
+    "source": "Decrypt",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-08T17:54:43.000Z"
+  },
+  {
+    "id": "da974790fc021e97",
+    "slug": "freedom-holding-places-400-million-nvidia-chip-order-for-kazakhstan-ai-hub",
+    "title": "Freedom Holding places $400 million Nvidia chip order for Kazakhstan AI hub",
+    "tags": [
+      "Freedom Holding",
+      "Nvidia",
+      "Kazakhstan"
+    ],
+    "source": "CryptoBriefing",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-08T17:54:28.000Z"
+  },
+  {
+    "id": "67e796977258ed56",
+    "slug": "house-to-vote-on-stopgap-funding-bill-to-avert-shutdown-through-march-19",
+    "title": "House to vote on stopgap funding bill to avert shutdown through March 19",
+    "tags": [
+      "United States"
+    ],
+    "source": "CryptoBriefing",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-08T17:48:25.000Z"
+  },
+  {
+    "id": "5de59f4ede19e531",
+    "slug": "alibaba-s-free-qwen4-model-hits-710-tokens-per-second-on-an-rtx-5090",
+    "title": "Alibaba’s free Qwen4 model hits 710 tokens per second on an RTX 5090",
+    "tags": [
+      "Alibaba"
+    ],
+    "source": "CryptoBriefing",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-08T17:47:13.000Z"
+  },
+  {
+    "id": "e453bd9bf997c84a",
+    "slug": "anthropic-bars-claude-from-helping-break-widely-used-cryptography",
+    "title": "Anthropic bars Claude from helping break widely used cryptography",
+    "tags": [
+      "Anthropic",
+      "Claude"
+    ],
+    "source": "CryptoBriefing",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-08T17:46:07.000Z"
+  },
+  {
+    "id": "3f39e0eba76c7110",
+    "slug": "niantic-spatial-unveils-vega-an-ai-model-that-maps-the-real-world-in-3d",
+    "title": "Niantic Spatial unveils Vega, an AI model that maps the real world in 3D",
+    "tags": [
+      "Niantic Spatial",
+      "Vega"
+    ],
+    "source": "CryptoBriefing",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-08T17:45:54.000Z"
+  },
+  {
+    "id": "152bac789066342c",
+    "slug": "lil-pump-thinks-anthropic-should-short-bitcoin-with-10b",
+    "title": "Lil Pump thinks Anthropic should short bitcoin with $10B",
+    "tags": [
+      "Lil Pump",
+      "Anthropic",
+      "Bitcoin"
+    ],
+    "source": "Protos",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-08T17:44:46.000Z"
+  },
+  {
+    "id": "44a442a9bb66af30",
+    "slug": "hyperliquid-s-top-traders-flip-heavily-short-as-bitcoin-slides-to-47-506",
+    "title": "Hyperliquid’s top traders flip heavily short as Bitcoin slides to $47,506",
+    "tags": [
+      "Hyperliquid",
+      "Bitcoin"
+    ],
+    "source": "CryptoBriefing",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-08T17:35:33.000Z"
+  },
+  {
+    "id": "690920108fbe86ad",
+    "slug": "volkswagen-expects-3-5-billion-charge-from-7-500-job-cuts",
+    "title": "Volkswagen expects €3.5 billion charge from 7,500 job cuts",
+    "tags": [
+      "Volkswagen"
+    ],
+    "source": "CryptoBriefing",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-08T17:35:14.000Z"
+  },
+  {
+    "id": "42afdd0d097a6246",
+    "slug": "kyle-samani-says-solana-fee-demand-will-drive-sol-value",
+    "title": "Kyle Samani says Solana fee demand will drive SOL value",
+    "tags": [
+      "Kyle Samani",
+      "Solana",
+      "SOL"
+    ],
+    "source": "CryptoBriefing",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-08T17:34:15.000Z"
+  },
+  {
+    "id": "5a7fcdf89ef487e7",
+    "slug": "us-government-shutdown-risk-rises-as-funding-deadline-nears",
+    "title": "US government shutdown risk rises as funding deadline nears",
+    "tags": [
+      "United States"
+    ],
+    "source": "CryptoBriefing",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-08T17:33:40.000Z"
+  },
+  {
+    "id": "890dcea29cbf8bdd",
+    "slug": "adam-back-endorses-shrincs-for-bitcoin-s-quantum-security",
+    "title": "Adam Back endorses SHRINCS for Bitcoin’s quantum security",
+    "tags": [
+      "Adam Back",
+      "Bitcoin",
+      "SHRINCS"
+    ],
+    "source": "CryptoBriefing",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-08T17:27:35.000Z"
+  },
+  {
+    "id": "75279b03d7e12078",
+    "slug": "blackstone-and-coatue-will-no-longer-lead-lambda-s-pre-ipo-round",
+    "title": "Blackstone and Coatue will no longer lead Lambda’s pre-IPO round",
+    "tags": [],
+    "source": "CryptoBriefing",
+    "origin": "rss",
+    "hasContent": false,
+    "pubDate": "2026-12-08T17:26:47.000Z"
+  },
+  {
+    "id": "e94dda0797315918",
+    "slug": "sec-official-questions-whether-immutable-lending-contracts-count-as-securities",
+    "title": "SEC official questions whether immutable lending contracts count as securities",
+    "tags": [
+      "SEC"
+    ],
+    "source": "CryptoBriefing",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-08T17:26:45.000Z"
+  },
+  {
+    "id": "12c79c6e6b91b0a4",
+    "slug": "3-altcoins-crash-hard-after-binance-says-goodbye-details-inside",
+    "title": "3 Altcoins Crash Hard After Binance Says Goodbye: Details Inside",
+    "tags": [
+      "Binance",
+      "MOVR"
+    ],
+    "source": "CryptoPotato",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-08T17:26:18.000Z"
+  },
+  {
+    "id": "4e76e503a10e0397",
+    "slug": "exotic-launches-self-custodial-perpetual-futures-on-pod-network",
+    "title": "Exotic launches self-custodial perpetual futures on Pod Network",
+    "tags": [
+      "Exotic",
+      "Pod Network"
+    ],
+    "source": "CryptoBriefing",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-08T17:25:37.000Z"
+  },
+  {
+    "id": "c6842a49dcd8a0b7",
+    "slug": "sec-closed-an-inquiry-into-trump-backed-world-liberty-financial-weeks-after-inauguration-report",
+    "title": "SEC closed an inquiry into Trump-backed World Liberty Financial weeks after inauguration, report finds",
+    "tags": [],
+    "source": "The Block",
+    "origin": "rss",
+    "hasContent": false,
+    "pubDate": "2026-12-08T17:21:09.000Z"
+  },
+  {
+    "id": "d78dfb57772ce874",
+    "slug": "trading-com-adds-spot-crypto-trading-for-eea-clients-under-its-mica-license",
+    "title": "Trading.com adds spot crypto trading for EEA clients under its MiCA license",
+    "tags": [
+      "Trading.com",
+      "European Economic Area",
+      "MiCA"
+    ],
+    "source": "CryptoBriefing",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-08T17:19:01.000Z"
+  },
+  {
+    "id": "0949b5a85a560436",
+    "slug": "nvidia-s-top-lawyer-tells-congress-huawei-is-the-real-threat-to-us-ai-leadership",
+    "title": "Nvidia’s top lawyer tells Congress Huawei is the real threat to US AI leadership",
+    "tags": [],
+    "source": "CryptoBriefing",
+    "origin": "rss",
+    "hasContent": false,
+    "pubDate": "2026-12-08T17:18:37.000Z"
+  },
+  {
+    "id": "383cb3d110b7518c",
+    "slug": "bitcoin-quantum-secure-transactions-reportedly-hit-228",
+    "title": "Bitcoin quantum-secure transactions reportedly hit 228",
+    "tags": [
+      "Bitcoin"
+    ],
+    "source": "CryptoBriefing",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-08T17:17:52.000Z"
+  },
+  {
+    "id": "cc492794b380f16f",
+    "slug": "google-launches-nano-banana-3-with-advanced-image-editing-and-8k-output",
+    "title": "Google launches Nano Banana 3 with advanced image editing and 8K output",
+    "tags": [
+      "Google"
+    ],
+    "source": "CryptoBriefing",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-08T17:14:40.000Z"
+  },
+  {
+    "id": "38d2e596ef242303",
+    "slug": "ttm-technologies-stock-lags-as-acquisition-debt-offsets-ai-and-defense-demand",
+    "title": "TTM Technologies stock lags as acquisition debt offsets AI and defense demand",
+    "tags": [
+      "TTM Technologies"
+    ],
+    "source": "CryptoBriefing",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-08T17:09:44.000Z"
+  },
+  {
+    "id": "a64fbd80d5a04fa5",
+    "slug": "nvidia-s-mellanox-deal-came-with-private-china-conditions-testimony-shows",
+    "title": "Nvidia’s Mellanox deal came with private China conditions, testimony shows",
+    "tags": [
+      "Nvidia",
+      "Mellanox",
+      "China"
+    ],
+    "source": "CryptoBriefing",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-08T17:08:53.000Z"
+  },
+  {
+    "id": "2a33ca4a54d975bc",
+    "slug": "xrp-payouts-hit-70-claim-rate-at-sbi-unit-ceo-speaks-out-on-what-s-next",
+    "title": "XRP Payouts Hit 70% Claim Rate at SBI Unit: CEO Speaks Out on What's Next",
+    "tags": [
+      "XRP",
+      "SBI Global AM"
+    ],
+    "source": "U.Today",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-08T17:07:30.000Z"
+  },
+  {
+    "id": "03fc43e301f7a2e8",
+    "slug": "u-s-finalizes-401-k-rule-allowing-crypto-in-retirement-plans-even-as-market-slides",
+    "title": "U.S. finalizes 401(k) rule allowing crypto in retirement plans, even as market slides",
+    "tags": [
+      "Bitcoin",
+      "United States"
+    ],
+    "source": "CoinDesk",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-08T17:07:13.000Z"
+  },
+  {
+    "id": "da7f458e9ff90c99",
+    "slug": "trump-s-nvidia-linked-stakes-lost-up-to-104m-before-jensen-huang-s-return",
+    "title": "Trump’s Nvidia-linked stakes lost up to $104M before Jensen Huang’s return",
+    "tags": [
+      "Donald Trump",
+      "Nvidia",
+      "Jensen Huang"
+    ],
+    "source": "CryptoBriefing",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-08T17:02:02.000Z"
+  },
+  {
+    "id": "0c7e70d4fe3e6c11",
+    "slug": "bitcoin-consolidates-near-47k-as-traders-await-fed-s-tone-on-rates",
+    "title": "Bitcoin consolidates near $47K as traders await Fed’s tone on rates",
+    "tags": [
+      "Bitcoin",
+      "Federal Reserve"
+    ],
+    "source": "Cointelegraph",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-08T17:01:59.000Z"
+  },
+  {
+    "id": "16e99361fa76f122",
+    "slug": "avalanche-tests-post-quantum-evm-prototype-can-avax-crypto-hold-5-68",
+    "title": "Avalanche tests post-quantum EVM prototype – Can AVAX crypto hold $5.68?",
+    "tags": [],
+    "source": "AMBCrypto",
+    "origin": "rss",
+    "hasContent": false,
+    "pubDate": "2026-12-08T17:00:55.000Z"
+  },
+  {
+    "id": "7e80a5293bfa5035",
+    "slug": "nubank-ceo-david-velez-lays-out-us-launch-and-global-ambitions",
+    "title": "Nubank CEO David Vélez lays out US launch and global ambitions",
+    "tags": [
+      "Nubank",
+      "David Vélez",
+      "United States"
+    ],
+    "source": "CryptoBriefing",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-08T17:00:51.000Z"
+  },
+  {
+    "id": "3adeca97a7bea581",
+    "slug": "bitcoin-developers-propose-a-backup-spending-route-for-the-post-quantum-era",
+    "title": "Bitcoin developers propose a backup spending route for the post-quantum era",
+    "tags": [],
+    "source": "CryptoSlate",
+    "origin": "rss",
+    "hasContent": false,
+    "pubDate": "2026-12-08T17:00:14.000Z"
+  },
+  {
+    "id": "88ec80c0833d94c6",
+    "title": "Ex-House speaker Paul Ryan joins JPMorgan’s board",
+    "summary": "JPMorgan appointed the onetime candidate for U.S. vice president to the bank’s risk committee.",
+    "hasSummary": true,
+    "link": "https://www.bankingdive.com/news/former-house-speaker-paul-ryan-joins-jpmorgan-board-risk-committee/876705/",
+    "source": "Banking Dive",
+    "tags": [
+      "Paul Ryan",
+      "JPMorgan",
+      "United States"
+    ],
+    "origin": "rss",
+    "pubDate": "2026-12-08T16:59:27.000Z",
+    "fetchedAt": "2026-12-08T18:01:40.942Z",
+    "isDuplicateOf": null,
+    "content": "Former House Speaker Paul Ryan has joined the board of directors at JPMorgan. The banking giant appointed the former U.S. vice-presidential candidate to its risk committee, bringing significant political experience to the financial institution's leadership.",
+    "content_ta": "முன்னாள் House speaker Paul Ryan, JPMorgan-ன் இயக்குநர்கள் குழுவில் இணைந்துள்ளார். அமெரிக்காவின் முன்னாள் துணை அதிபர் வேட்பாளரான அவரை வங்கியின் இடர் மேலாண்மைக்குழுவில் இந்நிறுவனம் நியமித்துள்ளது.",
+    "slug": "ex-house-speaker-paul-ryan-joins-jpmorgan-s-board"
+  },
+  {
+    "id": "20ed8c23c0bc8f0e",
+    "slug": "swissborg-adds-quantum-resistant-category-to-its-crypto-app",
+    "title": "SwissBorg adds Quantum Resistant category to its crypto app",
+    "tags": [
+      "SwissBorg"
+    ],
+    "source": "CryptoBriefing",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-08T16:58:44.000Z"
+  },
+  {
+    "id": "0cf0f179f60ecf31",
+    "slug": "bitcoin-closes-below-average-cost-for-first-time-since-2023-the-defiant",
+    "title": "Bitcoin closes below average cost for first time since 2023: The Defiant",
+    "tags": [
+      "Bitcoin"
+    ],
+    "source": "CryptoBriefing",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-08T16:57:41.000Z"
+  },
+  {
+    "id": "300f2056173b994c",
+    "slug": "doj-files-charges-against-individuals-said-to-be-engaged-in-providing-china-access-to-nvidia-chips",
+    "title": "DOJ Files Charges Against Individuals Said to be Engaged in Providing China Access to NVIDIA Chips",
+    "tags": [
+      "US Department of Justice",
+      "China",
+      "NVIDIA"
+    ],
+    "source": "Crowdfund Insider",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-08T16:55:27.000Z"
+  },
+  {
+    "id": "efc90a0ef4e17fcb",
+    "slug": "bitcoin-hits-extreme-oversold-levels-is-42k-the-bottom-before-a-major-rebound",
+    "title": "Bitcoin Hits Extreme Oversold Levels: Is $42K the Bottom Before a Major Rebound?",
+    "tags": [
+      "Bitcoin"
+    ],
+    "source": "ZyCrypto",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-08T16:46:45.000Z"
+  },
+  {
+    "id": "3b5809d7184b2c32",
+    "slug": "november-reg-cf-report-exit-by-honeycomb-impacts-activity",
+    "title": "November Reg CF Report: Exit by Honeycomb Impacts Activity",
+    "tags": [
+      "Honeycomb",
+      "Crowdfund Capital Advisors"
+    ],
+    "source": "Crowdfund Insider",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-08T16:33:32.000Z"
+  },
+  {
+    "id": "de005fe53d6f18e0",
+    "slug": "sec-proposes-broker-dealer-overhaul-to-bring-crypto-securities-under-one-roof",
+    "title": "SEC proposes broker-dealer overhaul to bring crypto, securities under one roof",
+    "tags": [
+      "SEC",
+      "United States"
+    ],
+    "source": "Cointelegraph",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-08T16:18:59.000Z"
+  },
+  {
+    "id": "5e576872a207bbe9",
+    "slug": "sec-proposes-broker-dealer-custody-and-capital-rules-for-crypto-sets-test-for-20-haircut",
+    "title": "SEC proposes broker-dealer custody and capital rules for crypto, sets test for 20% haircut",
+    "tags": [
+      "SEC",
+      "United States"
+    ],
+    "source": "The Block",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-08T16:18:00.000Z"
+  },
+  {
+    "id": "155e07e1f9abbc8b",
+    "slug": "bitcoin-holders-are-177-billion-underwater-the-largest-paper-loss-in-history",
+    "title": "Bitcoin Holders Are $177 Billion Underwater, the Largest Paper Loss in History",
+    "tags": [
+      "Bitcoin"
+    ],
+    "source": "Decrypt",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-08T16:17:19.000Z"
+  },
+  {
+    "id": "ede1c16ce45e88cc",
+    "slug": "deepseek-ai-predicts-a-wild-cardano-ada-rebound-to-0-30-can-it-happen",
+    "title": "DeepSeek AI Predicts a Wild Cardano ADA Rebound to $0.30: Can It Happen?",
+    "tags": [
+      "Cardano",
+      "DeepSeek"
+    ],
+    "source": "CryptoNews",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-08T16:15:55.000Z"
+  },
+  {
+    "id": "d2690ecbbd88eafc",
+    "slug": "3-crypto-stocks-could-keep-bleeding-mstr-crcl-coin",
+    "title": "3 Crypto Stocks Could Keep Bleeding – MSTR, CRCL, COIN",
+    "tags": [
+      "Bitcoin",
+      "Strategy",
+      "Circle",
+      "Coinbase",
+      "Ali Martinez"
+    ],
+    "source": "Coinpedia",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-08T16:08:32.000Z"
+  },
+  {
+    "id": "1d294f963f832f35",
+    "slug": "morgan-stanley-says-a-new-stock-bull-market-has-begun-can-it-survive-the-fed",
+    "title": "Morgan Stanley Says a New Stock Bull Market Has Begun: Can It Survive the Fed?",
+    "tags": [],
+    "source": "BeInCrypto",
+    "origin": "rss",
+    "hasContent": false,
+    "pubDate": "2026-12-08T16:00:00.000Z"
+  },
+  {
+    "id": "33f0fb25af37b6ff",
+    "slug": "u-s-sec-pushes-framework-for-broker-dealers-handling-tokenized-assets-non-security-crypto",
+    "title": "U.S. SEC pushes framework for broker-dealers handling tokenized assets, non-security crypto",
+    "tags": [
+      "U.S. SEC",
+      "United States"
+    ],
+    "source": "CoinDesk",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-08T15:52:56.000Z"
+  },
+  {
+    "id": "283f45d1df19dd5b",
+    "slug": "bc-game-reimagines-live-casino-entertainment-with-the-launch-of-bc-game-lounge",
+    "title": "BC Game Reimagines Live Casino Entertainment with the Launch of BC Game Lounge",
+    "tags": [
+      "BC Game",
+      "BC Game Lounge"
+    ],
+    "source": "AMBCrypto",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-08T15:51:18.000Z"
+  },
+  {
+    "id": "d311d298b9419ad9",
+    "slug": "sec-proposes-rules-letting-broker-dealers-custody-bitcoin-alongside-stocks",
+    "title": "SEC Proposes Rules Letting Broker-Dealers Custody Bitcoin Alongside Stocks",
+    "tags": [
+      "SEC",
+      "Bitcoin"
+    ],
+    "source": "Bitcoin Magazine",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-08T15:47:50.000Z"
+  },
+  {
+    "id": "6b03b7aa44c6e214",
+    "slug": "openai-foundation-to-send-fellow-to-financial-health-non-profit-saverlife",
+    "title": "OpenAI Foundation to send fellow to financial health non-profit SaverLife",
+    "tags": [
+      "SaverLife",
+      "OpenAI Foundation"
+    ],
+    "source": "Finextra",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-08T15:46:00.000Z"
+  },
+  {
+    "id": "7bede605ddd117cb",
+    "slug": "securitize-signs-mou-with-hanwha-asset-management-their-largest-shareholder",
+    "title": "Securitize Signs MOU With Hanwha Asset Management, Their Largest Shareholder",
+    "tags": [
+      "Securitize",
+      "Hanwha Asset Management",
+      "South Korea"
+    ],
+    "source": "Crowdfund Insider",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-08T15:44:24.000Z"
+  },
+  {
+    "id": "30649b36c309f7c0",
+    "slug": "should-bitcoin-honor-old-keys-if-quantum-computers-can-forge-signatures",
+    "title": "Should Bitcoin honor old keys if quantum computers can forge signatures?",
+    "tags": [
+      "Bitcoin",
+      "BlackRock",
+      "Fidelity Digital Assets",
+      "Coinbase"
+    ],
+    "source": "Cointelegraph",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-08T15:43:28.000Z"
+  },
+  {
+    "id": "72bb83dd5c46dcc4",
+    "slug": "binance-earn-expands-us-etf-list-to-43-including-3x-stock-bets",
+    "title": "Binance Earn Expands US ETF List to 43, Including 3x Stock Bets",
+    "tags": [
+      "Binance",
+      "United States"
+    ],
+    "source": "NewsBTC",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-08T15:30:46.000Z"
+  },
+  {
+    "id": "fcdfe12868860d2f",
+    "slug": "crypto-hacks-nearly-triple-as-ai-reshapes-the-hunt-for-security-flaws-immunefi",
+    "title": "Crypto hacks nearly triple as AI reshapes the hunt for security flaws: Immunefi",
+    "tags": [
+      "Immunefi"
+    ],
+    "source": "Cointelegraph",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-08T15:29:27.000Z"
+  },
+  {
+    "id": "63d70008b24cb175",
+    "title": "Statement on Proposed Amendments to Broker-Dealer Financial Responsibility Rules as Applied to Crypto Assets",
+    "summary": null,
+    "hasSummary": false,
+    "link": "https://www.crowdfundinsider.com/2026/12/328421-statement-on-proposed-amendments-to-broker-dealer-financial-responsibility-rules-as-applied-to-crypto-assets/",
+    "source": "Crowdfund Insider",
+    "tags": [],
+    "origin": "rss",
+    "pubDate": "2026-12-08T15:28:58.000Z",
+    "fetchedAt": "2026-12-08T18:01:40.942Z",
+    "isDuplicateOf": null,
+    "content": "Regulators have released an official statement regarding proposed amendments to broker-dealer financial responsibility rules, specifically concerning how these regulations apply to crypto assets. The guidance addresses potential updates to compliance frameworks for digital assets, aiming to clarify financial safety standards and market oversight for firms operating within the cryptocurrency sector.",
+    "content_ta": "Crypto assets தொடர்பான broker-dealer நிதிப் பொறுப்பு விதிகளில் முன்மொழியப்பட்ட திருத்தங்கள் குறித்து ஒழுங்குமுறை அதிகாரிகள் அதிகாரப்பூர்வ அறிக்கை ஒன்றை வெளியிட்டுள்ளனர். இந்த வழிகாட்டுதல்கள் டிஜிட்டல் சொத்துக்களுக்கான இணக்கக் கட்டமைப்புகளில் சாத்தியமான புதுப்பிப்புகளைக் கையாளுகின்றன, மேலும் cryptocurrency துறையில் செயல்படும் நிறுவனங்களுக்கான நிதிப் பாதுகாப்பு தரநிலைகள் மற்றும் சந்தை மேற்பார்வையை தெளிவுபடுத்துவதை நோக்கமாகக் கொண்டுள்ளன.",
+    "slug": "statement-on-proposed-amendments-to-broker-dealer-financial-responsibility-rules-as-applied-to"
+  },
+  {
+    "id": "7bc4ffecafe8c8d0",
+    "slug": "empery-digital-empd-sells-its-last-bitcoin-to-fund-ai-data-center-ending-17-month-treasury-run",
+    "title": "Empery Digital (EMPD) Sells Its Last Bitcoin to Fund AI Data Center, Ending 17-Month Treasury Run",
+    "tags": [
+      "Empery Digital",
+      "Bitcoin"
+    ],
+    "source": "Bitcoin Magazine",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-08T15:22:27.000Z"
+  },
+  {
+    "id": "e01989b02ffe23c0",
+    "slug": "coinbase-is-changing-how-wall-street-s-bitcoin-is-stored-as-quantum-fears-accelerate",
+    "title": "Coinbase is changing how Wall Street’s Bitcoin is stored as quantum fears accelerate",
+    "tags": [
+      "Coinbase",
+      "Bitcoin"
+    ],
+    "source": "CryptoSlate",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-08T15:20:45.000Z"
+  },
+  {
     "id": "6ee9d876e809e8af",
     "slug": "cz-and-saylor-back-bitcoin-but-is-the-market-buying-their-conviction",
     "title": "CZ and Saylor back Bitcoin – But is the market buying their conviction?",
@@ -51,788 +771,5 @@
     "origin": "rss",
     "hasContent": true,
     "pubDate": "2026-12-08T14:54:35.000Z"
-  },
-  {
-    "id": "591f4912f17a0f09",
-    "slug": "td-cowen-expects-supreme-court-to-send-sports-prediction-markets-case-back-to-lower-courts",
-    "title": "TD Cowen expects Supreme Court to send sports prediction markets case back to lower courts",
-    "tags": [
-      "TD Cowen",
-      "Supreme Court"
-    ],
-    "source": "CryptoBriefing",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-08T14:53:38.000Z"
-  },
-  {
-    "id": "f1ddb5a31c7483b9",
-    "slug": "bitcoin-treasury-firms-are-selling-the-asset-they-spent-millions-accumulating-as-debt-pressures",
-    "title": "Bitcoin treasury firms are selling the asset they spent millions accumulating as debt pressures mount",
-    "tags": [],
-    "source": "CryptoSlate",
-    "origin": "rss",
-    "hasContent": false,
-    "pubDate": "2026-12-08T14:50:39.000Z"
-  },
-  {
-    "id": "032bb69f007ed86d",
-    "slug": "fire-launches-sepa-instant-payments",
-    "title": "Fire launches Sepa instant payments",
-    "tags": [
-      "Fire",
-      "Ireland",
-      "United Kingdom"
-    ],
-    "source": "Finextra",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-08T14:50:00.000Z"
-  },
-  {
-    "id": "c92d0c9512f19e02",
-    "slug": "jupiter-vaults-adds-re7-curated-usdc-strategy-backed-by-card-receivables",
-    "title": "Jupiter Vaults adds Re7-curated USDC strategy backed by card receivables",
-    "tags": [
-      "Jupiter Vaults",
-      "Re7",
-      "USDC"
-    ],
-    "source": "CryptoBriefing",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-08T14:48:47.000Z"
-  },
-  {
-    "id": "fe6b82a35af36a17",
-    "slug": "pliant-and-sabre-bring-virtual-card-payments-to-us-travel-market",
-    "title": "Pliant and Sabre bring virtual card payments to US travel market",
-    "tags": [
-      "Pliant",
-      "Sabre",
-      "United States"
-    ],
-    "source": "Finextra",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-08T14:48:00.000Z"
-  },
-  {
-    "id": "c0428a9de5390459",
-    "slug": "astera-labs-expects-scorpio-x-ai-switches-to-top-1b-run-rate-by-end-of-2026",
-    "title": "Astera Labs expects Scorpio X AI switches to top $1B run rate by end of 2026",
-    "tags": [
-      "Astera Labs"
-    ],
-    "source": "CryptoBriefing",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-08T14:47:12.000Z"
-  },
-  {
-    "id": "7a132483ca310984",
-    "slug": "cardano-foundation-funds-dedicated-track-in-undp-s-third-blockchain-accelerator-cohort",
-    "title": "Cardano Foundation funds dedicated track in UNDP’s third blockchain accelerator cohort",
-    "tags": [
-      "Cardano Foundation",
-      "United Nations Development Programme"
-    ],
-    "source": "CryptoBriefing",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-08T14:47:09.000Z"
-  },
-  {
-    "id": "dc52a59d2c49acb0",
-    "slug": "people-s-pension-adopts-ai-native-research-platform-proallocate",
-    "title": "People’s Pension adopts AI-native research platform ProAllocate",
-    "tags": [
-      "People's Partnership",
-      "People's Pension",
-      "ProAllocate"
-    ],
-    "source": "Finextra",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-08T14:45:00.000Z"
-  },
-  {
-    "id": "02c5ab93b6161876",
-    "slug": "ethena-to-lend-usdt-against-bitcoin-ether-and-gold-as-tether-plans-investment",
-    "title": "Ethena to lend USDT against bitcoin, ether and gold as Tether plans investment",
-    "tags": [],
-    "source": "The Block",
-    "origin": "rss",
-    "hasContent": false,
-    "pubDate": "2026-12-08T14:43:16.000Z"
-  },
-  {
-    "id": "21e951aabea89418",
-    "slug": "taurus-integrates-crystal-intelligence-to-add-real-time-crypto-risk-monitoring",
-    "title": "Taurus integrates Crystal Intelligence to add real-time crypto risk monitoring",
-    "tags": [
-      "Taurus",
-      "Crystal Intelligence"
-    ],
-    "source": "Finextra",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-08T14:43:00.000Z"
-  },
-  {
-    "id": "d2f215540a4820b4",
-    "slug": "narmi-appoints-kevin-pettet-svp-head-of-growth",
-    "title": "Narmi appoints Kevin Pettet SVP, head of growth",
-    "tags": [
-      "Narmi",
-      "Kevin Pettet"
-    ],
-    "source": "Finextra",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-08T14:41:00.000Z"
-  },
-  {
-    "id": "1af633ea11be4b54",
-    "slug": "bitwise-cio-says-bitcoin-can-outpace-wall-street-on-quantum-upgrades",
-    "title": "Bitwise CIO says Bitcoin can outpace Wall Street on quantum upgrades",
-    "tags": [
-      "Bitwise",
-      "Bitcoin",
-      "Wall Street"
-    ],
-    "source": "CryptoBriefing",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-08T14:39:52.000Z"
-  },
-  {
-    "id": "2fed59253450d332",
-    "slug": "visa-adds-injective-to-onchain-analytics-platform-ranks-it-among-top-blockchains",
-    "title": "Visa adds Injective to onchain analytics platform, ranks it among top blockchains",
-    "tags": [
-      "Visa",
-      "Injective"
-    ],
-    "source": "CryptoBriefing",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-08T14:39:01.000Z"
-  },
-  {
-    "id": "4dbf8c2afecdcf4c",
-    "slug": "tempo-forms-28-member-group-for-quantum-resistant-upgrades-by-q1-2027",
-    "title": "Tempo forms 28-member group for quantum-resistant upgrades by Q1 2027",
-    "tags": [
-      "Tempo"
-    ],
-    "source": "CryptoBriefing",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-08T14:38:53.000Z"
-  },
-  {
-    "id": "3c95d54d2a3cd655",
-    "slug": "morgan-stanley-sees-bitcoin-upside-but-the-firm-that-called-its-2022-crash-disagrees",
-    "title": "Morgan Stanley Sees Bitcoin Upside, But The Firm That Called Its 2022 Crash Disagrees",
-    "tags": [
-      "Morgan Stanley",
-      "Bitcoin",
-      "Invesco"
-    ],
-    "source": "BeInCrypto",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-08T14:36:22.000Z"
-  },
-  {
-    "id": "f63683dc478b124e",
-    "slug": "marvell-launches-active-electrical-cable-line-to-stretch-copper-in-ai-data-centers",
-    "title": "Marvell launches active electrical cable line to stretch copper in AI data centers",
-    "tags": [
-      "Marvell"
-    ],
-    "source": "CryptoBriefing",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-08T14:32:16.000Z"
-  },
-  {
-    "id": "fd27dfb569e0868b",
-    "slug": "goldman-warns-ai-becoming-major-disinflationary-force-amid-fed-policy-talks",
-    "title": "Goldman warns AI becoming major disinflationary force amid Fed policy talks",
-    "tags": [
-      "Goldman",
-      "Federal Reserve"
-    ],
-    "source": "CryptoBriefing",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-08T14:31:43.000Z"
-  },
-  {
-    "id": "97ea103f479aa88e",
-    "slug": "ethereum-launches-three-post-quantum-devnets-with-65-536-validators",
-    "title": "Ethereum launches three post-quantum devnets with 65,536 validators",
-    "tags": [
-      "Ethereum"
-    ],
-    "source": "CryptoBriefing",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-08T14:30:58.000Z"
-  },
-  {
-    "id": "5d9047957525fe68",
-    "slug": "microsoft-s-brad-smith-wants-a-federal-brake-on-dangerous-ai-releases",
-    "title": "Microsoft’s Brad Smith wants a federal brake on dangerous AI releases",
-    "tags": [
-      "Microsoft",
-      "Brad Smith",
-      "Crypto Briefing"
-    ],
-    "source": "CryptoBriefing",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-08T14:28:19.000Z"
-  },
-  {
-    "id": "546787e4a2c40ebf",
-    "slug": "mercado-pago-rolls-out-stablecoin-backed-card-spending-in-brazil",
-    "title": "Mercado Pago rolls out stablecoin-backed card spending in Brazil",
-    "tags": [],
-    "source": "CryptoBriefing",
-    "origin": "rss",
-    "hasContent": false,
-    "pubDate": "2026-12-08T14:23:01.000Z"
-  },
-  {
-    "id": "3a0dd0011f6b97e9",
-    "slug": "chinese-chip-smugglers-pivot-to-europe-as-nvidia-cuts-off-southeast-asia",
-    "title": "Chinese chip smugglers pivot to Europe as Nvidia cuts off Southeast Asia",
-    "tags": [
-      "China",
-      "Europe",
-      "Nvidia",
-      "Southeast Asia"
-    ],
-    "source": "CryptoBriefing",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-08T14:21:04.000Z"
-  },
-  {
-    "id": "f875b73dbd0b9f1e",
-    "slug": "ecb-to-start-pontes-testing-on-may-3-2027-as-participants-reach-34",
-    "title": "ECB to start Pontes testing on May 3, 2027, as participants reach 34",
-    "tags": [
-      "ECB"
-    ],
-    "source": "Cointelegraph",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-08T14:20:01.000Z"
-  },
-  {
-    "id": "1d9da653f45b8380",
-    "slug": "red-hat-ai-3-6-adds-new-controls-for-autonomous-agents",
-    "title": "Red Hat AI 3.6 adds new controls for autonomous agents",
-    "tags": [
-      "Red Hat AI"
-    ],
-    "source": "CryptoBriefing",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-08T14:11:23.000Z"
-  },
-  {
-    "id": "4cd89c8d6a654916",
-    "slug": "us-state-department-payment-system-hacked",
-    "title": "US State Department payment system hacked",
-    "tags": [
-      "US State Department",
-      "United States"
-    ],
-    "source": "Finextra",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-08T14:11:00.000Z"
-  },
-  {
-    "id": "6d162ea1f8797b78",
-    "slug": "metamask-lets-users-in-brazil-and-the-us-get-paid-directly-in-musd",
-    "title": "MetaMask lets users in Brazil and the US get paid directly in mUSD",
-    "tags": [
-      "MetaMask",
-      "Brazil",
-      "United States",
-      "mUSD"
-    ],
-    "source": "CryptoBriefing",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-08T14:07:54.000Z"
-  },
-  {
-    "id": "e7174a43caf303b8",
-    "slug": "simple-tech-agrees-to-buy-hype-in-eight-figure-deal-ahead-of-planned-nasdaq-listing",
-    "title": "Simple Tech agrees to buy Hype in eight-figure deal ahead of planned Nasdaq listing",
-    "tags": [
-      "Simple Tech",
-      "Hype",
-      "Nasdaq"
-    ],
-    "source": "CryptoBriefing",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-08T14:04:26.000Z"
-  },
-  {
-    "id": "632d1e703b9b9b40",
-    "slug": "fiserv-launches-pay-by-bank-for-walmart",
-    "title": "Fiserv launches Pay by Bank for Walmart",
-    "tags": [
-      "Fiserv",
-      "Walmart"
-    ],
-    "source": "Finextra",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-08T14:04:00.000Z"
-  },
-  {
-    "id": "27511c07b891d99d",
-    "slug": "johnson-johnson-says-ai-has-halved-a-key-stage-of-drug-development",
-    "title": "Johnson & Johnson says AI has halved a key stage of drug development",
-    "tags": [
-      "Johnson & Johnson"
-    ],
-    "source": "CryptoBriefing",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-08T14:03:07.000Z"
-  },
-  {
-    "id": "06b6a8c16c8623c0",
-    "slug": "metamask-wants-to-be-where-your-paycheck-lands-starting-in-brazil-and-the-us",
-    "title": "MetaMask Wants to Be Where Your Paycheck Lands—Starting in Brazil and the US",
-    "tags": [
-      "MetaMask",
-      "MoonPay",
-      "Brazil",
-      "United States"
-    ],
-    "source": "Decrypt",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-08T14:01:02.000Z"
-  },
-  {
-    "id": "0086655123c6d2a8",
-    "slug": "coreweave-slides-after-3-billion-financing-from-jane-street",
-    "title": "CoreWeave slides after $3 billion financing from Jane Street",
-    "tags": [
-      "CoreWeave",
-      "Jane Street"
-    ],
-    "source": "CryptoBriefing",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-08T14:00:33.000Z"
-  },
-  {
-    "id": "85babfdf0306581e",
-    "slug": "solana-accounts-for-80-of-november-s-crypto-payment-volume",
-    "title": "Solana accounts for 80% of November’s crypto payment volume",
-    "tags": [
-      "Solana"
-    ],
-    "source": "CryptoBriefing",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-08T13:59:30.000Z"
-  },
-  {
-    "id": "b2f631b8f19f5f79",
-    "slug": "anthropic-tells-companies-to-try-plain-code-before-building-an-ai-agent",
-    "title": "Anthropic tells companies to try plain code before building an AI agent",
-    "tags": [
-      "Anthropic"
-    ],
-    "source": "CryptoBriefing",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-08T13:59:13.000Z"
-  },
-  {
-    "id": "e35cd53b2424c83d",
-    "title": "Bitfire Reports $205m in Digital Asset AUM; Trading Volume Reaches $240m",
-    "summary": "Hong Kong-listed Bitfire Group Holdings reported HK$1.61 billion ($205 million) in digital asset assets under management (AUM) at the end of November, alongside HK$1.88 billion ($240 million) in over-the-counter crypto trading volume for the month. The figures, disclosed in a voluntary announcement filed with the... Read More",
-    "hasSummary": true,
-    "link": "https://www.crowdfundinsider.com/2026/12/327431-bitfire-reports-205m-in-digital-asset-aum-trading-volume-reaches-240m/",
-    "source": "Crowdfund Insider",
-    "tags": [
-      "Bitfire Group Holdings",
-      "Hong Kong"
-    ],
-    "origin": "rss",
-    "pubDate": "2026-12-08T13:58:52.000Z",
-    "fetchedAt": "2026-12-08T15:01:35.528Z",
-    "isDuplicateOf": null,
-    "content": "Hong Kong-listed Bitfire Group Holdings reported $205 million in digital asset assets under management at the end of November. The company also recorded $240 million in over-the-counter crypto trading volume for the month, according to a voluntary announcement filed by the firm.",
-    "content_ta": "ஹாங்காங் பங்குச்சந்தையில் பட்டியலிடப்பட்டுள்ள Bitfire Group Holdings நிறுவனம், கடந்த நவம்பர் மாத இறுதியில் தனது டிஜிட்டல் சொத்துக்களின் நிர்வாக மதிப்பு (AUM) $205 மில்லியன் என அறிவித்துள்ளது. மேலும், அந்த மாதத்தில் ஓவர்-தி-கவுண்டர் கிரிப்டோ வர்த்தக அளவு $240 மில்லியன் எட்டியுள்ளதாக நிறுவனம் தெரிவித்துள்ளது.",
-    "slug": "bitfire-reports-205m-in-digital-asset-aum-trading-volume-reaches-240m"
-  },
-  {
-    "id": "5abac7e5ba095740",
-    "slug": "openai-embeds-engineers-inside-millennium-management-teams",
-    "title": "OpenAI embeds engineers inside Millennium Management teams",
-    "tags": [
-      "OpenAI",
-      "Millennium Management"
-    ],
-    "source": "CryptoBriefing",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-08T13:58:00.000Z"
-  },
-  {
-    "id": "48858306666c036d",
-    "slug": "td-cowen-quantum-scare-makes-cryptographic-agility-the-next-bitcoin-infrastructure-layer",
-    "title": "TD Cowen: Quantum Scare Makes ‘Cryptographic Agility’ the Next Bitcoin Infrastructure Layer",
-    "tags": [
-      "TD Cowen",
-      "Bitcoin"
-    ],
-    "source": "Bitcoin Magazine",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-08T13:55:00.000Z"
-  },
-  {
-    "id": "886007344bf1d139",
-    "title": "Obin Raises $35 Million to Scale Agentic Transformation Across Financial Services",
-    "summary": "Obin, an enterprise AI company developing agentic AI solutions for financial institutions, today announced it has raised $35 million in Series A and prior funding. Series A was led by Peak XV Partners, with investment from New York Life and participation from existing investor Motive Partners.\nThe investment comes amid rapid expansion of Obin’s work with some of the world’s largest financial institutions. Since emerging from stealth, production customers have expanded their engagements, with Obin increasingly extending from an initial workflow into additional business functions. The expansion reflects a broader shift from experimenting with AI toward embedding agentic capabilities more broadly across an institution’s operating model.\nThat expansion also reflects Obin’s approach to working with clients as a strategic AI partner. Obin works alongside financial institutions to understand their business priorities, identify where AI can create meaningful value and connect those initiatives to broader operating and strategic objectives.\n\"AI is creating opportunities to rethink how we deliver enhanced experiences for our customers, advisors and employees,\" said Deepa Soni, executive vice president and chief information officer at New York Life. \"Our focus is on translating that potential into meaningful business outcomes. As a strategic AI partner, Obin can help us advance AI capabilities in ways that deliver value while maintaining the security, governance and trust that are fundamental to New York Life.\"\nSince its seed announcement, Obin has evolved its platform to support the full lifecycle of agentic transformation, from reimagining how a workflow should operate to building the agents that execute it and running those agents in production within an institution’s existing controls. The approach is designed to shorten the path to measurable business outcomes.\nThat platform approach is also supported by a growing ecosystem of technology partners. Obin is a trusted partner of Google Cloud, served as a launch partner for the Gemini Enterprise Agent Gallery and Gemini Enterprise for Financial Services, and is certified through the Claude Partner Network, enabling the company to work across leading foundation models while maintaining an open architecture in which financial institutions retain control of their data, models and intellectual property.\nObin will use the new capital to deepen and scale its platform capabilities across governance, audit, and model risk management, while further enhancing portability across cloud environments and underlying AI models. The company will also grow its engineering, product, go-to-market, and domain expertise teams to support more enterprise programs simultaneously and deepen its presence across insurance and asset management.\n“The first wave of enterprise AI was about proving what agents could do, but the next is about putting them into production across institutions,” said Apoorv Saxena, co-founder and CEO of Obin. “We are already seeing customers expand from one workflow into multiple parts of the organization as they recognize the potential for agentic AI to transform how their businesses operate. This funding allows us to compound that advantage and build the platform that can support AI agents across the world’s largest financial institutions.”\n“Financial services represents one of the largest opportunities for agentic AI, but capturing it requires more than applying general-purpose models to existing workflows,” said Shailendra Singh, Managing Director at Peak XV Partners. “Obin combines deep AI expertise with an understanding of how complex financial institutions operate, enabling customers to move quickly into production while preserving institutional knowledge and controls. We believe Apoorv, Lak and the team are building a defining company for the agentic era.”\nNoYesFundraising News08 Dec, 2026",
-    "hasSummary": true,
-    "link": "https://financialit.net/news/fundraising-news/obin-raises-35-million-scale-agentic-transformation-across-financial-services",
-    "source": "Financial IT",
-    "tags": [
-      "Obin",
-      "Peak XV Partners",
-      "New York Life",
-      "Motive Partners",
-      "Google Cloud"
-    ],
-    "origin": "rss",
-    "pubDate": "2026-12-08T13:49:27.000Z",
-    "fetchedAt": "2026-12-08T15:01:35.528Z",
-    "isDuplicateOf": null,
-    "content": "Enterprise AI company Obin has raised $35 million in Series A and prior funding led by Peak XV Partners, with participation from New York Life and Motive Partners. The company provides agentic AI solutions for financial institutions. Obin will use the new capital to scale its platform capabilities, enhance governance and audit features, and expand its engineering, product, and domain expertise teams.",
-    "content_ta": "நிதி நிறுவனங்களுக்கான ஏஜென்டிக் AI தீர்வுகளை வழங்கும் நிறுவனமான Obin, Peak XV Partners தலைமையில் Series ஆ மற்றும் முந்தைய நிதியுதவியாக 35 மில்லியன் டாலர்களை திரட்டியுள்ளது. New York Life மற்றும் Motive Partners ஆகியவை இதில் முதலீடு செய்துள்ளன. இந்த புதிய நிதியை தனது பிளாட்ஃபார்ம் திறன்களை விரிவுபடுத்தவும், நிர்வாகம் மற்றும் தணிக்கை அம்சங்களை மேம்படுத்தவும் Obin பயன்படுத்த உள்ளது.",
-    "slug": "obin-raises-35-million-to-scale-agentic-transformation-across-financial-services"
-  },
-  {
-    "id": "2a442a91fb77b4a7",
-    "title": "Robinhood 24 Hr Market Surpasses $340 Billion as Weekend Stock Trading Approaches",
-    "summary": "Robinhood’s (NASDAQ: HOOD) 24 Hour Market has accumulated approximately $340 billion in notional trading volume since its launch in 2023, highlighting growing demand for access to U.S. stocks beyond conventional exchange hours. Steve Quirk, Robinhood’s Chief Brokerage Officer, also said overnight trading volume roughly doubled... Read More",
-    "hasSummary": true,
-    "link": "https://www.crowdfundinsider.com/2026/12/328392-robinhood-24-hr-market-surpasses-340-billion-as-weekend-stock-trading-approaches/",
-    "source": "Crowdfund Insider",
-    "tags": [
-      "Robinhood"
-    ],
-    "origin": "rss",
-    "pubDate": "2026-12-08T13:48:40.000Z",
-    "fetchedAt": "2026-12-08T15:01:35.528Z",
-    "isDuplicateOf": null,
-    "content": "Robinhood announced that its 24 Hour Market has surpassed $340 billion in notional trading volume since launching in 2023. According to Chief Brokerage Officer Steve Quirk, overnight trading volume has roughly doubled, reflecting an increasing investor demand to trade U.S. stocks outside of traditional exchange hours as weekend trading approaches.",
-    "content_ta": "Robinhood-ன் 24 Hour Market வர்த்தகத்தின் மொத்த அளவு 2023-ல் தொடங்கப்பட்டதிலிருந்து $340 பில்லியனைத் தாண்டியுள்ளதாக அறிவிக்கப்பட்டுள்ளது. வழக்கமான சந்தை நேரங்களைத் தாண்டி அமெரிக்கப் பங்குகளில் வர்த்தகம் செய்ய முதலீட்டாளர்கள் காட்டும் ஆர்வம் அதிகரித்து வருவதை இது காட்டுகிறது என்று Chief Brokerage Officer Steve Quirk தெரிவித்துள்ளார்.",
-    "slug": "robinhood-24-hr-market-surpasses-340-billion-as-weekend-stock-trading-approaches"
-  },
-  {
-    "id": "79e5184694af87d8",
-    "slug": "bitcoin-ethereum-altcoins-face-fresh-volatility-ahead-of-the-fed-rate-decision-is-another-downfall",
-    "title": "Bitcoin, Ethereum & Altcoins Face Fresh Volatility Ahead of the Fed Rate Decision – Is Another Downfall Ahead?",
-    "tags": [
-      "Bitcoin",
-      "Ethereum"
-    ],
-    "source": "Coinpedia",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-08T13:45:52.000Z"
-  },
-  {
-    "id": "968439b08006d3f8",
-    "slug": "the-vault-and-finery-markets-launch-liquidity-marketplace-inside-mica-native-custody",
-    "title": "The Vault and Finery Markets launch liquidity marketplace inside MiCA-native custody",
-    "tags": [
-      "The Vault",
-      "Finery Markets",
-      "MiCA"
-    ],
-    "source": "BeInCrypto",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-08T13:45:05.000Z"
-  },
-  {
-    "id": "705ae4836347dde8",
-    "slug": "iota-breaks-silence-on-exploit-vows-to-cover-losses",
-    "title": "IOTA Breaks Silence on Exploit, Vows to Cover Losses",
-    "tags": [
-      "IOTA"
-    ],
-    "source": "U.Today",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-08T13:42:37.000Z"
-  },
-  {
-    "id": "a82a7fd79647a376",
-    "title": "How Financial Services Leaders Are Balancing AI Ambition With Customer Trust",
-    "summary": "Artificial intelligence is rapidly moving from experimentation to implementation across financial services. Yet as organisations look to unlock efficiencies, personalise customer interactions and improve operational performance, many continue to face the same challenge: how to innovate at pace while maintaining customer trust and meeting increasingly complex regulatory requirements.\nCustomer expectations are continuing to rise. Consumers now expect seamless, personalised and responsive experiences across every channel, while organisations face growing pressure to reduce costs, streamline operations and demonstrate measurable returns on technology investments.\nAs a result, customer experience leaders are being asked to deliver more than incremental improvements. They are increasingly responsible for driving transformation that improves both customer outcomes and business performance.\nThese challenges will form the basis of discussions at CX BFSI Exchange UK 2027, taking place on 15-16 March at Hilton Syon Park, London, where senior customer experience, customer service, operations and transformation leaders from across banking, financial services and insurance will come together to share practical strategies and lessons learned.\nConfirmed speakers include senior leaders from HSBC, Barclays UK, Nationwide Building Society, Lloyds Banking Group, NatWest Group, Chase UK, Wise, State Street, Aviva and Canada Life.\nAcross the two-day forum, discussions will explore how organisations are:\nApplying AI and automation to improve customer experiences while maintaining governance and regulatory oversight\nUsing customer data more effectively to support personalisation at scale\nModernising service and operations functions to improve efficiency without compromising experience\nBuilding internal capabilities and cultures that support successful transformation programmes\nMeasuring the commercial impact of customer experience initiatives and demonstrating value to the wider organisation\n\"Customer expectations continue to evolve, while organisations face increasing pressure to modernise operations and unlock value from emerging technologies,\" said Fionnuala Lane, Senior Program Director, CX BFSI Exchange Portfolio. \"The CX BFSI Exchange UK provides a platform for senior leaders to share practical experiences, discuss common challenges and explore how customer experience strategies are driving business outcomes across the financial services sector.\"\nUnlike traditional industry conferences, CX BFSI Exchange UK is an invitation-only event designed for senior decision-makers actively leading customer experience, digital transformation and operational improvement initiatives. Through keynote presentations, interactive discussions, roundtables and peer-to-peer networking, attendees will have the opportunity to benchmark strategies, share experiences and explore solutions to common industry challenges.\nFor more information about CX BFSI Exchange UK 2027, visit: https://bit.ly/4lbnEK5\nAbout CX BFSI Exchange UK\nCX BFSI Exchange UK is an invitation-only event for senior customer experience, customer service, operations, digital and transformation leaders from the banking, financial services and insurance sectors. The event brings together practitioners and solution providers to discuss emerging trends, share best practice and address the most significant customer experience challenges facing the industry.\nEvent Details\nEvent: CX BFSI Exchange UK\nDate: 15-16 March 2027\nVenue: Hilton Syon Park, London\nWebsite: https://bit.ly/4jsLVdp \nAttendance is subject to seniority and suitability checks.\nContact: Enquire@iqpcexchange.com \n \nYesYesArtificial Intelligence08 Dec, 2026",
-    "hasSummary": true,
-    "link": "https://financialit.net/news/artificial-intelligence/how-financial-services-leaders-are-balancing-ai-ambition-customer-trust",
-    "source": "Financial IT",
-    "tags": [
-      "HSBC",
-      "Barclays UK",
-      "Nationwide Building Society",
-      "Lloyds Banking Group",
-      "NatWest Group",
-      "Chase UK",
-      "Wise",
-      "State Street",
-      "Aviva",
-      "Canada Life"
-    ],
-    "origin": "rss",
-    "pubDate": "2026-12-08T13:37:32.000Z",
-    "fetchedAt": "2026-12-08T15:01:35.528Z",
-    "isDuplicateOf": null,
-    "content": "Financial services leaders are balancing rapid AI adoption with the need to maintain customer trust and regulatory compliance. At the upcoming CX BFSI Exchange UK 2027 in London, senior executives from major banking and insurance institutions will discuss practical strategies for scaling personalization, modernizing operations, and measuring the commercial impact of customer experience transformation initiatives amidst rising consumer expectations.",
-    "content_ta": "நிதி சேத்துறை தலைவர்கள் AI தொழில்நுட்பத்தை விரைவாகப் பயன்படுத்துவதோடு, வாடிக்கையாளர் நம்பிக்கையையும் விதிமுறை இணக்கத்தையும் பேணுவதை சமநிலைப்படுத்தி வருகின்றனர். லண்டனில் நடைபெறவுள்ள CX BFSI Exchange UK 2027 மாநாட்டில், முக்கிய வங்கி மற்றும் காப்பீட்டு நிறுவனங்களின் உயர்மட்ட நிர்வாகிகள், வாடிக்கையாளர் அனுபவத்தை மேம்படுத்துதல் மற்றும் செயல்பாடுகளை நவீனமயமாக்குவது குறித்த நடைமுறை உத்திகளைப் பற்றி விவாதிக்க உள்ளனர்.",
-    "slug": "how-financial-services-leaders-are-balancing-ai-ambition-with-customer-trust"
-  },
-  {
-    "id": "79575f36d715a68f",
-    "title": "Anthropic Chief Executive Dario Amodei Backs Global Verifiable AI Development Pause Only If China Joins",
-    "summary": "Anthropic (NASDAQ: ANT) chief executive officer Dario Amodei has clarified his position on the rapid advancement of frontier artificial intelligence systems. In a recent statement, he indicated support for a complete pause in advanced AI development under very specific conditions: the halt must be genuinely... Read More",
-    "hasSummary": true,
-    "link": "https://www.crowdfundinsider.com/2026/12/328394-anthropic-chief-executive-dario-amodei-backs-global-verifiable-ai-development-pause-only-if-china-joins/",
-    "source": "Crowdfund Insider",
-    "tags": [
-      "Anthropic",
-      "China",
-      "Dario Amodei"
-    ],
-    "origin": "rss",
-    "pubDate": "2026-12-08T13:37:01.000Z",
-    "fetchedAt": "2026-12-08T15:01:35.528Z",
-    "isDuplicateOf": null,
-    "content": "Anthropic Chief Executive Dario Amodei has stated his support for a global, verifiable pause on advanced artificial intelligence development. However, this support is conditional on China joining the initiative. The chief executive emphasized that any halt to frontier AI progress must be genuinely verifiable and inclusive of major global competitors to be effective.",
-    "content_ta": "Anthropic CEO Dario Amodei, உலகளாவிய மற்றும் சரிபார்க்கக்கூடிய முறையில் AI வளர்ச்சியை தற்காலிகமாக நிறுத்த ஆதரவு தெரிவித்துள்ளார். எனினும், சீனா இந்த முயற்சியில் இணைந்தால் மட்டுமே தனது ஆதரவு உண்டு என்று அவர் குறிப்பிட்டுள்ளார். முன்னணி AI முன்னேற்றங்களை நிறுத்துவது உண்மையாக சரிபார்க்கப்படக்கூடியதாகவும், உலகளாவிய போட்டியாளர்களை உள்ளடக்கியதாகவும் இருக்க வேண்டும் என்று அவர் வலியுறுத்தினார்.",
-    "slug": "anthropic-chief-executive-dario-amodei-backs-global-verifiable-ai-development-pause-only-if-china"
-  },
-  {
-    "id": "01abdd03164b86d4",
-    "slug": "visa-and-airwallex-bring-cross-border-payments-to-nap-and-aero-freight-networks",
-    "title": "Visa and Airwallex bring cross-border payments to NAP and Aero freight networks",
-    "tags": [
-      "Visa",
-      "Airwallex",
-      "Neutral Air Partner",
-      "AERO"
-    ],
-    "source": "Finextra",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-08T13:33:00.000Z"
-  },
-  {
-    "id": "98319b0700a32aaa",
-    "slug": "microsoft-calls-for-legal-limits-on-ai-that-can-break-encryption-urges-congress-to-act-by-mid-2027",
-    "title": "Microsoft Calls for Legal Limits on AI That Can Break Encryption, Urges Congress to Act by Mid-2027",
-    "tags": [
-      "Microsoft",
-      "Bitcoin",
-      "Congress"
-    ],
-    "source": "Bitcoin Magazine",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-08T13:32:21.000Z"
-  },
-  {
-    "id": "91a488699351e35f",
-    "slug": "bluprynt-opens-explorer-registry-to-show-what-sits-behind-tokenized-products",
-    "title": "Bluprynt opens Explorer registry to show what sits behind tokenized products",
-    "tags": [
-      "Bluprynt",
-      "Explorer"
-    ],
-    "source": "The Block",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-08T13:31:02.000Z"
-  },
-  {
-    "id": "f36553d23d0fa220",
-    "slug": "belize-bank-selects-aqua-global-and-stonex-for-payments-transformation",
-    "title": "Belize Bank selects Aqua Global and StoneX for payments transformation",
-    "tags": [
-      "Belize Bank",
-      "Aqua Global",
-      "StoneX",
-      "Belize"
-    ],
-    "source": "Finextra",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-08T13:31:00.000Z"
-  },
-  {
-    "id": "ba6f0a4525287a5d",
-    "slug": "an-electricity-token-logged-2-3-billion-across-91-transfers-where-did-xrp-come-in",
-    "title": "An electricity token logged $2.3 billion across 91 transfers. Where did XRP come in?",
-    "tags": [
-      "XRP",
-      "CryptoSlate"
-    ],
-    "source": "CryptoSlate",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-08T13:30:07.000Z"
-  },
-  {
-    "id": "884db3e9a69e7aac",
-    "slug": "higher-interest-rates-will-hurt-ai-gold-and-bitcoin-alice-liu",
-    "title": "Higher interest rates will hurt AI, gold and Bitcoin: Alice Liu",
-    "tags": [
-      "CoinMarketCap",
-      "Alice Liu",
-      "Bitcoin"
-    ],
-    "source": "Cointelegraph",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-08T13:30:00.000Z"
-  },
-  {
-    "id": "18fe16076ab0431c",
-    "slug": "bitrue-ai-trading-challenge-opens-as-research-says-bitcoin-has-bottomed",
-    "title": "Bitrue AI Trading Challenge Opens as Research Says Bitcoin Has Bottomed",
-    "tags": [
-      "Bitrue",
-      "Bitcoin"
-    ],
-    "source": "BeInCrypto",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-08T13:29:31.000Z"
-  },
-  {
-    "id": "ded935891f9ae776",
-    "slug": "silq-raises-43m-to-scale-b2b-embedded-commerce-platform",
-    "title": "Silq raises $43m to scale B2B embedded commerce platform",
-    "tags": [],
-    "source": "Finextra",
-    "origin": "rss",
-    "hasContent": false,
-    "pubDate": "2026-12-08T13:29:00.000Z"
-  },
-  {
-    "id": "81720a3e0b63a55c",
-    "slug": "bitcoin-trades-at-nearly-5-premium-in-korea-after-crypto-market-crash",
-    "title": "Bitcoin Trades at Nearly 5% Premium in Korea After Crypto Market Crash",
-    "tags": [
-      "Bitcoin",
-      "South Korea"
-    ],
-    "source": "Bitcoinist",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-08T13:28:25.000Z"
-  },
-  {
-    "id": "f789d36c0ff4dc43",
-    "title": "U.S. Bank Names New Chief Information and Technology Officer",
-    "summary": "U.S. Bank announced today that Shankar Arumugavelu will be joining the company in late December as its new senior executive vice president and chief information and technology officer, succeeding Dilip Venkatachari, who is retiring after a successful and impactful career at U.S. Bank.\n“I want to thank Dilip for eight years of dedicated service that have helped to advance our digital and technology capabilities and guided us through critical transformations that positioned us well for the future,” said Gunjan Kedia, chairman and CEO of U.S. Bank. “I have appreciated his leadership and perspective during his tenure, and I am eager to build on the solid foundation he set as Shankar takes the helm. I am especially pleased to welcome Shankar to U.S. Bank, as he is a respected and visionary leader in the technology, AI and information security spheres, and the energy and insights he brings to our company will be excellent complements to our culture and ability to deliver exceptional experiences to our clients. I know he will guide our team to a productive and exciting future.”\nArumugavelu comes to U.S. Bank from Verizon Communications, where he has worked in positions of increasing responsibility in technology, artificial intelligence and cybersecurity. Most recently, he served on Verizon's leadership team and reported to the chairman and CEO as the executive vice president and president of Verizon Global Services. In that role, he led Verizon’s central support services operations and was responsible for the shared services teams within Verizon, including information technology, digital, data, analytics, AI, global real estate, strategic sourcing and supply chain.\nDuring his tenure with Verizon, he established a proven track record of leading enterprise digital transformation to scale the business, drive profitable revenue growth and strengthen the company's operational and digital backbone. He also played a key role in accelerating AI use across Verizon by integrating new tools and technology to improve employee productivity and outcomes. Prior to this role, he served as the senior vice president and chief digital and information officer of Verizon. He is a deeply committed leader and a champion for innovation, who challenged teams to see beyond what's possible and brought out the best in people. He holds a master’s degree in computer science from the University of South Florida and a bachelor’s degree in electrical and electronics engineering from the College of Engineering, Guindy (CEG), Anna University. He serves on the CTO Forum advisory board and is a former board member of Seagate Technology Holdings PLC, a leader in data storage and infrastructure solutions, and the TM Forum, a leading global alliance for digital service providers and suppliers in the telecommunications industry.\nArumugavelu begins his new role with the bank on Dec. 28. He will report to Kedia and serve on the company’s Managing Committee. Venkatachari is expected to transition from his role as Arumugavelu starts.\nNoYesPeople Moves08 Dec, 2026",
-    "hasSummary": true,
-    "link": "https://financialit.net/news/people-moves/us-bank-names-new-chief-information-and-technology-officer",
-    "source": "Financial IT",
-    "tags": [
-      "U.S. Bank",
-      "Verizon Communications",
-      "Shankar Arumugavelu",
-      "Dilip Venkatachari",
-      "Gunjan Kedia"
-    ],
-    "origin": "rss",
-    "pubDate": "2026-12-08T13:26:25.000Z",
-    "fetchedAt": "2026-12-08T15:01:35.528Z",
-    "isDuplicateOf": null,
-    "content": "U.S. Bank has named Shankar Arumugavelu as its new senior executive vice president and chief information and technology officer, effective late December. Arumugavelu succeeds Dilip Venkatachari, who is retiring after eight years with the company. Arumugavelu previously served in leadership roles at Verizon Communications, bringing extensive experience in technology, artificial intelligence, and cybersecurity to his new position at U.S. Bank.",
-    "content_ta": "U.S. Bank நிறுவனத்தின் புதிய மூத்த நிர்வாக துணைத் தலைவராகவும், தலைமை தகவல் மற்றும் தொழில்நுட்ப அதிகாரியாகவும் Shankar Arumugavelu நியமிக்கப்பட்டுள்ளார். இவர் டிசம்பர் இறுதியில் பொறுப்பேற்க உள்ளார். எட்டு ஆண்டுகள் வெற்றிகரமாக பணியாற்றி ஓய்வு பெறும் Dilip Venkatachari-க்கு பதிலாக இவர் இப்பொறுப்பை ஏற்கிறார். இதற்கு முன்பு Verizon Communications நிறுவனத்தில் தொழில்நுட்பம் மற்றும் செயற்கை நுண்ணறிவு பிரிவுகளில் பணியாற்றிய அனுபவம் கொண்டவர் என்பது குறிப்பிடத்தக்கது.",
-    "slug": "u-s-bank-names-new-chief-information-and-technology-officer"
-  },
-  {
-    "id": "cde6ff1e2f05b5e5",
-    "slug": "dpt-pay-lunches-virtual-visa-card-that-lets-customers-spend-usdt-and-usdc",
-    "title": "DPT Pay lunches virtual Visa card that lets customers spend USDT and USDC",
-    "tags": [
-      "DPT Pay",
-      "Visa",
-      "USDT",
-      "USDC",
-      "Apple Pay",
-      "Google Pay"
-    ],
-    "source": "Finextra",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-08T13:24:00.000Z"
-  },
-  {
-    "id": "a932d4276902d0e6",
-    "slug": "overchain-lands-fca-registration-to-expand-stabelcoin-services",
-    "title": "Overchain lands FCA registration to expand stabelcoin services",
-    "tags": [
-      "Overchain",
-      "Financial Conduct Authority",
-      "United Kingdom"
-    ],
-    "source": "Finextra",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-08T13:23:00.000Z"
-  },
-  {
-    "id": "41b92fea94930549",
-    "slug": "jed-mccaleb-s-stellar-nears-5-billion-in-tokenized-assets-xrpl-up-15-main-crypto-news-this-morning",
-    "title": "Jed McCaleb's Stellar Nears $5 Billion in Tokenized Assets, XRPL Up 15%: Main Crypto News This Morning",
-    "tags": [
-      "Stellar",
-      "XRPL",
-      "Federal Reserve",
-      "Jed McCaleb"
-    ],
-    "source": "U.Today",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-08T13:20:35.000Z"
-  },
-  {
-    "id": "430d1e319cda2a05",
-    "slug": "morning-minute-the-institutions-back-bitcoin-s-quantum-defense-plan",
-    "title": "Morning Minute: The Institutions Back Bitcoin’s Quantum Defense Plan",
-    "tags": [
-      "Bitcoin"
-    ],
-    "source": "Decrypt",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-08T13:18:00.000Z"
   }
 ]
