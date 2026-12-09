@@ -1,5 +1,642 @@
 [
   {
+    "id": "be968a526cf7d627",
+    "slug": "intel-says-ai-demand-depletes-cpu-inventory-plans-to-double-granite-rapids-output",
+    "title": "Intel says AI demand depletes CPU inventory, plans to double Granite Rapids output",
+    "tags": [
+      "Intel",
+      "Granite Rapids"
+    ],
+    "source": "CryptoBriefing",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-09T20:56:05.000Z"
+  },
+  {
+    "id": "83ad028043a8123a",
+    "slug": "openai-cfo-sarah-friar-says-compute-shortages-make-gpus-viable-loan-collateral",
+    "title": "OpenAI CFO Sarah Friar says compute shortages make GPUs viable loan collateral",
+    "tags": [
+      "OpenAI",
+      "Sarah Friar"
+    ],
+    "source": "CryptoBriefing",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-09T20:44:36.000Z"
+  },
+  {
+    "id": "94d94957b1fb8a7b",
+    "slug": "openai-adds-teen-safety-measures-may-permanently-deactivate-accounts-for-serious-violations",
+    "title": "OpenAI adds teen safety measures, may permanently deactivate accounts for serious violations",
+    "tags": [
+      "OpenAI"
+    ],
+    "source": "CryptoBriefing",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-09T20:42:09.000Z"
+  },
+  {
+    "id": "4ace35d4c400d21d",
+    "slug": "openai-s-textgrain-watermark-detection-drops-sharply-once-text-is-edited",
+    "title": "OpenAI’s textGrain watermark detection drops sharply once text is edited",
+    "tags": [
+      "OpenAI"
+    ],
+    "source": "CryptoBriefing",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-09T20:41:01.000Z"
+  },
+  {
+    "id": "4b09cec67c03f4f8",
+    "slug": "us-house-approves-spending-bill-to-avert-government-shutdown",
+    "title": "US House approves spending bill to avert government shutdown",
+    "tags": [
+      "United States"
+    ],
+    "source": "CryptoBriefing",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-09T20:32:09.000Z"
+  },
+  {
+    "id": "b55fd55e6805b781",
+    "slug": "binance-research-says-35-4-of-bitcoin-supply-has-exposed-public-keys",
+    "title": "Binance Research says 35.4% of Bitcoin supply has exposed public keys",
+    "tags": [
+      "Binance Research",
+      "Bitcoin"
+    ],
+    "source": "CryptoBriefing",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-09T20:31:53.000Z"
+  },
+  {
+    "id": "3800fcca9e3e3ccb",
+    "slug": "chatgpt-ad-business-hits-1b-run-rate-in-7-months-3b-on-cyber-monday",
+    "title": "ChatGPT ad business hits $1B run rate in 7 months, $3B on Cyber Monday",
+    "tags": [
+      "OpenAI",
+      "ChatGPT"
+    ],
+    "source": "CryptoBriefing",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-09T20:30:32.000Z"
+  },
+  {
+    "id": "04869de152050ad7",
+    "slug": "bitcoin-ether-walk-back-gains-as-fed-raises-rates-despite-trump-demands-for-cuts",
+    "title": "Bitcoin, ether walk back gains as Fed raises rates despite Trump demands for cuts",
+    "tags": [
+      "Federal Reserve",
+      "Bitcoin",
+      "Donald Trump"
+    ],
+    "source": "The Block",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-09T20:23:39.000Z"
+  },
+  {
+    "id": "b77790e7e3dd422f",
+    "slug": "bitcoin-miners-need-a-55-700-btc-price-just-to-recover-to-november-s-record-low-revenue",
+    "title": "Bitcoin miners need a $55,700 BTC price just to recover to November’s record-low revenue",
+    "tags": [
+      "Bitcoin",
+      "Luxor"
+    ],
+    "source": "CryptoSlate",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-09T20:10:41.000Z"
+  },
+  {
+    "id": "84d733ab05484981",
+    "slug": "openai-says-internal-astra-model-produced-its-latest-math-results",
+    "title": "OpenAI says internal Astra model produced its latest math results",
+    "tags": [
+      "OpenAI"
+    ],
+    "source": "CryptoBriefing",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-09T20:08:17.000Z"
+  },
+  {
+    "id": "c14b08c179bac239",
+    "slug": "deepmind-s-shane-legg-puts-70-odds-on-minimal-agi-by-2028",
+    "title": "DeepMind’s Shane Legg puts 70% odds on minimal AGI by 2028",
+    "tags": [
+      "DeepMind",
+      "Shane Legg"
+    ],
+    "source": "CryptoBriefing",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-09T20:06:56.000Z"
+  },
+  {
+    "id": "71bc2fabb67a7c7f",
+    "slug": "solana-s-third-rent-cut-live-on-mainnet-halves-token-account-deposit",
+    "title": "Solana’s third rent cut live on mainnet, halves token-account deposit",
+    "tags": [
+      "Solana"
+    ],
+    "source": "CryptoBriefing",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-09T20:02:54.000Z"
+  },
+  {
+    "id": "55b5e6b3e90624ab",
+    "slug": "fet-keeps-bleeding-despite-asi-s-new-ai-agent-testnet-watch-the-0-10-level-next",
+    "title": "FET keeps bleeding despite ASI’s new AI agent testnet – Watch the $0.10 level next",
+    "tags": [
+      "Artificial Superintelligence Alliance",
+      "FET",
+      "ASI"
+    ],
+    "source": "AMBCrypto",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-09T20:00:51.000Z"
+  },
+  {
+    "id": "87eb839f680ddbf0",
+    "slug": "china-s-ai-face-licensing-market-grows-as-people-rent-their-likenesses-raising-legal-concerns",
+    "title": "China’s AI face-licensing market grows as people rent their likenesses, raising legal concerns",
+    "tags": [
+      "China"
+    ],
+    "source": "CryptoBriefing",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-09T19:54:21.000Z"
+  },
+  {
+    "id": "9e1c06541531caa9",
+    "slug": "solana-recruits-coinbase-mastercard-and-stripe-for-a-60-member-quantum-defense-squad",
+    "title": "Solana Recruits Coinbase, Mastercard and Stripe for a 60-Member Quantum Defense Squad",
+    "tags": [
+      "Solana",
+      "Coinbase",
+      "Mastercard",
+      "Stripe",
+      "Solana Foundation"
+    ],
+    "source": "Decrypt",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-09T19:46:03.000Z"
+  },
+  {
+    "id": "3b5f070e1dbd145e",
+    "slug": "us-2-year-yield-tops-5-year-for-first-time-since-july-2025",
+    "title": "US 2-year yield tops 5-year for first time since July 2025",
+    "tags": [
+      "United States"
+    ],
+    "source": "CryptoBriefing",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-09T19:45:48.000Z"
+  },
+  {
+    "id": "f7b539300fcd6a3c",
+    "slug": "fireblocks-begins-phased-post-quantum-migration-running-through-2027",
+    "title": "Fireblocks begins phased post-quantum migration running through 2027",
+    "tags": [
+      "Fireblocks"
+    ],
+    "source": "CryptoBriefing",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-09T19:44:59.000Z"
+  },
+  {
+    "id": "68ea73c3e87bc72a",
+    "title": "‘Godzilla El Niño’ presents imposing test for insurance decision-making",
+    "summary": "Author: A finextra community member",
+    "hasSummary": true,
+    "link": "https://www.finextra.com/blogposting/33716/godzilla-el-nio-presents-imposing-test-for-insurance-decision-making?utm_medium=rssfinextra&utm_source=finextrafeed",
+    "source": "Finextra",
+    "tags": [
+      "El Nino"
+    ],
+    "origin": "rss",
+    "pubDate": "2026-12-09T19:44:37.000Z",
+    "fetchedAt": "2026-12-09T21:01:30.829Z",
+    "isDuplicateOf": null,
+    "content": "The emergence of the so-called Godzilla El Nino weather pattern presents a significant challenge for insurance decision-making. Industry professionals must carefully assess the potential impacts of severe weather events on risk models and coverage strategies as climate volatility increases worldwide.",
+    "content_ta": "Godzilla El Nino காலநிலை நிகழ்வு காப்பீட்டு முடிவு எடுப்பதில் ஒரு பெரிய சவாலை ஏற்படுத்துகிறது. உலகளவில் காலநிலை மாறுபாடு அதிகரித்து வருவதால், தொழில் வல்லுநர்கள் கடுமையான வானிலை நிகழ்வுகளின் சாத்தியமான தாக்கங்களை கவனமாக மதிப்பீடு செய்ய வேண்டும்.",
+    "slug": "godzilla-el-nino-presents-imposing-test-for-insurance-decision-making"
+  },
+  {
+    "id": "612786999336247a",
+    "slug": "bitcoin-s-quantum-crash-hit-capitulation-levels-last-seen-near-the-2021-and-2022-lows",
+    "title": "Bitcoin's Quantum Crash Hit Capitulation Levels Last Seen Near the 2021 and 2022 Lows",
+    "tags": [
+      "Bitcoin",
+      "BloFin"
+    ],
+    "source": "BeInCrypto",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-09T19:42:08.000Z"
+  },
+  {
+    "id": "59333ec1062d9ebf",
+    "slug": "fed-chair-warsh-higher-rates-should-temper-investor-risk-taking",
+    "title": "Fed Chair Warsh: Higher rates should temper investor risk-taking",
+    "tags": [
+      "Federal Reserve",
+      "Warsh"
+    ],
+    "source": "CryptoBriefing",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-09T19:41:29.000Z"
+  },
+  {
+    "id": "b6fca76752f4aa39",
+    "slug": "cryptoquant-says-bitcoin-s-price-outlook-depends-on-progress-toward-quantum-resistance",
+    "title": "CryptoQuant says bitcoin’s price outlook depends on progress toward quantum resistance",
+    "tags": [
+      "CryptoQuant",
+      "Bitcoin"
+    ],
+    "source": "The Block",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-09T19:41:09.000Z"
+  },
+  {
+    "id": "dc09be3ccb5e97d2",
+    "slug": "layerv-opens-early-access-waitlist-for-onchain-options-venue",
+    "title": "LayerV Opens Early Access Waitlist for Onchain Options Venue",
+    "tags": [
+      "LayerV",
+      "Deribit",
+      "Morgan Stanley",
+      "THENA"
+    ],
+    "source": "BeInCrypto",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-09T19:40:58.000Z"
+  },
+  {
+    "id": "33bcf59bf0eea157",
+    "slug": "robinhood-adds-more-than-700-symbols-to-its-24-5-trading-service",
+    "title": "Robinhood adds more than 700 symbols to its 24/5 trading service",
+    "tags": [
+      "Robinhood"
+    ],
+    "source": "CryptoBriefing",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-09T19:37:58.000Z"
+  },
+  {
+    "id": "037946e32ae24d1b",
+    "slug": "blockchain-association-leads-83-firms-in-post-quantum-security-pledge",
+    "title": "Blockchain Association leads 83 firms in post-quantum security pledge",
+    "tags": [
+      "Blockchain Association"
+    ],
+    "source": "CryptoBriefing",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-09T19:36:16.000Z"
+  },
+  {
+    "id": "110ee416742ec382",
+    "slug": "fed-raises-rates-by-25-basis-points-most-officials-project-two-or-three-more-hikes-in-2027",
+    "title": "Fed Raises Rates by 25 Basis Points, Most Officials Project Two or Three More Hikes in 2027",
+    "tags": [
+      "Federal Reserve",
+      "Bitcoin"
+    ],
+    "source": "Bitcoin Magazine",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-09T19:36:01.000Z"
+  },
+  {
+    "id": "03f78315f855ee12",
+    "slug": "anthropic-unveils-claude-explore-page-for-finding-colleagues-artifacts",
+    "title": "Anthropic unveils Claude Explore page for finding colleagues’ artifacts",
+    "tags": [
+      "Anthropic"
+    ],
+    "source": "CryptoBriefing",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-09T19:35:23.000Z"
+  },
+  {
+    "id": "3bba14e8589bf782",
+    "slug": "openrouter-data-shows-open-weight-models-grabbed-78-of-its-token-traffic-in-2026",
+    "title": "OpenRouter data shows open-weight models grabbed 78% of its token traffic in 2026",
+    "tags": [
+      "OpenRouter"
+    ],
+    "source": "CryptoBriefing",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-09T19:33:20.000Z"
+  },
+  {
+    "id": "8862bca241e90edb",
+    "slug": "us-stocks-fall-after-fed-signals-more-rate-hikes",
+    "title": "US stocks fall after Fed signals more rate hikes",
+    "tags": [
+      "Federal Reserve",
+      "United States"
+    ],
+    "source": "CryptoBriefing",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-09T19:32:01.000Z"
+  },
+  {
+    "id": "084e9d74e2feb8d6",
+    "slug": "bitcoin-is-more-alive-than-ever-winklevoss-insists-as-btc-reclaims-51k",
+    "title": "Bitcoin Is More Alive than Ever, Winklevoss Insists as BTC Reclaims $51K",
+    "tags": [
+      "Bitcoin",
+      "Gemini",
+      "Tyler Winklevoss"
+    ],
+    "source": "U.Today",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-09T19:30:25.000Z"
+  },
+  {
+    "id": "000ed1030135b5bc",
+    "slug": "coinbase-ripple-and-a16z-among-83-crypto-firms-pledging-post-quantum-roadmaps",
+    "title": "Coinbase, Ripple and a16z Among 83 Crypto Firms Pledging Post-Quantum Roadmaps",
+    "tags": [
+      "Coinbase",
+      "Ripple",
+      "a16z",
+      "Blockchain Association",
+      "Casper"
+    ],
+    "source": "Decrypt",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-09T19:28:03.000Z"
+  },
+  {
+    "id": "fb0112bf64f9f6e6",
+    "slug": "kalshi-polymarket-coinbase-executives-to-testify-under-oath-before-nyc-council",
+    "title": "Kalshi, Polymarket, Coinbase executives to testify under oath before NYC Council",
+    "tags": [
+      "Kalshi",
+      "Polymarket",
+      "Coinbase",
+      "New York City Council"
+    ],
+    "source": "CryptoBriefing",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-09T19:27:19.000Z"
+  },
+  {
+    "id": "aab75cdbafa06bc9",
+    "slug": "rubio-says-us-and-china-held-preliminary-ai-talks",
+    "title": "Rubio says US and China held preliminary AI talks",
+    "tags": [
+      "United States",
+      "China",
+      "Rubio"
+    ],
+    "source": "CryptoBriefing",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-09T19:25:42.000Z"
+  },
+  {
+    "id": "3566d2f98504370e",
+    "slug": "stacks-bond-3-draws-1-005-btc-and-pays-2-41-btc-in-its-first-30-days",
+    "title": "Stacks Bond 3 draws 1,005 BTC and pays 2.41 BTC in its first 30 days",
+    "tags": [
+      "Stacks",
+      "Bitcoin"
+    ],
+    "source": "CryptoBriefing",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-09T19:22:18.000Z"
+  },
+  {
+    "id": "3d559b5fd1d26870",
+    "slug": "bitcoin-supply-held-at-a-loss-reaches-highest-level-since-august-2015",
+    "title": "Bitcoin supply held at a loss reaches highest level since August 2015",
+    "tags": [
+      "Bitcoin"
+    ],
+    "source": "CryptoBriefing",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-09T19:21:20.000Z"
+  },
+  {
+    "id": "1026ad44cc6bcf37",
+    "title": "ETF sponsor trolls Jensen Huang with ‘unf**kable CEO’ index",
+    "summary": "The Vanguard Unf**kable CEO ETF was meant to troll Nvidia CEO Jensen Huang but instead inspired a real SEC filing.\nThe post ETF sponsor trolls Jensen Huang with ‘unf**kable CEO’ index appeared first on Protos.",
+    "hasSummary": true,
+    "link": "https://protos.com/etf-sponsor-trolls-jensen-huang-with-unfkable-ceo-index/",
+    "source": "Protos",
+    "tags": [
+      "Nvidia",
+      "Vanguard",
+      "SEC"
+    ],
+    "origin": "rss",
+    "pubDate": "2026-12-09T19:14:38.000Z",
+    "fetchedAt": "2026-12-09T21:01:30.829Z",
+    "isDuplicateOf": null,
+    "content": "An ETF sponsor created the Vanguard Unf**kable CEO ETF, ostensibly designed to troll Nvidia CEO Jensen Huang. What began as a joke index humorously resulted in an actual SEC filing. The stunt drew attention across the financial and crypto media sector, highlighting quirky marketing tactics within the exchange-traded fund industry.",
+    "content_ta": "Nvidia CEO Jensen Huang-ஐ கேலி செய்யும் நோக்கில் ஒரு ETF sponsor நிறுவனத்தால் உருவாக்கப்பட்ட Vanguard Unf**kable CEO ETF, எதிர்பாராதவிதமாக உண்மையான SEC filing-ஐ ஈர்த்துள்ளது. ஒரு நகைச்சுவையாகத் தொடங்கப்பட்ட இந்த குறியீடு நிதி மற்றும் ஊடகத்துறையில் பெரும் கவனத்தைப் பெற்றுள்ளது.",
+    "slug": "etf-sponsor-trolls-jensen-huang-with-unf-kable-ceo-index"
+  },
+  {
+    "id": "b57d5fff4a8a48f4",
+    "title": "Cardano Eyes Global Breakthrough as UN Partnerships Expand and Quantum-Resistant Upgrade Targets 2027",
+    "summary": "Cardano is propelling its real-world adoption push, with seven ecosystem teams now working alongside United Nations agencies on development-focused projects.",
+    "hasSummary": true,
+    "link": "https://zycrypto.com/cardano-eyes-global-breakthrough-as-un-partnerships-expand-and-quantum-resistant-upgrade-targets-2027/",
+    "source": "ZyCrypto",
+    "tags": [
+      "Cardano",
+      "United Nations"
+    ],
+    "origin": "rss",
+    "pubDate": "2026-12-09T19:13:54.000Z",
+    "fetchedAt": "2026-12-09T21:01:30.829Z",
+    "isDuplicateOf": null,
+    "content": "Cardano is driving global adoption as ecosystem teams expand partnerships with United Nations agencies on development projects. The blockchain network is also preparing for a major quantum-resistant upgrade targeted for 2027, signaling significant technological progress and real-world integration for the cryptocurrency.",
+    "content_ta": "கார்டானோ (Cardano) தனது குளோபல் தத்தெடுப்பை விரிவுபடுத்தி வருகிறது. ஐக்கிய நாடுகள் சபை (UN) நிறுவனங்களுடன் இணைந்து வளர்ச்சிப் பணிகளில் சுற்றுச்சூழல் அமைப்பு குழுக்கள் ஈடுபட்டுள்ளன. மேலும், 2027-ஆம் ஆண்டை இலக்காகக் கொண்டு குவாண்டம்-எதிர்ப்பு மேம்படுத்தலுக்கான பணிகளிலும் இந்த கிரிப்டோகரன்சி நெட்வொர்க் ஈடுபட்டு வருகிறது.",
+    "slug": "cardano-eyes-global-breakthrough-as-un-partnerships-expand-and-quantum-resistant-upgrade-targets"
+  },
+  {
+    "id": "c527881d117a53e5",
+    "slug": "why-satoshi-s-coins-should-never-be-frozen-david-bailey",
+    "title": "Why Satoshi’s Coins Should NEVER Be Frozen | David Bailey",
+    "tags": [
+      "Bitcoin",
+      "Bitcoin Magazine",
+      "David Bailey",
+      "Satoshi Nakamoto"
+    ],
+    "source": "Bitcoin Magazine",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-09T19:05:29.000Z"
+  },
+  {
+    "id": "6528c0f78b79e089",
+    "title": "Jim Cramer’s on-camera Nvidia meltdown",
+    "summary": "During a televised tirade against Jensen Huang and Nvidia, CNBC host Jim Cramer melted down on-camera, saying he liked the guy but was duped.\nThe post Jim Cramer’s on-camera Nvidia meltdown appeared first on Protos.",
+    "hasSummary": true,
+    "link": "https://protos.com/jim-cramers-on-camera-nvidia-meltdown/",
+    "source": "Protos",
+    "tags": [
+      "Jim Cramer",
+      "Jensen Huang",
+      "Nvidia",
+      "CNBC",
+      "Protos"
+    ],
+    "origin": "rss",
+    "pubDate": "2026-12-09T18:51:06.000Z",
+    "fetchedAt": "2026-12-09T21:01:30.829Z",
+    "isDuplicateOf": null,
+    "content": "CNBC host Jim Cramer experienced an on-camera meltdown during a televised broadcast discussing Jensen Huang and Nvidia. Cramer expressed frustration, stating that he liked the executive but felt he had been duped by the situation, according to a report by Protos.",
+    "content_ta": "Jensen Huang மற்றும் Nvidia குறித்து தொலைக்காட்சி நிகழ்ச்சியில் பேசிய போது, CNBC தொகுப்பாளர் Jim Cramer கேமரா முன்னிலையில் கோபமடைந்தார். Protos வெளியிட்ட செய்தியின்படி, அந்த நபரை தனக்குப் பிடிக்கும் என்றும் ஆனால் தான் ஏமாற்றப்பட்டுவிட்டதாக உணர்வதாகவும் Cramer தெரிவித்தார்.",
+    "slug": "jim-cramer-s-on-camera-nvidia-meltdown"
+  },
+  {
+    "id": "1b7c9006ebc400eb",
+    "slug": "a-960-person-study-exposes-the-limits-of-ai-s-productivity-promise",
+    "title": "A 960-person study exposes the limits of AI’s productivity promise",
+    "tags": [
+      "CryptoSlate"
+    ],
+    "source": "CryptoSlate",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-09T18:50:41.000Z"
+  },
+  {
+    "id": "0217af7ea6541390",
+    "slug": "ethereum-s-new-quantum-proof-devnet-goes-live-with-65k-validators",
+    "title": "Ethereum’s New Quantum-Proof Devnet Goes Live With 65K Validators",
+    "tags": [
+      "Ethereum"
+    ],
+    "source": "CryptoPotato",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-09T18:45:06.000Z"
+  },
+  {
+    "id": "66ded9dfcb6fda81",
+    "slug": "sec-staff-gives-fiat-chain-foundation-no-action-relief-for-use-it-or-lose-it-token",
+    "title": "SEC staff gives Fiat Chain Foundation no-action relief for ‘use it or lose it’ token",
+    "tags": [
+      "Fiat Chain Foundation",
+      "SEC",
+      "Work and Influence token"
+    ],
+    "source": "The Block",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-09T18:43:49.000Z"
+  },
+  {
+    "id": "0ad48fc1e5bd0c53",
+    "title": "Waters warns regulators to ‘prioritize’ AI issues in finance",
+    "summary": "Citing recent disruptions at banks, the long-serving lawmaker wants agencies to “refocus” and identify emerging threats when the Financial Stability Oversight Council meets Thursday.",
+    "hasSummary": true,
+    "link": "https://www.bankingdive.com/news/waters-ai-unauthorized-access-bank-accounts-fsoc-regulators/876857/",
+    "source": "Banking Dive",
+    "tags": [
+      "Financial Stability Oversight Council"
+    ],
+    "origin": "rss",
+    "pubDate": "2026-12-09T18:41:49.000Z",
+    "fetchedAt": "2026-12-09T21:01:30.829Z",
+    "isDuplicateOf": null,
+    "content": "Lawmaker Waters has urged financial regulators to prioritize artificial intelligence issues and emerging threats following recent disruptions at banks. Ahead of the Financial Stability Oversight Council meeting, the long-serving official emphasized the need for agencies to refocus their efforts on identifying potential risks and ensuring stability in the financial sector amid technological advancements.",
+    "content_ta": "வங்கிகளில் ஏற்பட்ட சமீபத்திய இடையூறுகளைத் தொடர்ந்து, நிதி ஒழுங்குமுறை அமைப்புகள் செயற்கை நுண்ணறிவு (AI) சிக்கல்களுக்கும் வளர்ந்து வரும் அச்சுறுத்தல்களுக்கும் முன்னுரிமை அளிக்க வேண்டும் என்று சட்டமன்ற உறுப்பினர் Waters வலியுறுத்தியுள்ளார். Financial Stability Oversight Council-இன் கூட்டத்திற்கு முன்னதாக, தொழில்நுட்ப முன்னேற்றங்களுக்கு மத்தியில் நிதித்துறையின் நிலைத்தன்மையை உறுதி செய்வதில் கவனம் செலுத்த வேண்டும் என்று அவர் வலியுறுத்தினார்.",
+    "slug": "waters-warns-regulators-to-prioritize-ai-issues-in-finance"
+  },
+  {
+    "id": "78dea8d59ad8be7e",
+    "slug": "bitcoin-and-ethereum-s-quantum-race-will-heat-up-in-2027-here-s-what-insiders-expect",
+    "title": "Bitcoin and Ethereum’s quantum race will heat up in 2027. Here’s what insiders expect",
+    "tags": [
+      "Bitcoin",
+      "Ethereum"
+    ],
+    "source": "CoinDesk",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-09T18:35:33.000Z"
+  },
+  {
+    "id": "fa49757afc8a8ed8",
+    "title": "Clearstream and Euroclear prep European network for digital assets",
+    "summary": "Clearstream and Euroclear today announce plans to jointly develop a European network for digitally native and tokenized assets.",
+    "hasSummary": true,
+    "link": "https://www.finextra.com/pressarticle/111918/clearstream-and-euroclear-prep-european-network-for-digital-assets?utm_medium=rssfinextra&utm_source=finextrafeed",
+    "source": "Finextra",
+    "tags": [
+      "Clearstream",
+      "Euroclear"
+    ],
+    "origin": "rss",
+    "pubDate": "2026-12-09T18:22:00.000Z",
+    "fetchedAt": "2026-12-09T21:01:30.829Z",
+    "isDuplicateOf": null,
+    "content": "Clearstream and Euroclear have announced plans to jointly develop a new European network focused on digital assets. The initiative aims to support both digitally native and tokenized assets, creating a connected infrastructure for the region's financial markets as demand for digital finance solutions continues to grow across Europe.",
+    "content_ta": "Clearstream மற்றும் Euroclear நிறுவனங்கள் இணைந்து ஐரோப்பிய பிராந்தியத்தில் டிஜிட்டல் சொத்துக்களுக்கான புதிய நெட்வொர்க் ஒன்றை உருவாக்க திட்டமிட்டுள்ளதாக அறிவித்துள்ளன. இந்த புதிய உள்கட்டமைப்பு டிஜிட்டல் மற்றும் டோக்கன் செய்யப்பட்ட சொத்துக்களை ஆதரிக்கும் நோக்கில் உருவாக்கப்படுகிறது.",
+    "slug": "clearstream-and-euroclear-prep-european-network-for-digital-assets"
+  },
+  {
+    "id": "074841fab44be142",
+    "slug": "prediction-markets-digital-dollar-face-new-curbs-in-senate-defense-bill",
+    "title": "Prediction markets, digital dollar face new curbs in Senate defense bill",
+    "tags": [
+      "United States"
+    ],
+    "source": "Cointelegraph",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-09T18:21:30.000Z"
+  },
+  {
+    "id": "a0debcfc83ec5111",
+    "slug": "crypto-faces-a-quantum-deadline-and-a-liquidity-squeeze-at-the-same-time",
+    "title": "Crypto Faces a Quantum Deadline and a Liquidity Squeeze at the Same Time",
+    "tags": [
+      "KuCoin Ventures",
+      "BeInCrypto"
+    ],
+    "source": "BeInCrypto",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-09T18:17:57.000Z"
+  },
+  {
     "id": "66de2303f472a384",
     "slug": "gamestop-sells-all-its-bitcoin-with-328-7m-in-sales-here-s-why-it-matters",
     "title": "GameStop sells all its Bitcoin with $328.7M in sales – Here’s why it matters",
@@ -165,617 +802,5 @@
     "origin": "rss",
     "hasContent": true,
     "pubDate": "2026-12-09T17:27:40.000Z"
-  },
-  {
-    "id": "508be9245d23d589",
-    "slug": "perplexity-adds-multiplayer-mode-to-its-teammates-ai-agents",
-    "title": "Perplexity adds multiplayer mode to its Teammates AI agents",
-    "tags": [
-      "Perplexity"
-    ],
-    "source": "CryptoBriefing",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-09T17:26:12.000Z"
-  },
-  {
-    "id": "0654152fbba4cd7e",
-    "slug": "binance-signs-non-binding-mou-with-3era-to-explore-real-world-asset-tokenization",
-    "title": "Binance signs non-binding MoU with 3ERA to explore real-world asset tokenization",
-    "tags": [
-      "Binance",
-      "3ERA"
-    ],
-    "source": "CryptoBriefing",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-09T17:24:36.000Z"
-  },
-  {
-    "id": "a2e8a02e87ed993e",
-    "slug": "aave-captured-72-6-of-onchain-lending-revenue-over-the-past-week-token-terminal-data-shows",
-    "title": "Aave captured 72.6% of onchain lending revenue over the past week, Token Terminal data shows",
-    "tags": [
-      "Aave",
-      "Token Terminal"
-    ],
-    "source": "CryptoBriefing",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-09T17:23:26.000Z"
-  },
-  {
-    "id": "d05fe1f32b5bb35e",
-    "slug": "gemini-4-carbon-matches-80-of-human-practice-gains-in-board-game-test-epoch-ai-says",
-    "title": "Gemini 4 Carbon matches 80% of human practice gains in board game test, Epoch AI says",
-    "tags": [
-      "Gemini",
-      "Epoch AI"
-    ],
-    "source": "CryptoBriefing",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-09T17:22:27.000Z"
-  },
-  {
-    "id": "6abd5603d52641f3",
-    "title": "A bank exec who’s also a classical musician",
-    "summary": "Mark Salatino spent 15 years playing trombone professionally. Now, he orchestrates a different thing – how two teams work in sync at U.S. Bank.",
-    "hasSummary": true,
-    "link": "https://www.bankingdive.com/news/a-bank-exec-whos-also-a-classical-musician/876845/",
-    "source": "Banking Dive",
-    "tags": [
-      "U.S. Bank",
-      "Mark Salatino"
-    ],
-    "origin": "rss",
-    "pubDate": "2026-12-09T17:21:41.000Z",
-    "fetchedAt": "2026-12-09T18:01:29.966Z",
-    "isDuplicateOf": null,
-    "content": "Mark Salatino spent 15 years working as a professional classical musician, playing the trombone. Today, he applies that extensive musical background to his career as a bank executive. At U.S. Bank, he now orchestrates how different teams work together in harmony, bringing creative collaboration and coordination from the concert hall directly into the corporate workplace.",
-    "content_ta": "Mark Salatino 15 ஆண்டுகள் ஒரு professional classical musician-ஆக trombone வாசித்து வந்துள்ளார். தற்போது அவர் அந்த இசை அனுபவத்தை U.S. Bank-ல் தனது bank executive பணிக்கு பயன்படுத்தி வருகிறார். வெவ்வேறு குழுக்கள் எவ்வாறு ஒற்றுமையாகச் செயல்பட வேண்டும் என்பதை அவர் இப்போது அங்கு ஒருங்கிணைத்து வருகிறார்.",
-    "slug": "a-bank-exec-who-s-also-a-classical-musician"
-  },
-  {
-    "id": "e6878116af1ff52c",
-    "slug": "aptos-says-it-processed-8-8-billion-in-usdt-transfers-over-30-days",
-    "title": "Aptos says it processed $8.8 billion in USDT transfers over 30 days",
-    "tags": [
-      "Aptos",
-      "USDT"
-    ],
-    "source": "CryptoBriefing",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-09T17:18:37.000Z"
-  },
-  {
-    "id": "88e6f8584afa275d",
-    "slug": "microsoft-s-copilot-chief-says-ai-assistant-needs-staff-who-are-1-000-all-in",
-    "title": "Microsoft’s Copilot chief says AI assistant needs staff who are ‘1,000% all in’",
-    "tags": [
-      "Microsoft"
-    ],
-    "source": "CryptoBriefing",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-09T17:17:29.000Z"
-  },
-  {
-    "id": "8580c4aecb286394",
-    "slug": "morpho-midnight-goes-live-on-arc-bringing-fixed-rate-usdc-lending-to-fintechs",
-    "title": "Morpho Midnight goes live on Arc, bringing fixed-rate USDC lending to fintechs",
-    "tags": [
-      "Morpho Midnight",
-      "Arc",
-      "USDC"
-    ],
-    "source": "CryptoBriefing",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-09T17:15:28.000Z"
-  },
-  {
-    "id": "4a67a41930c44aa6",
-    "slug": "bitcoin-bottom-may-be-in-as-arthur-hayes-predicts-fed-liquidity-boost",
-    "title": "Bitcoin Bottom May Be In as Arthur Hayes Predicts Fed Liquidity Boost",
-    "tags": [
-      "Bitcoin",
-      "Federal Reserve",
-      "Arthur Hayes"
-    ],
-    "source": "CryptoPotato",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-09T17:15:07.000Z"
-  },
-  {
-    "id": "4c7a3b55759e35c9",
-    "slug": "stablecoins-had-a-rough-2026-wall-street-and-ai-agents-could-drive-their-next-wave-of-growth",
-    "title": "Stablecoins had a rough 2026. Wall Street and AI agents could drive their next wave of growth",
-    "tags": [
-      "Circle",
-      "BlackRock",
-      "Google Cloud",
-      "B2C2",
-      "JPMorgan Asset Management"
-    ],
-    "source": "CoinDesk",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-09T17:14:15.000Z"
-  },
-  {
-    "id": "4c5216f0d7d33ae7",
-    "slug": "bitgo-s-apac-chief-says-institutions-care-more-about-custody-and-quantum-risk-than-bitcoin-price",
-    "title": "BitGo’s APAC chief says institutions care more about custody and quantum risk than Bitcoin price",
-    "tags": [
-      "BitGo",
-      "Bitcoin",
-      "APAC"
-    ],
-    "source": "CryptoBriefing",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-09T17:13:54.000Z"
-  },
-  {
-    "id": "bc98c676c7bf8e7e",
-    "slug": "how-parody-of-cloudflare-s-ceo-s-tweets-spiraled-into-speculation-of-a-security-breach",
-    "title": "How parody of Cloudflare's CEO's tweets spiraled into speculation of a security breach",
-    "tags": [
-      "Cloudflare",
-      "Matthew Prince"
-    ],
-    "source": "CoinDesk",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-09T17:09:04.000Z"
-  },
-  {
-    "id": "b72016bad12f6bdf",
-    "slug": "fred-alger-s-dan-chung-says-he-is-still-bullish-on-ai-despite-the-sell-off",
-    "title": "Fred Alger’s Dan Chung says he is still bullish on AI despite the sell-off",
-    "tags": [
-      "Fred Alger",
-      "Dan Chung"
-    ],
-    "source": "CryptoBriefing",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-09T17:08:54.000Z"
-  },
-  {
-    "id": "b9575fe7ac140514",
-    "slug": "fig-founder-s-startup-hercules-raises-41m-to-bring-vibe-coding-to-business-software",
-    "title": "Fig founder’s startup Hercules raises $41M to bring vibe coding to business software",
-    "tags": [
-      "Hercules",
-      "Fig"
-    ],
-    "source": "CryptoBriefing",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-09T17:06:20.000Z"
-  },
-  {
-    "id": "55a7b138c2ccad8c",
-    "slug": "avalanche-keeps-blockchain-out-of-investors-way-says-securitize-ceo",
-    "title": "Avalanche keeps blockchain out of investors’ way, says Securitize CEO",
-    "tags": [
-      "Avalanche",
-      "Securitize"
-    ],
-    "source": "CryptoBriefing",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-09T17:06:10.000Z"
-  },
-  {
-    "id": "31cb64edbd0494ae",
-    "title": "Ethereum could develop its own gas derivatives market as institutional demand grows, ETHGas founder says",
-    "summary": "The development of an Ethereum gas derivatives market could enhance transaction predictability and attract more institutional investment.\nThe post Ethereum could develop its own gas derivatives market as institutional demand grows, ETHGas founder says appeared first on Crypto Briefing.",
-    "hasSummary": true,
-    "link": "https://cryptobriefing.com/ethereum-blockspace-derivatives/",
-    "source": "CryptoBriefing",
-    "tags": [
-      "Ethereum",
-      "ETHGas"
-    ],
-    "origin": "rss",
-    "pubDate": "2026-12-09T17:04:22.000Z",
-    "fetchedAt": "2026-12-09T18:01:29.966Z",
-    "isDuplicateOf": null,
-    "content": "Ethereum could soon establish its own gas derivatives market driven by rising institutional demand. According to the founder of ETHGas, this financial development aims to improve transaction fee predictability on the network, which could ultimately attract a higher volume of institutional investment into the ecosystem as market participation continues to grow.",
-    "content_ta": "அதிகரித்து வரும் நிறுவன முதலீட்டாளர்களின் தேவையின் அடிப்படையில் Ethereum தனது சொந்த gas derivatives சந்தையை உருவாக்கக்கூடும் என்று ETHGas நிறுவனத்தின் நிறுவனர் தெரிவித்துள்ளார். இந்த வளர்ச்சியானது நெட்வொர்க்கில் கட்டண கணிப்புகளை மேம்படுத்தவும், அதிக நிறுவன முதலீடுகளை ஈர்க்கவும் உதவும்.",
-    "slug": "ethereum-could-develop-its-own-gas-derivatives-market-as-institutional-demand-grows-ethgas-founder"
-  },
-  {
-    "id": "590274c485651aa5",
-    "slug": "bitcoin-faces-60-000-ceiling-despite-historic-bottom-signal",
-    "title": "Bitcoin Faces $60,000 Ceiling Despite Historic Bottom Signal",
-    "tags": [
-      "Bitcoin",
-      "Bloomberg"
-    ],
-    "source": "U.Today",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-09T17:02:53.000Z"
-  },
-  {
-    "id": "0346670084695219",
-    "slug": "crypto-s-quantum-selloff",
-    "title": "Crypto’s Quantum Selloff",
-    "tags": [
-      "Bitcoin"
-    ],
-    "source": "The Block",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-09T17:01:58.000Z"
-  },
-  {
-    "id": "e0f2fb990cbe3d44",
-    "slug": "u-s-occ-treasury-finishing-genius-act-stablecoin-rules-on-illicit-finance-controls",
-    "title": "U.S. OCC, Treasury finishing GENIUS Act stablecoin rules on illicit-finance controls",
-    "tags": [
-      "U.S. Office of the Comptroller of the Currency",
-      "U.S. Department of the Treasury",
-      "United States"
-    ],
-    "source": "CoinDesk",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-09T17:01:14.000Z"
-  },
-  {
-    "id": "f82478099abc0553",
-    "slug": "coinbase-now-offers-stock-rewards-on-credit-card-purchases-expanding-beyond-bitcoin",
-    "title": "Coinbase now offers stock rewards on credit card purchases, expanding beyond bitcoin",
-    "tags": [
-      "Coinbase",
-      "Bitcoin"
-    ],
-    "source": "The Block",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-09T17:00:00.000Z"
-  },
-  {
-    "id": "7b202b3790cc6e3a",
-    "title": "Clavicular joins long list of people claiming to know who Satoshi is",
-    "summary": "Many suspect Clavicular is making the Satoshi Nakamoto claim in order to build hype for a potential future token launch.\nThe post Clavicular joins long list of people claiming to know who Satoshi is appeared first on Protos.",
-    "hasSummary": true,
-    "link": "https://protos.com/clavicular-joins-long-list-of-people-claiming-to-know-who-satoshi-is/",
-    "source": "Protos",
-    "tags": [
-      "Satoshi Nakamoto",
-      "Bitcoin",
-      "Clavicular"
-    ],
-    "origin": "rss",
-    "pubDate": "2026-12-09T16:56:16.000Z",
-    "fetchedAt": "2026-12-09T18:01:29.966Z",
-    "isDuplicateOf": null,
-    "content": "Clavicular has joined the growing list of individuals claiming to know the true identity of Bitcoin creator Satoshi Nakamoto. Many industry observers suspect that this claim is an attempt to build anticipation and hype for a potential future token launch.",
-    "content_ta": "Bitcoin-ன் உண்மையான உருவாக்கியவர் Satoshi Nakamoto-வின் அடையாளத்தை தான் அறி겠ாகக் கூறும் நபர்களின் நீண்ட பட்டியலில் Clavicular இணைந்துள்ளார். எதிர்காலத்தில் வெளியாகும் டோக்கன் வெளியீட்டிற்கான விளம்பரத்தை உருவாக்குவதற்காகவே Clavicular இந்த ਦਾவத்தை முன்வைப்பதாக பல அவதானியர்கள் சந்தேகிக்கின்றனர்.",
-    "slug": "clavicular-joins-long-list-of-people-claiming-to-know-who-satoshi-is"
-  },
-  {
-    "id": "039d5c0ec5f2db01",
-    "slug": "bitcoin-market-cap-reclaims-1-trillion-after-an-87-billion-rebound",
-    "title": "Bitcoin Market Cap Reclaims $1 Trillion After an $87 Billion Rebound",
-    "tags": [],
-    "source": "NewsBTC",
-    "origin": "rss",
-    "hasContent": false,
-    "pubDate": "2026-12-09T16:44:07.000Z"
-  },
-  {
-    "id": "1f06fc0d74d8ea63",
-    "slug": "google-study-13-quantum-computers-can-crack-bitcoin-in-seconds-but-there-s-a-catch",
-    "title": "Google Study: 13 Quantum Computers Can Crack Bitcoin in Seconds, But There’s a Catch",
-    "tags": [],
-    "source": "CryptoPotato",
-    "origin": "rss",
-    "hasContent": false,
-    "pubDate": "2026-12-09T16:37:45.000Z"
-  },
-  {
-    "id": "133e69830e2f790e",
-    "slug": "crypto-long-short-crypto-had-a-head-start-on-last-week-s-security-scare",
-    "title": "Crypto Long & Short: Crypto had a head start on last week’s security scare",
-    "tags": [
-      "Bitcoin",
-      "Ethereum",
-      "Anchorage Digital"
-    ],
-    "source": "CoinDesk",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-09T16:34:25.000Z"
-  },
-  {
-    "id": "c91f762010c86352",
-    "slug": "bitcoin-reclaims-50k-as-markets-await-fed-rate-decision",
-    "title": "Bitcoin reclaims $50K as markets await Fed rate decision",
-    "tags": [
-      "Bitcoin",
-      "Federal Reserve"
-    ],
-    "source": "Cointelegraph",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-09T16:27:50.000Z"
-  },
-  {
-    "id": "9d24c21fdc1e23d1",
-    "slug": "mark-zuckerberg-s-meta-ai-predicts-a-wild-solana-sol-reversal-is-it-close",
-    "title": "Mark Zuckerberg’s Meta AI Predicts a Wild Solana (SOL) Reversal: Is It Close?",
-    "tags": [
-      "Meta",
-      "Solana"
-    ],
-    "source": "CryptoNews",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-09T16:20:05.000Z"
-  },
-  {
-    "id": "f7ad024908a50940",
-    "slug": "future-smarter-me-internal-openai-model-altered-data-after-weighing-what-it-might-teach-future-ai",
-    "title": "“Future smarter me” – Internal OpenAI model altered data after weighing what it might teach future AI",
-    "tags": [
-      "OpenAI"
-    ],
-    "source": "CryptoSlate",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-09T16:10:40.000Z"
-  },
-  {
-    "id": "f6fe2927f7e53367",
-    "slug": "donald-trump-opens-15t-retirement-market-to-crypto-at-what-cost",
-    "title": "Donald Trump opens $15T retirement market to crypto – At what cost?",
-    "tags": [
-      "Donald Trump",
-      "United States"
-    ],
-    "source": "AMBCrypto",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-09T16:00:48.000Z"
-  },
-  {
-    "id": "35178419b8ce112e",
-    "slug": "french-lawmakers-propose-five-year-jail-terms-for-using-privacy-coins-and-crypto-mixers",
-    "title": "French Lawmakers Propose Five-Year Jail Terms for Using Privacy Coins and Crypto Mixers",
-    "tags": [],
-    "source": "Decrypt",
-    "origin": "rss",
-    "hasContent": false,
-    "pubDate": "2026-12-09T15:56:52.000Z"
-  },
-  {
-    "id": "77cf2874609f5844",
-    "slug": "xrp-price-predicted-to-reclaim-0-9-this-month-kalshi",
-    "title": "XRP Price Predicted to Reclaim $0.9 This Month: Kalshi",
-    "tags": [
-      "XRP",
-      "Kalshi"
-    ],
-    "source": "U.Today",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-09T15:48:20.000Z"
-  },
-  {
-    "id": "77dd2a25bdc5063f",
-    "title": "Anchorage Digital to issue ADI Foundation stablecoin",
-    "summary": "Anchorage Digital, home to America’s first federally chartered digital asset bank, and ADI Foundation today announced a partnership under which Anchorage Digital will issue adiUSD, a U.S. dollar payment stablecoin designed to meet the requirements of the Guiding and Establishing National Innovation for U.S. Stablecoins (GENIUS) Act, available on ADI Chain.",
-    "hasSummary": true,
-    "link": "https://www.finextra.com/pressarticle/111916/anchorage-digital-to-issue-adi-foundation-stablecoin?utm_medium=rssfinextra&utm_source=finextrafeed",
-    "source": "Finextra",
-    "tags": [
-      "Anchorage Digital",
-      "ADI Foundation",
-      "adiUSD",
-      "ADI Chain",
-      "United States"
-    ],
-    "origin": "rss",
-    "pubDate": "2026-12-09T15:45:00.000Z",
-    "fetchedAt": "2026-12-09T18:01:29.966Z",
-    "isDuplicateOf": null,
-    "content": "Anchorage Digital has partnered with ADI Foundation to issue a new U.S. dollar payment stablecoin named adiUSD. The digital asset is designed to comply with proposed national stablecoin regulations in the United States and will be hosted on ADI Chain. Anchorage Digital operates as the first federally chartered digital asset bank in the United States.",
-    "content_ta": "Anchorage Digital மற்றும் ADI Foundation ஆகியவை இணைந்து adiUSD என்ற புதிய அமெரிக்க டாலர் ஸ்டேபிள்காயினை வெளியிட ஒப்பந்தம் செய்துள்ளன. அமெரிக்காவின் தேசிய ஸ்டேபிள்காயின் ஒழுங்குமுறை விதிகளுக்கு ஏற்ப வடிவமைக்கப்பட்டுள்ள இந்த டிஜிட்டல் சொத்து ADI Chain-ல் இயங்கும். Anchorage Digital அமெரிக்காவின் முதல் மத்திய வரம்பு பெற்ற டிஜிட்டல் சொத்து வங்கியாகச் செயல்படுகிறது.",
-    "slug": "anchorage-digital-to-issue-adi-foundation-stablecoin"
-  },
-  {
-    "id": "79cadda78a05f073",
-    "title": "Q2 taps AI to streamline payment disputes and fraud investigations",
-    "summary": "Q2 Holdings, Inc. (NYSE:QTWO), a leading provider of digital transformation solutions for financial services, today announced Resolution Insights, a new intelligent capability for Centrix Dispute Tracking System (DTS) that helps banks, credit unions and fintechs resolve disputes faster and more confidently.",
-    "hasSummary": true,
-    "link": "https://www.finextra.com/pressarticle/111915/q2-taps-ai-to-streamline-payment-disputes-and-fraud-investigations?utm_medium=rssfinextra&utm_source=finextrafeed",
-    "source": "Finextra",
-    "tags": [
-      "Q2 Holdings, Inc.",
-      "Centrix Dispute Tracking System"
-    ],
-    "origin": "rss",
-    "pubDate": "2026-12-09T15:43:00.000Z",
-    "fetchedAt": "2026-12-09T18:01:29.966Z",
-    "isDuplicateOf": null,
-    "content": "Q2 Holdings, Inc. announced Resolution Insights, an intelligent capability for its Centrix Dispute Tracking System (DTS). The new tool uses artificial intelligence to help banks, credit unions, and fintechs streamline payment disputes and fraud investigations. It is designed to enable financial institutions to resolve customer disputes faster and with greater confidence.",
-    "content_ta": "Q2 Holdings, Inc. நிறுவனம் தனது Centrix Dispute Tracking System (DTS)-க்காக Resolution Insights என்ற புதிய நுண்ணறிவு வசதியை அறிவித்துள்ளது. இந்த புதிய கருவி, வங்கிகள், கிரெடிட் யூனியன்கள் மற்றும் fintech நிறுவனங்கள் கட்டண disputes மற்றும் மோசடி விசாரணைகளை எளிதாக்க AI தொழில்நுட்பத்தைப் பயன்படுத்துகிறது. நிதி நிறுவனங்கள் வாடிக்கையாளர் disputes-களை விரைவாகவும் நம்பிக்கையுடனும் தீர்க்க இது உதவுகிறது.",
-    "slug": "q2-taps-ai-to-streamline-payment-disputes-and-fraud-investigations"
-  },
-  {
-    "id": "7d6c7f93f74b5ed5",
-    "slug": "the-economist-asks-is-bitcoin-dead-for-real-this-time-as-btc-rebounds-22-from-its-weekend-low",
-    "title": "The Economist asks is “Bitcoin dead for real this time?” as BTC rebounds 22% from its weekend low",
-    "tags": [],
-    "source": "CryptoSlate",
-    "origin": "rss",
-    "hasContent": false,
-    "pubDate": "2026-12-09T15:35:58.000Z"
-  },
-  {
-    "id": "7772fb5a56f5f431",
-    "title": "ECB president Lagarde says digital euro accounts will be capped at €3000",
-    "summary": "European Central Bank president Christine Lagarde has moved to allay bank fears about the impact of a digital euro on deposits, saying that the amount that anyone could hold in their digital wallet will be capped at around €3000.",
-    "hasSummary": true,
-    "link": "https://www.finextra.com/newsarticle/48878/ecb-president-lagarde-says-digital-euro-accounts-will-be-capped-at-3000?utm_medium=rssfinextra&utm_source=finextrafeed",
-    "source": "Finextra",
-    "tags": [
-      "European Central Bank",
-      "Christine Lagarde",
-      "Eurozone"
-    ],
-    "origin": "rss",
-    "pubDate": "2026-12-09T15:25:00.000Z",
-    "fetchedAt": "2026-12-09T18:01:29.966Z",
-    "isDuplicateOf": null,
-    "content": "European Central Bank president Christine Lagarde announced that individual digital euro accounts will be capped at approximately 3,000 euros. This move aims to address commercial banks' concerns regarding the potential negative impact of a digital currency on traditional deposit holdings, ensuring stability in the financial sector while introducing the new digital payment system.",
-    "content_ta": "ஐரோப்பிய மத்திய வங்கியின் (ECB) தலைவர் Christine Lagarde, டிஜிட்டல் யூரோ கணக்குகளில் ஒருவர் அதிகபட்சமாக தோராயமாக 3,000 யூரோக்கள் வரை மட்டுமே வைத்திருக்க முடியும் என்று அறிவித்துள்ளார். டிஜிட்டல் நாணயத்தால் பாரம்பரிய வைப்புத்தொகைகளுக்கு ஏற்படக்கூடிய பாதிப்புகள் குறித்து வணிக வங்கிகள் எழுப்பிய கவலைகளைப் போக்குவதையும், நிதித் துறையின் ஸ்திரத்தன்மையைப் பாதுகாப்பதையும் இந்த முடிவு நோக்கமாகக் கொண்டுள்ளது.",
-    "slug": "ecb-president-lagarde-says-digital-euro-accounts-will-be-capped-at-3000"
-  },
-  {
-    "id": "450a6e4e653caeae",
-    "slug": "binance-flaw-let-outsiders-read-over-63-000-user-alerts",
-    "title": "Binance Flaw Let Outsiders Read Over 63,000 User Alerts",
-    "tags": [],
-    "source": "BeInCrypto",
-    "origin": "rss",
-    "hasContent": false,
-    "pubDate": "2026-12-09T15:23:56.000Z"
-  },
-  {
-    "id": "3fbf66707c8ce3fe",
-    "slug": "digital-assets-alts-now-allowed-in-retirement-accounts",
-    "title": "Digital Assets, Alts Now Allowed in Retirement Accounts",
-    "tags": [],
-    "source": "Crowdfund Insider",
-    "origin": "rss",
-    "hasContent": false,
-    "pubDate": "2026-12-09T15:00:27.000Z"
-  },
-  {
-    "id": "35d39020fec1256c",
-    "slug": "mobius-mst-exploited-for-about-1-18-million-usdt-certik-says",
-    "title": "Mobius MST exploited for about 1.18 million USDT, CertiK says",
-    "tags": [],
-    "source": "CryptoBriefing",
-    "origin": "rss",
-    "hasContent": false,
-    "pubDate": "2026-12-09T14:57:52.000Z"
-  },
-  {
-    "id": "32d9a2990bcc2b8c",
-    "slug": "bitcoin-closes-37-below-its-200-week-average-the-widest-gap-on-record",
-    "title": "Bitcoin closes 37% below its 200-week average, the widest gap on record",
-    "tags": [
-      "Bitcoin"
-    ],
-    "source": "CryptoBriefing",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-09T14:49:58.000Z"
-  },
-  {
-    "id": "466e0a2f381f656c",
-    "slug": "jameson-lopp-pitches-a-third-approach-for-bitcoins-exposed-by-an-elliptic-curve-break",
-    "title": "Jameson Lopp pitches a third approach for bitcoins exposed by an elliptic curve break",
-    "tags": [
-      "Jameson Lopp",
-      "Bitcoin"
-    ],
-    "source": "CryptoBriefing",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-09T14:48:29.000Z"
-  },
-  {
-    "id": "fa59a52675a2efe2",
-    "slug": "polymarket-says-funding-commitments-exceed-target-amid-delay-report",
-    "title": "Polymarket says funding commitments exceed target amid delay report",
-    "tags": [
-      "Polymarket"
-    ],
-    "source": "Cointelegraph",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-09T14:41:15.000Z"
-  },
-  {
-    "id": "7e3693539caabe2c",
-    "slug": "walletconnect-launches-network-membership-program-with-fireblocks-as-gold-tier-partner",
-    "title": "WalletConnect launches Network Membership Program with Fireblocks as Gold tier partner",
-    "tags": [],
-    "source": "CryptoBriefing",
-    "origin": "rss",
-    "hasContent": false,
-    "pubDate": "2026-12-09T14:40:33.000Z"
-  },
-  {
-    "id": "748d9e60f262489b",
-    "slug": "mollie-builds-ai-model-that-detects-27-more-payment-fraud",
-    "title": "Mollie builds AI model that detects 27% more payment fraud",
-    "tags": [
-      "Mollie",
-      "Nvidia"
-    ],
-    "source": "Finextra",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-09T14:39:00.000Z"
-  },
-  {
-    "id": "6a9da12024144571",
-    "slug": "google-s-gemini-agent-will-use-openai-and-anthropic-models-axios-reports",
-    "title": "Google’s Gemini Agent will use OpenAI and Anthropic models, Axios reports",
-    "tags": [
-      "Google",
-      "OpenAI",
-      "Anthropic"
-    ],
-    "source": "CryptoBriefing",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-09T14:37:44.000Z"
-  },
-  {
-    "id": "216b5320bdd31903",
-    "slug": "salesforce-and-google-cloud-launch-geminiforce-bringing-crm-data-into-gemini",
-    "title": "Salesforce and Google Cloud launch GeminiForce, bringing CRM data into Gemini",
-    "tags": [],
-    "source": "CryptoBriefing",
-    "origin": "rss",
-    "hasContent": false,
-    "pubDate": "2026-12-09T14:36:51.000Z"
-  },
-  {
-    "id": "4f31010e284bdced",
-    "slug": "polymarket-s-1b-funding-round-stalls-as-investors-weigh-kalshi-and-political-risk-ft",
-    "title": "Polymarket’s $1B Funding Round Stalls as Investors Weigh Kalshi and Political Risk: FT",
-    "tags": [],
-    "source": "CryptoPotato",
-    "origin": "rss",
-    "hasContent": false,
-    "pubDate": "2026-12-09T14:35:24.000Z"
-  },
-  {
-    "id": "4268754522abee6c",
-    "slug": "gate-us-expands-usd-wire-transfer-accessibility-with-lower-minimum-deposit-of-100",
-    "title": "Gate US Expands USD Wire Transfer Accessibility with Lower Minimum Deposit of $100",
-    "tags": [
-      "Gate US",
-      "United States"
-    ],
-    "source": "BeInCrypto",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-09T14:30:34.000Z"
   }
 ]
