@@ -1,5 +1,233 @@
 [
   {
+    "id": "0cbf9fe06b825cb0",
+    "title": "XRP Ledger catches a flaw that could have charged borrowers twice before lending launch",
+    "summary": "Developers found that borrowers catching up on missed payments could be charged interest repeatedly for the same overdue days. A proposed correction is among several changes being made before the XRP Ledger's lending system can launch.",
+    "hasSummary": true,
+    "link": "https://www.coindesk.com/tech/2026/12/09/xrp-ledger-catches-a-flaw-that-could-have-charged-borrowers-twice-before-lending-launch",
+    "source": "CoinDesk",
+    "tags": [
+      "XRP Ledger"
+    ],
+    "origin": "rss",
+    "pubDate": "2026-12-09T08:07:41.000Z",
+    "fetchedAt": "2026-12-09T08:12:10.139Z",
+    "isDuplicateOf": null,
+    "content": "Developers working on the XRP Ledger identified a flaw in the upcoming lending system that could have caused borrowers to be charged interest repeatedly for missed payments. This issue has been discovered prior to the official launch of the lending platform, and a proposed correction is currently being prepared as part of the necessary updates to ensure system security and stability.",
+    "content_ta": "XRP Ledger-ல் வரவிருக்கும் லெண்டிங் சிஸ்டத்தில் ஒரு குறைபாடு கண்டறியப்பட்டுள்ளது. இதன் மூலம் கடனுக்கான தவணைத் தொகையைச் செலுத்தும் கடன் வாங்குபவர்களிடம் திரும்பத் திரும்ப வட்டி வசூலிக்கப்பட்டிருக்கக்கூடும். இந்த லெண்டிங் பிளாட்ஃபார்ம் அதிகாரப்பூர்வமாகத் தொடங்குவதற்கு முன்பு இந்தச் சிக்கல் கண்டறியப்பட்டு, உரிய திருத்தங்கள் மேற்கொள்ளப்பட்டு வருகின்றன.",
+    "slug": "xrp-ledger-catches-a-flaw-that-could-have-charged-borrowers-twice-before-lending-launch"
+  },
+  {
+    "id": "bfb6c7653c3eb777",
+    "title": "Apollo says power a bottleneck for data center projects",
+    "summary": "Power constraints in data centers may hinder AI growth, affecting supply, pricing, and market dynamics, necessitating infrastructure upgrades.\nThe post Apollo says power a bottleneck for data center projects appeared first on Crypto Briefing.",
+    "hasSummary": true,
+    "link": "https://cryptobriefing.com/apollo-says-power-a-bottleneck-for-data-center-projects/",
+    "source": "CryptoBriefing",
+    "tags": [
+      "Apollo"
+    ],
+    "origin": "rss",
+    "pubDate": "2026-12-09T08:02:23.000Z",
+    "fetchedAt": "2026-12-09T08:12:10.139Z",
+    "isDuplicateOf": null,
+    "content": "Apollo has warned that power availability is becoming a significant bottleneck for data center projects. These energy constraints could potentially hinder growth in the artificial intelligence sector, impacting overall supply, pricing, and broader market dynamics. Industry experts suggest that addressing these challenges will require substantial infrastructure upgrades to meet surging computational demands.",
+    "content_ta": "டேட்டா சென்டர் திட்டங்களுக்கு மின்சாரத் தட்டுப்பாடு ஒரு பெரிய தடையாக மாறி வருவதாக Apollo எச்சரித்துள்ளது. இந்த எரிசக்தி கட்டுப்பாடுகள் செயற்கை நுண்ணறிவு துறையின் வளர்ச்சியைத் தடுக்கக்கூடும், இது விநியோகம், விலை நிர்ணயம் மற்றும் சந்தை இயக்கவியலைப் பாதிக்கும். இந்த சவால்களைச் சமாப்பிக்க உள்கட்டமைப்பு மேம்பாடுகள் அவசியம் என்று நிபுணர்கள் கருதுகின்றனர்.",
+    "slug": "apollo-says-power-a-bottleneck-for-data-center-projects"
+  },
+  {
+    "id": "9b7e7fed1f3cecd7",
+    "title": "Qwen3.5-27B raised its own accuracy by editing its weights, researchers say",
+    "summary": "Self-rewriting models could revolutionize AI efficiency, reducing reliance on costly retraining, but raise concerns about autonomous modifications.\nThe post Qwen3.5-27B raised its own accuracy by editing its weights, researchers say appeared first on Crypto Briefing.",
+    "hasSummary": true,
+    "link": "https://cryptobriefing.com/qwen35-27b-self-edits-weights-accuracy/",
+    "source": "CryptoBriefing",
+    "tags": [
+      "Qwen3.5-27B"
+    ],
+    "origin": "rss",
+    "pubDate": "2026-12-09T07:59:36.000Z",
+    "fetchedAt": "2026-12-09T08:12:10.139Z",
+    "isDuplicateOf": null,
+    "content": "Researchers report that the Qwen3.5-27B model successfully increased its own accuracy by directly editing its weights. This development suggests that self-rewriting models could significantly improve AI efficiency by reducing the need for expensive retraining. However, this capability also introduces new concerns regarding autonomous and uncontrolled modifications in artificial intelligence systems.",
+    "content_ta": "Qwen3.5-27B மாடல் தனது எடைகளை நேரடியாக மாற்றுவதன் மூலம் தனது துல்லியத்தை வெற்றிகரமாக அதிகரித்துள்ளதாக ஆராய்ச்சியாளர்கள் தெரிவிக்கின்றனர். இந்த முன்னேற்றம், விலையுயர்ந்த மறுபயிற்சிக்கான தேவையைக் குறைப்பதன் மூலம் AI செயல்திறனை கணிசமாக மேம்படுத்தக்கூடும் என்பதைக் காட்டுகிறது. இருப்பினும், இந்த திறன் செயற்கை நுண்ணறிவு அமைப்புகளில் தன்னிச்சையான மாற்றங்கள் குறித்த புதிய கவலைகளையும் ஏற்படுத்துகிறது.",
+    "slug": "qwen3-5-27b-raised-its-own-accuracy-by-editing-its-weights-researchers-say"
+  },
+  {
+    "id": "4e036df91a09737f",
+    "title": "NYT reporter claims Satoshi Nakamoto discusses quantum risks in interviews",
+    "summary": "The alleged interviews highlight the urgent need for Bitcoin to adopt post-quantum cryptographic solutions to ensure future security.\nThe post NYT reporter claims Satoshi Nakamoto discusses quantum risks in interviews appeared first on Crypto Briefing.",
+    "hasSummary": true,
+    "link": "https://cryptobriefing.com/nyt-reporter-claims-satoshi-nakamoto-discusses-quantum-risks-in-interviews/",
+    "source": "CryptoBriefing",
+    "tags": [
+      "Bitcoin",
+      "Satoshi Nakamoto",
+      "New York Times"
+    ],
+    "origin": "rss",
+    "pubDate": "2026-12-09T07:40:51.000Z",
+    "fetchedAt": "2026-12-09T08:12:10.139Z",
+    "isDuplicateOf": null,
+    "content": "A New York Times reporter has claimed that Satoshi Nakamoto discussed quantum computing risks during interviews. These alleged discussions emphasize the critical need for Bitcoin to adopt post-quantum cryptographic measures to secure its long-term future against evolving technological threats.",
+    "content_ta": "குவாண்டம் கம்ப்யூட்டிங் ஆபத்துகள் குறித்து Satoshi Nakamoto நேர்காணல்களில் விவாதித்ததாக New York Times நிருபர் ஒருவர் தெரிவித்துள்ளார். வளர்ந்து வரும் தொழில்நுட்ப அச்சுறுத்தல்களுக்கு எதிராக Bitcoin-ன் நீண்டகால பாதுகாப்பை உறுதிப்படுத்த பிந்தைய குவாண்டம் கிரிப்டோகிராஃபிக் தீர்வுகளை அவசரமாக ஏற்க வேண்டும் என்பதை இந்த விவாதங்கள் வலியுறுத்துகின்றன.",
+    "slug": "nyt-reporter-claims-satoshi-nakamoto-discusses-quantum-risks-in-interviews"
+  },
+  {
+    "id": "0714325e46ae858f",
+    "title": "Ethereum Foundation enters 'war mode' to protect network against quantum and AI attacks",
+    "summary": "The foundation has made cryptographic security the top priority for all its staff and is exploring ways to protect both wallets and validators by March 2027.",
+    "hasSummary": true,
+    "link": "https://www.coindesk.com/tech/2026/12/09/ethereum-foundation-enters-war-mode-to-protect-network-against-quantum-and-ai-attacks",
+    "source": "CoinDesk",
+    "tags": [
+      "Ethereum"
+    ],
+    "origin": "rss",
+    "pubDate": "2026-12-09T07:22:00.000Z",
+    "fetchedAt": "2026-12-09T08:12:10.139Z",
+    "isDuplicateOf": null,
+    "content": "The Ethereum Foundation has shifted into a high-priority security stance to safeguard the network against emerging quantum and artificial intelligence threats. Cryptographic protection is now the primary focus for its entire team. The organization is actively researching methods to secure both network validators and user wallets by March 2027.",
+    "content_ta": "குவாண்டம் மற்றும் ஆர்ட்டிஃபிஷியல் இன்டெல்லிஜென்ஸ் அச்சுறுத்தல்களிலிருந்து நெட்வொர்க்கைப் பாதுகாக்க Ethereum Foundation உயர் முன்னுரிமை பாதுகாப்பு நிலைக்கு மாறியுள்ளது. கிரிப்டோகிராஃபிக் பாதுகாப்பு இப்போது அதன் அனைத்து ஊழியர்களின் முக்கிய கவனமாக உள்ளது. மார்ச் 2027க்குள் நெட்வொர்க் வேலிடேட்டர்கள் மற்றும் யூசர் வாலட்டுகளைப் பாதுகாக்க இந்த அமைப்பு தீவிரமாக ஆராய்ச்சி செய்து வருகிறது.",
+    "slug": "ethereum-foundation-enters-war-mode-to-protect-network-against-quantum-and-ai-attacks"
+  },
+  {
+    "id": "d546a6753d4cead1",
+    "title": "Ethena vs Monero: Which Rally Still Has Buyers When the Hype Fades?",
+    "summary": "Most of the crypto market fell over the past day, but Ethena (ENA) and Monero (XMR) rose. One has the world’s largest stablecoin issuer behind it, and the other has a promise with no deadline. Holders of both coins now face the same question. Which rally still has buyers once the excitement wears off? Tether\nThe post Ethena vs Monero: Which Rally Still Has Buyers When the Hype Fades? appeared first on BeInCrypto.",
+    "hasSummary": true,
+    "link": "https://beincrypto.com/ethena-monero-rally-falling-crypto-market/",
+    "source": "BeInCrypto",
+    "tags": [
+      "Ethena",
+      "Monero"
+    ],
+    "origin": "rss",
+    "pubDate": "2026-12-09T07:20:51.000Z",
+    "fetchedAt": "2026-12-09T08:12:10.139Z",
+    "isDuplicateOf": null,
+    "content": "While much of the cryptocurrency market experienced declines recently, Ethena and Monero managed to post gains. Ethena is backed by a major stablecoin issuer, whereas Monero offers a long-term privacy promise. Investors are now questioning which of these two rallies will maintain buyer interest once the initial market excitement fades and normal trading conditions return.",
+    "content_ta": "கிரிப்டோ சந்தையின் பெரும்பகுதி சமீபத்தில் சரிவை சந்தித்த போதிலும், Ethena மற்றும் Monero ஆகிய நாணயங்கள் லாபத்தை பதிவு செய்தன. Ethena ஒரு முக்கிய ஸ்டேபிள்காயின் வழங்குநரின் ஆதரவைக் கொண்டுள்ளது, அதே நேரத்தில் Monero நீண்ட கால தனியுரிமை வாக்குறுதியை அளிக்கிறது. சந்தையின் ஆரம்ப உற்சாகம் மங்கிய பிறகும் இந்த இரண்டு ஏற்றங்களில் எதில் வாங்குபவர்களின் ஆர்வம் தொடரும் என்ற கேள்வியை முதலீட்டாளர்கள் எழுப்புகின்றனர்.",
+    "slug": "ethena-vs-monero-which-rally-still-has-buyers-when-the-hype-fades"
+  },
+  {
+    "id": "4b1157afa16c6a9a",
+    "title": "Claude to No Longer Let You Hack Bitcoin",
+    "summary": "Anthropic has banned Claude users from researching ways to break Bitcoin's underlying cryptography amid mounting concerns over AI-driven security threats.",
+    "hasSummary": true,
+    "link": "https://u.today/claude-to-no-longer-let-you-hack-bitcoin",
+    "source": "U.Today",
+    "tags": [
+      "Anthropic",
+      "Claude",
+      "Bitcoin"
+    ],
+    "origin": "rss",
+    "pubDate": "2026-12-09T07:10:21.000Z",
+    "fetchedAt": "2026-12-09T08:12:10.139Z",
+    "isDuplicateOf": null,
+    "content": "Anthropic has updated its policies to prohibit Claude users from researching methods to break Bitcoin's underlying cryptography. The decision comes amid growing concerns regarding potential security risks associated with artificial intelligence. By restricting these research activities, the company aims to prevent the misuse of its AI technology in generating advanced security threats against digital currencies.",
+    "content_ta": "Anthropic நிறுவனம் தனது Claude பயனர்கள் Bitcoin-ன் கிரிப்டோகிராஃபி முறைகளை உடைப்பது குறித்த ஆராய்ச்சிகளில் ஈடுபட தடை விதித்துள்ளது. செயற்கை நுண்ணறிவு தொழில்நுட்பம் தொடர்பான பாதுகாப்பு அச்சுறுத்தல்கள் அதிகரித்து வரும் நிலையில் இந்த முடிவு எடுக்கப்பட்டுள்ளது. டிஜிட்டல் கரன்சிகளுக்கு எதிரான பாதுகாப்பு அச்சுறுத்தல்களை உருவாக்க AI தொழில்நுட்பம் தவறாகப் பயன்படுத்தப்படுவதைத் தடுப்பதை இந்நிறுவனம் நோக்கமாகக் கொண்டுள்ளது.",
+    "slug": "claude-to-no-longer-let-you-hack-bitcoin"
+  },
+  {
+    "id": "ce854bb7e9f8de8a",
+    "title": "A 2009 miner moved 19,300 bitcoin, and not a single coin went to an exchange",
+    "summary": "An early miner has moved thousands of bitcoin since Dec. 3. None of it has gone to exchanges, according to Kairos Research.",
+    "hasSummary": true,
+    "link": "https://www.coindesk.com/markets/2026/12/09/a-2009-miner-moved-19-300-bitcoin-and-not-a-single-coin-went-to-an-exchange",
+    "source": "CoinDesk",
+    "tags": [
+      "Bitcoin",
+      "Kairos Research"
+    ],
+    "origin": "rss",
+    "pubDate": "2026-12-09T07:09:51.000Z",
+    "fetchedAt": "2026-12-09T08:12:10.139Z",
+    "isDuplicateOf": null,
+    "content": "An early Bitcoin miner from 2009 has transferred 19,300 bitcoin in recent days. According to research firm Kairos Research, none of the transferred coins have been sent to any cryptocurrency exchange.",
+    "content_ta": "2009-ம் ஆண்டைச் சேர்ந்த ஒரு ஆரம்பகால Bitcoin மைனர், சமீபத்திய நாட்களில் 19,300 bitcoin-களை மாற்றியுள்ளார். Kairos Research நிறுவனத்தின் தகவலின்படி, மாற்றப்பட்ட எந்தவொரு காயினும் எந்தவொரு கிரிப்டோகரன்சி எக்ஸ்சேஞ்சிற்கும் அனுப்பப்படவில்லை.",
+    "slug": "a-2009-miner-moved-19-300-bitcoin-and-not-a-single-coin-went-to-an-exchange"
+  },
+  {
+    "id": "a9353151d8be7230",
+    "title": "Senate military bill bans troops and spies from trading classified info on prediction markets, includes sports in definition",
+    "summary": "The National Defense Authorization Act also bans members of the intelligence community from using their classified knowledge from trading on prediction markets.",
+    "hasSummary": true,
+    "link": "https://www.coindesk.com/policy/2026/12/09/u-s-military-bill-bars-soldiers-from-using-classified-information-to-trade-on-prediction-markets-includes-sports-in-definition",
+    "source": "CoinDesk",
+    "tags": [
+      "National Defense Authorization Act",
+      "United States"
+    ],
+    "origin": "rss",
+    "pubDate": "2026-12-09T06:53:45.000Z",
+    "fetchedAt": "2026-12-09T08:12:10.139Z",
+    "isDuplicateOf": null,
+    "content": "The National Defense Authorization Act includes a provision banning military troops and intelligence community members from trading classified information on prediction markets. The legislation explicitly covers sports within its definition, preventing individuals with access to sensitive government and military data from using their inside knowledge for financial gain on these forecasting platforms.",
+    "content_ta": "தேசிய பாதுகாப்பு அதிகாரமளிப்புச் சட்டத்தில் (National Defense Authorization Act) புதிய விதி கொண்டுவரப்பட்டுள்ளது. இதன் மூலம், ராணுவ வீரர்களும் உளவுத்துறை அதிகாரிகளும் இரகசியத் தகவல்களைப் பயன்படுத்தி prediction markets தளங்களில் வர்த்தகம் செய்வதற்குத் தடை விதிக்கப்பட்டுள்ளது. விளையாட்டுத் துறையையும் இந்தத் தடையின் வரையறைக்குள் சட்டம் கொண்டுவந்துள்ளது.",
+    "slug": "senate-military-bill-bans-troops-and-spies-from-trading-classified-info-on-prediction-markets"
+  },
+  {
+    "id": "3fc821dea66729c2",
+    "title": "Huang’s return to Nvidia could quietly benefit Eli Lilly, Bristol Myers Squibb and Thermo Fisher, Motley Fool argues",
+    "summary": "Huang's return stabilizes Nvidia's leadership, ensuring continuity in AI collaborations that could accelerate advancements in healthcare innovation.\nThe post Huang’s return to Nvidia could quietly benefit Eli Lilly, Bristol Myers Squibb and Thermo Fisher, Motley Fool argues appeared first on Crypto Briefing.",
+    "hasSummary": true,
+    "link": "https://cryptobriefing.com/huang-return-nvidia-lilly-bristol-thermo/",
+    "source": "CryptoBriefing",
+    "tags": [
+      "Nvidia",
+      "Eli Lilly",
+      "Bristol Myers Squibb",
+      "Thermo Fisher"
+    ],
+    "origin": "rss",
+    "pubDate": "2026-12-09T06:41:49.000Z",
+    "fetchedAt": "2026-12-09T08:12:10.139Z",
+    "isDuplicateOf": null,
+    "content": "Jensen Huang's return to Nvidia provides leadership stability and ensures continuity in ongoing artificial intelligence collaborations. According to Motley Fool, this leadership consistency could quietly benefit major healthcare and life sciences companies, including Eli Lilly, Bristol Myers Squibb, and Thermo Fisher, by accelerating technological advancements and innovations in the healthcare sector.",
+    "content_ta": "Nvidia நிறுவனத்திற்கு Jensen Huang மீண்டும் திரும்பியிருப்பது தலைமைத்துவ ஸ்திரத்தன்மையை வழங்குவதோடு, AI கூட்டுப்பணிகளின் தொடர்ச்சியையும் உறுதி செய்கிறது. Motley Fool இன் கூற்றுப்படி, இந்த தலைமைத்துவ தொடர்ச்சியானது Eli Lilly, Bristol Myers Squibb மற்றும் Thermo Fisher உள்ளிட்ட முக்கிய சுகாதார நிறுவனங்களுக்கு மறைமுகமாக பயனளிக்கக்கூடும்.",
+    "slug": "huang-s-return-to-nvidia-could-quietly-benefit-eli-lilly-bristol-myers-squibb-and-thermo-fisher"
+  },
+  {
+    "id": "4d7d9f8a5e5f70db",
+    "title": "US House schedules Wednesday vote to extend funding, avert shutdown",
+    "summary": "The House vote reflects strategic efforts to stabilize government operations, highlighting the intricate balance needed in legislative negotiations.\nThe post US House schedules Wednesday vote to extend funding, avert shutdown appeared first on Crypto Briefing.",
+    "hasSummary": true,
+    "link": "https://cryptobriefing.com/us-house-schedules-wednesday-vote-to-extend-funding-avert-shutdown/",
+    "source": "CryptoBriefing",
+    "tags": [
+      "United States"
+    ],
+    "origin": "rss",
+    "pubDate": "2026-12-09T06:31:22.000Z",
+    "fetchedAt": "2026-12-09T08:12:10.139Z",
+    "isDuplicateOf": null,
+    "content": "The US House of Representatives has scheduled a vote for Wednesday to extend government funding and avert an imminent shutdown. This legislative step highlights ongoing efforts in Washington to stabilize government operations and reflects the complex nature of current congressional negotiations.",
+    "content_ta": "அமெரிக்க அரசு முடங்குவதைத் தவிர்க்கவும், நிதி ஒதுக்கீட்டை நீட்டிக்கவும் US House புதன்கிழமை வாக்களிக்க திட்டமிட்டுள்ளது. இந்த நடவடிக்கை அரசாங்கத்தின் செயல்பாடுகளை நிலைநிறுத்துவதற்கான தொடர்ச்சியான முயற்சிகளை எடுத்துக்காட்டுகிறது.",
+    "slug": "us-house-schedules-wednesday-vote-to-extend-funding-avert-shutdown"
+  },
+  {
+    "id": "337e51c3e99d6248",
+    "title": "Jamie Dimon and David Solomon to attend White House AI security meeting, official says",
+    "summary": "The involvement of top banking CEOs in AI security discussions highlights the growing intersection of finance and technology in national security.\nThe post Jamie Dimon and David Solomon to attend White House AI security meeting, official says appeared first on Crypto Briefing.",
+    "hasSummary": true,
+    "link": "https://cryptobriefing.com/dimon-solomon-white-house-ai-security-meeting/",
+    "source": "CryptoBriefing",
+    "tags": [
+      "Jamie Dimon",
+      "David Solomon",
+      "White House"
+    ],
+    "origin": "rss",
+    "pubDate": "2026-12-09T06:10:00.000Z",
+    "fetchedAt": "2026-12-09T08:12:10.139Z",
+    "isDuplicateOf": null,
+    "content": "Top banking executives Jamie Dimon and David Solomon are reportedly set to attend a White House artificial intelligence security meeting. According to an official, their participation underscores the increasing overlap between the financial sector and technological advancements in matters of national security. This development reflects the broader focus on securing critical technologies as artificial intelligence continues to expand across various industries.",
+    "content_ta": "White House-ல் நடைபெறவுள்ள AI security meeting-ல் Jamie Dimon மற்றும் David Solomon ஆகியோர் கலந்துகொள்ள உள்ளதாக அதிகாரி ஒருவர் தெரிவித்துள்ளார். தேசிய பாதுகாப்பில் finance sector மற்றும் technology துறைகளின் ஒருங்கிணைப்பை இந்த உயர்மட்ட பங்கேற்பு எடுத்துக்காட்டுகிறது.",
+    "slug": "jamie-dimon-and-david-solomon-to-attend-white-house-ai-security-meeting-official-says"
+  },
+  {
     "id": "afbf3b4fac924baf",
     "slug": "cloudflare-outage-disrupts-apple-services-and-websites-worldwide",
     "title": "Cloudflare Outage Disrupts Apple Services and Websites Worldwide",
@@ -100,22 +328,16 @@
   },
   {
     "id": "a3cb7c30116febc0",
+    "slug": "lulu-money-lulu-money-business-curating-financial-journeys",
     "title": "LuLu Money & LuLu Money Business: Curating Financial Journeys",
-    "summary": "LuLu Money & LuLu Money Business: Curating Financial Journeys\n\nadmin\n\nWed, 9 Dec 2026 - 05:00",
-    "hasSummary": true,
-    "link": "https://thefintechtimes.com/lulu-money-lulu-money-business-curating-financial-journeys",
-    "source": "The Fintech Times",
     "tags": [
       "LuLu Money",
       "LuLu Money Business"
     ],
+    "source": "The Fintech Times",
     "origin": "rss",
-    "pubDate": "2026-12-09T05:00:00.000Z",
-    "fetchedAt": "2026-12-09T06:01:38.137Z",
-    "isDuplicateOf": null,
-    "content": "LuLu Money and LuLu Money Business continue to focus on curating comprehensive financial journeys for their global customer base. The financial services platforms aim to streamline money transfers and business transactions, ensuring secure, efficient, and reliable financial solutions for individuals and enterprises alike as they navigate the modern global economy.",
-    "content_ta": "LuLu Money மற்றும் LuLu Money Business ஆகியவை தங்கள் உலகளாவிய வாடிக்கையாளர்களுக்கு விரிவான நிதி சேவைகளை வழங்குவதில் தொடர்ந்து கவனம் செலுத்துகின்றன. இந்த நிதிச் சேவைத் தளங்கள் பணப் பரிமாற்றங்கள் மற்றும் வணிகப் பரிவர்த்தனைகளை எளிமைப்படுத்துவதை நோக்கமாகக் கொண்டுள்ளன, மேலும் தனிநபர்கள் மற்றும் நிறுவனங்களுக்கு பாதுகாப்பான மற்றும் நம்பகமான தீர்வுகளை வழங்குகின்றன.",
-    "slug": "lulu-money-lulu-money-business-curating-financial-journeys"
+    "hasContent": true,
+    "pubDate": "2026-12-09T05:00:00.000Z"
   },
   {
     "id": "f42d9299bdc9f2d9",
@@ -631,165 +853,5 @@
     "origin": "rss",
     "hasContent": true,
     "pubDate": "2026-12-08T23:16:07.000Z"
-  },
-  {
-    "id": "dff0fdd1cd01c545",
-    "slug": "oil-prices-stabilize-despite-middle-east-tanker-attacks",
-    "title": "Oil prices stabilize despite Middle East tanker attacks",
-    "tags": [
-      "Middle East"
-    ],
-    "source": "CryptoBriefing",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-08T23:11:16.000Z"
-  },
-  {
-    "id": "9be8f460ab4c6239",
-    "slug": "google-deepmind-s-gemini-nano-banana-3-takes-second-place-in-arena-s-multi-image-editing-rankings",
-    "title": "Google DeepMind’s Gemini Nano Banana 3 takes second place in Arena’s multi-image editing rankings",
-    "tags": [
-      "Google DeepMind",
-      "Gemini"
-    ],
-    "source": "CryptoBriefing",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-08T23:11:02.000Z"
-  },
-  {
-    "id": "69f7ea7b129f44af",
-    "slug": "jpmorgan-chase-denies-dark-web-data-leak-claim-as-shares-briefly-fall-3",
-    "title": "JPMorgan Chase Denies Dark Web Data Leak Claim as Shares Briefly Fall 3%",
-    "tags": [
-      "JPMorgan Chase"
-    ],
-    "source": "The Daily Hodl",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-08T23:03:18.000Z"
-  },
-  {
-    "id": "47b14b4f1fa2e402",
-    "slug": "verification-platform-dotfile-raises-12-million-in-series-a-funding",
-    "title": "Verification Platform Dotfile Raises $12 Million in Series A Funding",
-    "tags": [
-      "Dotfile",
-      "Proofpoint Capital",
-      "Companyon Ventures",
-      "Seaya Ventures",
-      "Serena Capital",
-      "Hexa",
-      "Paris"
-    ],
-    "source": "Finovate",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-08T23:01:27.000Z"
-  },
-  {
-    "id": "09bc21cb3994286c",
-    "slug": "bitcoin-steady-at-47k-as-sec-unveils-crypto-custody-proposal",
-    "title": "Bitcoin steady at $47K as SEC unveils crypto custody proposal",
-    "tags": [
-      "Bitcoin",
-      "SEC"
-    ],
-    "source": "CryptoBriefing",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-08T23:00:39.000Z"
-  },
-  {
-    "id": "8ec6ef5025cf05f2",
-    "slug": "dogecoin-shiba-inu-must-fall-further-before-crypto-bottoms-analyst-explains",
-    "title": "Dogecoin, Shiba Inu must fall further before crypto bottoms? Analyst explains",
-    "tags": [
-      "Dogecoin",
-      "Shiba Inu"
-    ],
-    "source": "AMBCrypto",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-08T23:00:19.000Z"
-  },
-  {
-    "id": "21cc8153385f8838",
-    "slug": "ransomware-attacks-triple-as-cybercriminal-groups-double-in-four-years",
-    "title": "Ransomware Attacks Triple as Cybercriminal Groups Double in Four Years",
-    "tags": [
-      "NordLayer Intelligence"
-    ],
-    "source": "The Daily Hodl",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-08T22:59:28.000Z"
-  },
-  {
-    "id": "f95960ba7f34ef7f",
-    "slug": "gamestop-exits-its-entire-bitcoin-position-at-nearly-20-below-purchase-price",
-    "title": "GameStop exits its entire bitcoin position at nearly 20% below purchase price",
-    "tags": [
-      "GameStop",
-      "Bitcoin"
-    ],
-    "source": "CoinDesk",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-08T22:50:56.000Z"
-  },
-  {
-    "id": "e7233eb21de894fd",
-    "slug": "ai-memory-supercycle-faces-challenges-as-demand-weakens-bloomberg",
-    "title": "AI memory supercycle faces challenges as demand weakens: Bloomberg",
-    "tags": [
-      "Bloomberg"
-    ],
-    "source": "CryptoBriefing",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-08T22:41:39.000Z"
-  },
-  {
-    "id": "948ce2e311f93883",
-    "slug": "super-micro-computer-shares-slide-as-chip-export-case-widens",
-    "title": "Super Micro Computer shares slide as chip export case widens",
-    "tags": [
-      "Super Micro Computer",
-      "United States",
-      "China"
-    ],
-    "source": "CryptoBriefing",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-08T22:38:41.000Z"
-  },
-  {
-    "id": "b2925a7ad91508f7",
-    "slug": "microsoft-patches-critical-net-flaw-found-by-searchlight-cyber-with-openai-s-help",
-    "title": "Microsoft patches critical .NET flaw found by Searchlight Cyber with OpenAI’s help",
-    "tags": [
-      "Microsoft",
-      "Searchlight Cyber",
-      "OpenAI"
-    ],
-    "source": "CryptoBriefing",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-08T22:37:26.000Z"
-  },
-  {
-    "id": "d20e22237586f15b",
-    "slug": "houthis-target-riyadh-s-kingdom-tower-saudi-arabia-issues-alert",
-    "title": "Houthis target Riyadh’s Kingdom Tower, Saudi Arabia issues alert",
-    "tags": [
-      "Riyadh",
-      "Saudi Arabia",
-      "Kingdom Tower"
-    ],
-    "source": "CryptoBriefing",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-08T22:21:48.000Z"
   }
 ]
