@@ -1,161 +1,693 @@
 [
   {
-    "id": "7b54dddb49712dca",
-    "title": "Stanford’s David Tse says new encryption scheme could let Bitcoin enforce complex rules without soft forks",
-    "summary": "Tse says Praxis could potentially replace Bitcoin's challenge games in bridges and covenants with a single ordinary transaction.",
+    "id": "ca2a10ecd85ac8b2",
+    "slug": "bnb-chain-s-jenner-upgrade-an-attempt-to-close-the-gap-between-1-7b-transactions-and-a-lagging-price",
+    "title": "BNB Chain’s Jenner upgrade: An attempt to close the gap between 1.7B transactions and a lagging price",
+    "tags": [
+      "BNB Chain"
+    ],
+    "source": "AMBCrypto",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-09T12:00:38.000Z"
+  },
+  {
+    "id": "89c0553e71367868",
+    "title": "Broadridge Becomes First S&P 500 Company to Tokenize Its Shares",
+    "summary": "Broadridge , a global Fintech leader, today announced it has tokenized its own common stock as part of a pilot program. Eligible Broadridge associates will be able to tokenize their current holdings of Broadridge stock, and Broadridge plans to extend access to all of its registered shareholders as the program evolves.\n“As a tokenization leader, we are putting the infrastructure we’ve built for tokenized markets to work with our own shares,” said Tim Gokey, CEO of Broadridge. “Today’s announcement underscores our commitment to building the connective tissue for tokenized markets by enabling full governance and onchain voting rights for holders of tokenized equities.”\nBroadridge’s issuer-sponsored stock token was minted by Broadridge’s own transfer agency, Broadridge Corporate Issuer Solutions, LLC, which maintains the shareholder records. Broadridge’s full-service transfer agency capabilities give corporate issuers an easy path to tokenization that preserves the totality of shareholder rights and facilitates the trading of these tokenized shares on new venues as they are launched.\nThe launch builds on Broadridge's industry-leading tokenization capabilities, developed through its DLX digital asset operating system and the Distributed Ledger Repo (DLR) solution, where Broadridge tokenizes an average $397 billion in notional value of repo contracts on a daily basis. With tokenization, Broadridge is bringing the same institutional-grade infrastructure to the equity markets and to the issuers it serves.\nAs a trusted transfer agent in the United States, Broadridge maintains the official shareholder records that underpin ownership, corporate actions, and shareholder communications. This new capability extends that role onchain. Broadridge's transfer agent remains the official system of record, and every tokenized share is issued 1:1 against registered shares and continuously reconciled to the issuer's shareholder register. In an issuer-sponsored tokenization model, a corporate issuer can decide to tokenize shares of their outstanding stock or conduct an offering of tokenized shares to investors.\nNoYesInfrastructure09 Dec, 2026",
     "hasSummary": true,
-    "link": "https://www.theblock.co/news/ecosystems/2026-12-09-david-tse-bitcoin-encryption-scheme-praxis-452558",
+    "link": "https://financialit.net/news/infrastructure/broadridge-becomes-first-sp-500-company-tokenize-its-shares",
+    "source": "Financial IT",
+    "tags": [
+      "Broadridge",
+      "S&P 500"
+    ],
+    "origin": "rss",
+    "pubDate": "2026-12-09T11:55:03.000Z",
+    "fetchedAt": "2026-12-09T12:01:48.807Z",
+    "isDuplicateOf": null,
+    "content": "Broadridge has announced it is tokenizing its own common stock through a pilot program, becoming the first S&P 500 company to do so. The initiative enables eligible associates to tokenize their holdings, with plans to expand to all registered shareholders. The tokenized shares, minted by Broadridge Corporate Issuer Solutions, preserve shareholder rights and onchain voting capabilities, utilizing the company's established digital asset infrastructure.",
+    "content_ta": "Broadridge நிறுவனம் தனது பங்குகளை டோக்கனைஸ் (tokenize) செய்யும் புதிய முன்னோடி திட்டத்தை அறிவித்துள்ளது. இதன் மூலம் இந்த நடவடிக்கையை மேற்கொள்ளும் முதல் S&P 500 நிறுவனமாக Broadridge உருவெடுத்துள்ளது. Broadridge Corporate Issuer Solutions மூலம் வெளியிடப்படும் இந்த டோக்கன் பங்குகள், முதலீட்டாளர்களின் முழுமையான வாக்குரிமை மற்றும் உரிமைகளைப் பாதுகாக்கும் வகையில் வடிவமைக்கப்பட்டுள்ளன.",
+    "slug": "broadridge-becomes-first-s-p-500-company-to-tokenize-its-shares"
+  },
+  {
+    "id": "dd3b5e049a756bf7",
+    "slug": "with-u-s-rate-increase-priced-in-crypto-markets-brace-for-fed-s-2027-outlook",
+    "title": "With U.S. rate increase priced in, crypto markets brace for Fed’s 2027 outlook",
+    "tags": [
+      "Bitcoin",
+      "United States"
+    ],
+    "source": "CoinDesk",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-09T11:54:09.000Z"
+  },
+  {
+    "id": "a3f2117616402d0e",
+    "title": "Mollie Unveils Proprietary AI Foundation Model Chopper Trained on European Payment Flows",
+    "summary": "European financial services provider Mollie today took a major step in its AI strategy by unveiling its first proprietary foundation model, Chopper, developed in collaboration with NVIDIA. Trained on the vast stream of commercial transactions moving through Mollie’s European network, the model is designed to understand how commerce actually flows across the continent. Its first real-world application marks an immediate breakthrough: deployed against online payment fraud, the model caught 27% more card fraud than industry-standard systems, without increasing false declines for legitimate buyers.\nThe model solves a fundamental blind spot in modern payments. While legacy systems score transactions in isolation, like judging single, disconnected photos, Chopper monitors the \"entire movie.\" Leveraging its platform-wide training, the model evaluates live sequences of up to 512 consecutive payments at a merchant's checkout to instantly uncover organized, bot-driven attacks that move too fast and too subtly for traditional fraud filters.\nBeating botnets across digital checkouts\nPayment fraud in e-commerce has evolved beyond criminals manually testing a single stolen card. Today, automated botnets attack digital platforms and online businesses by testing hundreds of stolen card numbers in seconds using micro-transactions of £1 or £2. Evaluated individually, every transaction looks innocent. \n\"Traditional fraud systems think like a bank: they look at the cardholder and ask if that specific buyer is doing something unusual,\" said Bernardo Caldas, Director of Data at Mollie. \"We flipped that perspective entirely to the merchant's transaction stream. If an online platform suddenly receives 30 small payments from 30 different cards in two minutes, legacy tools evaluate each buyer separately and miss the attack. Chopper sees the entire stream at once. It shuts down coordinated fraud waves in milliseconds, while legitimate buyers breeze through without friction.\"\n\"Most financial models look at individual cardholders, but distributed attacks require sequence-level context,” adds Georgios Kolovos, Payments and FinTech leader for EMEA at NVIDIA. “Mollie designed a unique architecture to capture these patterns at the merchant level. By collaborating on compute and model optimization, we saw how a compact, highly efficient transformer can decisively outperform legacy systems in real-world finance.\"\nWhile many generative AI models scale to hundreds of billions of parameters, Mollie took a radically different approach showing that smart design can deliver breakthrough results:\nSized at just 6.2 million parameters, Chopper requires a tiny fraction of the compute used by modern LLMs and was pre-trained and fine-tuned in under 18 hours on an NVIDIA A100 Tensor Core GPU.\nMollie achieved a long-sought goal in applied machine learning: successfully using a sequential Transformer model to decisively outperform traditional tabular algorithms, the longstanding standard in finance, in fraud detection.\nCrucially for merchants, the 27% leap in fraud detection was achieved at the exact same false-alarm rate, ensuring conversion rates remain untouched.\nMollie is currently preparing Chopper for production deployment across its European payments infrastructure, bringing native sequence-level protection to the more than 350,000 businesses on its platform.\nNoYesPayments09 Dec, 2026",
+    "hasSummary": true,
+    "link": "https://financialit.net/news/payments/mollie-unveils-proprietary-ai-foundation-model-chopper-trained-european-payment-flows",
+    "source": "Financial IT",
+    "tags": [
+      "Mollie",
+      "NVIDIA",
+      "Europe"
+    ],
+    "origin": "rss",
+    "pubDate": "2026-12-09T11:53:01.000Z",
+    "fetchedAt": "2026-12-09T12:01:48.807Z",
+    "isDuplicateOf": null,
+    "content": "European financial services provider Mollie has unveiled its first proprietary foundation model, Chopper, developed in collaboration with NVIDIA. Trained on European payment flows, the AI model is designed to combat online payment fraud by analyzing sequences of transactions at merchant checkouts. In testing, Chopper successfully detected significantly more card fraud compared to industry-standard systems without increasing false declines, and is set for production deployment across Mollie's infrastructure.",
+    "content_ta": "ஐரோப்பிய நிதி சேவைகள் நிறுவனமான Mollie, NVIDIA நிறுவனத்துடன் இணைந்து தனது முதல் தனியுரிம ஃபவுண்டேஷன் மாடலான Chopper-ஐ அறிமுகப்படுத்தியுள்ளது. ஐரோப்பிய பணப்பரிமாற்ற ஓட்டங்களைக் கொண்டு பயிற்சி பெற்ற இந்த AI மாடல், ஆன்லைன் கட்டண மோசடிகளைத் தடுக்க உருவாக்கப்பட்டுள்ளது. சோதனைகளில், வழக்கமான முறைகளைக் காட்டிலும் மிகச் சரியாக மோசடிகளைக் கண்டறிந்துள்ள இந்த மாடல், Mollie-இன் உள்கட்டமைப்பில் விரைவில் பயன்பாட்டுக்கு வரவுள்ளது.",
+    "slug": "mollie-unveils-proprietary-ai-foundation-model-chopper-trained-on-european-payment-flows"
+  },
+  {
+    "id": "05a6b603a072c82d",
+    "title": "Fake Cloudflare outage goes viral, sends shares lower",
+    "summary": "Bitcoiners answered Cloudflare CEO Matthew Prince’s vague warning by posting fake Cloudflare breach rumors yesterday.\nThe post Fake Cloudflare outage goes viral, sends shares lower appeared first on Protos.",
+    "hasSummary": true,
+    "link": "https://protos.com/fake-cloudflare-outage-goes-viral-sends-shares-lower/",
+    "source": "Protos",
+    "tags": [
+      "Cloudflare",
+      "Bitcoin",
+      "Matthew Prince"
+    ],
+    "origin": "rss",
+    "pubDate": "2026-12-09T11:50:07.000Z",
+    "fetchedAt": "2026-12-09T12:01:48.807Z",
+    "isDuplicateOf": null,
+    "content": "A fake Cloudflare outage and breach rumor went viral after Bitcoiners reacted to a vague warning from Cloudflare CEO Matthew Prince. The unverified social media posts quickly spread online, causing Cloudflare shares to decline as investors reacted to the misinformation.",
+    "content_ta": "Cloudflare CEO Matthew Prince-ன் மங்கலான எச்சரிக்கைக்கு Bitcoiners பதிலளித்ததை அடுத்து, போலியான Cloudflare சேவைத் தடை மற்றும் தரவு மீறல் வதந்தி வைரலானது. இந்த சரிபார்க்கப்படாத சமூக ஊடகப் பதிவுகள் ஆன்லைனில் வேகமாகப் பரவியதால், தவறான தகவலால் முதலீட்டாளர்கள் பீதியடைந்து Cloudflare பங்குகள் சரிந்தன.",
+    "slug": "fake-cloudflare-outage-goes-viral-sends-shares-lower"
+  },
+  {
+    "id": "d547f82dc0af2a3c",
+    "title": "The ClearScore Group’s D•One Launches New Risk Score to Strengthen Lending Decisions and Widen Access to Credit",
+    "summary": "D•One, the ClearScore Group’s open banking business, today announced the launch of the latest generation of its Risk Score for lenders, designed to give credit providers a richer and more up-to-date view of an individual’s financial circumstances when making lending decisions.\nPowered by open banking data, the Risk Score provides lenders with an additional layer of insight alongside established credit information. Rather than relying solely on an individual’s historic management of credit, it analyses transaction data directly from their bank accounts, with their consent, to help lenders assess risk based on a broader picture of their current financial circumstances.\nThe new generation of the Risk Score introduces separate models specifically designed for credit cards and unsecured personal loans, increasing its predictive power for individual lending products by up to 12%. The new Risk Score has also resulted in a 16% increase in the number of users eligible for scoring when applying for credit cards, and an 11% growth in the same eligibility for loans.\nThe technology can play a major role in strengthening the provision of financial services in the UK - helping lenders make better-informed decisions and manage risk more effectively, while enabling them to identify creditworthy consumers who may have been overlooked by traditional approaches to credit assessment – supporting a more inclusive and effective lending system.\nTraditional credit models are heavily influenced by an individual’s previous use and repayment of credit. While this remains an important indicator of risk, it can provide an incomplete picture, particularly for people with limited credit histories or whose financial circumstances have changed significantly.\nOpen Banking provides lenders with a complementary view, reflecting how an individual manages their finances today. This can help lenders distinguish more accurately between higher and lower-risk applicants and make decisions based on a wider range of information.\nThe potential impact is particularly significant for people who are new to credit, new to the UK or rebuilding their finances following previous credit difficulties. In some cases, these consumers can struggle to access mainstream lending, even when their current financial position suggests they are capable of managing credit responsibly. In others, they may be offered credit but at an unnecessarily high price. The D•One Risk Score helps deliver fairer outcomes in both circumstances.\nTim Kelleway, Managing Director of D•One at the ClearScore Group, said:\n“Credit information has underpinned lending decisions successfully for decades, but it cannot tell the whole story about somebody’s financial life. Two people can look very similar through the lens of their credit history while having very different financial circumstances today.\n“Open Banking gives lenders a more comprehensive lens to inform decision-making. By looking, with a customer’s permission, at how someone actually manages their money, we give lenders an additional layer of intelligence to make more accurate decisions and manage risk – and we’re already seeing the difference this can make in how accurately lenders can assess risk.\n“That matters not only for lenders, but for consumers. There are many people who are perfectly capable of managing credit but can find themselves excluded because their credit history is limited or no longer reflects their current circumstances. Better data can help lenders find and serve those customers without compromising their approach to risk.”\nD•One developed the Risk Score using a dataset drawn from approximately three million accounts, built through several years of Open Banking data.\nIn just a year following the launch of the original Risk Score, 12 lenders are actively using it for credit decisioning, with several additional lenders trialling the model. Around 30 lenders are already using the ClearScore Group’s Open Banking data more broadly, including leveraging the data to develop their own decisioning models.\nThe latest launch forms part of the ClearScore Group’s wider ambition to accelerate the adoption of alternative data across lending (including in its own credit marketplace), as financial services businesses look for more accurate ways to assess individual risk, price products fairly and serve customers who may otherwise fall outside conventional lending models.\nNoYesLending09 Dec, 2026",
+    "hasSummary": true,
+    "link": "https://financialit.net/news/lending/clearscore-groups-done-launches-new-risk-score-strengthen-lending-decisions-and-widen",
+    "source": "Financial IT",
+    "tags": [
+      "ClearScore Group",
+      "D•One",
+      "UK"
+    ],
+    "origin": "rss",
+    "pubDate": "2026-12-09T11:46:45.000Z",
+    "fetchedAt": "2026-12-09T12:01:48.807Z",
+    "isDuplicateOf": null,
+    "content": "The ClearScore Group’s open banking business, D•One, has launched a new generation of its Risk Score to improve lending decisions. Powered by open banking data, the tool analyses real-time transaction data alongside traditional credit histories. The updated model introduces separate options for credit cards and unsecured personal loans, aiming to enhance predictive accuracy, reduce risk, and expand credit access for consumers who are often overlooked by conventional assessment methods.",
+    "content_ta": "ClearScore Group-ன் ஓபன் பேங்கிங் வணிகமான D•One, கடன் வழங்கும் முடிவுகளை மேம்படுத்த தனது Risk Score-ன் புதிய பதிப்பை அறிமுகப்படுத்தியுள்ளது. ஓபன் பேங்கிங் தரவால் இயக்கப்படும் இந்த கருவி, பாரம்பரிய கடன் வரலாற்றோடு சேர்த்து நேரலை பரிவர்த்தனை தரவுகளையும் பகுப்பாய்வு செய்கிறது. புதுப்பிக்கப்பட்ட இந்த மாதிரி, கிரெடிட் கார்டுகள் மற்றும் பாதுகாப்பற்ற தனிநபர் கடன்களுக்கான தனித்துவமான விருப்பங்களை அறிமுகப்படுத்துகிறது, இதன் மூலம் கணிப்புத் துல்லியத்தை மேம்படுத்துவதோடு, பாரம்பரிய மதிப்பீட்டு முறைகளால் கவனிக்கப்படாத நுகர்வோருக்கு கடன் கிடைப்பதையும் எளிதாக்குகிறது.",
+    "slug": "the-clearscore-group-s-d-one-launches-new-risk-score-to-strengthen-lending-decisions-and-widen"
+  },
+  {
+    "id": "66b229fda556866e",
+    "title": "Cyber Week Breaks Sales Records, but January’s ‘Holiday Hangover’ of Chargebacks Could Eat Into Those Gains",
+    "summary": "Holiday shoppers are spending more than ever despite inflation and economic uncertainty. According to Salesforce, consumers spent $82.7 billion online on Black Friday and $352.4 billion online worldwide during Cyber Week, breaking records for the popular holiday shopping period. However, for unprepared retailers, the financial fallout known as the “holiday hangover” may start eroding that holiday revenue starting in January, when payments for orders they’ve already fulfilled can be clawed back via chargebacks.\nChargebacks911, a global leader in dispute resolution and chargeback management, warns that for merchants on thin margins, a wave of transaction disputes in the new year can wipe out a large share of holiday profit as lost sales, fees and the cost of fighting claims pile up.\n“The sale you celebrate in November can become the loss you’re still paying for in March,” said Monica Eaton, founder and CEO of Chargebacks911. “By the time a chargeback lands, you’ve already paid to win the customer, ship the order and handle the sale. This unnecessary loss of revenue is killing merchants.”\nGlobal online spending rose 4.7% year over year over the seven days through Cyber Monday, Salesforce reported. In the U.S., Adobe Analytics tracked a record $48.6 billion in online spending from Thanksgiving through Cyber Monday, up 9.9%. Black Friday reached $13.1 billion, up 11.1%, and Cyber Monday set a record at $15.6 billion, up 9.5%. In the U.K., online spending from Black Friday through Cyber Monday hit a record £4.12 billion, up 8.6%, according to Adobe figures reported by Retail Gazette.\nWithin these record-breaking sales figures lies post-transaction threats that could cost merchants more than the sale itself. For honest transactions, every additional order creates another chance for a late delivery, a confusing billing descriptor or a refund request to end up with a bank. For cases of criminal fraud, merchants walk a tightrope of too lenient fraud filters, which result in unauthorized charges disputed by the actual cardholder, and too strict of fraud filters, which cause false declines. And with the exponential rise of friendly fraud, some consumers are making purchases with the full intention of disputing the transaction after they receive their product.\nWhether it’s merchant error, chargeback misuse, criminal fraud or outright friendly fraud, the threat is the same: customers will resort to filing a chargeback with their issuing bank to resolve any issue instantly—and they have months after the transaction to do so.\nChargebacks911 calls this post-holiday wave of disputes the “holiday hangover.” Disputes can surface well into the first quarter as customers review statements and follow up on orders or refunds. For many dispute types, Visa’s dispute rules allow up to 120 days from transaction processing or another applicable date, such as when goods were expected to arrive. That makes December the time to clear customer service backlogs, set up alerts and gather evidence while those orders are still fresh.\n“The financial hit to retailers gets far less attention than the sales records or fraud blocked at checkout,” added Eaton. “Consider a retailer with $1 million in holiday sales and an 8% profit margin before chargeback losses. If 3% of sales are charged back and none of that revenue is recovered, the retailer loses $30,000. Add $10,000 in incremental dispute fees and handling costs, and profit falls from $80,000 to $40,000. Many merchants can’t sustain that type of loss.”\nThe broader burden of chargeback misuse and friendly fraud is substantial. A 2026 LexisNexis Risk Solutions study found that every $1 in direct fraud loss costs U.S. retail and eCommerce businesses $5.13 in total. This rings true for chargebacks stemming from misuse or abuse. Additionally, Mastercard estimates that each chargeback costs merchants an average of $128 in third-party fees and internal costs—not including the refunded transaction, lost product and risk of higher processing fees if enough chargebacks occur.\nProtecting that margin starts with finding out why customers dispute their purchases, and according to Chargebacks911, those answers lie in the transaction data. For example, Chargebacks911’s Unified Dispute Management System (UDMS) analyzes transaction and dispute data together so merchants can compare cases against delivery records, support conversations and refunds. A spike in unrecognized transactions can point to a confusing billing descriptor, while repeated non-delivery claims tied to one carrier can flag a fulfillment problem.\nConnecting payment, customer service, fulfillment and dispute data can also help merchants identify recurring patterns of abuse, act on early dispute alerts and retain the evidence needed to challenge illegitimate claims. The objective is not to introduce more friction for genuine customers, but to distinguish between those who need help and those exploiting the system.\nHowever, even after those problems are addressed, merchants can still face friendly fraud, which occurs when customers dispute legitimate purchases. Deliberately claiming a purchase was unauthorized is chargeback fraud. Chargeback misuse also includes honest mistakes, such as disputing a charge because the business name on the statement looks unfamiliar.\nMerchants and issuers surveyed by Mastercard and Javelin Strategy & Research attributed about one in five disputes in 2025 to first-party fraud. In Chargebacks911’s 2026 Chargeback Field Report, respondents who could provide an estimate attributed an average of 43.8% of their chargebacks to friendly fraud. The report also found that 74.4% of surveyed merchants said friendly fraud was a moderate or significant concern, and 83.4% of surveyed enterprise merchants said it had increased over the past three years. An invalid chargeback can erase the profit on a legitimate sale and tie up staff time even when the merchant ultimately recovers the payment.\nWhat merchants can do today\nClear the holiday backlog. Review delayed orders and open refund requests. Notify customers before promised delivery dates slip and confirm when refunds have been issued.\nMake purchases easy to recognize. Use a recognizable billing descriptor, send itemized receipts and make return policies and customer support easy to find.\nTurn on early dispute alerts and assign an owner. Check alerts daily and act within the response window. Explain a charge or issue a refund when appropriate and check whether a refund has already been processed.\nSave evidence now and challenge invalid chargebacks promptly. Keep receipts, delivery or usage records, purchase and refund history, and customer communications. Use a dispute management platform to assemble compelling evidence that addresses the specific claim and submit it by the deadline.\nTrack what actually comes back. Monitor dispute reasons, alert outcomes and the revenue ultimately recovered. Use the findings to fix recurring issues before the next sales peak.\n\"Stopping criminal fraud at checkout does not eliminate the risk of a genuine purchase being disputed weeks later,” said Eaton. “The information that could prevent a dispute in January often already exists in December, in a delivery notification, a customer service conversation or a refund request. The challenge is acting on it before the customer goes to their bank.”\nFor merchants processing large volumes of holiday orders, tracking chargebacks across card networks and fraud prevention systems can quickly overwhelm an in-house team. According to Chargebacks911, a centralized platform gives merchants one place to monitor disputes, act on early alerts before they become chargebacks and assemble compelling evidence to challenge invalid claims.\nChargebacks911 helped pioneer chargeback management and combines current AI capabilities with 15 years of hands-on dispute expertise. To build a strategy tailored to your industry, customers and products or services, visit chargebacks911.com or email info@chargebacks911.com.\nNoYesPayments09 Dec, 2026",
+    "hasSummary": true,
+    "link": "https://financialit.net/news/payments/cyber-week-breaks-sales-records-januarys-holiday-hangover-chargebacks-could-eat-those",
+    "source": "Financial IT",
+    "tags": [
+      "Salesforce",
+      "Adobe Analytics",
+      "Retail Gazette",
+      "Chargebacks911",
+      "LexisNexis Risk Solutions",
+      "Mastercard",
+      "Visa"
+    ],
+    "origin": "rss",
+    "pubDate": "2026-12-09T11:44:28.000Z",
+    "fetchedAt": "2026-12-09T12:01:48.807Z",
+    "isDuplicateOf": null,
+    "content": "Cyber Week generated record online sales globally, but merchants face a potential wave of chargebacks and transaction disputes in January. Experts warn that post-holiday chargeback misuse, friendly fraud, and shipping issues can erode profit margins if retailers fail to manage customer service backlogs, monitor dispute alerts, and preserve transaction evidence early.",
+    "content_ta": "Cyber Week-ல் உலகளவில் ஆன்லைன் விற்பனை சாதனைகளைப் படைத்தாலும், வர்த்தகர்கள் ஜனவரியில் 'chargebacks' மற்றும் பரிவர்த்தனை சர்ச்சைகளின் அலைகளை எதிர்கொள்ளக்கூடும். சில்லறை விற்பனையாளர்கள் வாடிக்கையாளர் சேவை சிக்கல்களைத் தீர்க்கத் தவறினால், இது லாபத்தைப் பாதிக்கும் என்று நிபுணர்கள் எச்சரிக்கின்றனர்.",
+    "slug": "cyber-week-breaks-sales-records-but-january-s-holiday-hangover-of-chargebacks-could-eat-into-those"
+  },
+  {
+    "id": "c10fbb31e5289592",
+    "slug": "spacex-stock-price-prediction-three-scenarios-for-spcx-in-2027",
+    "title": "SpaceX Stock Price Prediction: Three Scenarios for SPCX in 2027",
+    "tags": [
+      "SpaceX",
+      "Tesla"
+    ],
+    "source": "Coinpedia",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-09T11:44:24.000Z"
+  },
+  {
+    "id": "a9fb7cf966197d3f",
+    "slug": "google-quantum-ai-reportedly-announces-first-commercial-on-premises-quantum-deal-with-mit",
+    "title": "Google Quantum AI reportedly announces first commercial on-premises quantum deal with MIT",
+    "tags": [
+      "Google Quantum AI",
+      "MIT"
+    ],
+    "source": "CryptoBriefing",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-09T11:40:08.000Z"
+  },
+  {
+    "id": "2354c927c13a200f",
+    "title": "Abu Dhabi’s Mbank Selects Temenos SaaS to Accelerate Digital Banking Growth",
+    "summary": "Swiss fintech Amnis has officially launched in Germany. Its platform gives mid-sized businesses with international operations access to multi-currency accounts with local IBANs, international payments, currency management, ERP and accounting integrations, and corporate cards. Amnis aims to bridge the gap between basic digital business accounts and the full range of transaction banking services offered by major banks. More than 5,000 companies across Europe already use the platform, handling over €5 billion in transactions a year. To coincide with its launch in Germany, Amnis is integrating third-party AI assistants, taking its first step towards AI-assisted treasury.\nMany mid-sized businesses still rely on their main bank for their international operations. Based on calculations across several industries, Amnis estimates that exchange rate markups and fees for international payments and currency conversions can add up to five-figure annual costs. Opening local business accounts abroad can also be cumbersome and, in some countries, requires a local legal entity. When accounts, financial data and currency positions are spread across different banks and systems, it becomes harder to see how much cash is available and manage it effectively.\n“Financial infrastructure can hold back growth for many mid-sized businesses. High costs and complex processes can make it difficult to operate profitably abroad. Major banks overlook mid-sized businesses when it comes to international payments, while neobanks tend to focus on very small businesses. We give mid-sized companies access to financial tools that have typically been reserved for large corporations. Germany is our most important market in Europe for this offering.” - Michael Wüst, co-founder and CEO of Amnis, who previously led treasury at the Würth Group\nGermany: a strategic growth market with customers gained ahead of launch\nGermany is the next market Amnis is actively targeting, following Switzerland, Austria, Czechia and the Netherlands. The company serves customers in more than 30 European countries. In Germany, too, organic demand brought in customers ahead of the official launch. Amnis is now building out its sales and customer support operations and pursuing strategic partnerships.\n“Germany has around 50,000 mid-sized businesses with international operations and 50 to 1,000 employees. We’ve already won customers here without actively selling into the market, which shows how strong the demand is.” - Julia Lilliehöök, Chief Marketing Officer, who joined Amnis in the summer and brings extensive leadership experience in the German fintech sector, including from roles at Klarna, Pleo and Kontist.\nAmnis’s customer base has more than quadrupled since 2022. Over the same period, increased use of the platform drove a 23-fold rise in monthly transactions to more than 65,000 transactions per month.\nMCP integration is a first step towards AI-assisted treasury\nAs part of its German launch, Amnis is opening its platform to AI assistants used by customers such as ChatGPT and Claude. Via the new Amnis MCP server, finance teams can already go beyond retrieving and analysing financial data to initiate operational workflows. They can request currency conversions and new cards, prepare expense reports and draft payments using invoices retrieved through the interface. Actions prepared this way are subject to approval before they are carried out. Amnis keeps an audit log for the integration.\nOne platform for accounts, payments and treasury across markets\nBusinesses can open multi-currency accounts with Amnis and hold more than 20 currencies under a single IBAN. They can also open local accounts with Amnis in key markets such as the UK, the US and Canada and use local payment networks. Businesses can convert currencies at wholesale rates and earn interest on their balances. Fee-free multi-currency debit cards let users spend directly from the relevant currency balance and come with spending limits and expense management tools. Businesses can sync account transactions and receipts with widely used ERP and accounting systems, including DATEV, SAP, Odoo and NetSuite.\nFinance teams can see their cash balances across currencies in real time. They can use funds received in a foreign currency to make payments in that same currency, avoiding conversion fees. They can also automate conversions at specified target rates, as well as recurring conversions and payments. The platform supports these treasury workflows even for businesses with complex corporate structures and multiple subsidiaries.\nIn-house technology and payment infrastructure ​\nThrough its subsidiary Amnis Europe AG, Amnis has held a payment institution licence from Liechtenstein’s Financial Market Authority (FMA) since 2021. The licence covers the entire European Economic Area. Amnis has developed a unified global technology stack that includes its own core banking system and a common data model. The model gives data from payments, spend management and bookkeeping a consistent structure, providing the foundation for AI-assisted workflows. Amnis’s infrastructure also includes direct connections to national payment systems and partnerships with banks and payment service providers that give Amnis access to local payment systems in additional markets.\nNoYesBanking09 Dec, 2026",
+    "hasSummary": true,
+    "link": "https://financialit.net/news/banking/abu-dhabis-mbank-selects-temenos-saas-accelerate-digital-banking-growth",
+    "source": "Financial IT",
+    "tags": [
+      "Amnis",
+      "Germany",
+      "Switzerland"
+    ],
+    "origin": "rss",
+    "pubDate": "2026-12-09T11:38:20.000Z",
+    "fetchedAt": "2026-12-09T12:01:48.807Z",
+    "isDuplicateOf": null,
+    "content": "Swiss fintech Amnis has officially launched its platform in Germany, aiming to provide mid-sized businesses with international operations access to multi-currency accounts, international payments, and AI-assisted treasury tools. The platform features local IBANs, corporate cards, and ERP integrations. Amnis serves customers across more than 30 European countries, helping companies reduce foreign exchange costs and streamline global cash management.",
+    "content_ta": "சுவிஸ் fintech நிறுவனமான Amnis தனது சேவையை ஜெர்மனியில் அதிகாரப்பூர்வமாகத் தொடங்கியுள்ளது. இது நடுத்தர வணிக நிறுவனங்களுக்கு பன்முக நாணயக் கணக்குகள், சர்வதேசப் பணம் செலுத்துதல் மற்றும் AI அடிப்படையிலான கருவிகளை வழங்குகிறது. இப்பளாட்ஃபார்ம் மூலமாக நிறுவனங்கள் வெளிநாடுகளில் உள்ள கணக்குகளை எளிதாக நிர்வகிக்கலாம் மற்றும் கட்டணங்களைக் குறைக்கலாம்.",
+    "slug": "abu-dhabi-s-mbank-selects-temenos-saas-to-accelerate-digital-banking-growth"
+  },
+  {
+    "id": "7811c774ad922da0",
+    "slug": "bitcoin-falls-below-its-cvdd-level-a-signal-glassnode-links-to-past-cycle-lows",
+    "title": "Bitcoin falls below its CVDD level, a signal Glassnode links to past cycle lows",
+    "tags": [
+      "Bitcoin",
+      "Glassnode"
+    ],
+    "source": "CryptoBriefing",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-09T11:32:19.000Z"
+  },
+  {
+    "id": "b09e896d7ca451a8",
+    "slug": "xrp-is-on-the-verge-of-making-history-for-all-the-wrong-reasons",
+    "title": "XRP Is on the Verge of Making History for All the Wrong Reasons",
+    "tags": [
+      "XRP"
+    ],
+    "source": "CryptoPotato",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-09T11:31:02.000Z"
+  },
+  {
+    "id": "380c93a1cd70926e",
+    "slug": "bitcoin-institutions-unlikely-to-lead-quantum-related-coin-freeze-says-privacy-expert",
+    "title": "Bitcoin institutions unlikely to lead quantum-related coin freeze, says privacy expert",
+    "tags": [
+      "Bitcoin",
+      "Nicholas Gregory"
+    ],
+    "source": "CoinDesk",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-09T11:09:22.000Z"
+  },
+  {
+    "id": "4e72836ba992cd5d",
+    "slug": "broadridge-tokenizes-its-own-shares-claiming-s-p-500-first",
+    "title": "Broadridge tokenizes its own shares, claiming S&P 500 first",
+    "tags": [
+      "Broadridge",
+      "S&P 500"
+    ],
     "source": "The Block",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-09T11:01:37.000Z"
+  },
+  {
+    "id": "c85a70a774285720",
+    "slug": "coinbase-2027-cleanup-list-five-crypto-assets-facing-early-delisting",
+    "title": "Coinbase 2027 Cleanup List: Five Crypto Assets Facing Early Delisting",
+    "tags": [
+      "Coinbase"
+    ],
+    "source": "U.Today",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-09T10:55:21.000Z"
+  },
+  {
+    "id": "a4580d8805ba5f41",
+    "title": "Latin America and the Caribbean Home to Six of the World's 15 Fastest-Growing AI Builder Markets, Visa Research Finds",
+    "summary": "AI is not only reshaping how the economy works — it is giving rise to a new class of entrepreneurs. Visa today published a new report, drawn from its global payments data, identifying “AI Builders,” an emerging generation of small business entrepreneurs using AI not just to experiment, but potentially also to build and run businesses.\nAI Builders are expanding rapidly. Visa’s analysis identifies more than 1.2 million cards globally to-date, and since February 2026, the pace of new AI Builders has accelerated, with more than 100,000 now emerging each month. Latin America and the Caribbean is at the forefront of this growth, as it is home to six of the world's 15 fastest-growing AI Builder markets out of 74 analyzed. Puerto Rico ranks first globally, followed by Colombia (#3), Argentina (#4), Dominican Republic (#9), Panama (#12), and Brazil (#13).\n\"AI is changing the path to entrepreneurship. Today, a business can be built out of an idea, a card and AI, with lower barriers to entry than ever before,\" said Andres Vives, Head of Products and Solutions for Visa Latin America and the Caribbean. \"The time between imagination and execution is collapsing, unleashing human creativity and creating new possibilities. AI Builders may be one of the most important emerging economic stories today, and I'm proud to see our region at the forefront of this shift. Those who understand and serve these entrepreneurs early may find new opportunities for growth today and in the future.\"\nVisa defines AI Builders as consumer or small business cardholders who spend US$200 or more per month on AI tools for at least three months and show spending on business-related services, such as domain hosting, digital advertising, courier services or other tools associated with commercial activity.\nAI Builders are growing quickly and spending differently\nVisa’s research found that while AI Builders represent less than 2% of AI users in Visa data, they account for more than a quarter of total AI-tool spend. From October 2025 to October 2026, AI-tool spend per active card among AI Builders increased 41%, compared with 26% among other AI users.\nThe research also found that AI Builders aren’t a single type of entrepreneur. Four distinct groups emerge from their spending patterns:\nMoonlight Builders (47%): the largest group, combining business-related spending with everyday personal spending like groceries and streaming subscriptions.\nTech Builders (29%): their spending resembles a small technology operation, with cloud hosting, software subscriptions, and freelance invoices.\nLocal Builders (16%): a group whose spending is anchored in the physical world with categories like construction supplies and appliances.\nMobile Builders (8%): whose work travels with them, reflected in top spend categories like airfare and lodging.\n“One of the advantages of our data is that we can see new patterns begin to emerge early,” said Lisa Ellis, global head of strategy at Visa. “By following AI Builders over time, we can better understand how they’re building, what they need along the way and how we can help enable the next generation of businesses.”\nAI Builders Acceleration Around the World1\n\n\n\n\n\n\n\nRank\nMarket\n1\nPuerto Rico\n2\nEgypt\n3\nColombia\n4\nArgentina\n5\nHungary\n6\nJordan\n7\nSerbia\n8\nUkraine\n9\nDominican Republic\n10\nCentral Asian Republics**\n11\nSlovakia\n12\nPanama\n13\nBrazil\n14\nPortugal\n15\nIndia\n** Central Asian Republics is shown as one group: Kazakhstan, Kyrgyzstan, Tajikistan, Turkmenistan and Uzbekistan\n\n\n\n\n\nNoYesArtificial Intelligence09 Dec, 2026",
+    "hasSummary": true,
+    "link": "https://financialit.net/news/artificial-intelligence/latin-america-and-caribbean-home-six-worlds-15-fastest-growing-ai",
+    "source": "Financial IT",
+    "tags": [
+      "Visa",
+      "Latin America",
+      "Puerto Rico",
+      "Colombia",
+      "Argentina",
+      "Brazil"
+    ],
+    "origin": "rss",
+    "pubDate": "2026-12-09T10:43:42.000Z",
+    "fetchedAt": "2026-12-09T12:01:48.807Z",
+    "isDuplicateOf": null,
+    "content": "A new Visa report reveals that Latin America and the Caribbean hosts six of the world's 15 fastest-growing AI Builder markets. The study identifies an emerging generation of small business entrepreneurs utilizing AI tools to build and run businesses. Puerto Rico ranks first globally, with countries like Colombia, Argentina, and Brazil also featuring prominently among regions experiencing rapid growth in AI-driven entrepreneurship.",
+    "content_ta": "Latin America மற்றும் the Caribbean பகுதியில் உள்ள ஆறு நாடுகள் உலகின் வேகமாக வளர்ந்து வரும் AI Builder சந்தைகளில் இடம் பெற்றுள்ளதாக Visa-வின் புதிய அறிக்கை வெளிப்படுத்தியுள்ளது. வணிகங்களை உருவாக்கவும் நடத்தவும் AI கருவிகளைப் பயன்படுத்தும் சிறு வணிக தொழில்முனைவோரின் புதிய தலைமையை இந்த ஆய்வு அடையாளம் கண்டுள்ளது. இதில் Puerto Rico உலகளவில் முதலிடத்தில் உள்ளதுடன், Colombia, Argentina மற்றும் Brazil போன்ற நாடுகளும் இந்த வளர்ச்சியில் முக்கிய இடத்தைப் பிடித்துள்ளன.",
+    "slug": "latin-america-and-the-caribbean-home-to-six-of-the-world-s-15-fastest-growing-ai-builder-markets"
+  },
+  {
+    "id": "4c0ab2c085555b90",
+    "title": "Intuit and Anthropic Announce QuickBooks in Claude: Frontier AI Meets the Trusted Financial Platform Behind Millions of Businesses",
+    "summary": "Intuit Inc., the global financial technology platform that makes TurboTax, Credit Karma, QuickBooks, Mailchimp, Intuit Enterprise Suite, and Intuit Accountant Suite, today announced an expanded partnership with Anthropic (Nasdaq: ANT), the frontier AI company behind Claude, to launch QuickBooks and Intuit Accountant Suite in Claude. The expanded partnership provides a new way for businesses to discover and use QuickBooks from within Claude, creating opportunities to reach millions of new Intuit customers and unlock even greater value for Intuit’s existing customers by bringing the company’s trusted data, financial expertise, and AI capabilities directly into Claude.\nStarting today, all U.S. Claude users can discover and securely connect to QuickBooks and Intuit Accountant Suite plugins, putting the power and intelligence of Intuit in the hands of business owners and accountants wherever they choose to work. With QuickBooks in Claude, business owners can engage with their full business and get the complete view they need to run and grow. They can ask Claude to categorize transactions, reconcile accounts, manage bills, and get paid, always in full control because every change is approved before it is recorded. Intuit Accountant Suite in Claude lets accountants manage all of their clients in one place, applying their firm’s own standards of practice, which frees up their time for more strategic advisory work that helps their clients grow. This marks a significant milestone in the evolution of AI-powered financial experiences because this is the first time Intuit has made it possible for its customers to work directly in their general ledger, the master record of their financial transactions, through an AI partner.\nEngineers from Intuit’s AI Acceleration team and Anthropic's Applied AI team worked together to build the experience that brings Intuit Intelligence to Claude, giving customers access to Intuit's financial expertise, data, and AI capabilities. Now, QuickBooks and Intuit Accountant Suite work as robust applications that deliver an Intuit-branded experience directly within the Claude conversation, with the interactive screens, financial logic, and controls customers already know and trust. Business owners and accountants can describe the work they need in plain language, take action themselves or have it done on their behalf, then review and approve the results. This innovation is particularly significant given the high-stakes nature of financial work, where accuracy, trust, and audit readiness are paramount, and where seemingly simple actions, from sending an invoice to moving money, require sophisticated financial logic, controls, and underlying infrastructure.\nSmall businesses employ nearly 46% of private sector workers in the U.S., but few have the finance teams that large companies rely on. Yet, access to financial expertise matters: businesses supported by a qualified accountant are 73%¹ more likely to report being in good financial health than those without that support.\n“Helping businesses thrive means meeting them where they are,” said Alex Balazs, chief technology officer of Intuit. “Just as the move from web browsers to apps changed how people use products, Claude is becoming a new place where businesses get work done. With Anthropic, we built QuickBooks and Intuit Accountant Suite natively for it, not as simple connectors, but as the applications themselves, with the domain expertise, accuracy, controls, and approvals customers rely on. Together, we have created a new industry standard for how applications will work in an LLM, and it frees businesses to focus on what they love by taking care of the work they need to get done.”\n“Small businesses represent a person’s bet on themselves, often creating someone’s first job and yet another person’s second chance. They face many of the same challenges as big companies, with far fewer people and resources. We build Claude to take on complex work in the software they already use, while keeping people in charge of the decisions. Intuit brings decades of financial expertise and a product that millions of businesses know and trust. With QuickBooks in Claude, a five-person shop can put the same frontier AI to work as the world’s largest companies,” said Rahul Patil, chief technology officer of Anthropic.\nNoYesArtificial Intelligence09 Dec, 2026",
+    "hasSummary": true,
+    "link": "https://financialit.net/news/artificial-intelligence/intuit-and-anthropic-announce-quickbooks-claude-frontier-ai-meets",
+    "source": "Financial IT",
+    "tags": [
+      "Intuit",
+      "Anthropic",
+      "QuickBooks",
+      "Claude"
+    ],
+    "origin": "rss",
+    "pubDate": "2026-12-09T10:41:20.000Z",
+    "fetchedAt": "2026-12-09T12:01:48.807Z",
+    "isDuplicateOf": null,
+    "content": "Intuit and Anthropic have announced an expanded partnership to launch QuickBooks and Intuit Accountant Suite directly within the Claude AI platform. The integration allows U.S. business owners and accountants to securely connect their financial data to Claude, enabling users to manage transactions, reconcile accounts, and handle bills using natural language while retaining full control and approval over all actions.",
+    "content_ta": "Intuit மற்றும் Anthropic நிறுவனங்கள் Claude AI தளத்திற்குள் QuickBooks மற்றும் Intuit Accountant Suite-ஐ கொண்டுவர ஒரு விரிவுபடுத்தப்பட்ட கூட்டுறவை அறிவித்துள்ளன. இந்த ஒருங்கிணைப்பு அமெரிக்க வணிக உரிமையாளர்கள் மற்றும் கணக்களர்களை தங்கள் நிதி தரவுகளை Claude உடன் பாதுகாப்பாக இணைக்க அனுமதிக்கிறது, இதன் மூலம் பயனர்கள் பரிவர்த்தனைகளை நிர்வகிக்கலாம் மற்றும் கணக்குகளை சரிபார்க்கலாம்.",
+    "slug": "intuit-and-anthropic-announce-quickbooks-in-claude-frontier-ai-meets-the-trusted-financial-platform"
+  },
+  {
+    "id": "789eb094febca715",
+    "title": "Pliant Expands U.S. Travel Payments Capabilities Through Integration With Sabre Payments",
+    "summary": "Pliant, a fintech specializing in B2B payment solutions, today announced an expansion of its partnership with Sabre, a leading global travel technology company, to support virtual card payments for travel companies in the United States through Sabre Mosaic® Payments.\nThrough this integration, Sabre Payments customers in the U.S. will be able to access Pliant’s virtual card capabilities to pay airlines, hotels, and other travel suppliers in a secure and efficient way while improving spend control and reconciliation.\nTravel agencies and travel management companies often rely on virtual card solutions to securely pay suppliers while maintaining visibility and control over travel spend. Through Pliant’s platform, Sabre-connected partners can issue virtual cards with customizable limits, real-time spend controls, and integrated reporting capabilities designed specifically for travel-related transactions.\n“Travel companies operate in a highly dynamic environment where payments must be fast, secure, and easy to reconcile,” said Malte Rau, CEO and co-founder of Pliant. “Expanding our work with Sabre into the U.S. allows us to bring our payments infrastructure to a broader network of travel sellers and support the operational complexity that agencies and travel platforms face every day.”\n“Travel sellers today need payment solutions that are both flexible and easy to integrate into their existing workflows,” said Daniele Caneschi, global director of agency payments at Sabre. “By working with Pliant, we are expanding the capabilities available through Sabre Payments in the U.S. and giving agencies and travel providers more choice in how they manage and optimize supplier payments.”\nThe expanded integration reflects growing demand among U.S.-based travel companies for modern, flexible payment solutions that can support complex booking and supplier payment workflows.\nPliant’s platform enables travel businesses to quickly issue virtual cards, manage spend across multiple entities and jurisdictions, and integrate payment workflows into their broader financial operations. The company’s flexible credit and debit capabilities, combined with customizable limits and rapid onboarding, provide travel companies with a payments solution designed to support both growth and operational control.\nNoYesPayments09 Dec, 2026",
+    "hasSummary": true,
+    "link": "https://financialit.net/news/payments/pliant-expands-us-travel-payments-capabilities-through-integration-sabre-payments",
+    "source": "Financial IT",
+    "tags": [
+      "Pliant",
+      "Sabre",
+      "United States"
+    ],
+    "origin": "rss",
+    "pubDate": "2026-12-09T10:37:38.000Z",
+    "fetchedAt": "2026-12-09T12:01:48.807Z",
+    "isDuplicateOf": null,
+    "content": "Pliant has expanded its partnership with Sabre to integrate virtual card payment capabilities for travel companies in the United States through Sabre Mosaic Payments. This integration enables U.S. customers to securely pay airlines, hotels, and suppliers while improving spend control and reconciliation. The collaboration addresses the growing demand among travel agencies for flexible and modern payment solutions that streamline complex booking workflows.",
+    "content_ta": "Pliant நிறுவனம் Sabre நிறுவனத்துடனான தனது கூட்டாண்மையை விரிவுபடுத்தியுள்ளது. Sabre Mosaic Payments மூலம் அமெரிக்காவில் உள்ள பயண நிறுவனங்களுக்கு வெர்ச்சுவல் கார்டு கட்டண சேவைகளை வழங்க இந்த ஒருங்கிணைப்பு உதவுகிறது. இதன் மூலம் விமான நிறுவனங்கள், ஹோட்டல்கள் மற்றும் சப்ளையர்களுக்கு பாதுகாப்பாக பணம் செலுத்தவும், செலவினக் கட்டுப்பாடுகளை மேம்படுத்தவும் முடியும்.",
+    "slug": "pliant-expands-u-s-travel-payments-capabilities-through-integration-with-sabre-payments"
+  },
+  {
+    "id": "b5bbf3d06d8713c8",
+    "slug": "nvidia-s-credit-default-swaps-up-over-290-this-year-while-s-p-weighs-aa-rating-cut",
+    "title": "Nvidia’s credit default swaps up over 290% this year while S&P weighs AA rating cut",
+    "tags": [
+      "Nvidia",
+      "S&P"
+    ],
+    "source": "CryptoBriefing",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-09T10:31:03.000Z"
+  },
+  {
+    "id": "2def98eb7e7e3fa4",
+    "title": "Asia Pacific Poised for Resilient Growth, but Gains Remain Uneven: Mastercard Economics Institute 2027 Outlook",
+    "summary": "The Mastercard Economics Institute (MEI) today released its annual economic outlook for 2027, revealing that most markets in Asia Pacific are expected to outgrow the global average of 3.5% amid global energy and trade shocks, with Vietnam and India in the lead. AI-related investment and technology exports will contribute to regional growth, but benefits are expected to vary considerably across economies and households, as living costs constrain spending and investment gains time to translate into jobs and wages.\n \nThree forces are shaping the region's outlook: AI investment and adoption, more selective consumer spending, and energy costs that are squeezing household budgets. Their impact differs across markets, creating a gap between headline economic growth and the demand businesses see on the ground.\n \nTechnology investment is lifting growth prospects in economies including Taiwan, Malaysia and Singapore, while Mastercard's aggregated and anonymized transaction data point to growing AI use among smaller businesses. At the same time, consumers are making sharper trade-offs: affluent households are supporting discretionary categories in some markets, while higher fuel costs are taking a greater share of spending among less affluent households.\n \n\n\"Asia Pacific enters 2027 with strong momentum, supported by AI investment and technology exports. But the headline numbers don’t tell the full story,\" said David Mann, chief economist, Asia Pacific, Mastercard. \"Growth is playing out differently across markets and households. Some consumers are benefiting from stronger incomes, while others remain under pressure from living costs. For businesses, understanding those differences will be essential to identifying where demand is growing and where spending is becoming more selective.\"\n \nEconomic themes in 2027\n \nAI investment powers growth, but benefits take time to reach households\n \nAI is supporting growth through two channels: investment in technology infrastructure and exports, and wider adoption by businesses. In Taiwan, technology-related investment and exports helped drive a strong 2026; MEI forecasts GDP growth of 5.0% in 2027 as the benefits begin to reach employment, wages and spending.\n \nMalaysia and Singapore are also positioned to benefit from the technology cycle, although investment-intensive growth can take longer to lift household incomes.\n \nAdoption is broadening among smaller businesses: in Australia, 10.6% of small-business cards were used for AI-related transactions in September 2026, up from 3.5% in January 2025. Relatively modest spending per card suggests many businesses remain in the experimentation stage.\n \nConsumers become more selective as spending patterns diverge\n \nRegional growth is not translating into uniform consumer demand. In the Chinese Mainland, shoppers are economizing on everyday purchases while continuing to prioritize travel, wellness, and products with clear lifestyle value. In Australia and Hong Kong, affluent households are supporting premium travel, dining, and other discretionary categories even as everyday spending remains constrained.\n \nJapan offers a different trajectory, with wage gains expected to gradually restore purchasing power. In Indonesia, MEI forecasts growth of 5.3%, supported by domestic demand, although a stronger recovery in discretionary spending will depend on the creation of better-paid jobs.\n \nEnergy pressures weigh unevenly on households\n \nHigher fuel bills leave less room for discretionary purchases, particularly among less affluent households. \n \nIn Singapore, the share of spending at gas stations among non-affluent consumers rose by 0.51 percentage points between March and September 2026 compared to the year before, versus 0.10 percentage points for affluent consumers. The impact has been more muted in Malaysia, where certain fuel prices are capped. \n \nGovernments and central banks have differing room to respond, with currency pressures and global yields constraining monetary-policy flexibility in parts of Southeast Asia.\n \n\n\"For businesses, the challenge in 2027 will be to distinguish broad economic momentum from the spending opportunities that are actually emerging,\" said Mann. \"AI is creating new areas of investment and adoption, but household budgets are still shaped by income and essential costs. More granular insight into consumers, categories and markets can help businesses make better decisions about where to invest and how to respond.\"\n \nSub-regional outlook for 2027\n \n\n\nGreater China: MEI forecasts real GDP growth of 4.5% in the Chinese Mainland, 3.2% in Hong Kong, and 5.0% in Taiwan, with three distinct consumer cycles: selective in the Chinese Mainland, affluent-led in Hong Kong, and broadening in Taiwan.\nASEAN-5: Growth of 5.3% in Indonesia, 5.0% in Malaysia, 4.5% in both Singapore and the Philippines, and 2.3% in Thailand, led by investment and technology exports, with inflation expected to ease.\nJapan: Growth of 1.0%, with a wage-led recovery supporting a more domestically driven growth model.\nSouth Asia: Growth of 7.2% in India, 3.8% in Sri Lanka, and 3.3% in Bangladesh. India's outlook is underpinned by digitalization, investment towards global capability centers supporting inbound corporate travel, and rising affluence, while remittances continue to support household consumption in Bangladesh.\nAustralia and New Zealand: Growth of 2.3% and 1.7%, respectively, with a widening gap between everyday and affluent households due to energy-driven inflation and higher interest rates through mid-2027.\nThe Economic Outlook 2027 covers 62 economies worldwide, including 16 in Asia Pacific: Australia, Bangladesh, Chinese Mainland, Hong Kong, India, Indonesia, Japan, Malaysia, New Zealand, the Philippines, Singapore, South Korea, Sri Lanka, Taiwan, Thailand and Vietnam. It draws on a range of public sources, Mastercard's aggregated and anonymized transaction data, and MEI's proprietary models of economic activity. Additional reports and insights from MEI can be found here. \nNoYesInfrastructure09 Dec, 2026",
+    "hasSummary": true,
+    "link": "https://financialit.net/news/infrastructure/asia-pacific-poised-resilient-growth-gains-remain-uneven-mastercard-economics",
+    "source": "Financial IT",
+    "tags": [
+      "Mastercard Economics Institute",
+      "Vietnam",
+      "India",
+      "Asia Pacific",
+      "Taiwan",
+      "Malaysia",
+      "Singapore"
+    ],
+    "origin": "rss",
+    "pubDate": "2026-12-09T10:30:39.000Z",
+    "fetchedAt": "2026-12-09T12:01:48.807Z",
+    "isDuplicateOf": null,
+    "content": "The Mastercard Economics Institute released its 2027 outlook, revealing that Asia Pacific is poised for resilient growth, led by Vietnam and India. While AI investments and technology exports drive regional momentum, gains remain uneven due to rising energy costs and living pressures affecting household budgets. Different markets face varying consumer trends, requiring businesses to adapt their strategies to localized economic conditions.",
+    "content_ta": "Mastercard Economics Institute வெளியிட்டுள்ள 2027ஆம் ஆண்டுக்கான பொருளாதார அறிக்கையின்படி, Vietnam மற்றும் India நாடுகளின் தலைமையில் Asia Pacific பிராந்தியத்தில் வலுவான வளர்ச்சி காணப்படும் என எதிர்பார்க்கப்படுகிறது. AI முதலீடுகள் மற்றும் தொழில்நுட்ப ஏற்றுமதிகள் வளர்ச்சிக்கு உதவினாலும், எரிசக்தி செலவுகள் மற்றும் வாழ்க்கைச் செலவு உயர்வு காரணமாக இதன் பலன்கள் சீராக இல்லை. இதனால் வணிகங்கள் தங்கள் உத்திகளை அந்தந்த பிராந்திய சூழ்நிலைக்கு ஏற்ப மாற்றிக்கொள்ள வேண்டியுள்ளது.",
+    "slug": "asia-pacific-poised-for-resilient-growth-but-gains-remain-uneven-mastercard-economics-institute"
+  },
+  {
+    "id": "98453dab38b3d92d",
+    "slug": "zscaler-launches-ai-agent-security-tools-built-on-openai-and-nvidia-models",
+    "title": "Zscaler launches AI agent security tools built on OpenAI and Nvidia models",
+    "tags": [
+      "Zscaler",
+      "OpenAI",
+      "Nvidia"
+    ],
+    "source": "CryptoBriefing",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-09T10:23:08.000Z"
+  },
+  {
+    "id": "e8efbaa3bd074cf8",
+    "slug": "cisco-expects-more-than-100-billion-in-legacy-hardware-to-be-replaced-for-quantum-safe-security",
+    "title": "Cisco expects more than $100 billion in legacy hardware to be replaced for quantum-safe security",
+    "tags": [
+      "Cisco"
+    ],
+    "source": "CryptoBriefing",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-09T10:22:08.000Z"
+  },
+  {
+    "id": "13f804d65e208a20",
+    "slug": "did-claude-just-find-a-new-planet-where-the-candidate-stands-now",
+    "title": "Did Claude Just Find a New Planet? Where the Candidate Stands Now",
+    "tags": [
+      "Anthropic",
+      "Claude"
+    ],
+    "source": "BeInCrypto",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-09T10:21:53.000Z"
+  },
+  {
+    "id": "811915511cf03e66",
+    "slug": "bitcoin-implied-volatility-cools-after-a-panic-spike-to-170",
+    "title": "Bitcoin 'implied volatility' cools after a panic spike to 170%",
+    "tags": [
+      "Bitcoin"
+    ],
+    "source": "CoinDesk",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-09T10:21:15.000Z"
+  },
+  {
+    "id": "5cfcaf6a22f1b2b2",
+    "slug": "anthropic-and-lightspeed-back-punctua-a-startup-built-to-push-ai-into-big-companies",
+    "title": "Anthropic and Lightspeed back punctua, a startup built to push AI into big companies",
+    "tags": [
+      "Anthropic",
+      "Lightspeed",
+      "punctua"
+    ],
+    "source": "CryptoBriefing",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-09T10:20:12.000Z"
+  },
+  {
+    "id": "279b1df4ae88bbad",
+    "slug": "fed-is-about-to-make-a-big-mistake-experts-say-bitcoin-tops-48-000",
+    "title": "Fed is about to make a big mistake, experts say. Bitcoin tops $48,000",
+    "tags": [
+      "Federal Reserve",
+      "Bitcoin"
+    ],
+    "source": "CoinDesk",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-09T10:19:09.000Z"
+  },
+  {
+    "id": "03e196e114cef1f0",
+    "slug": "arkham-launches-screener-tool-that-scores-wallet-and-transaction-risk",
+    "title": "Arkham launches Screener tool that scores wallet and transaction risk",
+    "tags": [
+      "Arkham"
+    ],
+    "source": "CryptoBriefing",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-09T10:19:03.000Z"
+  },
+  {
+    "id": "c4923d3042e7e29f",
+    "slug": "nvidia-faces-crisis-amid-chip-smuggling-security-concerns-axios",
+    "title": "Nvidia faces crisis amid chip smuggling, security concerns: Axios",
+    "tags": [
+      "Nvidia"
+    ],
+    "source": "CryptoBriefing",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-09T10:16:30.000Z"
+  },
+  {
+    "id": "8b0a6403dfd227f6",
+    "slug": "south-korea-s-nominal-gdp-rises-about-30-amid-semiconductor-boom",
+    "title": "South Korea’s nominal GDP rises about 30% amid semiconductor boom",
+    "tags": [
+      "South Korea"
+    ],
+    "source": "CryptoBriefing",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-09T10:15:16.000Z"
+  },
+  {
+    "id": "abfe0aa381b0a094",
+    "slug": "lido-says-over-half-of-its-curated-module-eth-has-moved-to-0x02-validators",
+    "title": "Lido says over half of its Curated Module ETH has moved to 0x02 validators",
+    "tags": [
+      "Lido",
+      "Ethereum"
+    ],
+    "source": "CryptoBriefing",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-09T10:10:39.000Z"
+  },
+  {
+    "id": "3d922e201a3934f3",
+    "slug": "nextdc-shares-climb-after-revised-power-plan-for-melbourne-data-centre",
+    "title": "NEXTDC shares climb after revised power plan for Melbourne data centre",
+    "tags": [
+      "NEXTDC",
+      "Melbourne"
+    ],
+    "source": "CryptoBriefing",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-09T10:02:34.000Z"
+  },
+  {
+    "id": "29488266493931a3",
+    "slug": "cboe-taps-ondo-to-explore-us-trading-venue-for-tokenized-stocks",
+    "title": "Cboe taps Ondo to explore US trading venue for tokenized stocks",
+    "tags": [
+      "Cboe",
+      "Ondo Finance",
+      "United States"
+    ],
+    "source": "Cointelegraph",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-09T10:01:29.000Z"
+  },
+  {
+    "id": "b48d597c455933c8",
+    "title": "ExePay Becomes a Principal Member of Visa and Mastercard, Advancing Payment Infrastructure for Online Gaming",
+    "summary": "ExePay, a UK-based fintech company providing payment solutions to digital businesses, has become a Principal Member of both Visa and Mastercard, marking a significant milestone in the company's development and its payment infrastructure. \nThis development is relevant for businesses operating in digital and mobile industries, including online gaming platforms, where high transaction volumes, international customer bases and multiple payment methods create complex payment challenges. These include transaction declines, limited visibility into payment failures, fragmented payment infrastructure and the need to coordinate multiple providers to facilitate payment acceptance. \nThrough its Principal Membership of Visa and Mastercard, ExePay can access detailed technical transaction information, including response codes that help identify why payments are approved or declined. This provides greater transparency into transaction processing and supports more detailed analysis of payment performance, while reducing reliance on external payment acceptance providers. \n\"Understanding why a transaction succeeds or fails is an important part of managing payment operations. Because we have direct access to Visa and Mastercard, we can access technical transaction codes and analyse the specific reasons behind payment failures. This gives our merchants greater transparency and a clearer understanding of their payment performance,\" says Victoria, Chief Operations Officer at ExePay. \nAn alternative to traditional banking \nFor online gaming businesses operating across multiple markets, traditional banking services may not always be structured around the specific demands of their operations. Managing international transactions, handling funds across different currencies and coordinating payments between markets can require greater flexibility and specialised financial infrastructure. These businesses also need clarity on how their funds are held, managed and protected throughout the payment process. \nElectronic Money Institutions (EMIs) offer an alternative to traditional banking by providing electronic money and payment services designed for business payment operations, rather than conventional deposit banking. \nAs an FCA-authorised Electronic Money Institution, ExePay provides business accounts and payment services to companies operating across digital industries, including online gaming, e-commerce, software and IT services, financial services and e-wallets, InsurTech, EdTech, HealthTech, delivery services and online content services. The company also supports multi-currency fund management and safeguards customer funds separately from its own corporate funds through safeguarding arrangements with banking partners. \nSamir, Head of Compliance at ExePay, comments: \"Businesses should be able to clearly understand where their money is held and how it is protected. As an authorised Electronic\nMoney Institution, we are required to safeguard customer funds separately from our company's own assets, in safeguarded accounts with authorised banks.\" \nFor more information: www.exepay.co.uk \nMedia Contact: \nThe Exepay Marketing Team: marketing@exepay.co.uk\nYesYesPayments09 Dec, 2026",
+    "hasSummary": true,
+    "link": "https://financialit.net/news/payments/exepay-becomes-principal-member-visa-and-mastercard-advancing-payment-infrastructure",
+    "source": "Financial IT",
+    "tags": [
+      "ExePay",
+      "Visa",
+      "Mastercard",
+      "United Kingdom"
+    ],
+    "origin": "rss",
+    "pubDate": "2026-12-09T10:01:18.000Z",
+    "fetchedAt": "2026-12-09T12:01:48.807Z",
+    "isDuplicateOf": null,
+    "content": "UK-based fintech company ExePay has become a Principal Member of both Visa and Mastercard, enhancing its payment infrastructure for digital businesses and online gaming platforms. As an FCA-authorised Electronic Money Institution, ExePay offers multi-currency accounts and payment services, providing merchants with greater transparency into transaction performance and direct access to technical data for payment success and failure analysis.",
+    "content_ta": "UK-வை தளமாகக் கொண்ட fintech நிறுவனமான ExePay, Visa மற்றும் Mastercard நிறுவனங்களின் முதன்மை உறுப்பினராக மாறியுள்ளது. இது டிஜிட்டல் வணிகங்கள் மற்றும் ஆன்லைன் கேமிங் தளங்களுக்கான கட்டண உள்கட்டமைப்பை மேம்படுத்துகிறது. FCA-அனுமதி பெற்ற Electronic Money Institution என்ற முறையில், ExePay பல நாணய கணக்குகள் மற்றும் கட்டண சேவைகளை வழங்கி, வணிகர்களுக்கு பரிவர்த்தனை செயல்திறனில் அதிக வெளிப்படைத்தன்மையை அளிக்கிறது.",
+    "slug": "exepay-becomes-a-principal-member-of-visa-and-mastercard-advancing-payment-infrastructure-for"
+  },
+  {
+    "id": "cf7017849116d4fc",
+    "slug": "bitcoin-can-already-process-quantum-resistant-payments-so-why-does-it-still-need-an-upgrade",
+    "title": "Bitcoin can already process quantum-resistant payments, so why does it still need an upgrade?",
+    "tags": [
+      "Bitcoin",
+      "CryptoSlate"
+    ],
+    "source": "CryptoSlate",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-09T10:00:54.000Z"
+  },
+  {
+    "id": "100f70bfbd922055",
+    "slug": "why-kucoin-faces-an-eu-setback-despite-securing-a-mica-license",
+    "title": "Why KuCoin faces an EU setback despite securing a MiCA license",
+    "tags": [
+      "KuCoin",
+      "European Union"
+    ],
+    "source": "AMBCrypto",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-09T10:00:12.000Z"
+  },
+  {
+    "id": "50d029c8bf071bd8",
+    "slug": "winklink-price-prediction-2026-2027-2030-is-win-a-good-investment",
+    "title": "WINkLink Price Prediction 2026, 2027 – 2030: Is WIN A Good Investment?",
+    "tags": [
+      "WINkLink",
+      "WIN",
+      "TRON"
+    ],
+    "source": "Coinpedia",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-09T09:27:00.000Z"
+  },
+  {
+    "id": "5eb2cd55671f1f6f",
+    "slug": "another-capitulation-gamestop-sold-all-its-btc-at-a-major-loss",
+    "title": "Another Capitulation: GameStop Sold All Its BTC at a Major Loss",
+    "tags": [
+      "GameStop",
+      "Bitcoin"
+    ],
+    "source": "CryptoPotato",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-09T09:25:12.000Z"
+  },
+  {
+    "id": "b6a9f8b1f50f1228",
+    "slug": "binance-is-0-2-points-from-overtaking-coinbase-as-top-crypto-exchange",
+    "title": "Binance Is 0.2 Points From Overtaking Coinbase as Top Crypto Exchange",
+    "tags": [
+      "Binance",
+      "Coinbase",
+      "BeInCrypto"
+    ],
+    "source": "BeInCrypto",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-09T09:05:24.000Z"
+  },
+  {
+    "id": "7b54dddb49712dca",
+    "slug": "stanford-s-david-tse-says-new-encryption-scheme-could-let-bitcoin-enforce-complex-rules-without",
+    "title": "Stanford’s David Tse says new encryption scheme could let Bitcoin enforce complex rules without soft forks",
     "tags": [
       "Stanford University",
       "David Tse",
       "Bitcoin"
     ],
+    "source": "The Block",
     "origin": "rss",
-    "pubDate": "2026-12-09T09:01:05.000Z",
-    "fetchedAt": "2026-12-09T09:01:46.407Z",
-    "isDuplicateOf": null,
-    "content": "Stanford researcher David Tse has discussed a new encryption scheme known as Praxis that could potentially allow Bitcoin to enforce complex rules, such as covenants and bridge challenge games, using a single ordinary transaction. This advancement could enable Bitcoin to implement sophisticated rules without the need for traditional software forks.",
-    "content_ta": "Stanford பல்கலைக்கழகத்தின் ஆராய்ச்சியாளர் David Tse, Praxis எனப்படும் புதிய என்கிரிப்ஷன் முறை குறித்து தெரிவித்துள்ளார். இந்த முறையின் மூலம், soft forks தேவையில்லாமல், covenants மற்றும் பிரிட்ஜ் சவால்கள் போன்ற சிக்கலான விதிகளை ஒரு சாதாரண Bitcoin பரிவர்த்தனை மூலமாகவே நடைமுறைப்படுத்த முடியும்.",
-    "slug": "stanford-s-david-tse-says-new-encryption-scheme-could-let-bitcoin-enforce-complex-rules-without"
+    "hasContent": true,
+    "pubDate": "2026-12-09T09:01:05.000Z"
   },
   {
     "id": "1b8f8711f0cf218e",
+    "slug": "narmi-appoints-kevin-pettet-as-svp-and-head-of-growth-to-help-more-banks-and-credit-unions-bring-ai",
     "title": "Narmi Appoints Kevin Pettet as SVP and Head of Growth to Help More Banks and Credit Unions Bring AI-Powered Banking to Their Customers",
-    "summary": "Narmi, a leading provider of digital banking solutions for financial institutions, today announced the appointment of Kevin Pettet as Senior Vice President and Head of Growth. In this role, Pettet will lead Narmi's go-to-market organization, overseeing new customer acquisition, expansion of existing customer relationships and the company's broader commercial strategy. He will also join Narmi's executive leadership team, helping shape the company's strategic direction as it enters its next stage of growth.\nPettet will focus on three primary priorities: scaling the growth team to meet increasing demand, refining how Narmi brings its full platform, people and expertise to prospective customers, and developing programs that strengthen relationships with existing financial institutions. \nPreviously, at Bottomline Technologies, Pettet was one of the key leaders responsible for building its commercial banking business, transforming it from a small, boutique custom-development group into a market-leading provider for North American regional and super-regional banks. Over his tenure, he led organizations of up to 400 employees and held leadership positions across the business, including support, sales, business unit COO and general manager. During his time as GM, the business saw substantial growth and continued to expand its market presence.\n\"What drew me to Narmi is its people, the strength of its platform and its position in the market,\" said Pettet. \"Narmi has a clear mission to help community banks and credit unions compete and win against megabanks and fintechs, and its unified architecture gives it a real advantage in bringing new capabilities to market. I'm looking forward to building on the company's foundation, scaling our teams and helping Narmi reach its next level of growth.\"\nThe appointment comes as Narmi accelerates its investment in AI and introduces new capabilities across the banking experience. Recent launches include AI DecisionAssist, which uses agentic AI to streamline account opening reviews and provide staff with explainable, institution-specific recommendations; Narmi's MCP integrations, which allow banking customers to securely access financial insights through AI assistants like ChatGPT, Claude and Copilot; and the Narmi AI Marketplace, a centralized hub that houses these and other AI capabilities, tools and integrations. \n\"Kevin has a proven track record of building and scaling technology businesses, along with a deep understanding of the unique challenges, needs and priorities of community financial institutions and what it takes to help them succeed,” said Nikhil Lakhanpal, co-founder of Narmi. “As we continue expanding our platform with practical AI innovations, his experience will be invaluable in helping more institutions realize the impact of what we're building and strengthening the relationships we already have.\"\nPettet will play an important role in positioning Narmi for continued success, helping the company extend its reach and build lasting relationships with more financial institutions. With more than 3,000 community banks and credit unions in its addressable market, Narmi has a significant opportunity to expand its presence as demand for modern banking technology continues to grow.\nNoYesPeople Moves09 Dec, 2026",
-    "hasSummary": true,
-    "link": "https://financialit.net/news/people-moves/narmi-appoints-kevin-pettet-svp-and-head-growth-help-more-banks-and-credit-unions",
-    "source": "Financial IT",
     "tags": [
       "Narmi",
       "Kevin Pettet",
       "Bottomline Technologies"
     ],
+    "source": "Financial IT",
     "origin": "rss",
-    "pubDate": "2026-12-09T09:00:13.000Z",
-    "fetchedAt": "2026-12-09T09:01:46.408Z",
-    "isDuplicateOf": null,
-    "content": "Narmi has appointed Kevin Pettet as Senior Vice President and Head of Growth to lead its go-to-market strategy, customer acquisition, and commercial expansion. Pettet brings extensive experience from his previous leadership roles at Bottomline Technologies. His appointment coincides with Narmi's increased investments in artificial intelligence and modern digital banking solutions tailored for community banks and credit unions.",
-    "content_ta": "Narmi நிறுவனத்தின் புதிய Senior Vice President மற்றும் Head of Growth ஆக Kevin Pettet நியமிக்கப்பட்டுள்ளார். இவர் நிறுவனத்தின் சந்தைப்படுத்தல் வியூகம், வாடிக்கையாளர் சேர்க்கை மற்றும் வணிக விரிவாக்கப் பணிகளை கவனிப்பார். Bottomline Technologies நிறுவனத்தில் முன்பு பணியாற்றிய அனுபவம் கொண்ட இவரது நியமனம், AI தொழில்நுட்பம் மற்றும் நவீன டிஜிட்டல் வங்கிச் சேவைகளை மேம்படுத்தும் Narmi இன் முயற்சிகளுக்கு வலு சேர்க்கும்.",
-    "slug": "narmi-appoints-kevin-pettet-as-svp-and-head-of-growth-to-help-more-banks-and-credit-unions-bring-ai"
+    "hasContent": true,
+    "pubDate": "2026-12-09T09:00:13.000Z"
   },
   {
     "id": "abbda99673bae410",
+    "slug": "wall-street-is-buying-bitcoin-s-historic-crash-but-the-fed-could-ruin-the-rebound",
     "title": "Wall Street is buying Bitcoin’s historic crash, but the Fed could ruin the rebound",
-    "summary": "Systematic accounts sold crypto as institutional brokers and banks bought on Talos, while one session of Bitcoin ETF inflows offered a separate sign of demand.\nRead the full story on CryptoSlate\nUnderstand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
-    "hasSummary": true,
-    "link": "https://cryptoslate.com/wall-street-is-buying-bitcoins-historic-crash-but-the-fed-could-ruin-the-rebound/",
-    "source": "CryptoSlate",
     "tags": [
       "Wall Street",
       "Bitcoin",
       "Fed",
       "Talos"
     ],
+    "source": "CryptoSlate",
     "origin": "rss",
-    "pubDate": "2026-12-09T08:50:47.000Z",
-    "fetchedAt": "2026-12-09T09:01:46.407Z",
-    "isDuplicateOf": null,
-    "content": "Wall Street institutions and banks have been buying the recent historic Bitcoin crash, according to recent market activity. Systematic accounts sold off digital assets, while Bitcoin ETF inflows also showed strong demand. However, experts warn that potential actions by the Fed could disrupt the market's recovery and rebound.",
-    "content_ta": "சமீபத்திய வரலாற்றுச் சிறப்புமிக்க Bitcoin சரிவை Wall Street நிறுவனங்களும் வங்கிகளும் வாங்கி வருவதாக சந்தை நிலவரங்கள் தெரிவிக்கின்றன. முறையான கணக்குகள் டிஜிட்டல் சொத்துகளை விற்றாலும், Bitcoin ETF முதலீடுகள் மூலம் வலுவான தேவை காணப்பட்டது. இருப்பினும், Fed-ன் சாத்தியமான நடவடிக்கைகள் சந்தையின் மீட்சியை பாதிக்கலாம் என்று எச்சரிக்கப்பட்டுள்ளது.",
-    "slug": "wall-street-is-buying-bitcoin-s-historic-crash-but-the-fed-could-ruin-the-rebound"
+    "hasContent": true,
+    "pubDate": "2026-12-09T08:50:47.000Z"
   },
   {
     "id": "cd2a3c0f8987f546",
+    "slug": "polymarket-s-1-billion-funding-round-hits-a-political-roadblock",
     "title": "Polymarket’s $1 Billion Funding Round Hits a Political Roadblock",
-    "summary": "Polymarket’s planned $1 billion funding round reportedly faces investor concerns over political pressure and growing competition from Kalshi.",
-    "hasSummary": true,
-    "link": "https://bitcoinist.com/polymarket-billion-funding-round-political-pressure/",
-    "source": "Bitcoinist",
     "tags": [
       "Polymarket",
       "Kalshi"
     ],
+    "source": "Bitcoinist",
     "origin": "rss",
-    "pubDate": "2026-12-09T08:31:52.000Z",
-    "fetchedAt": "2026-12-09T09:01:46.407Z",
-    "isDuplicateOf": null,
-    "content": "Polymarket is reportedly facing a political roadblock for its planned $1 billion funding round. Investors have raised concerns regarding potential political pressure surrounding the platform. Additionally, the prediction market faces growing competition from rival platform Kalshi, creating new challenges for the company's future growth and fundraising efforts.",
-    "content_ta": "Polymarket-ன் திட்டமிடப்பட்ட $1 பில்லியன் நிதி திரட்டும் முயற்சி அரசியல் தடைக்கற்களை எதிர்கொள்வதாகத் தகவல்கள் வெளியாகியுள்ளன. தளத்தைச் சுற்றியுள்ள அரசியல் அழுத்தம் குறித்த முதலீட்டாளர்களின் கவலைகளே இதற்குக் காரணம். மேலும், Kalshi போட்டியாளரிடமிருந்து அதிகரித்து வரும் போட்டியும் நிறுவனத்திற்கு புதிய சவால்களை உருவாக்கியுள்ளது.",
-    "slug": "polymarket-s-1-billion-funding-round-hits-a-political-roadblock"
+    "hasContent": true,
+    "pubDate": "2026-12-09T08:31:52.000Z"
   },
   {
     "id": "bc7fbfb07185fb42",
+    "slug": "nokia-and-sk-telecom-build-a-ran-digital-twin-on-nvidia-technology",
     "title": "Nokia and SK Telecom build a RAN digital twin on Nvidia technology",
-    "summary": "The collaboration could significantly reduce costs and risks in network deployment, accelerating the transition to AI-driven 6G networks.\nThe post Nokia and SK Telecom build a RAN digital twin on Nvidia technology appeared first on Crypto Briefing.",
-    "hasSummary": true,
-    "link": "https://cryptobriefing.com/nokia-sk-telecom-ran-digital-twin-nvidia/",
-    "source": "CryptoBriefing",
     "tags": [
       "Nokia",
       "SK Telecom",
       "Nvidia"
     ],
+    "source": "CryptoBriefing",
     "origin": "rss",
-    "pubDate": "2026-12-09T08:31:26.000Z",
-    "fetchedAt": "2026-12-09T09:01:46.407Z",
-    "isDuplicateOf": null,
-    "content": "Nokia and SK Telecom have partnered to build a radio access network digital twin utilizing Nvidia technology. This collaboration aims to significantly reduce deployment costs and operational risks, helping accelerate the industry's transition toward advanced AI-driven 6G networks.",
-    "content_ta": "Nvidia தொழில்நுட்பத்தைப் பயன்படுத்தி RAN டிஜிட்டல் ட்வின் ஒன்றை உருவாக்க Nokia மற்றும் SK Telecom நிறுவனங்கள் இணைந்துள்ளன. இந்த ஒத்துழைப்பு நெட்வொர்க் வெளியீட்டு செலவுகள் மற்றும் அபாயங்களைக் கணிசமாகக் குறைத்து, AI-இயக்கப்படும் 6G நெட்வொர்க்குகளுக்கான மாற்றத்தை விரைவுபடுத்த உதவும்.",
-    "slug": "nokia-and-sk-telecom-build-a-ran-digital-twin-on-nvidia-technology"
+    "hasContent": true,
+    "pubDate": "2026-12-09T08:31:26.000Z"
   },
   {
     "id": "2f75754a53faf7d5",
+    "slug": "anthropic-adds-new-restrictions-to-claude-amid-quantum-fears",
     "title": "Anthropic Adds New Restrictions to Claude Amid Quantum Fears",
-    "summary": "The AI giant announced key updates to its usage policy and cyber safeguards for cryptanalysis.",
-    "hasSummary": true,
-    "link": "https://cryptopotato.com/anthropic-adds-new-restrictions-to-claude-amid-quantum-fears/",
-    "source": "CryptoPotato",
     "tags": [
       "Anthropic",
       "Claude"
     ],
+    "source": "CryptoPotato",
     "origin": "rss",
-    "pubDate": "2026-12-09T08:25:29.000Z",
-    "fetchedAt": "2026-12-09T09:01:46.407Z",
-    "isDuplicateOf": null,
-    "content": "AI firm Anthropic has updated its usage policies and introduced new cybersecurity safeguards for Claude. The changes arrive amid growing industry concerns regarding potential quantum computing threats to cryptographic security. The company aims to prevent malicious use cases and protect digital infrastructure against emerging technological risks.",
-    "content_ta": "AI நிறுவனமான Anthropic, Claude க்கான தனது பயன்பாட்டுக் கொள்கைகளைப் புதுப்பித்துள்ளது மற்றும் கிரிப்டோகிராஃபி பாதுகாப்புக்கு வரவிருக்கும் குவாண்டம் கம்ப்யூட்டிங் அச்சுறுத்தல்களை எதிர்கொள்ள புதிய இணையப் பாதுகாப்பு நடவடிக்கைகளை அறிமுகப்படுத்தியுள்ளது.",
-    "slug": "anthropic-adds-new-restrictions-to-claude-amid-quantum-fears"
+    "hasContent": true,
+    "pubDate": "2026-12-09T08:25:29.000Z"
   },
   {
     "id": "a371753e5bf17fef",
+    "slug": "ethereum-foundation-makes-quantum-its-no-1-priority-are-eth-wallets-at-risk",
     "title": "Ethereum Foundation Makes Quantum Its No. 1 Priority: Are ETH Wallets at Risk?",
-    "summary": "The Ethereum Foundation has targeted Q1 2027 for Hegotá, an upgrade intended to strengthen security against quantum and AI threats. Existing wallets still need a way to migrate.",
-    "hasSummary": true,
-    "link": "https://www.newsbtc.com/news/ethereum/ethereum-foundation-quantum-ai-war-mode/",
-    "source": "NewsBTC",
     "tags": [
       "Ethereum Foundation",
       "Ethereum"
     ],
+    "source": "NewsBTC",
     "origin": "rss",
-    "pubDate": "2026-12-09T08:24:21.000Z",
-    "fetchedAt": "2026-12-09T09:01:46.407Z",
-    "isDuplicateOf": null,
-    "content": "The Ethereum Foundation has prioritized quantum and AI security as its top focus. Plans are underway for an upgrade called Hegotá by the first quarter of 2027 to protect the network from emerging quantum threats. However, questions remain regarding how existing ETH wallets will securely migrate to the new quantum-resistant standards once the upgrade takes place.",
-    "content_ta": "Ethereum Foundation தனது குவாண்டம் மற்றும் AI பாதுகாப்பு நடவடிக்கைகளுக்கு முதலிடம் அளித்துள்ளது. புதிய குவாண்டம் அச்சுறுத்தல்களில் இருந்து பாதுகாப்பதற்காக Q1 2027-க்குள் Hegotá என்ற புதிய மேம்படுத்தலை கொண்டு வர திட்டமிடப்பட்டுள்ளது. இருப்பினும், தற்போதுள்ள ETH Wallets இந்த புதிய பாதுகாப்பு முறைக்கு எவ்வாறு பாதுகாப்பாக மாற்றப்படும் என்பது குறித்த கேள்விகள் இன்னும் உள்ளன.",
-    "slug": "ethereum-foundation-makes-quantum-its-no-1-priority-are-eth-wallets-at-risk"
+    "hasContent": true,
+    "pubDate": "2026-12-09T08:24:21.000Z"
   },
   {
     "id": "f0cfa84a826e7f4b",
+    "slug": "trust-now-forge-later-the-quantum-risk-hiding-in-trade-documents",
     "title": "Trust Now, Forge Later: The Quantum Risk Hiding in Trade Documents",
-    "summary": "On December 2, the US National Security Agency told operators of national security systems to “immediately accelerate” their move to post-quantum cryptography. The same day, US agencies said American AI companies had disclosed discoveries affecting some cryptography in use today, though not an immediate and widespread threat. Bitcoin slid to a two-year low the next\nThe post Trust Now, Forge Later: The Quantum Risk Hiding in Trade Documents appeared first on BeInCrypto.",
-    "hasSummary": true,
-    "link": "https://beincrypto.com/quantum-risk-hiding-trade-documents/",
-    "source": "BeInCrypto",
     "tags": [
       "National Security Agency",
       "Bitcoin",
       "United States"
     ],
+    "source": "BeInCrypto",
     "origin": "rss",
-    "pubDate": "2026-12-09T08:20:01.000Z",
-    "fetchedAt": "2026-12-09T09:01:46.407Z",
-    "isDuplicateOf": null,
-    "content": "The US National Security Agency has urged national security system operators to quickly adopt post-quantum cryptography. Meanwhile, US agencies reported that American AI companies disclosed discoveries impacting certain current cryptographic methods, though immediate threats are not widespread. Amid these developments, Bitcoin prices experienced a decline to a two-year low.",
-    "content_ta": "போஸ்ட்-குவாண்டம் கிரிப்டோகிராபி தொழில்நுட்பத்திற்கு உடனடியாக மாறுமாறு தேசிய பாதுகாப்பு அமைப்பு இயக்கங்களை US National Security Agency வலியுறுத்தியுள்ளது. இதற்கிடையில், தற்போதைய கிரிப்டோகிராஃபி முறைகளைப் பாதிக்கும் கண்டுபிடிப்புகளை அமெரிக்க AI நிறுவனங்கள் வெளியிட்டுள்ளதாக US முகாமையகங்கள் தெரிவித்துள்ளன. இந்தச் சூழலில், Bitcoin விலை இரண்டு ஆண்டு சரிவைச் சந்தித்தது.",
-    "slug": "trust-now-forge-later-the-quantum-risk-hiding-in-trade-documents"
+    "hasContent": true,
+    "pubDate": "2026-12-09T08:20:01.000Z"
   },
   {
     "id": "0cbf9fe06b825cb0",
@@ -338,503 +870,5 @@
     "origin": "rss",
     "hasContent": true,
     "pubDate": "2026-12-09T05:44:07.000Z"
-  },
-  {
-    "id": "33cedcb0b79b09d3",
-    "slug": "trendforce-says-512gb-tlc-nand-wafer-spot-prices-fell-20-46-in-a-week",
-    "title": "TrendForce says 512Gb TLC NAND wafer spot prices fell 20.46% in a week",
-    "tags": [
-      "TrendForce"
-    ],
-    "source": "CryptoBriefing",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-09T05:33:52.000Z"
-  },
-  {
-    "id": "15ce4f572647fe26",
-    "slug": "crypto-trading-firm-amber-group-is-looking-for-a-buyer-well-below-previous-valuation",
-    "title": "Crypto trading firm Amber Group is looking for a buyer ‘well below’ previous valuation",
-    "tags": [
-      "Amber Group"
-    ],
-    "source": "CoinDesk",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-09T05:16:10.000Z"
-  },
-  {
-    "id": "2f826d875bb77dd6",
-    "slug": "bitcoin-s-oldest-holders-stayed-put-while-2024-2025-buyers-sold-the-crash",
-    "title": "Bitcoin's Oldest Holders Stayed Put While 2024-2025 Buyers Sold the Crash",
-    "tags": [],
-    "source": "BeInCrypto",
-    "origin": "rss",
-    "hasContent": false,
-    "pubDate": "2026-12-09T05:12:10.000Z"
-  },
-  {
-    "id": "da147385de4151dc",
-    "slug": "tokenized-bonds-could-trade-around-the-clock-in-britain-while-their-payments-still-have-to-wait",
-    "title": "Tokenized bonds could trade around the clock in Britain while their payments still have to wait",
-    "tags": [
-      "Bank of England",
-      "Britain"
-    ],
-    "source": "CryptoSlate",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-09T05:10:16.000Z"
-  },
-  {
-    "id": "3e0dfe7c30ae78ae",
-    "slug": "blackrock-bitcoin-etf-filing-flags-quantum-risk-its-cfo-did-not-mention",
-    "title": "BlackRock Bitcoin ETF Filing Flags Quantum Risk Its CFO Did Not Mention",
-    "tags": [
-      "BlackRock",
-      "Bitcoin"
-    ],
-    "source": "BeInCrypto",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-09T05:10:00.000Z"
-  },
-  {
-    "id": "7e54a83207a1d0e3",
-    "slug": "near-outpaces-bitcoin-s-recovery-why-this-zone-could-spoil-the-rally",
-    "title": "NEAR outpaces Bitcoin’s recovery – Why THIS zone could spoil the rally",
-    "tags": [
-      "NEAR",
-      "Bitcoin"
-    ],
-    "source": "AMBCrypto",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-09T05:00:37.000Z"
-  },
-  {
-    "id": "a3cb7c30116febc0",
-    "slug": "lulu-money-lulu-money-business-curating-financial-journeys",
-    "title": "LuLu Money & LuLu Money Business: Curating Financial Journeys",
-    "tags": [
-      "LuLu Money",
-      "LuLu Money Business"
-    ],
-    "source": "The Fintech Times",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-09T05:00:00.000Z"
-  },
-  {
-    "id": "f42d9299bdc9f2d9",
-    "slug": "circle-s-usdc-and-eurc-get-uk-green-light-for-securities-trials",
-    "title": "Circle’s USDC and EURC Get UK Green Light for Securities Trials",
-    "tags": [
-      "Circle",
-      "USDC",
-      "EURC",
-      "United Kingdom"
-    ],
-    "source": "NewsBTC",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-09T04:51:21.000Z"
-  },
-  {
-    "id": "979377533d914c18",
-    "slug": "is-this-a-bitcoin-accumulation-phase-whales-stock-up-as-bitcoin-tests-48-000",
-    "title": "Is This a Bitcoin Accumulation Phase? Whales Stock Up as Bitcoin Tests $48,000",
-    "tags": [
-      "Bitcoin"
-    ],
-    "source": "BeInCrypto",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-09T04:03:00.000Z"
-  },
-  {
-    "id": "8e0811b98711d39e",
-    "slug": "congress-on-track-to-pass-export-controls-blocking-nvidia-and-asml-sales-to-china",
-    "title": "Congress on track to pass export controls blocking Nvidia and ASML sales to China",
-    "tags": [
-      "Congress",
-      "Nvidia",
-      "ASML",
-      "China",
-      "United States"
-    ],
-    "source": "CryptoBriefing",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-09T04:02:14.000Z"
-  },
-  {
-    "id": "19cb45b5596559d3",
-    "slug": "treasuries-gain-as-traders-eye-ai-trade-risks",
-    "title": "Treasuries gain as traders eye AI trade risks",
-    "tags": [
-      "Treasuries"
-    ],
-    "source": "CryptoBriefing",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-09T04:00:13.000Z"
-  },
-  {
-    "id": "a04c6e2fb9ea2e24",
-    "slug": "bitcoin-s-cryptography-gets-a-new-stress-test-without-a-quantum-computer",
-    "title": "Bitcoin’s cryptography gets a new stress test without a quantum computer",
-    "tags": [
-      "Bitcoin",
-      "CryptoSlate",
-      "Yu Yu"
-    ],
-    "source": "CryptoSlate",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-09T03:40:24.000Z"
-  },
-  {
-    "id": "98428093be1518c7",
-    "slug": "gpt-5-6-sol-finished-a-simulated-network-attack-about-five-times-faster-than-top-student-hackers",
-    "title": "GPT-5.6 Sol finished a simulated network attack about five times faster than top student hackers, study finds",
-    "tags": [
-      "GPT-5.6 Sol",
-      "Crypto Briefing"
-    ],
-    "source": "CryptoBriefing",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-09T03:39:28.000Z"
-  },
-  {
-    "id": "aaa9b426c3706c19",
-    "slug": "bitcoin-whale-alert-200-million-moves-out-of-falconx-and-binance",
-    "title": "Bitcoin Whale Alert: $200 Million Moves Out of FalconX and Binance",
-    "tags": [
-      "Bitcoin",
-      "FalconX",
-      "Binance"
-    ],
-    "source": "Bitcoinist",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-09T03:35:48.000Z"
-  },
-  {
-    "id": "63dfb73a14ffe5b1",
-    "slug": "arthur-hayes-says-ai-labs-stoked-bitcoin-panic-to-win-a-bailout",
-    "title": "Arthur Hayes Says AI Labs Stoked Bitcoin Panic to Win a Bailout",
-    "tags": [
-      "Arthur Hayes",
-      "Bitcoin",
-      "Federal Reserve"
-    ],
-    "source": "BeInCrypto",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-09T03:30:00.000Z"
-  },
-  {
-    "id": "6529630b6c14b1ef",
-    "slug": "megaport-confirms-5-latitude-sh-servers-breached-amid-crypto-theft-claims",
-    "title": "Megaport confirms 5 Latitude.sh servers breached amid crypto theft claims",
-    "tags": [
-      "Megaport",
-      "Latitude.sh",
-      "Solana"
-    ],
-    "source": "Cointelegraph",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-09T03:20:41.000Z"
-  },
-  {
-    "id": "0f6c8412332719a8",
-    "slug": "nvidia-to-equip-open-ai-ran-research-hub-at-yonsei-under-south-korea-deal",
-    "title": "Nvidia to equip open AI-RAN research hub at Yonsei under South Korea deal",
-    "tags": [
-      "Nvidia",
-      "Yonsei University",
-      "South Korea"
-    ],
-    "source": "CryptoBriefing",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-09T03:08:07.000Z"
-  },
-  {
-    "id": "e25240ad5a1210ca",
-    "slug": "synopsys-ceo-says-ai-models-enhance-chip-design-tools-not-replace-them",
-    "title": "Synopsys CEO says AI models enhance chip design tools, not replace them",
-    "tags": [
-      "Synopsys"
-    ],
-    "source": "CryptoBriefing",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-09T03:07:31.000Z"
-  },
-  {
-    "id": "f5fe6ae03b224f62",
-    "slug": "gold-prices-may-struggle-for-3-6-months-amid-fed-tightening-metals-focus",
-    "title": "Gold prices may struggle for 3-6 months amid Fed tightening: Metals Focus",
-    "tags": [
-      "Federal Reserve",
-      "Metals Focus"
-    ],
-    "source": "CryptoBriefing",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-09T03:07:12.000Z"
-  },
-  {
-    "id": "27ebd0126d1c3158",
-    "slug": "ice-eyes-usdc-as-futures-collateral-a-lifeline-for-crypto-s-liquidity-drought",
-    "title": "ICE eyes USDC as futures collateral – A lifeline for crypto’s liquidity drought?",
-    "tags": [
-      "ICE",
-      "USDC"
-    ],
-    "source": "AMBCrypto",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-09T03:00:43.000Z"
-  },
-  {
-    "id": "9863a73aa24b05da",
-    "slug": "morgan-stanley-cuts-brent-crude-forecast-citing-2027-surplus",
-    "title": "Morgan Stanley cuts Brent crude forecast citing 2027 surplus",
-    "tags": [
-      "Morgan Stanley",
-      "Brent crude"
-    ],
-    "source": "CryptoBriefing",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-09T02:58:01.000Z"
-  },
-  {
-    "id": "ef4a2a11c09c03ad",
-    "slug": "billionaire-family-offices-back-genesis-ai-s-500-million-round-as-deal-making-slumps",
-    "title": "Billionaire family offices back Genesis AI’s $500 million round as deal-making slumps",
-    "tags": [
-      "Genesis AI",
-      "United States"
-    ],
-    "source": "CryptoBriefing",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-09T02:36:00.000Z"
-  },
-  {
-    "id": "646a48a2a0870d50",
-    "slug": "stop-trying-to-call-the-bitcoin-bottom-benjamin-cowen-says-here-is-his-plan",
-    "title": "Stop Trying to Call the Bitcoin Bottom, Benjamin Cowen Says: Here Is His Plan",
-    "tags": [
-      "Bitcoin",
-      "Benjamin Cowen"
-    ],
-    "source": "BeInCrypto",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-09T02:30:00.000Z"
-  },
-  {
-    "id": "add4674f89c04dae",
-    "slug": "u-s-derivatives-agency-aims-to-shield-blockchain-developers-with-pending-proposal",
-    "title": "U.S. derivatives agency aims to shield blockchain developers with pending proposal",
-    "tags": [
-      "Blockchain Association",
-      "United States"
-    ],
-    "source": "CoinDesk",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-09T02:17:02.000Z"
-  },
-  {
-    "id": "3eea2783487f201f",
-    "slug": "uk-opens-the-door-to-stablecoins-in-tokenized-bond-markets-as-banks-secure-an-early-advantage",
-    "title": "UK opens the door to stablecoins in tokenized bond markets as banks secure an early advantage",
-    "tags": [
-      "UK",
-      "Bank of England"
-    ],
-    "source": "CryptoSlate",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-09T02:10:04.000Z"
-  },
-  {
-    "id": "b6fe7585515f46d2",
-    "slug": "ethereum-goes-into-quantum-war-mode-with-a-q1-2027-target-eth-isn-t-moving",
-    "title": "Ethereum Goes Into Quantum “War Mode” With a Q1 2027 Target. ETH Isn't Moving",
-    "tags": [
-      "Ethereum",
-      "Ethereum Foundation",
-      "Bitcoin"
-    ],
-    "source": "BeInCrypto",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-09T02:05:00.000Z"
-  },
-  {
-    "id": "e2163db2a5f25978",
-    "slug": "figure-brings-192-million-bond-backed-by-tokenized-auto-loans-to-market",
-    "title": "Figure Brings $192 Million Bond Backed by Tokenized Auto Loans to Market",
-    "tags": [
-      "Figure Technology Solutions",
-      "Agora Data"
-    ],
-    "source": "PYMNTS",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-09T01:53:22.000Z"
-  },
-  {
-    "id": "26d331bac3598563",
-    "slug": "us-regulators-keep-citi-under-consent-orders-due-to-data-reporting-issues",
-    "title": "US Regulators Keep Citi Under Consent Orders Due to Data Reporting Issues",
-    "tags": [
-      "Citigroup",
-      "United States"
-    ],
-    "source": "PYMNTS",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-09T01:39:56.000Z"
-  },
-  {
-    "id": "8ce9bad9aec64b0d",
-    "slug": "anthropic-restricts-frontier-ai-models-from-code-breaking-research",
-    "title": "Anthropic restricts frontier AI models from code-breaking research",
-    "tags": [
-      "Anthropic",
-      "OpenAI"
-    ],
-    "source": "Cointelegraph",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-09T01:27:31.000Z"
-  },
-  {
-    "id": "0eb49b5e2bf876ce",
-    "slug": "openai-s-greg-brockman-pitches-dots-as-worth-paying-for-even-with-meta-s-muse-free",
-    "title": "OpenAI’s Greg Brockman pitches Dots as worth paying for, even with Meta’s Muse free",
-    "tags": [
-      "OpenAI",
-      "Meta",
-      "Greg Brockman",
-      "Dots",
-      "Muse"
-    ],
-    "source": "CryptoBriefing",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-09T01:22:45.000Z"
-  },
-  {
-    "id": "8971cc19bd0183c3",
-    "slug": "openai-plans-binary-scanning-service-to-hunt-flaws-in-device-firmware",
-    "title": "OpenAI plans binary scanning service to hunt flaws in device firmware",
-    "tags": [
-      "OpenAI"
-    ],
-    "source": "CryptoBriefing",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-09T01:21:39.000Z"
-  },
-  {
-    "id": "9470e0125ddd64bd",
-    "slug": "court-filing-alleges-chatgpt-generated-graphic-violent-scenarios-for-tumbler-ridge-shooter",
-    "title": "Court filing alleges ChatGPT generated graphic, violent scenarios for Tumbler Ridge shooter",
-    "tags": [
-      "ChatGPT",
-      "OpenAI",
-      "Tumbler Ridge"
-    ],
-    "source": "CryptoBriefing",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-09T01:20:56.000Z"
-  },
-  {
-    "id": "97cf190e71eb802a",
-    "slug": "tempo-targets-q1-2027-for-quantum-security-but-there-s-a-catch",
-    "title": "Tempo targets Q1 2027 for quantum security – But there’s a catch!",
-    "tags": [
-      "Tempo"
-    ],
-    "source": "AMBCrypto",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-09T01:00:07.000Z"
-  },
-  {
-    "id": "2525a31bcdb9d304",
-    "slug": "instacart-and-kroger-chase-the-second-grocery-order",
-    "title": "Instacart and Kroger Chase the Second Grocery Order",
-    "tags": [
-      "Instacart",
-      "Kroger",
-      "United States"
-    ],
-    "source": "PYMNTS",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-09T00:57:20.000Z"
-  },
-  {
-    "id": "2219c663f5d2f9c9",
-    "slug": "trump-demands-no-rate-hike-as-odds-hit-100-on-decision-day",
-    "title": "Trump Demands No Rate Hike as Odds Hit 100% on Decision Day",
-    "tags": [
-      "Donald Trump",
-      "Federal Reserve"
-    ],
-    "source": "BeInCrypto",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-09T00:54:30.000Z"
-  },
-  {
-    "id": "60e677020a764244",
-    "slug": "ai-music-is-flooding-streaming-services-with-millions-of-tracks-that-almost-nobody-plays",
-    "title": "AI music is flooding streaming services with millions of tracks that almost nobody plays",
-    "tags": [
-      "Tidal",
-      "CryptoSlate"
-    ],
-    "source": "CryptoSlate",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-09T00:50:15.000Z"
-  },
-  {
-    "id": "ac34fab2785b77fb",
-    "slug": "ai-models-recall-future-dates-inflating-backtest-accuracy",
-    "title": "AI models recall future dates, inflating backtest accuracy",
-    "tags": [
-      "Crypto Briefing"
-    ],
-    "source": "CryptoBriefing",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-09T00:49:17.000Z"
-  },
-  {
-    "id": "11f45e592a85f063",
-    "slug": "newsguild-cwa-secures-ai-protections-in-100-media-contracts",
-    "title": "NewsGuild-CWA secures AI protections in 100 media contracts",
-    "tags": [
-      "NewsGuild-CWA"
-    ],
-    "source": "CryptoBriefing",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-09T00:48:11.000Z"
   }
 ]
