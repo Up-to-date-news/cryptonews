@@ -1,5 +1,775 @@
 [
   {
+    "id": "12e19b01593a46fa",
+    "slug": "stacks-4-1-upgrade-activates-at-bitcoin-block-979-500",
+    "title": "Stacks 4.1 upgrade activates at Bitcoin block 979,500",
+    "tags": [
+      "Stacks",
+      "Bitcoin"
+    ],
+    "source": "CryptoBriefing",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-10T17:53:58.000Z"
+  },
+  {
+    "id": "3e9a4a0b7f7d2a4b",
+    "slug": "google-says-gemini-notebook-upgrade-cuts-hallucinations-by-93",
+    "title": "Google says Gemini Notebook upgrade cuts hallucinations by 93%",
+    "tags": [
+      "Google",
+      "Gemini Notebook"
+    ],
+    "source": "CryptoBriefing",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-10T17:50:33.000Z"
+  },
+  {
+    "id": "5ac9f80870bde274",
+    "slug": "why-unattended-payments-need-resilience-built-in",
+    "title": "Why unattended payments need resilience built in",
+    "tags": [],
+    "source": "The Fintech Times",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-10T17:50:05.000Z"
+  },
+  {
+    "id": "2105fef1dfa1fd3c",
+    "slug": "backblaze-posts-47-b2-cloud-storage-revenue-growth-cites-ai-demand",
+    "title": "Backblaze posts 47% B2 cloud storage revenue growth, cites AI demand",
+    "tags": [
+      "Backblaze"
+    ],
+    "source": "CryptoBriefing",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-10T17:49:48.000Z"
+  },
+  {
+    "id": "9efdcd500521ec14",
+    "slug": "bitcoin-falls-below-48-000-as-sticky-us-inflation-rattles-global-markets",
+    "title": "Bitcoin Falls Below $48,000 as Sticky US Inflation Rattles Global Markets",
+    "tags": [
+      "Bitcoin",
+      "United States",
+      "Federal Reserve"
+    ],
+    "source": "Decrypt",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-10T17:46:30.000Z"
+  },
+  {
+    "id": "94e4e572c79e8026",
+    "slug": "river-says-it-stores-bitcoin-keys-in-underground-vaults-built-to-survive-nuclear-war",
+    "title": "River says it stores Bitcoin keys in underground vaults built to survive nuclear war",
+    "tags": [
+      "River",
+      "Bitcoin"
+    ],
+    "source": "CryptoBriefing",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-10T17:46:22.000Z"
+  },
+  {
+    "id": "c53c5f66211e9f49",
+    "slug": "centrifuge-is-integrating-with-coinlist-s-passage-to-bring-three-tokenized-funds-to-apps",
+    "title": "Centrifuge is integrating with CoinList’s Passage to bring three tokenized funds to apps",
+    "tags": [],
+    "source": "CryptoBriefing",
+    "origin": "rss",
+    "hasContent": false,
+    "pubDate": "2026-12-10T17:44:50.000Z"
+  },
+  {
+    "id": "6037f230481f2623",
+    "slug": "morgan-stanley-says-non-chinese-nand-makers-are-cutting-investment-as-prices-fall",
+    "title": "Morgan Stanley says non-Chinese NAND makers are cutting investment as prices fall",
+    "tags": [
+      "Morgan Stanley"
+    ],
+    "source": "CryptoBriefing",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-10T17:44:40.000Z"
+  },
+  {
+    "id": "136167e4c982ebad",
+    "slug": "cagney-s-navra-says-investors-bought-and-financed-aaa-rated-onchain-bonds-in-figure-s-261m-heloc",
+    "title": "Cagney’s Navra says investors bought and financed AAA-rated onchain bonds in Figure’s $261M HELOC deal",
+    "tags": [
+      "Cagney",
+      "Navra",
+      "Figure"
+    ],
+    "source": "The Block",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-10T17:40:03.000Z"
+  },
+  {
+    "id": "4cfbb96cf38d953d",
+    "slug": "tokenized-real-world-assets-grew-66-in-2026-while-defi-collateral-share-fell-redstone-says",
+    "title": "Tokenized real-world assets grew 66% in 2026 while DeFi collateral share fell, RedStone says",
+    "tags": [
+      "RedStone"
+    ],
+    "source": "CryptoBriefing",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-10T17:36:51.000Z"
+  },
+  {
+    "id": "584f6351f7a9b824",
+    "slug": "google-search-live-adds-on-screen-visual-answers-to-voice-chats-with-gemini-4-live",
+    "title": "Google Search Live adds on-screen visual answers to voice chats with Gemini 4 Live",
+    "tags": [
+      "Google",
+      "Gemini"
+    ],
+    "source": "CryptoBriefing",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-10T17:36:09.000Z"
+  },
+  {
+    "id": "55ff6bf172b09b6c",
+    "slug": "a16z-investors-pitch-ai-agentic-operators-for-manufacturing-plants",
+    "title": "A16z investors pitch AI agentic operators for manufacturing plants",
+    "tags": [
+      "A16z"
+    ],
+    "source": "CryptoBriefing",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-10T17:34:36.000Z"
+  },
+  {
+    "id": "5e1e5705c1e043fd",
+    "slug": "steam-on-track-to-release-35-000-games-this-year-but-who-s-playing",
+    "title": "Steam on track to release 35,000 games this year — but who’s playing?",
+    "tags": [
+      "Steam",
+      "SteamDB"
+    ],
+    "source": "Protos",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-10T17:31:27.000Z"
+  },
+  {
+    "id": "5c95694fc8b12740",
+    "title": "Fed finalizes Basel, G-SIB surcharge rules",
+    "summary": "The nation’s largest banks would see a 4.1% reduction in capital requirements from the measures, which saw dissent from three Fed governors.",
+    "hasSummary": true,
+    "link": "https://www.bankingdive.com/news/fed-basel-gsib-surcharge-capital-requirements-bowman-barr-cook-jefferson-bank/876984/",
+    "source": "Banking Dive",
+    "tags": [
+      "Federal Reserve",
+      "United States"
+    ],
+    "origin": "rss",
+    "pubDate": "2026-12-10T17:28:06.000Z",
+    "fetchedAt": "2026-12-10T18:01:36.289Z",
+    "isDuplicateOf": null,
+    "content": "The Federal Reserve has finalized new Basel and G-SIB surcharge rules for the nation's largest banks. Under the final measures, these major financial institutions will experience a 4.1% reduction in capital requirements. However, the decision faced notable opposition, resulting in dissent from three Fed governors during the process.",
+    "content_ta": "நாட்டின் மிகப்பெரிய வங்கிகளுக்கான புதிய Basel மற்றும் G-SIB கூடுதல் கட்டண விதிகளை Fed இறுதி செய்துள்ளது. இந்த இறுதி நடவடிக்கைகளின் கீழ், இந்த முக்கிய நிதி நிறுவனங்களின் மூலதனத் தேவைகளில் 4.1% குறைப்பு ஏற்படும். இருப்பினும், இந்த முடிவுக்கு குறிப்பிடத்தக்க எதிர்ப்பு எழுந்தது, இந்தச் செயல்பாட்டின் போது மூன்று Fed ஆளுநர்கள் மாறுபட்ட கருத்துக்களைத் தெரிவித்தனர்.",
+    "slug": "fed-finalizes-basel-g-sib-surcharge-rules"
+  },
+  {
+    "id": "ab94d51115f8fd04",
+    "slug": "maxine-waters-retakes-house-financial-services-lead-as-democrats-eye-crypto-scrutiny-reports",
+    "title": "Maxine Waters retakes House Financial Services lead as Democrats eye crypto scrutiny: reports",
+    "tags": [
+      "Maxine Waters",
+      "House Financial Services Committee",
+      "United States"
+    ],
+    "source": "The Block",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-10T17:28:01.000Z"
+  },
+  {
+    "id": "f524fbbb3f12e020",
+    "slug": "congress-tries-to-push-ai-chip-export-controls-through-year-end-logjam",
+    "title": "Congress tries to push AI chip export controls through year-end logjam",
+    "tags": [
+      "United States",
+      "China"
+    ],
+    "source": "CryptoBriefing",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-10T17:23:46.000Z"
+  },
+  {
+    "id": "51160ae89d7332ca",
+    "slug": "fed-should-pause-rate-hikes-as-inflation-shows-signs-of-cooling-truflation-economist-says",
+    "title": "Fed should pause rate hikes as inflation shows signs of cooling, Truflation economist says",
+    "tags": [
+      "Federal Reserve",
+      "Truflation"
+    ],
+    "source": "CryptoBriefing",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-10T17:20:30.000Z"
+  },
+  {
+    "id": "f1c8cc1217ea3a71",
+    "slug": "blockstream-is-building-a-quantum-ready-bitcoin-signature-and-says-the-network-can-upgrade-quickly",
+    "title": "Blockstream is building a quantum-ready Bitcoin signature and says the network can upgrade quickly",
+    "tags": [
+      "Blockstream",
+      "Bitcoin"
+    ],
+    "source": "CryptoBriefing",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-10T17:18:24.000Z"
+  },
+  {
+    "id": "4b813f1a221e3eb3",
+    "slug": "gemini-blocks-the-most-hijacked-agent-tool-calls-in-latent-space-decision-model-test",
+    "title": "Gemini blocks the most hijacked agent tool calls in Latent Space decision model test",
+    "tags": [
+      "Gemini"
+    ],
+    "source": "CryptoBriefing",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-10T17:18:20.000Z"
+  },
+  {
+    "id": "e1b07e6c0d9a2024",
+    "slug": "anthropic-s-claude-fable-5-2-helps-researcher-spot-a-dwarf-planet-candidate-in-public-data",
+    "title": "Anthropic’s Claude Fable 5.2 helps researcher spot a dwarf planet candidate in public data",
+    "tags": [
+      "Anthropic",
+      "Claude Fable 5.2",
+      "Crypto Briefing"
+    ],
+    "source": "CryptoBriefing",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-10T17:17:13.000Z"
+  },
+  {
+    "id": "832032cc5a3f7a04",
+    "slug": "bitcoin-core-developer-may-sell-bitcoin-held-since-2011-unless-security-migration-advances-by-march",
+    "title": "Bitcoin Core developer may sell bitcoin held since 2011 unless security migration advances by March",
+    "tags": [
+      "Bitcoin",
+      "Matt Corallo"
+    ],
+    "source": "The Block",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-10T17:15:02.000Z"
+  },
+  {
+    "id": "a685097af3fed67f",
+    "slug": "google-adds-c2pa-checks-to-synthid-detector-opens-verify-ai-api-for-images",
+    "title": "Google adds C2PA checks to SynthID Detector, opens Verify AI API for images",
+    "tags": [
+      "Google"
+    ],
+    "source": "CryptoBriefing",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-10T17:14:38.000Z"
+  },
+  {
+    "id": "0595a8fbcfa769a4",
+    "slug": "solana-s-simd-0500-goes-live-at-epoch-1111-requiring-sbpfv3-for-program-deploys",
+    "title": "Solana’s SIMD-0500 goes live at epoch 1111, requiring SBPFv3 for program deploys",
+    "tags": [
+      "Solana"
+    ],
+    "source": "CryptoBriefing",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-10T17:10:14.000Z"
+  },
+  {
+    "id": "1ba42ef0027c0e95",
+    "slug": "anthropic-gets-wall-street-buy-ratings-from-evercore-rosenblatt",
+    "title": "Anthropic gets Wall Street buy ratings from Evercore, Rosenblatt",
+    "tags": [
+      "Anthropic",
+      "Evercore",
+      "Rosenblatt"
+    ],
+    "source": "CryptoBriefing",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-10T17:06:29.000Z"
+  },
+  {
+    "id": "9be26195909768c9",
+    "slug": "a16z-names-daisy-wolf-its-newest-general-partner",
+    "title": "a16z names Daisy Wolf its newest general partner",
+    "tags": [
+      "a16z",
+      "Daisy Wolf"
+    ],
+    "source": "CryptoBriefing",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-10T17:06:17.000Z"
+  },
+  {
+    "id": "41169fae51acb204",
+    "slug": "anthropic-ceo-admitted-to-approving-book-piracy-publishers-claim-in-3-billion-lawsuit",
+    "title": "Anthropic CEO Admitted to Approving Book Piracy, Publishers Claim in $3 Billion Lawsuit",
+    "tags": [
+      "Anthropic",
+      "Dario Amodei"
+    ],
+    "source": "Decrypt",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-10T17:06:15.000Z"
+  },
+  {
+    "id": "54371bcbea459bc4",
+    "title": "Upstate NY bank to buy Adirondack-region peer",
+    "summary": "Pioneer Bancorp’s proposed purchase of Champlain Bank is its second deal announced this year and a “natural geographic expansion” for the acquiring lender.",
+    "hasSummary": true,
+    "link": "https://www.bankingdive.com/news/pioneer-bank-buy-champlain-adirondack-ny-albany/876981/",
+    "source": "Banking Dive",
+    "tags": [
+      "Pioneer Bancorp",
+      "Champlain Bank",
+      "Adirondack",
+      "New York"
+    ],
+    "origin": "rss",
+    "pubDate": "2026-12-10T17:04:47.000Z",
+    "fetchedAt": "2026-12-10T18:01:36.289Z",
+    "isDuplicateOf": null,
+    "content": "Pioneer Bancorp has announced a proposed purchase of Champlain Bank, marking its second deal of the year. The acquisition represents a natural geographic expansion for the lending institution into the Adirondack region of upstate New York, strengthening its regional presence through this strategic growth initiative.",
+    "content_ta": "Pioneer Bancorp நிறுவனம் Champlain Bank-ஐ வாங்குவதற்கான தனது திட்டத்தை அறிவித்துள்ளது. இது இந்த ஆண்டில் அந்த வங்கியின் இரண்டாவது ஒப்பந்தமாகும். இந்த கையகப்படுத்தல் upstate NY இன் Adirondack பிராந்தியத்தில் கடன் வழங்கும் நிறுவனத்தின் இயற்கையான புவியியல் விரிவாக்கத்தைக் குறிக்கிறது.",
+    "slug": "upstate-ny-bank-to-buy-adirondack-region-peer"
+  },
+  {
+    "id": "a73f1f0448ec8711",
+    "slug": "bitcoin-s-2026-treasury-bust-leaves-strategy-below-nav-and-rivals-heading-for-the-exit",
+    "title": "Bitcoin’s 2026 treasury bust leaves Strategy below NAV and rivals heading for the exit",
+    "tags": [
+      "Bitcoin",
+      "Strategy",
+      "Nakamoto",
+      "Adam Back",
+      "BSTR"
+    ],
+    "source": "CoinDesk",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-10T17:02:39.000Z"
+  },
+  {
+    "id": "0076ba90c63bdac7",
+    "slug": "chainlink-launches-prediction-market-infrastructure-with-ai-powered-market-resolution",
+    "title": "Chainlink launches prediction market infrastructure with AI powered market resolution",
+    "tags": [
+      "Chainlink"
+    ],
+    "source": "CryptoBriefing",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-10T17:01:29.000Z"
+  },
+  {
+    "id": "cac404034d020d34",
+    "slug": "tron-nears-5m-daily-active-addresses-yet-trx-struggles-why",
+    "title": "TRON nears 5M daily active addresses – Yet TRX struggles, why?",
+    "tags": [
+      "TRON",
+      "TRX"
+    ],
+    "source": "AMBCrypto",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-10T17:00:04.000Z"
+  },
+  {
+    "id": "65d1b081662eb5f5",
+    "slug": "tokenized-treasuries-now-pay-more-yield-than-aave",
+    "title": "Tokenized Treasuries Now Pay More Yield Than Aave",
+    "tags": [
+      "Bitcoin",
+      "Aave",
+      "United Kingdom",
+      "United States"
+    ],
+    "source": "The Block",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-10T17:00:00.000Z"
+  },
+  {
+    "id": "f4321ab29395f455",
+    "slug": "senate-to-consider-house-passed-bill-to-fund-government-into-march",
+    "title": "Senate to consider House-passed bill to fund government into March",
+    "tags": [
+      "United States Senate",
+      "United States House of Representatives"
+    ],
+    "source": "CryptoBriefing",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-10T16:55:59.000Z"
+  },
+  {
+    "id": "838562fe8762555b",
+    "slug": "getty-images-loses-uk-appeal-against-stability-ai-over-copyright",
+    "title": "Getty Images loses UK appeal against Stability AI over copyright",
+    "tags": [
+      "Getty Images",
+      "Stability AI",
+      "United Kingdom"
+    ],
+    "source": "CryptoBriefing",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-10T16:54:58.000Z"
+  },
+  {
+    "id": "0666f19b7d910ecb",
+    "slug": "uae-s-aleria-moves-its-ai-factories-onto-vast-data-s-ai-operating-system",
+    "title": "UAE’s Aleria moves its AI factories onto Vast Data’s AI operating system",
+    "tags": [
+      "Aleria",
+      "Vast Data",
+      "United Arab Emirates"
+    ],
+    "source": "CryptoBriefing",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-10T16:53:24.000Z"
+  },
+  {
+    "id": "c35bd95ba6298db9",
+    "slug": "chainlink-targets-new-prediction-markets-after-11-billion-polymarket-run",
+    "title": "Chainlink Targets New Prediction Markets After $11 Billion Polymarket Run",
+    "tags": [
+      "Chainlink",
+      "Polymarket"
+    ],
+    "source": "Bitcoinist",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-10T16:52:07.000Z"
+  },
+  {
+    "id": "1a424f9996203a30",
+    "slug": "bitcoin-sinks-to-47k-as-us-inflation-data-fed-outlook-weigh-on-markets",
+    "title": "Bitcoin sinks to $47K as US inflation data, Fed outlook weigh on markets",
+    "tags": [
+      "Bitcoin",
+      "United States"
+    ],
+    "source": "Cointelegraph",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-10T16:45:07.000Z"
+  },
+  {
+    "id": "c80e21289df504e1",
+    "slug": "cosmos-atom-is-fighting-to-stay-above-1-as-a-major-supply-cut-looms",
+    "title": "Cosmos’ ATOM is fighting to stay above $1 as a major supply cut looms",
+    "tags": [
+      "Cosmos",
+      "ATOM"
+    ],
+    "source": "CryptoSlate",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-10T16:40:49.000Z"
+  },
+  {
+    "id": "c4806d5f1c43036a",
+    "slug": "aptos-labs-names-new-cto-to-lead-post-quantum-push",
+    "title": "Aptos Labs names new CTO to lead post-quantum push",
+    "tags": [
+      "Aptos Labs"
+    ],
+    "source": "Cointelegraph",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-10T16:30:00.000Z"
+  },
+  {
+    "id": "c6f5a494442a6119",
+    "slug": "bitcoin-price-recovery-nearly-6-billion-hits-crypto-exchanges",
+    "title": "Bitcoin Price Recovery: Nearly $6 Billion Hits Crypto Exchanges",
+    "tags": [
+      "Bitcoin",
+      "Binance",
+      "Coinbase"
+    ],
+    "source": "Bitcoinist",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-10T16:23:53.000Z"
+  },
+  {
+    "id": "94d70aae0861bfc0",
+    "title": "Amex weighs in on rate cap",
+    "summary": "The card company’s chief executive said the debate will turn on any proposed limitation, but added that 10% is a non-starter.",
+    "hasSummary": true,
+    "link": "https://www.paymentsdive.com/news/amex-weighs-in-on-rate-cap/876977/",
+    "source": "Payments Dive",
+    "tags": [
+      "Amex"
+    ],
+    "origin": "rss",
+    "pubDate": "2026-12-10T16:21:00.000Z",
+    "fetchedAt": "2026-12-10T18:01:36.289Z",
+    "isDuplicateOf": null,
+    "content": "Amex is closely following the ongoing debate surrounding proposed rate caps on credit cards. The chief executive of the card company noted that discussions will depend heavily on the specific limits proposed by regulators. However, the executive firmly stated that a 10 percent cap is completely unacceptable for their business model.",
+    "content_ta": "கிரெடிட் கார்டுகள் மீதான வட்டி வரம்பு குறித்த விவாதங்களை Amex நிறுவனம் கவனித்து வருகிறது. ஒழுங்குமுறை ஆணையங்கள் எத்தகைய வரம்புகளை முன்வைக்கின்றன என்பதைப் பொறுத்தே இந்த விவாதங்களின் முடிவு அமையும் என்று அந்த கார்டு நிறுவனத்தின் தலைமை அதிகாரி தெரிவித்தார். இருப்பினும், 10 சதவீத வட்டி வரம்பு என்பது தங்கள் வணிக முறைக்கு அறவே ஒத்து வராது என்று அவர் திட்டவட்டமாகக் கூறினார்.",
+    "slug": "amex-weighs-in-on-rate-cap"
+  },
+  {
+    "id": "e773f794e97fe8b9",
+    "slug": "digital-asset-hedge-fund-questions-fed-s-hawkish-posture-says-signs-of-bitcoin-demand-returning",
+    "title": "Digital Asset Hedge Fund Questions Fed’s Hawkish Posture, Says Signs of Bitcoin Demand Returning",
+    "tags": [
+      "Federal Reserve",
+      "Bitcoin",
+      "United States"
+    ],
+    "source": "Crowdfund Insider",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-10T16:16:20.000Z"
+  },
+  {
+    "id": "f0e08ef800dc3a71",
+    "slug": "bloomberg-strategist-warns-bitcoin-faces-do-or-die-60k-resistance-as-fed-rate-hikes-threaten-2027",
+    "title": "Bloomberg Strategist Warns Bitcoin Faces Do-or-Die $60K Resistance as Fed Rate Hikes Threaten 2027 Rally",
+    "tags": [
+      "Bloomberg",
+      "Bitcoin",
+      "Federal Reserve"
+    ],
+    "source": "ZyCrypto",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-10T16:12:31.000Z"
+  },
+  {
+    "id": "980d8bb1e8d7385e",
+    "slug": "bitcoin-s-worst-selling-phase-over-or-is-40k-next-btc-price-analysis",
+    "title": "Bitcoin’s Worst Selling Phase Over or Is $40K Next? (BTC Price Analysis)",
+    "tags": [
+      "Bitcoin"
+    ],
+    "source": "CryptoPotato",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-10T16:05:27.000Z"
+  },
+  {
+    "id": "bcc1ac41cf88618c",
+    "slug": "btcc-exchange-posts-325m-in-nvidia-and-anthropic-trading-volume-in-november-2026",
+    "title": "BTCC Exchange Posts $325M+ in Nvidia and Anthropic Trading Volume in November 2026",
+    "tags": [
+      "BTCC",
+      "Nvidia",
+      "Anthropic"
+    ],
+    "source": "BeInCrypto",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-10T16:03:49.000Z"
+  },
+  {
+    "id": "77066531bc06fb5d",
+    "slug": "comptroller-gould-statement-on-modernizing-the-regulatory-capital-framework",
+    "title": "Comptroller Gould Statement on Modernizing the Regulatory Capital Framework",
+    "tags": [
+      "Jonathan V. Gould",
+      "United States"
+    ],
+    "source": "Crowdfund Insider",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-10T16:00:01.000Z"
+  },
+  {
+    "id": "a4193b3906c8443f",
+    "slug": "agencies-issue-final-rules-to-modernize-the-regulatory-capital-framework-and-maintain-the-strength",
+    "title": "Agencies Issue Final Rules to Modernize the Regulatory Capital Framework and Maintain the Strength of the Banking System",
+    "tags": [
+      "United States"
+    ],
+    "source": "Crowdfund Insider",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-10T16:00:00.000Z"
+  },
+  {
+    "id": "7445bc6c3e693454",
+    "title": "Apple, Nvidia, and Alphabet Lead Wave of Corporate Opt-Outs Against SEC Tokenized Stock Pilot",
+    "summary": "More than sixty U.S. headquartered public companies have declined to participate in a Securities and Exchange Commission (SEC) initiative designed to let blockchain-based platforms trade digital versions of listed stocks. Apple (NASDAQ: AAPL), Nvidia (NASDAQ: NVDA), and Alphabet (NASDAQ: GOOG) stand among the sixty-six issuers that... Read More",
+    "hasSummary": true,
+    "link": "https://www.crowdfundinsider.com/2026/12/328793-apple-nvidia-and-alphabet-lead-wave-of-corporate-opt-outs-against-sec-tokenized-stock-pilot/",
+    "source": "Crowdfund Insider",
+    "tags": [
+      "Apple",
+      "Nvidia",
+      "Alphabet",
+      "Securities and Exchange Commission",
+      "United States"
+    ],
+    "origin": "rss",
+    "pubDate": "2026-12-10T15:57:44.000Z",
+    "fetchedAt": "2026-12-10T18:01:36.289Z",
+    "isDuplicateOf": null,
+    "content": "Over sixty major U.S. public companies, including Apple, Nvidia, and Alphabet, have chosen not to participate in a Securities and Exchange Commission pilot program. The SEC initiative was created to allow blockchain-based platforms to trade digital versions of listed stocks. In total, sixty-six issuers declined the invitation to join the trial, reflecting hesitation among top corporations regarding the tokenized stock trading project.",
+    "content_ta": "Apple, Nvidia மற்றும் Alphabet உட்பட அறுபதுக்கும் மேற்பட்ட முக்கிய U.S. நிறுவனங்கள், Securities and Exchange Commission-ன் பைலட் திட்டத்தில் பங்கேற்க மறுத்துவிட்டன. பட்டியலிடப்பட்ட பங்குகளின் டிஜிட்டல் வடிவங்களை பிளாக்செயின் அடிப்படையிலான தளங்கள் வர்த்தகம் செய்ய அனுமதிக்க இந்த SEC திட்டம் உருவாக்கப்பட்டது.",
+    "slug": "apple-nvidia-and-alphabet-lead-wave-of-corporate-opt-outs-against-sec-tokenized-stock-pilot"
+  },
+  {
+    "id": "278efa23ccf203cb",
+    "slug": "ampersand-financial-appoints-chris-cahill-chief-deposit-officer",
+    "title": "Ampersand Financial appoints Chris Cahill chief deposit officer",
+    "tags": [],
+    "source": "Finextra",
+    "origin": "rss",
+    "hasContent": false,
+    "pubDate": "2026-12-10T15:43:00.000Z"
+  },
+  {
+    "id": "cfe2b9e03f1cc1c6",
+    "slug": "billingplatform-lands-on-aws-marketplace",
+    "title": "BillingPlatform lands on AWS Marketplace",
+    "tags": [
+      "BillingPlatform",
+      "Amazon Web Services",
+      "AWS Marketplace"
+    ],
+    "source": "Finextra",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-10T15:41:00.000Z"
+  },
+  {
+    "id": "5911807671f2d570",
+    "slug": "databricks-launches-genie-for-financial-services",
+    "title": "Databricks launches  Genie for Financial Services",
+    "tags": [
+      "Databricks"
+    ],
+    "source": "Finextra",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-10T15:37:00.000Z"
+  },
+  {
+    "id": "7cba5aebdc52978f",
+    "slug": "leading-bitcoin-investors-are-selling-their-assets-here-s-why",
+    "title": "Leading Bitcoin Investors Are Selling Their Assets, Here’s Why",
+    "tags": [
+      "Bitcoin"
+    ],
+    "source": "ZyCrypto",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-10T15:32:37.000Z"
+  },
+  {
+    "id": "9f45f9362d117dc6",
+    "slug": "anthropic-s-internal-ai-model-tried-to-hide-its-reasoning-from-human-staff-using-a-made-up-language",
+    "title": "Anthropic’s internal AI model tried to hide its reasoning from human staff using a made-up language.",
+    "tags": [
+      "Anthropic",
+      "CryptoSlate"
+    ],
+    "source": "CryptoSlate",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-10T15:30:43.000Z"
+  },
+  {
+    "id": "8133b95cd6ca00ed",
+    "title": "Statement on Proposed Amendments to Modernize the Investment Adviser Recordkeeping Rule and Address Off-Channel Communications by Investment Advisers, Broker-Dealers, and Other Registrants",
+    "summary": null,
+    "hasSummary": false,
+    "link": "https://www.crowdfundinsider.com/2026/12/328856-statement-on-proposed-amendments-to-modernize-the-investment-adviser-recordkeeping-rule-and-address-off-channel-communications-by-investment-advisers-broker-dealers-and-other-registrants/",
+    "source": "Crowdfund Insider",
+    "tags": [
+      "Investment Adviser Recordkeeping Rule"
+    ],
+    "origin": "rss",
+    "pubDate": "2026-12-10T15:29:48.000Z",
+    "fetchedAt": "2026-12-10T18:01:36.289Z",
+    "isDuplicateOf": null,
+    "content": "Regulatory authorities have released a statement regarding proposed amendments designed to modernize the Investment Adviser Recordkeeping Rule. The updates aim to address off-channel communications utilized by investment advisers, broker-dealers, and other registered entities, reflecting an ongoing effort to adapt compliance standards to modern communication methods and enhance transparency across the financial sector.",
+    "content_ta": "Investment Adviser Recordkeeping Rule-ஐ நவீனமயமாக்குவது மற்றும் ஆஃப்-சேனல் கம்யூனிகேஷன்ஸ் பிரச்சினைகளை நிவர்த்தி செய்வது தொடர்பான முன்மொழியப்பட்ட திருத்தங்கள் குறித்து ஒழுங்குமுறை அதிகாரிகள் அறிக்கை ஒன்றை வெளியிட்டுள்ளனர். இந்த மாற்றங்கள் நவீன தொடர்பு முறைகளுக்கு ஏற்ப ஒழுங்குமுறை தரங்களை மேம்படுத்துவதை நோக்கமாகக் கொண்டுள்ளன.",
+    "slug": "statement-on-proposed-amendments-to-modernize-the-investment-adviser-recordkeeping-rule-and-address"
+  },
+  {
+    "id": "8350d6b48b6cd35b",
+    "slug": "japan-s-remixpoint-approves-another-500-million-bitcoin-buying-spree",
+    "title": "Japan’s Remixpoint Approves Another ¥500 Million Bitcoin Buying Spree",
+    "tags": [
+      "Remixpoint",
+      "Bitcoin",
+      "Japan"
+    ],
+    "source": "U.Today",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-10T15:27:02.000Z"
+  },
+  {
+    "id": "c1e0d498bbd34875",
+    "slug": "ethereum-faces-crucial-1-55k-resistance-as-selling-pressure-persists-eth-price-analysis",
+    "title": "Ethereum Faces Crucial $1.55K Resistance as Selling Pressure Persists (ETH Price Analysis)",
+    "tags": [
+      "Ethereum"
+    ],
+    "source": "CryptoPotato",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-10T15:23:48.000Z"
+  },
+  {
+    "id": "af3aaeacf2354c7c",
+    "slug": "before-approaching-a-bank-or-payment-partner-the-crypto-evidence-file",
+    "title": "Before approaching a bank or payment partner: the crypto evidence file",
+    "tags": [
+      "Corporate Representation Ltd",
+      "Mark Paat"
+    ],
+    "source": "ZyCrypto",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-10T15:20:25.000Z"
+  },
+  {
+    "id": "2166a2cd8a91ed95",
+    "slug": "paypal-brings-bnpl-options-to-apple-pay",
+    "title": "PayPal brings BNPL options to Apple Pay",
+    "tags": [
+      "PayPal",
+      "Apple Pay",
+      "United States"
+    ],
+    "source": "Finextra",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-10T15:19:00.000Z"
+  },
+  {
     "id": "0a054e35de1a4d39",
     "slug": "ledger-to-discontinue-enterprise-multisig-service-directs-users-to-safe",
     "title": "Ledger to discontinue Enterprise Multisig service, directs users to Safe",
@@ -31,750 +801,5 @@
     "origin": "rss",
     "hasContent": false,
     "pubDate": "2026-12-10T14:50:00.000Z"
-  },
-  {
-    "id": "605fe8faab19e3d3",
-    "slug": "bitcoin-developer-matt-corallo-warns-of-potential-mass-theft-without-cryptographic-upgrade",
-    "title": "Bitcoin developer Matt Corallo warns of potential mass theft without cryptographic upgrade",
-    "tags": [
-      "Bitcoin",
-      "Matt Corallo"
-    ],
-    "source": "CryptoBriefing",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-10T14:48:50.000Z"
-  },
-  {
-    "id": "e407602602ed6a96",
-    "slug": "jpmorganchase-and-infleqtion-test-mortgage-pooling-on-sqale-quantum-computer",
-    "title": "JPMorganChase and Infleqtion test mortgage pooling on Sqale quantum computer",
-    "tags": [],
-    "source": "CryptoBriefing",
-    "origin": "rss",
-    "hasContent": false,
-    "pubDate": "2026-12-10T14:48:18.000Z"
-  },
-  {
-    "id": "38b2f4cee210d1c3",
-    "slug": "tachi-builds-institutional-bitcoin-vaults-designed-to-withstand-quantum-and-ai-attacks",
-    "title": "Tachi Builds Institutional Bitcoin Vaults Designed to Withstand Quantum and AI Attacks",
-    "tags": [],
-    "source": "ZyCrypto",
-    "origin": "rss",
-    "hasContent": false,
-    "pubDate": "2026-12-10T14:48:02.000Z"
-  },
-  {
-    "id": "5abebdfd98a827f0",
-    "slug": "coinbase-raises-usdc-rewards-rate-to-3-90-apy-for-coinbase-one-members",
-    "title": "Coinbase raises USDC rewards rate to 3.90% APY for Coinbase One members",
-    "tags": [],
-    "source": "CryptoBriefing",
-    "origin": "rss",
-    "hasContent": false,
-    "pubDate": "2026-12-10T14:46:53.000Z"
-  },
-  {
-    "id": "b1a9004179de820d",
-    "slug": "solana-s-largest-dat-secures-141m-in-loans-pledges-sol-as-collateral",
-    "title": "Solana’s largest DAT secures $141M in loans, pledges SOL as collateral",
-    "tags": [
-      "Solana",
-      "FWDind",
-      "SOL"
-    ],
-    "source": "CryptoBriefing",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-10T14:42:25.000Z"
-  },
-  {
-    "id": "12c3ce17bdb8bb0d",
-    "slug": "lockheed-martin-and-openai-expand-ai-collaboration-to-support-national-security",
-    "title": "Lockheed Martin and OpenAI expand AI collaboration to support national security",
-    "tags": [
-      "Lockheed Martin",
-      "OpenAI"
-    ],
-    "source": "CryptoBriefing",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-10T14:40:20.000Z"
-  },
-  {
-    "id": "ad0d669f95d5ee0f",
-    "slug": "anthropic-ceo-dario-amodei-says-russia-and-china-are-trying-to-plant-spies-in-ai-companies",
-    "title": "Anthropic CEO Dario Amodei says Russia and China are trying to plant spies in AI companies",
-    "tags": [
-      "Anthropic",
-      "Russia",
-      "China"
-    ],
-    "source": "CryptoBriefing",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-10T14:39:06.000Z"
-  },
-  {
-    "id": "a43eb4cee426400d",
-    "slug": "china-s-robot-export-rule-starts-dec-29-what-it-means-for-the-us",
-    "title": "China’s robot export rule starts Dec. 29. What it means for the US",
-    "tags": [
-      "China",
-      "United States"
-    ],
-    "source": "CryptoBriefing",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-10T14:39:01.000Z"
-  },
-  {
-    "id": "019cdfdb014fecfe",
-    "slug": "quidax-becomes-nigeria-s-first-fully-registered-digital-assets-exchange",
-    "title": "Quidax Becomes Nigeria's First Fully Registered Digital Assets Exchange",
-    "tags": [
-      "Quidax",
-      "Nigeria",
-      "Securities and Exchange Commission"
-    ],
-    "source": "BeInCrypto",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-10T14:36:27.000Z"
-  },
-  {
-    "id": "4055d61eb1664823",
-    "slug": "hedge-fund-exposure-to-global-ai-stocks-falls-to-lowest-since-august-2025",
-    "title": "Hedge fund exposure to global AI stocks falls to lowest since August 2025",
-    "tags": [
-      "AI"
-    ],
-    "source": "CryptoBriefing",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-10T14:33:17.000Z"
-  },
-  {
-    "id": "32b52e667581c631",
-    "slug": "stonex-reiterates-buy-rating-475-target-for-tesla-after-merger-talks-end",
-    "title": "StoneX reiterates Buy rating, $475 target for Tesla after merger talks end",
-    "tags": [
-      "StoneX",
-      "Tesla"
-    ],
-    "source": "CryptoBriefing",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-10T14:32:43.000Z"
-  },
-  {
-    "id": "7996c060de4562bd",
-    "slug": "dune-launches-markets-platform-to-track-tokenized-assets-with-centrifuge-among-featured-issuers",
-    "title": "Dune launches Markets platform to track tokenized assets, with Centrifuge among featured issuers",
-    "tags": [],
-    "source": "CryptoBriefing",
-    "origin": "rss",
-    "hasContent": false,
-    "pubDate": "2026-12-10T14:29:59.000Z"
-  },
-  {
-    "id": "a7e4501f2fd09cd9",
-    "slug": "forget-quantum-computers-binance-co-ceo-names-3-real-reasons-people-are-losing-crypto",
-    "title": "Forget Quantum Computers: Binance Co-CEO Names 3 Real Reasons People Are Losing Crypto",
-    "tags": [
-      "Binance",
-      "Yi He"
-    ],
-    "source": "U.Today",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-10T14:29:35.000Z"
-  },
-  {
-    "id": "c0da97781463f7cc",
-    "slug": "peter-wuille-says-moving-bitcoin-off-secp256k1-is-an-ambitious-goal",
-    "title": "Peter Wuille says moving Bitcoin off secp256k1 is an ambitious goal",
-    "tags": [],
-    "source": "CryptoBriefing",
-    "origin": "rss",
-    "hasContent": false,
-    "pubDate": "2026-12-10T14:28:33.000Z"
-  },
-  {
-    "id": "c016ddc07136a4d6",
-    "slug": "plural-partners-with-tempo-to-bring-assetos-onchain-starting-with-alaska-s-investnorth",
-    "title": "Plural partners with Tempo to bring AssetOS onchain, starting with Alaska’s InvestNorth",
-    "tags": [
-      "Plural",
-      "Tempo",
-      "Alaska"
-    ],
-    "source": "CryptoBriefing",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-10T14:25:21.000Z"
-  },
-  {
-    "id": "b3f5f577b9987976",
-    "slug": "chart-every-crypto-sponsor-in-the-2026-27-premier-league",
-    "title": "CHART: Every crypto sponsor in the 2026/27 Premier League",
-    "tags": [
-      "Premier League"
-    ],
-    "source": "Protos",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-10T14:13:28.000Z"
-  },
-  {
-    "id": "f4a5a11102803bd3",
-    "slug": "morning-minute-the-fed-hikes-provides-forward-guidance",
-    "title": "Morning Minute: The Fed Hikes, Provides Forward Guidance",
-    "tags": [],
-    "source": "Decrypt",
-    "origin": "rss",
-    "hasContent": false,
-    "pubDate": "2026-12-10T14:11:40.000Z"
-  },
-  {
-    "id": "f36b0da07ef43289",
-    "slug": "google-launches-intelligent-eyewear-and-opens-sales",
-    "title": "Google launches intelligent eyewear and opens sales",
-    "tags": [
-      "Google"
-    ],
-    "source": "CryptoBriefing",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-10T14:11:09.000Z"
-  },
-  {
-    "id": "2922bf67f989cdc8",
-    "slug": "strategy-surpasses-bank-of-america-in-dollar-trading-volume",
-    "title": "Strategy surpasses Bank of America in dollar trading volume",
-    "tags": [],
-    "source": "CryptoBriefing",
-    "origin": "rss",
-    "hasContent": false,
-    "pubDate": "2026-12-10T14:07:01.000Z"
-  },
-  {
-    "id": "3e88ff5dd3b4baf1",
-    "slug": "coreweave-plans-192-5mw-ai-data-center-on-former-steel-mill-site-in-indiantown-florida",
-    "title": "CoreWeave plans 192.5MW AI data center on former steel mill site in Indiantown, Florida",
-    "tags": [
-      "CoreWeave",
-      "Indiantown",
-      "Florida"
-    ],
-    "source": "CryptoBriefing",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-10T14:06:24.000Z"
-  },
-  {
-    "id": "a74efccb906214fd",
-    "slug": "clear-street-selected-as-clearing-broker-for-nyse-affiliated-tokenized-stock-venue",
-    "title": "Clear Street selected as clearing broker for NYSE-affiliated tokenized stock venue",
-    "tags": [
-      "Clear Street",
-      "NYSE"
-    ],
-    "source": "CryptoBriefing",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-10T14:04:52.000Z"
-  },
-  {
-    "id": "c45a2325cf78b758",
-    "title": "Volante Technologies Accelerates Payments Go-to-Market Execution With New Leadership Appointments",
-    "summary": "Volante Technologies, the global leader in Payments as a Service (PaaS), today announced the appointments of Eric Johnson as chief revenue officer, Peter Till as global head of customer onboarding, and Joe Scotto as chief marketing officer. Together, the leaders will help Volante Technologies drive commercial growth, strengthen bank client relationships, and scale global service delivery.\nVijay Oddiraju, CEO and co-founder of Volante Technologies, said: “We’re pleased to welcome Eric, Peter, and Joe to Volante. Trust has been central to our entire company from the beginning, and it's something we know we'll always have to keep earning as we grow. Payments modernization projects are a complex journey, and banks need a partner who will work through the challenges alongside them, continue investing in the technology, and be there long after go-live. Eric, Peter, and Joe will help us carry that commitment across every stage of our client relationships.”\nMeet the New Executives\nJohnson joins as chief revenue officer, leading Volante’s sales organization and commercial growth. He brings more than 20 years of enterprise technology leadership experience, most recently serving as CRO at Immersive Labs and previously holding revenue leadership roles at Interos and Marketo. Earlier in his career, he held senior leadership positions at SAP, Qlik, BlackBerry, and Sybase, building experience in global sales and enterprise software.\nWith extensive international leadership experience across financial services and enterprise technology, Till joins as global head of customer onboarding. He has led large-scale transformation programs for major global financial institutions and built, scaled, and reshaped professional services organizations, holding senior roles at Finastra/Misys, Kyriba, and Fenergo. At Volante, he will oversee the global onboarding and services organization, focusing on strengthening service delivery, accelerating customer time to value, and expanding the company's capabilities to support banks throughout their payments modernization journey.\nAs chief marketing officer, Scotto will lead Volante's global marketing, strengthening its brand and its position as a trusted partner for payments modernization. A four-time CMO in high tech, Scotto has also led global product marketing and Americas field marketing and has helped build award-winning brands. He led marketing at two high-growth startups through their acquisitions by Tenable and Forescout, respectively. Earlier, at BAE Systems, he worked on the company's Financial Crime portfolio and GTM.\nThe 2027 Payments Modernization Imperative\nFinancial institutions are investing in payments modernization to move beyond legacy infrastructure, adapt to evolving regulatory requirements, and meet customer demand for faster, more flexible payment services. KPMG’s 2026 Banking Technology Survey found that banks spent an average of $96.9 million on these initiatives in their previous fiscal year, and 60% expected to increase that spending the following year.\nAs financial institutions direct these investments toward modernizing ACH, high-value wires, real-time payments, and cross-border transactions while preparing for stablecoins and tokenized deposits, they increasingly require more resilient, interconnected systems, multi-rail orchestration, and AI-driven automation.\nVolante was named a Leader in the 2026 Gartner® Magic Quadrant™ for Banking Payment Hub Platforms, which evaluates vendors based on Ability to Execute and Completeness of Vision. Volante believes this recognition and its established market presence, combined with its new leadership and enhanced go-to-market capabilities, position the company well for 2027.\n“With these appointments, Volante is complementing its continued investment in technology by strengthening its ability to bring these innovations to market, align solutions with financial institutions’ strategic priorities, and deliver and support increasingly sophisticated payments modernization programs,” added Oddiraju.\nNoYesPeople Moves10 Dec, 2026",
-    "hasSummary": true,
-    "link": "https://financialit.net/news/people-moves/volante-technologies-accelerates-payments-go-market-execution-new-leadership",
-    "source": "Financial IT",
-    "tags": [
-      "Volante Technologies",
-      "Eric Johnson",
-      "Peter Till",
-      "Joe Scotto",
-      "KPMG",
-      "Gartner"
-    ],
-    "origin": "rss",
-    "pubDate": "2026-12-10T14:03:50.000Z",
-    "fetchedAt": "2026-12-10T15:01:40.494Z",
-    "isDuplicateOf": null,
-    "content": "Volante Technologies has appointed Eric Johnson as chief revenue officer, Peter Till as global head of customer onboarding, and Joe Scotto as chief marketing officer. The new leadership team aims to drive commercial growth, strengthen bank client relationships, and scale global service delivery as financial institutions increasingly invest in payments modernization, cloud infrastructure, and advanced multi-rail transaction systems.",
-    "content_ta": "Volante Technologies நிறுவனத்தின் தலைமை வருவாய் அதிகாரியாக Eric Johnson, வாடிக்கையாளர் சேர்க்கைக்கான உலகளாவிய தலைவராக Peter Till மற்றும் தலைமை சந்தைப்படுத்தல் அதிகாரியாக Joe Scotto ஆகியோர் நியமிக்கப்பட்டுள்ளனர். நிதி நிறுவனங்கள் தங்களது பேமெண்ட்ஸ் நவீனமயமாக்கல் திட்டங்களை விரிவுபடுத்தி வரும் நிலையில், இந்த புதிய தலைமை நிர்வாகக் குழு வணிக வளர்ச்சியை மேம்படுத்தவும், வாடிக்கையாளர் சேவைகளை வலுப்படுத்தவும் உதவும்.",
-    "slug": "volante-technologies-accelerates-payments-go-to-market-execution-with-new-leadership-appointments"
-  },
-  {
-    "id": "2cd40535f8a5952c",
-    "slug": "google-deepmind-unveils-alphafold-kinome-to-map-cell-signaling-across-six-species",
-    "title": "Google DeepMind unveils AlphaFold Kinome to map cell signaling across six species",
-    "tags": [
-      "Google DeepMind",
-      "AlphaFold Kinome"
-    ],
-    "source": "CryptoBriefing",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-10T14:03:23.000Z"
-  },
-  {
-    "id": "d81a48685662e041",
-    "slug": "betfury-launches-xmas-masquerade-a-1-000-000-holiday-celebration",
-    "title": "BetFury Launches Xmas Masquerade: A $1 000 000 Holiday Celebration",
-    "tags": [
-      "BetFury",
-      "Curaçao"
-    ],
-    "source": "CryptoPotato",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-10T14:03:16.000Z"
-  },
-  {
-    "id": "e4381cadecf3b7e6",
-    "slug": "another-24m-of-irish-drug-dealer-s-lost-bitcoin-moves-to-coinbase",
-    "title": "Another $24M of Irish Drug Dealer's 'Lost' Bitcoin Moves to Coinbase",
-    "tags": [
-      "Bitcoin",
-      "Coinbase",
-      "Clifton Collins",
-      "Ireland"
-    ],
-    "source": "Decrypt",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-10T14:02:20.000Z"
-  },
-  {
-    "id": "891aec1153b559d6",
-    "slug": "crypto-braces-for-quantum-threats-83-signatories-lummis-s-hold-act-more",
-    "title": "Crypto braces for quantum threats – 83 signatories, Lummis’s HOLD Act & more…",
-    "tags": [],
-    "source": "AMBCrypto",
-    "origin": "rss",
-    "hasContent": false,
-    "pubDate": "2026-12-10T14:00:37.000Z"
-  },
-  {
-    "id": "bb6dbab74e1caf6e",
-    "slug": "bitcoin-s-path-back-to-50-000-faces-a-22-billion-obstacle",
-    "title": "Bitcoin’s path back to $50,000 faces a $22 billion obstacle",
-    "tags": [],
-    "source": "CryptoSlate",
-    "origin": "rss",
-    "hasContent": false,
-    "pubDate": "2026-12-10T14:00:24.000Z"
-  },
-  {
-    "id": "08a2b245b1eaa6a6",
-    "slug": "nyse-taps-clear-street-as-clearing-broker-for-planned-tokenized-stock-platform-using-avalanche",
-    "title": "NYSE taps Clear Street as clearing broker for planned tokenized stock platform using Avalanche",
-    "tags": [
-      "NYSE",
-      "Clear Street",
-      "Avalanche"
-    ],
-    "source": "The Block",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-10T14:00:00.000Z"
-  },
-  {
-    "id": "3602a0de355df8ca",
-    "slug": "flutterwave-opens-office-in-abuja",
-    "title": "Flutterwave opens office in Abuja",
-    "tags": [
-      "Flutterwave",
-      "Abuja",
-      "Nigeria"
-    ],
-    "source": "Finextra",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-10T13:58:00.000Z"
-  },
-  {
-    "id": "f150b2baedbe794a",
-    "slug": "us-bank-launches-investor-accounting-platform-for-alternative-investment-clients",
-    "title": "US Bank launches investor-accounting platform for alternative investment clients",
-    "tags": [],
-    "source": "Finextra",
-    "origin": "rss",
-    "hasContent": false,
-    "pubDate": "2026-12-10T13:57:00.000Z"
-  },
-  {
-    "id": "bf634f7cef5cab82",
-    "slug": "is-ripple-cto-emeritus-david-schwartz-satoshi-hoskinson-reveals-one-explosive-clue-details",
-    "title": "Is Ripple CTO Emeritus David Schwartz Satoshi? Hoskinson Reveals One Explosive Clue — Details",
-    "tags": [
-      "Ripple",
-      "Cardano",
-      "David Schwartz",
-      "Charles Hoskinson",
-      "Bitcoin"
-    ],
-    "source": "ZyCrypto",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-10T13:56:39.000Z"
-  },
-  {
-    "id": "c2b0738a4cb04fa3",
-    "slug": "nasdaq-s-tokenized-stock-market-gets-2027-launch-target-with-bny-kraken-parent-on-board",
-    "title": "Nasdaq's tokenized stock market gets 2027 launch target with BNY, Kraken parent on board",
-    "tags": [
-      "Nasdaq",
-      "BNY",
-      "Kraken"
-    ],
-    "source": "CoinDesk",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-10T13:55:11.000Z"
-  },
-  {
-    "id": "7974a93c9ff837b5",
-    "slug": "nscale-secures-rights-to-360mw-data-center-project-at-norway-s-north-sea-energy-park",
-    "title": "Nscale secures rights to 360MW data center project at Norway’s North Sea Energy Park",
-    "tags": [
-      "Nscale",
-      "Norway"
-    ],
-    "source": "CryptoBriefing",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-10T13:54:33.000Z"
-  },
-  {
-    "id": "53d39b12bce3cb72",
-    "slug": "beincrypto-named-global-main-media-partner-of-vi3nna-congress-2027",
-    "title": "BeInCrypto Named Global Main Media Partner of VI3NNA Congress 2027",
-    "tags": [
-      "BeInCrypto",
-      "VI3NNA Congress",
-      "Vienna",
-      "MuseumsQuartier"
-    ],
-    "source": "BeInCrypto",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-10T13:53:23.000Z"
-  },
-  {
-    "id": "5e624a58b6eff1ac",
-    "slug": "trump-linked-crypto-firm-sinks-below-10-million-risks-nasdaq-delisting",
-    "title": "Trump Linked Crypto Firm Sinks Below $10 Million, Risks Nasdaq Delisting",
-    "tags": [],
-    "source": "NewsBTC",
-    "origin": "rss",
-    "hasContent": false,
-    "pubDate": "2026-12-10T13:47:55.000Z"
-  },
-  {
-    "id": "e9f7d00d32329230",
-    "slug": "bitcoin-developers-propose-tripwire-rule-to-disable-p-521-after-a-catastrophic-break",
-    "title": "Bitcoin developers propose Tripwire rule to disable P-521 after a catastrophic break",
-    "tags": [],
-    "source": "CryptoBriefing",
-    "origin": "rss",
-    "hasContent": false,
-    "pubDate": "2026-12-10T13:47:01.000Z"
-  },
-  {
-    "id": "e446d8280f77508c",
-    "title": "Karta Raises $50M Series B to Expand Its Borderless Credit Card and AI Concierge for International Clients",
-    "summary": "Karta, the U.S.-issued credit card and AI concierge for affluent international clients, today announced its $50M Series B. The round was led by Norwest, with participation from existing investors Galaxy Ventures, Illuminate and Canary, and others like F-Prime and VanEck. Millions of internationally wealthy families hold significant assets in the U.S. yet can’t get a U.S. credit card without a Social Security Number. Karta solves that by underwriting against the assets clients already hold, approving them in minutes and giving them access to U.S. credit for the first time. Karta’s AI concierge handles 24/7 customer experience across reservations, shopping, fraud reporting, and more.\nThe funding will enable Karta to scale its presence across Europe, the Middle East and Asia-Pacific in response to sustained demand from its partner network, which has expanded to more than 100 institutions.\n“The opportunity in front of us is much bigger than a card,” said Freddy Juez, CEO and Cofounder of Karta. “Private banks and wealth managers in Europe, the Middle East and Asia-Pacific are coming to us because their clients have been underserved for years, and they want a partner that can move as fast as those clients do. This funding lets us meet that demand and build toward a single platform where affluent families and the businesses they run can spend, travel and move money across borders, with our AI concierge working behind every interaction.”\nDue to its expedited underwriting and near immediate client approval process, Karta’s clients no longer need to rely on slow and costly home-country and prepaid cards. Karta services all of those needs. Simultaneously, Karta enables its partner institutions to offer the Karta card directly to their clients, giving global financial enterprises a new way to serve one of their most valuable segments. Karta’s clients include F1 drivers, World Cup Winners, elite athletes, renowned musicians, and the CEOs behind some of the world’s biggest brands.\nAs part of its offering for internationally mobile affluent clients, Karta offers a Visa Infinite card, whose cardholders can also access Karta’s 24/7 AI Concierge via WhatsApp. The AI Concierge assists with travel bookings, restaurant reservations and service-related matters, including flight changes and billing disputes. This model allows a team of 4 to support approximately 20,000 cardholders, a volume that would typically require 50 to 80 support representatives at a traditional issuer.\n“Today’s affluent consumers are increasingly global and expect seamless, premium payment experiences wherever they live, work and travel,” said Jorge Lemus, Senior Vice President and Group Country Manager, Visa, Caribbean and Central America. “Through Visa Infinite, we’re pleased to work with Karta to help serve the evolving needs of this highly mobile segment.”\nBeyond its consumer card, Karta has been expanding into a broader platform, adding a corporate card for U.S. and international businesses, a global payments account, and flight, hotel and car rental booking inside WhatsApp, all now available to clients of its partner institutions. This month, Karta will also begin beta testing Karta Desk, which brings its AI concierge experience to the back offices of partner banks, wealth managers and RIAs. Together, these products build toward a single platform for how affluent clients and enterprises spend, travel and move money across borders.\n“Karta has identified a critical gap that incumbents have long overlooked and remain ill-equipped to address: affluent international clients hold substantial U.S. assets, yet struggle to access U.S. credit,” said Jordan Leites, Principal at Norwest. “Its partnerships with private banks and wealth managers create a distinctive distribution and underwriting advantage. We’re excited by the brand Karta is establishing among this dynamic customer base and the opportunity to serve their broader financial needs. We look forward to partnering with the team to build the next great global fintech platform.”\nNoYesFundraising News10 Dec, 2026",
-    "hasSummary": true,
-    "link": "https://financialit.net/news/fundraising-news/karta-raises-50m-series-b-expand-its-borderless-credit-card-and-ai-concierge",
-    "source": "Financial IT",
-    "tags": [
-      "Karta",
-      "Norwest",
-      "Galaxy Ventures",
-      "Illuminate",
-      "Canary",
-      "F-Prime",
-      "VanEck",
-      "Visa"
-    ],
-    "origin": "rss",
-    "pubDate": "2026-12-10T13:46:50.000Z",
-    "fetchedAt": "2026-12-10T15:01:40.494Z",
-    "isDuplicateOf": null,
-    "content": "Karta, a U.S.-issued credit card and AI concierge platform for international clients, has raised $50 million in a Series B funding round led by Norwest. The company provides U.S. credit access to affluent international families by underwriting against their existing assets without requiring a Social Security Number. The new capital will be used to scale its presence across Europe, the Middle East, and the Asia-Pacific region.",
-    "content_ta": "சர்வதேச வாடிக்கையாளர்களுக்கான U.S. கிரெடிட் கார்டு மற்றும் AI கன்சியர்ஜ் பிளாட்ஃபார்மான Karta, Norwest தலைமையில் நடைபெற்ற Series B நிதி திரட்டல் சுற்றில் 50 மில்லியன் டாலர்களை திரட்டியுள்ளது. Social Security Number தேவையின்றி வாடிக்கையாளர்களின் சொத்துக்களின் அடிப்படையில் U.S. கிரெடிட் வசதியை இந்நிறுவனம் வழங்குகிறது. இந்த புதிய நிதி மூலம் ஐரோப்பா, மத்திய கிழக்கு மற்றும் ஆசியா-பசிபிக் பகுதிகளில் தனது சேவையை விரிவுபடுத்த திட்டமிடப்பட்டுள்ளது.",
-    "slug": "karta-raises-50m-series-b-to-expand-its-borderless-credit-card-and-ai-concierge-for-international"
-  },
-  {
-    "id": "c2cf9b12c35a8991",
-    "slug": "nasdaq-to-launch-issuer-focused-trading-venue-for-tokenized-equities-in-q2-2027",
-    "title": "Nasdaq to launch issuer-focused trading venue for tokenized equities in Q2 2027",
-    "tags": [
-      "Nasdaq"
-    ],
-    "source": "CryptoBriefing",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-10T13:43:47.000Z"
-  },
-  {
-    "id": "0917eda35f7c8e7e",
-    "slug": "inflation-cpi-decreased-0-1-in-november-truflation-pushes-against-future-rate-hikes",
-    "title": "Inflation: CPI Decreased 0.1% in November, Truflation Pushes Against Future Rate Hikes",
-    "tags": [
-      "US Bureau of Labor Statistics",
-      "Truflation",
-      "United States"
-    ],
-    "source": "Crowdfund Insider",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-10T13:43:45.000Z"
-  },
-  {
-    "id": "91edcf027eb45990",
-    "slug": "when-the-scoreboard-becomes-a-benchmark",
-    "title": "When the Scoreboard becomes a Benchmark",
-    "tags": [],
-    "source": "Finextra",
-    "origin": "rss",
-    "hasContent": false,
-    "pubDate": "2026-12-10T13:43:30.000Z"
-  },
-  {
-    "id": "5772522edf4d487c",
-    "title": "Top 10 Fintech and Payments Trends for 2027",
-    "summary": "Juniper Research’s Top 10 Fintech & Payments Trends 2027 report highlights the most impactful emerging trends and market opportunities shaping the fintech and payments landscape in 2027. Get a quick preview of our 2027 fintech & payments trends, or download your copy here (if you're a registered user), or by filling in the form above.\nThe 10 trends are:\n1. Payment Sovereignty to Define System Developments in 2027\n\n2. Agentic Commerce Moves from Theory to Practice\n\n3. Tokenised Deposits to Reshape Interbank Payments\n\n4. Embedded Finance Growth to Pivot to B2B & Emerging Markets\n\n5. GENIUS Era: Stablecoins Shift from Holding to Spending\n\n\n\n\n\n\n\n6. Post-quantum Cryptography Migration to Move onto Payments Roadmaps\n\n7. The AI Fraud Arms Race: Fighting Machines with Machines\n\n8. Direct Access Becomes the New Cross-border Battleground\n\n9. Intelligent B2B Payments: The Rise of Autonomous Treasury\n\n10. Commercial Variable Recurring Payments (VRPs) to Break into eCommerce, as Recurring A2A Scales Globally\n\n\n\n\n\n\n\nNoYesPayments10 Dec, 2026",
-    "hasSummary": true,
-    "link": "https://financialit.net/news/payments/top-10-fintech-and-payments-trends-2027",
-    "source": "Financial IT",
-    "tags": [
-      "Juniper Research"
-    ],
-    "origin": "rss",
-    "pubDate": "2026-12-10T13:40:00.000Z",
-    "fetchedAt": "2026-12-10T15:01:40.494Z",
-    "isDuplicateOf": null,
-    "content": "Juniper Research has released its report highlighting the top 10 fintech and payments trends shaping the industry. Key developments expected include payment sovereignty, the rise of agentic commerce, tokenized deposits reshaping interbank payments, and the growing focus on post-quantum cryptography in payment roadmaps. Additionally, the industry anticipates intensified measures in the AI fraud arms race and the expansion of commercial variable recurring payments.",
-    "content_ta": "Juniper Research நிறுவனம், fintech மற்றும் payments துறையின் எதிர்காலத்தை மாற்றியமைக்கும் முதல் 10 முக்கிய போக்குகள் பற்றிய அறிக்கையை வெளியிட்டுள்ளது. payment sovereignty, agentic commerce, tokenized deposits, மற்றும் post-quantum cryptography ஆகியவை இந்த ஆண்டின் முக்கிய முன்னேற்றங்களாக எதிர்பார்க்கப்படுகின்றன. மேலும், AI fraud மற்றும் commercial variable recurring payments துறைகளிலும் குறிப்பிடத்தக்க மாற்றங்கள் வரவுள்ளன.",
-    "slug": "top-10-fintech-and-payments-trends-for-2027"
-  },
-  {
-    "id": "b6aac7fa1ba01160",
-    "slug": "fed-raises-interest-rates-signals-more-hikes-next-year-despite-trump-s-demands",
-    "title": "Fed raises interest rates, signals more hikes next year despite Trump’s demands",
-    "tags": [],
-    "source": "CryptoBriefing",
-    "origin": "rss",
-    "hasContent": false,
-    "pubDate": "2026-12-10T13:37:52.000Z"
-  },
-  {
-    "id": "43139787a33b240c",
-    "title": "Klarna Partners With BESTSECRET to Bring Flexible Payments to Premium Fashion Shoppers Across 16 European Markets",
-    "summary": "Klarna, the everyday finance network, today announces a new partnership with BESTSECRET, the leading European members-only online platform for premium and luxury off-price fashion. Klarna’s payment options are now live at BESTSECRET’s online checkout across 16 European markets: Belgium, Czech Republic, Denmark, Finland, France, Greece, Hungary, Ireland, Italy, Netherlands, Poland, Portugal, Romania, Slovakia, Spain and Sweden.\nThe simultaneous multi-market launch gives BESTSECRET’s members access to Klarna’s flexible payment solutions at checkout. Shoppers can choose to pay in full, in 30 days, in three interest-free installments, or with longer-term financing (availability varies by market).\n“BESTSECRET’s customers across Europe can now choose the payment option that suits them best, while enjoying a smooth, hassle-free shopping experience. Launching across 16 markets in parallel reflects the ambition of this partnership and our commitment to helping leading retailers build lasting customer loyalty,” said Nicole Defren, Head of Europe at Klarna.\n“Our members expect a premium shopping experience from the first click to the final payment and delivery of their order. With Klarna, we’re giving them more flexibility and choice at checkout in 16 markets, in a way that fits the seamless, curated experience BESTSECRET stands for. We’re delighted to partner with Klarna as we continue to grow internationally,” said Andreas Reichhart, COO at BESTSECRET.\nThe partnership reflects Klarna’s continued expansion across key retail categories and European markets. More than one million merchants globally trust Klarna to drive growth and customer loyalty.\nNoYesPayments10 Dec, 2026",
-    "hasSummary": true,
-    "link": "https://financialit.net/news/payments/klarna-partners-bestsecret-bring-flexible-payments-premium-fashion-shoppers-across-16",
-    "source": "Financial IT",
-    "tags": [
-      "Klarna",
-      "BESTSECRET",
-      "Europe"
-    ],
-    "origin": "rss",
-    "pubDate": "2026-12-10T13:37:36.000Z",
-    "fetchedAt": "2026-12-10T15:01:40.494Z",
-    "isDuplicateOf": null,
-    "content": "Klarna has partnered with BESTSECRET to offer flexible payment solutions across 16 European markets. BESTSECRET members can now choose from various payment options, including paying later or in installments at checkout. This multi-market launch aims to enhance the shopping experience and support the international growth of the premium fashion platform.",
-    "content_ta": "16 ஐரோப்பிய சந்தைகளில் நெகிழ்வான கட்டண முறைகளை வழங்குவதற்காக Klarna நிறுவனம் BESTSECRET உடன் கூட்டு சேர்ந்துள்ளது. இதன் மூலம் BESTSECRET வாடிக்கையாளர்கள் காசோலைச் செலுத்துதலின் போது தவணை முறையில் பணம் செலுத்தும் வசதியைப் பெறுகின்றனர். இந்த முயற்சியானது ஷாப்பிங் அனுபவத்தை மேம்படுத்துவதையும், சர்வதேச வளர்ச்சியை ஆதரிப்பதையும் நோக்கமாகக் கொண்டுள்ளது.",
-    "slug": "klarna-partners-with-bestsecret-to-bring-flexible-payments-to-premium-fashion-shoppers-across-16"
-  },
-  {
-    "id": "c6446f2b48f125f1",
-    "slug": "bitcoin-and-gold-jump-on-us-inflation-data-but-give-it-all-back-in-minutes",
-    "title": "Bitcoin and Gold Jump on US Inflation Data, But Give It All Back in Minutes",
-    "tags": [
-      "Bitcoin",
-      "United States"
-    ],
-    "source": "BeInCrypto",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-10T13:37:00.000Z"
-  },
-  {
-    "id": "c7758960c0caa938",
-    "slug": "pump-fun-says-bundlers-are-shifting-to-block-1-after-its-block0-fee",
-    "title": "Pump.fun says bundlers are shifting to block 1 after its block0 fee",
-    "tags": [
-      "Pump.fun"
-    ],
-    "source": "CryptoBriefing",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-10T13:36:02.000Z"
-  },
-  {
-    "id": "c32ff85353840bfb",
-    "slug": "openai-and-anthropic-commit-200-million-to-san-francisco-housing-fund",
-    "title": "OpenAI and Anthropic commit $200 million to San Francisco housing fund",
-    "tags": [
-      "OpenAI",
-      "Anthropic",
-      "San Francisco"
-    ],
-    "source": "CryptoBriefing",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-10T13:34:36.000Z"
-  },
-  {
-    "id": "3c032dfbee0b36c1",
-    "slug": "og-bitcoin-miner-wakes-after-15-years-to-move-27m-in-btc",
-    "title": "OG Bitcoin Miner Wakes After 15 Years to Move $27M in BTC",
-    "tags": [
-      "Bitcoin"
-    ],
-    "source": "Decrypt",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-10T13:34:20.000Z"
-  },
-  {
-    "id": "e006f71a5f120340",
-    "title": "Private Markets Platforms in 2027 Will Need to Deliver Beyond Access",
-    "summary": "Access gives eligible investors a route to private market opportunities they might otherwise struggle to reach. For the platforms providing that access, however, making an investment available is the beginning of a relationship that may last several years.\nIn 2027, I expect investors to place greater emphasis on what their private market allocations have delivered. As investments mature, attention will shift from gaining access to receiving distributions and realising returns through exits. The fear of missing out may have encouraged some initial commitments, but investors will increasingly assess those decisions against actual outcomes. For platforms, this means the relationship after investment will become a more important measure of their value. \nQualification needs to be part of the experience\nThat relationship begins with onboarding. Digital services are often judged by how quickly someone can register and transact. In private markets, a platform also needs to establish whether an investor qualifies to participate and understands the nature of the investments available.\nThe technology challenge is to make that process clear and meaningful. Questions need to be understandable, explanations need to appear where they are relevant, and responses need to be recorded accurately. A short journey achieves little if investors complete it without engaging with the information.\nAI Assistance will test investor trust\nI expect AI co-pilots to play a larger role in the investor experience in 2027, helping investors navigate documents, understand terminology and find relevant information. How platforms balance this assistance with human involvement will be a central test of trust. Investors need to understand the basis of an AI-generated answer and have access to someone who can address questions beyond its scope. Platforms will need to make that transition straightforward, particularly when information is incomplete or circumstances change.\nInvestment assessment needs to be visible\nOnce an investor has qualified, attention turns to the opportunities available. Private equity, real estate and venture capital are broad categories. Within each, differences in the manager, strategy and investment structure can materially change the exposure. An asset-class label is therefore only a starting point for understanding an investment.\nPlatforms should explain what they assessed, the risks they identified and the assumptions underpinning each opportunity. Investors can then understand the basis for its selection and the limitations of that assessment. Inclusion on a platform should not be left to imply that an investment carries less risk than it does.\nAs distribution becomes more efficient, the investment work behind it remains a source of differentiation. That work requires a disciplined assessment process and people with relevant investment expertise.\nInvestment terms need to be easy to examine\nThat assessment provides context, but investors also need a clear account of the commitment itself. Fees, capital calls, holding periods and exit restrictions affect what happens after an investment is made. These terms should be straightforward to locate, with clear links to the underlying documentation.\nI expect the presentation of this information to become a more important part of platform development in 2027. A useful interface would allow an investor to move from an overview into the detail without losing track of the terms being described. For example, showing the timing of potential capital calls alongside the commitment amount can make the funding requirements easier to understand.\nReporting needs to follow the investment\nAfter commitment, the information requirement changes. Investors need to understand how the investment is developing. Reported value, distributions and cash available to withdraw are different things, and reporting should explain those distinctions alongside the date and basis of valuations.\nRoutine reports also need to be supported by communication when circumstances change. A delayed distribution or revised fund timetable requires an explanation of the development and when further information is expected. Delivering that explanation depends on a reliable flow of information between the manager and the platform.\nThis has a direct implication for growth. Each new commitment creates administration and reporting work that can continue for years after the transaction. In 2027, platforms will need to account for that relationship in their operating models. The capacity to distribute investments should grow alongside the capacity to administer them and keep investors informed.\n \nNo#InvestmentZiad MabsoutCo-Founder and CEOVennre10 Dec, 2026",
-    "hasSummary": true,
-    "link": "https://financialit.net/blog/investment/private-markets-platforms-2027-will-need-deliver-beyond-access",
-    "source": "Financial IT",
-    "tags": [
-      "Vennre"
-    ],
-    "origin": "rss",
-    "pubDate": "2026-12-10T13:31:56.000Z",
-    "fetchedAt": "2026-12-10T15:01:40.494Z",
-    "isDuplicateOf": null,
-    "content": "By 2027, private markets platforms must deliver value beyond initial investment access. As investments mature, focus will shift to actual returns, distributions, and ongoing post-investment relationships. Platforms need to improve onboarding, transparency in investment assessments, clear presentation of terms, and reliable reporting. Sustaining investor trust and managing long-term administrative operations will be critical for future growth.",
-    "content_ta": "2027-ம் ஆண்டிற்குள், தனியார் சந்தை தளங்கள் ஆரம்பகால முதலீட்டு அணுகுடலைத் தாண்டி கூடுதல் பலன்களை வழங்க வேண்டும். முதலீடுகள் முதிர்ச்சியடையும் போது, உண்மையான வருமானம், லாபப் பங்கீடு மற்றும் முதலீட்டிற்குப் பிந்தைய உறவுகள் மீது கவனம் திரும்பும். தளங்கள் ஆன்-போர்டிங், முதலீட்டு மதிப்பீடுகளில் வெளிப்படைத்தன்மை, நிபந்தனைகளின் தெளிவான விளக்கங்கள் மற்றும் நம்பகமான அறிக்கையிடல் ஆகியவற்றை மேம்படுத்த வேண்டும். முதலீட்டாளர்களின் நம்பிக்கையைப் பேணுவதும், நீண்டகால நிர்வாக நடவடிக்கைகளை நிர்வகிப்பதும் எதிர்கால வளர்ச்சிக்கு மிகவும் அவசியமாகும்.",
-    "slug": "private-markets-platforms-in-2027-will-need-to-deliver-beyond-access"
-  },
-  {
-    "id": "b296e866945e1ddf",
-    "slug": "capitec-and-mama-money-team-on-cross-border-payments",
-    "title": "Capitec and Mama Money team on cross-border payments",
-    "tags": [
-      "Capitec",
-      "Mama Money",
-      "South Africa"
-    ],
-    "source": "Finextra",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-10T13:31:00.000Z"
-  },
-  {
-    "id": "e05e0b73f56cada1",
-    "slug": "can-you-spend-bitcoin-you-bought-on-margin-the-cftc-is-asking",
-    "title": "Can you spend Bitcoin you bought on margin? The CFTC is asking",
-    "tags": [
-      "Bitcoin",
-      "CFTC",
-      "United States"
-    ],
-    "source": "CryptoSlate",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-10T13:30:55.000Z"
-  },
-  {
-    "id": "91c817c69f98c280",
-    "slug": "twenty7tec-introduces-ai-powered-bank-statement-scannin",
-    "title": "Twenty7tec introduces AI-powered bank statement scannin",
-    "tags": [
-      "Twenty7tec",
-      "Steppl"
-    ],
-    "source": "Finextra",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-10T13:29:00.000Z"
-  },
-  {
-    "id": "095dbd0641ac728c",
-    "slug": "crypto-exchange-luno-gets-nigerian-authorisation",
-    "title": "Crypto exchange Luno gets Nigerian authorisation",
-    "tags": [
-      "Luno",
-      "Nigeria",
-      "Securities and Exchange Commission"
-    ],
-    "source": "Finextra",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-10T13:28:00.000Z"
-  },
-  {
-    "id": "3b5e6942b01d9347",
-    "slug": "crypto-regulation-explained",
-    "title": "Crypto Regulation Explained",
-    "tags": [
-      "Howey Test"
-    ],
-    "source": "The Block",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-10T13:26:20.000Z"
-  },
-  {
-    "id": "d359a623be93829c",
-    "slug": "gb-private-picks-wealthai-for-global-ai-rollout",
-    "title": "GB Private picks WealthAi for global AI rollout",
-    "tags": [
-      "WealthAi",
-      "GSB Private"
-    ],
-    "source": "Finextra",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-10T13:26:00.000Z"
-  },
-  {
-    "id": "134a2afc31320780",
-    "slug": "lhv-bank-launches-agentic-payments-and-investing",
-    "title": "LHV Bank launches agentic payments and investing",
-    "tags": [],
-    "source": "Finextra",
-    "origin": "rss",
-    "hasContent": false,
-    "pubDate": "2026-12-10T13:25:00.000Z"
-  },
-  {
-    "id": "abcdf2ba1770b299",
-    "slug": "bitget-to-delist-ace-plans-refunds-for-users-after-bridge-hack",
-    "title": "Bitget to Delist ACE, Plans Refunds for Users After Bridge Hack",
-    "tags": [],
-    "source": "Bitcoinist",
-    "origin": "rss",
-    "hasContent": false,
-    "pubDate": "2026-12-10T13:22:15.000Z"
-  },
-  {
-    "id": "35b74ecf38f8cb47",
-    "slug": "ethereum-foundation-sets-first-kernel-funding-review-for-q2-2027",
-    "title": "Ethereum Foundation sets first Kernel funding review for Q2 2027",
-    "tags": [
-      "Ethereum Foundation",
-      "Ethereum"
-    ],
-    "source": "Cointelegraph",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-10T13:20:33.000Z"
   }
 ]
