@@ -1,82 +1,507 @@
 [
   {
-    "id": "d09f1baeb0a32f89",
-    "title": "Dolomite’s USD1 pool stays nearly dry after World Liberty’s $27.5M repayments",
-    "summary": "Read this story on Crypto Briefing.\nSummaries, ticker tags and the full news feed are in the Crypto Briefing News API, with a free key: cryptobriefing.com/api",
+    "id": "9493a433d753bb9c",
+    "slug": "90-million-americans-could-gain-a-new-route-to-bitcoin-through-their-retirement-savings",
+    "title": "90 million Americans could gain a new route to Bitcoin through their retirement savings",
+    "tags": [
+      "Bitcoin",
+      "United States"
+    ],
+    "source": "CryptoSlate",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-11T21:00:51.000Z"
+  },
+  {
+    "id": "80e471bc7cd2162a",
+    "slug": "november-it-outages-pushed-costco-members-to-stockpile-emergency-supplies",
+    "title": "November IT Outages Pushed Costco Members to Stockpile Emergency Supplies",
+    "tags": [
+      "Costco"
+    ],
+    "source": "PYMNTS",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-11T20:56:46.000Z"
+  },
+  {
+    "id": "494cc22b5908c323",
+    "title": "Higher Rates Raise the Price of Idle Cash Abroad",
+    "summary": "Money kept at rest has long been a necessary evil for multinational treasury teams. Billions of dollars in corporate liquidity sit across foreign subsidiaries, local bank accounts and payment networks, in part because businesses cannot always move money where they need it, when they need it. The Federal Reserve on Wednesday (Dec. 9) made that […]\nThe post Higher Rates Raise the Price of Idle Cash Abroad appeared first on PYMNTS.com.",
     "hasSummary": true,
-    "link": "https://cryptobriefing.com/dolomite-usd1-pool-nearly-dry-world-liberty/",
+    "link": "https://www.pymnts.com/news/b2b-payments/2026/higher-rates-raise-the-price-of-idle-cash-abroad/",
+    "source": "PYMNTS",
+    "tags": [
+      "Federal Reserve",
+      "PYMNTS.com"
+    ],
+    "origin": "rss",
+    "pubDate": "2026-12-11T20:55:23.000Z",
+    "fetchedAt": "2026-12-11T21:01:44.304Z",
+    "isDuplicateOf": null,
+    "content": "Higher interest rates have increased the cost of holding idle cash for multinational corporations. Billions of dollars in corporate liquidity often remain trapped across foreign subsidiaries and local bank accounts because businesses struggle to move funds efficiently. Recent policy decisions by the Federal Reserve have further amplified the financial impact of maintaining uninvested money abroad, prompting treasury teams to rethink their liquidity management strategies.",
+    "content_ta": "அதிக வட்டி விகிதங்கள் பன்னாட்டு நிறுவனங்களுக்கு சும்மா கிடக்கும் பணத்தின் செலவை உயர்த்தியுள்ளன. நிறுவனங்கள் நிதியை திறம்பட நகர்த்துவதில் உள்ள சிரமங்கள் காரணமாக, பில்லியன் கணக்கான டாலர்கள் வெளிநாட்டு துணை நிறுவனங்கள் மற்றும் உள்ளூர் வங்கிக் கணக்குகளில் தேங்கி கிடக்கின்றன. Federal Reserve எடுத்த சமீபத்திய கொள்கை முடிவுகள் வெளிநாடுகளில் முதலீடு செய்யப்படாமல் இருக்கும் பணத்தின் நிதி தாக்கத்தை மேலும் அதிகரித்துள்ளன, இது கருவூலக் குழுக்களை தங்கள் பணப்புழக்க மேலாண்மை உத்திகளை மறுபரிசீலனை செய்யத் தூண்டியுள்ளது.",
+    "slug": "higher-rates-raise-the-price-of-idle-cash-abroad"
+  },
+  {
+    "id": "4cc5108bc295994a",
+    "slug": "zscaler-says-ai-agent-exploited-power-bi-report-server-zero-day",
+    "title": "Zscaler says AI agent exploited Power BI Report Server zero-day",
+    "tags": [
+      "Zscaler",
+      "Power BI Report Server"
+    ],
     "source": "CryptoBriefing",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-11T20:53:00.000Z"
+  },
+  {
+    "id": "4c9cd725ef329f02",
+    "slug": "white-house-reportedly-weighs-industry-backed-ai-safety-group",
+    "title": "White House reportedly weighs industry-backed AI safety group",
+    "tags": [
+      "White House"
+    ],
+    "source": "CryptoBriefing",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-11T20:52:29.000Z"
+  },
+  {
+    "id": "74ad7a0c48fc2c49",
+    "slug": "oracle-and-micron-earnings-ppi-data-set-to-test-fading-year-end-rally-hopes",
+    "title": "Oracle and Micron earnings, PPI data set to test fading year-end rally hopes",
+    "tags": [
+      "Oracle",
+      "Micron"
+    ],
+    "source": "CryptoBriefing",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-11T20:51:34.000Z"
+  },
+  {
+    "id": "1e7550d3c8fdfbd0",
+    "slug": "german-finance-minister-klingbeil-won-t-seek-reelection-as-spd-leader",
+    "title": "German Finance Minister Klingbeil won’t seek reelection as SPD leader",
+    "tags": [
+      "Klingbeil",
+      "Social Democratic Party",
+      "Germany"
+    ],
+    "source": "CryptoBriefing",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-11T20:46:55.000Z"
+  },
+  {
+    "id": "7264500514191450",
+    "slug": "us-imposes-export-controls-on-quantum-semiconductor-tech-starting-dec-15",
+    "title": "US imposes export controls on quantum, semiconductor tech starting Dec. 15",
+    "tags": [
+      "United States"
+    ],
+    "source": "CryptoBriefing",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-11T20:45:44.000Z"
+  },
+  {
+    "id": "5d8f9a45e24ef44f",
+    "slug": "aptos-activates-quantum-resistant-signatures-on-testnet",
+    "title": "Aptos activates quantum-resistant signatures on testnet",
+    "tags": [
+      "Aptos"
+    ],
+    "source": "CryptoBriefing",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-11T20:37:34.000Z"
+  },
+  {
+    "id": "a6ab87d4ed74c41e",
+    "slug": "strategy-says-it-holds-45b-in-liquid-assets-against-6-7b-in-debt",
+    "title": "Strategy says it holds $45B in liquid assets against $6.7B in debt",
+    "tags": [
+      "Strategy"
+    ],
+    "source": "CryptoBriefing",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-11T20:34:34.000Z"
+  },
+  {
+    "id": "f21cba166616a0cc",
+    "slug": "curative-spends-roughly-24m-a-year-on-ai-models-more-than-double-its-expected-software-savings",
+    "title": "Curative spends roughly $24M a year on AI models, more than double its expected software savings",
+    "tags": [
+      "Curative"
+    ],
+    "source": "CryptoBriefing",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-11T20:19:34.000Z"
+  },
+  {
+    "id": "286f8ff0378fd60a",
+    "slug": "openai-launches-gpt-6-3-astra-with-native-audio-and-video-intelligence-and-persistent-mode",
+    "title": "OpenAI launches GPT-6.3 Astra with native audio and video intelligence and persistent mode",
+    "tags": [
+      "OpenAI"
+    ],
+    "source": "CryptoBriefing",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-11T20:18:10.000Z"
+  },
+  {
+    "id": "70211116943c358e",
+    "slug": "fed-s-waller-says-defi-crypto-bros-can-t-escape-the-need-for-trust",
+    "title": "Fed’s Waller says ‘DeFi crypto bros’ can’t escape the need for trust",
+    "tags": [
+      "Federal Reserve"
+    ],
+    "source": "The Block",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-11T20:16:59.000Z"
+  },
+  {
+    "id": "c5843e441727cfcc",
+    "slug": "hashcover-proposal-critiques-antoine-poinsot-s-tripwire-design",
+    "title": "Hashcover proposal critiques Antoine Poinsot’s tripwire design",
+    "tags": [
+      "Hashcover",
+      "Antoine Poinsot"
+    ],
+    "source": "CryptoBriefing",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-11T20:09:43.000Z"
+  },
+  {
+    "id": "ef2bc4c1e177aab6",
+    "slug": "aptos-labs-outlines-security-roadmap-with-post-quantum-accounts-and-monomove-engine",
+    "title": "Aptos Labs outlines security roadmap with post-quantum accounts and MonoMove engine",
+    "tags": [
+      "Aptos Labs"
+    ],
+    "source": "CryptoBriefing",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-11T20:06:04.000Z"
+  },
+  {
+    "id": "62ea392d13e51287",
+    "slug": "astroport-patches-166-terra-pools-after-oracle-attack-costs-lps-about-6-850",
+    "title": "Astroport patches 166 Terra pools after oracle attack costs LPs about $6,850",
+    "tags": [
+      "Astroport",
+      "Terra"
+    ],
+    "source": "CryptoBriefing",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-11T20:02:21.000Z"
+  },
+  {
+    "id": "b04a3c27e867d440",
+    "slug": "ai-startups-reportedly-seek-20m-150m-loans-before-revenue-the-information",
+    "title": "AI startups reportedly seek $20M-$150M loans before revenue: The Information",
+    "tags": [
+      "The Information"
+    ],
+    "source": "CryptoBriefing",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-11T20:02:00.000Z"
+  },
+  {
+    "id": "dd81067c3c63c8e3",
+    "slug": "why-bitcoin-developer-matt-corallo-could-sell-his-2011-btc-holdings",
+    "title": "Why Bitcoin developer Matt Corallo could sell his 2011 BTC holdings",
+    "tags": [
+      "Bitcoin",
+      "Matt Corallo"
+    ],
+    "source": "AMBCrypto",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-11T20:00:12.000Z"
+  },
+  {
+    "id": "b9f97b8ec64b9174",
+    "slug": "ledger-finds-7-more-apps-affected-by-private-key-vulnerability",
+    "title": "Ledger finds 7 more apps affected by private key vulnerability",
+    "tags": [
+      "Ledger",
+      "Kaspa",
+      "Qtum",
+      "Bitcoin"
+    ],
+    "source": "Cointelegraph",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-11T19:59:39.000Z"
+  },
+  {
+    "id": "388f2a272e9fdb18",
+    "slug": "fed-s-waller-says-tokenized-assets-and-crypto-integration-require-trust",
+    "title": "Fed’s Waller says tokenized assets and crypto integration require trust",
+    "tags": [
+      "Federal Reserve",
+      "Waller"
+    ],
+    "source": "CryptoBriefing",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-11T19:54:40.000Z"
+  },
+  {
+    "id": "b20927d7ac10f635",
+    "title": "Rocket Money Settles FTC Charges of Deceptive Subscription Practices",
+    "summary": "Rocket Money has reached a $27.5 million settlement with the Federal Trade Commission (FTC) and five states over allegations that the company made deceptive claims about its personal finance and subscription management app and made its own subscription hard to cancel, the FTC said in a Thursday (Dec. 10) press release. Rocket Money told PYMNTS […]\nThe post Rocket Money Settles FTC Charges of Deceptive Subscription Practices appeared first on PYMNTS.com.",
+    "hasSummary": true,
+    "link": "https://www.pymnts.com/legal/2026/rocket-money-settles-ftc-charges-of-deceptive-subscription-practices/",
+    "source": "PYMNTS",
+    "tags": [
+      "Rocket Money",
+      "Federal Trade Commission"
+    ],
+    "origin": "rss",
+    "pubDate": "2026-12-11T19:43:52.000Z",
+    "fetchedAt": "2026-12-11T21:01:44.304Z",
+    "isDuplicateOf": null,
+    "content": "Rocket Money has reached a multimillion-dollar settlement with the Federal Trade Commission and multiple states. The agreement resolves allegations that the company made deceptive claims regarding its personal finance app and utilized difficult practices for canceling its own subscriptions, according to regulatory announcements.",
+    "content_ta": "Federal Trade Commission மற்றும் பல மாநிலங்களுடன் Rocket Money பல மில்லியன் டாலர் மதிப்புள்ள தீர்வை எட்டியுள்ளது. தனிப்பட்ட நிதி செயலி குறித்து தவறான கூற்றுகளை வெளியிட்டதாகவும், தனது சொந்த சந்தாவை ரத்து செய்வதை கடினமாக்கியதாகவும் கூறப்படும் குற்றச்சாட்டுகளை இந்த ஒப்பந்தம் தீர்க்கிறது என்று ஒழுங்குமுறை அறிவிப்புகள் தெரிவிக்கின்றன.",
+    "slug": "rocket-money-settles-ftc-charges-of-deceptive-subscription-practices"
+  },
+  {
+    "id": "759a60a5ba7b381a",
+    "slug": "anthropic-paper-predicts-ai-explosion-by-2029-in-most-scenarios",
+    "title": "Anthropic paper predicts AI explosion by 2029 in most scenarios",
+    "tags": [
+      "Anthropic"
+    ],
+    "source": "CryptoBriefing",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-11T19:41:07.000Z"
+  },
+  {
+    "id": "15bb5f00a632b36c",
+    "slug": "an-experiment-with-claude-reveals-why-giving-ai-agents-more-freedom-may-backfire",
+    "title": "An experiment with Claude reveals why giving AI agents more freedom may backfire",
+    "tags": [
+      "Claude",
+      "LingBot-VA",
+      "CryptoSlate"
+    ],
+    "source": "CryptoSlate",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-11T19:40:12.000Z"
+  },
+  {
+    "id": "c809737b723a35e8",
+    "slug": "xrp-falls-3-1-as-tech-stock-sell-off-weighs-on-crypto",
+    "title": "XRP falls 3.1% as tech stock sell-off weighs on crypto",
+    "tags": [
+      "XRP"
+    ],
+    "source": "CryptoBriefing",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-11T19:37:17.000Z"
+  },
+  {
+    "id": "69d0df2066dcd46e",
+    "slug": "ava-labs-ceo-emin-gun-sirer-named-fellow-of-the-national-academy-of-inventors",
+    "title": "Ava Labs CEO Emin Gün Sirer named Fellow of the National Academy of Inventors",
+    "tags": [
+      "Ava Labs",
+      "Emin Gün Sirer",
+      "National Academy of Inventors"
+    ],
+    "source": "CryptoBriefing",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-11T19:27:43.000Z"
+  },
+  {
+    "id": "53a9f8dc9d93ec6d",
+    "title": "Palantir Partners With Thinking Machines Lab to Promote Open-Weight Models",
+    "summary": "Palantir and Thinking Machines Lab have partnered to enable Palantir customers to train their own artificial intelligence models, Palantir said in a Thursday (Dec. 10) press release. Palantir’s commercial customers can now use the Palantir Artificial Intelligence Platform (AIP) to access Thinking Machines’ Inkling open-weights models and its Tinker platform, which enables customers to fine-tune […]\nThe post Palantir Partners With Thinking Machines Lab to Promote Open-Weight Models appeared first on PYMNTS.com.",
+    "hasSummary": true,
+    "link": "https://www.pymnts.com/news/artificial-intelligence/2026/palantir-partners-with-thinking-machines-lab-to-promote-open-weight-models/",
+    "source": "PYMNTS",
+    "tags": [
+      "Palantir",
+      "Thinking Machines Lab"
+    ],
+    "origin": "rss",
+    "pubDate": "2026-12-11T19:21:19.000Z",
+    "fetchedAt": "2026-12-11T21:01:44.304Z",
+    "isDuplicateOf": null,
+    "content": "Palantir has announced a partnership with Thinking Machines Lab to allow commercial customers to train and fine-tune their own artificial intelligence models. Through the Palantir Artificial Intelligence Platform (AIP), users can now access Thinking Machines’ Inkling open-weight models and the Tinker platform. This collaboration expands AI capabilities for businesses using Palantir's software.",
+    "content_ta": "Palantir நிறுவனமானது, வணிக வாடிக்கையாளர்கள் தங்களது சொந்த செயற்கை நுண்ணறிவு மாதிரிகளைப் பயிற்சி செய்யவும் ஃபைன்-டியூன் செய்யவும் உதவும் வகையில் Thinking Machines Lab உடன் ஒரு கூட்டாண்மையை அறிவித்துள்ளது. Palantir ArtificialIntelligence Platform (AIP) மூலம், பயனர்கள் இப்போது Thinking Machines இன் Inkling ஓபன்-வெயிட் மாடல்களையும் Tinker தளத்தையும் அணுக முடியும். இந்த ஒத்துழைப்பு Palantir மென்பொருளைப் பயன்படுத்தும் வணிகங்களுக்கான AI திறன்களை விரிவுபடுத்துகிறது.",
+    "slug": "palantir-partners-with-thinking-machines-lab-to-promote-open-weight-models"
+  },
+  {
+    "id": "be7312506d03a122",
+    "slug": "anthropic-stock-looks-overvalued-after-record-ipo-motley-fool-says",
+    "title": "Anthropic stock looks overvalued after record IPO, Motley Fool says",
+    "tags": [
+      "Anthropic",
+      "Motley Fool"
+    ],
+    "source": "CryptoBriefing",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-11T19:14:06.000Z"
+  },
+  {
+    "id": "3521f6e753318471",
+    "slug": "polymarket-launches-pre-ipo-perpetual-contracts-for-stripe-ramp-and-revolut",
+    "title": "Polymarket launches pre-IPO perpetual contracts for Stripe, Ramp, and Revolut",
+    "tags": [
+      "Polymarket",
+      "Stripe",
+      "Ramp",
+      "Revolut"
+    ],
+    "source": "CryptoBriefing",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-11T19:12:21.000Z"
+  },
+  {
+    "id": "b34a389e2169909e",
+    "slug": "nvidia-reportedly-secures-capacity-to-limit-hyperscaler-custom-chip-supply",
+    "title": "Nvidia reportedly secures capacity to limit hyperscaler custom chip supply",
+    "tags": [
+      "Nvidia"
+    ],
+    "source": "CryptoBriefing",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-11T19:10:12.000Z"
+  },
+  {
+    "id": "b8b926d1a4b4895b",
+    "slug": "maestro-one-brings-cross-chain-gasless-usdc-trading-to-telegram",
+    "title": "Maestro One Brings Cross-Chain Gasless USDC Trading to Telegram",
+    "tags": [
+      "Maestro",
+      "Telegram",
+      "USDC"
+    ],
+    "source": "CryptoPotato",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-11T19:07:27.000Z"
+  },
+  {
+    "id": "ad4d3872d9d2ce07",
+    "title": "Consumers Are Sold on AI but Not on Paying for It",
+    "summary": "Most consumers who have used artificial intelligence (AI) but do not pay for a plan say the free version is enough. Nearly six in 10 said so, according to proprietary data from “AI Users Hit the Wall and Reach for Their Wallets,” a PYMNTS Intelligence report that surveyed 1,132 nonpaying AI users in October. Half […]\nThe post Consumers Are Sold on AI but Not on Paying for It appeared first on PYMNTS.com.",
+    "hasSummary": true,
+    "link": "https://www.pymnts.com/news/artificial-intelligence/2026/consumers-are-sold-on-ai-but-not-on-paying-for-it/",
+    "source": "PYMNTS",
+    "tags": [
+      "PYMNTS Intelligence"
+    ],
+    "origin": "rss",
+    "pubDate": "2026-12-11T18:53:36.000Z",
+    "fetchedAt": "2026-12-11T21:01:44.304Z",
+    "isDuplicateOf": null,
+    "content": "A recent PYMNTS Intelligence report reveals that while consumers are eager to use artificial intelligence, most are hesitant to pay for it. Nearly six in ten nonpaying AI users stated that the free versions currently available are entirely sufficient for their needs, indicating a significant hurdle for companies seeking to monetize AI services.",
+    "content_ta": "செயற்கை நுண்ணறிவு தொழில்நுட்பத்தை பயன்படுத்த நுகர்வோர் ஆர்வம் காட்டினாலும், அதற்கு பணம் செலுத்த தயங்குவதாக PYMNTS Intelligence அறிக்கை தெரிவிக்கிறது. இலவச பதிப்புகளே போதுமானவை என்று கட்டணம் செலுத்தாதவர்களில் கிட்டத்தட்ட அறுபது சதவீதம் பேர் கூறியுள்ளனர்.",
+    "slug": "consumers-are-sold-on-ai-but-not-on-paying-for-it"
+  },
+  {
+    "id": "fc9478033576b582",
+    "slug": "bitcoin-would-recover-pretty-fast-if-hackers-stole-and-dumped-satoshi-s-coins-bitgo-ceo-says",
+    "title": "Bitcoin would recover ‘pretty fast’ if hackers stole and dumped Satoshi’s coins, BitGo CEO says",
+    "tags": [
+      "BitGo",
+      "Bitcoin",
+      "Mike Belshe",
+      "Satoshi Nakamoto"
+    ],
+    "source": "The Block",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-11T18:39:21.000Z"
+  },
+  {
+    "id": "3b42001bcb3f74b3",
+    "slug": "hacking-group-claims-it-stole-over-a-terabyte-of-data-from-huntington-bank-as-lender-investigates",
+    "title": "Hacking Group Claims It Stole Over a Terabyte of Data From Huntington Bank as Lender Investigates",
+    "tags": [
+      "Huntington Bank",
+      "News 5 Cleveland"
+    ],
+    "source": "The Daily Hodl",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-11T18:39:05.000Z"
+  },
+  {
+    "id": "d09f1baeb0a32f89",
+    "slug": "dolomite-s-usd1-pool-stays-nearly-dry-after-world-liberty-s-27-5m-repayments",
+    "title": "Dolomite’s USD1 pool stays nearly dry after World Liberty’s $27.5M repayments",
     "tags": [
       "Dolomite",
       "World Liberty",
       "USD1"
     ],
+    "source": "CryptoBriefing",
     "origin": "rss",
-    "pubDate": "2026-12-11T18:26:50.000Z",
-    "fetchedAt": "2026-12-11T18:31:30.154Z",
-    "isDuplicateOf": null,
-    "content": "Dolomite’s USD1 liquidity pool has remained nearly dry following significant repayments totaling $27.5 million associated with World Liberty. The development highlights ongoing liquidity trends and activity within the protocol, drawing attention from observers tracking market movements and borrowing dynamics on the platform.",
-    "content_ta": "World Liberty தொடர்பான $27.5 மில்லியன் மதிப்பிலான கணிசமான திருப்பிச் செலுத்தல்களுக்குப் பிறகு, Dolomite-ன் USD1 லிக்யூடிட்டி பூல் கிட்டத்தட்ட வறண்டு காணப்படுகிறது. இந்த நிகழ்வு புரோட்டோகாலில் நடந்துவரும் லிக்யூடிட்டி போக்குகள் மற்றும் செயல்பாடுகளை வெளிச்சம் போட்டுக் காட்டுகிறது.",
-    "slug": "dolomite-s-usd1-pool-stays-nearly-dry-after-world-liberty-s-27-5m-repayments"
+    "hasContent": true,
+    "pubDate": "2026-12-11T18:26:50.000Z"
   },
   {
     "id": "afff4af5b5dac143",
+    "slug": "musk-reportedly-sought-tesla-premium-spacex-discount-in-merger-talks",
     "title": "Musk reportedly sought Tesla premium, SpaceX discount in merger talks",
-    "summary": "Read this story on Crypto Briefing.\nSummaries, ticker tags and the full news feed are in the Crypto Briefing News API, with a free key: cryptobriefing.com/api",
-    "hasSummary": true,
-    "link": "https://cryptobriefing.com/musk-tesla-premium-spacex-discount-merger/",
-    "source": "CryptoBriefing",
     "tags": [
       "Tesla",
       "SpaceX",
       "Elon Musk"
     ],
+    "source": "CryptoBriefing",
     "origin": "rss",
-    "pubDate": "2026-12-11T18:24:00.000Z",
-    "fetchedAt": "2026-12-11T18:31:30.154Z",
-    "isDuplicateOf": null,
-    "content": "Recent merger talks reportedly involved discussions about financial adjustments concerning Tesla and SpaceX. Sources indicate that proposals were made seeking premium valuation considerations for Tesla alongside discount terms for SpaceX. Such corporate negotiations highlight the complex financial dynamics often involved when multiple high-profile entities managed by the same leadership explore structural alignments or potential business combinations.",
-    "content_ta": "சமீபத்திய இணைப்புப் பேச்சுவார்த்தைகளில் Tesla மற்றும் SpaceX தொடர்பான நிதிச் சரிசெய்தல்கள் குறித்து விவாதிக்கப்பட்டதாகத் தெரிவிக்கப்பட்டுள்ளது. Tesla நிறுவனத்திற்கு ப்ரீமியம் மதிப்பீடும், SpaceX நிறுவனத்திற்கு தள்ளுபடி நிபந்தனைகளும் கோரப்பட்டதாகத் தகவல்கள் தெரிவிக்கின்றன. ஒரே தலைமைத்துவத்தின் கீழ் இயங்கும் பல உயர்நிலை நிறுவனங்கள் வணிக ரீதியான இணைப்புகளை ஆராயும்போது இத்தகைய கார்ப்பரேட் பேச்சுவார்த்தைகள் ஏற்படுவது வழக்கம்.",
-    "slug": "musk-reportedly-sought-tesla-premium-spacex-discount-in-merger-talks"
+    "hasContent": true,
+    "pubDate": "2026-12-11T18:24:00.000Z"
   },
   {
     "id": "8233e6aa08bb592e",
+    "slug": "hyperliquid-helped-create-a-1-trillion-market-that-binance-is-now-dominating",
     "title": "Hyperliquid helped create a $1 trillion market that Binance is now dominating",
-    "summary": "Glassnode’s November comparison shows a gap that also appeared in one-day snapshots of NVIDIA and SOXL perpetuals.\nRead the full story on CryptoSlate\nUnderstand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
-    "hasSummary": true,
-    "link": "https://cryptoslate.com/hyperliquid-helped-create-a-1-trillion-market-that-binance-is-now-dominating/",
-    "source": "CryptoSlate",
     "tags": [
       "Hyperliquid",
       "Binance",
       "Glassnode",
       "NVIDIA"
     ],
+    "source": "CryptoSlate",
     "origin": "rss",
-    "pubDate": "2026-12-11T18:20:07.000Z",
-    "fetchedAt": "2026-12-11T18:31:30.154Z",
-    "isDuplicateOf": null,
-    "content": "Hyperliquid played a role in building a massive market that Binance now dominates, according to recent insights from Glassnode. A November comparison highlights a notable gap in market presence between the two platforms, reflecting broader trends in the cryptocurrency perpetuals space.",
-    "content_ta": "Glassnode-ன் சமீபத்திய தகவலின்படி, Binance தற்போது ஆதிக்கம் செலுத்தும் ஒரு பெரிய சந்தையை உருவாக்க Hyperliquid உதவியுள்ளது. நவம்பர் மாத ஒப்பீடானது இந்த இரண்டு தளங்களுக்கும் இடையேயான சந்தை இருப்பில் உள்ள குறிப்பிடத்தக்க இடைவெளியை வெளிப்படுத்துகிறது.",
-    "slug": "hyperliquid-helped-create-a-1-trillion-market-that-binance-is-now-dominating"
+    "hasContent": true,
+    "pubDate": "2026-12-11T18:20:07.000Z"
   },
   {
     "id": "c74343d01eee4bc5",
+    "slug": "texas-grid-audit-cleared-344-data-center-projects-without-checking-for-customers",
     "title": "Texas grid audit cleared 344 data center projects without checking for customers",
-    "summary": "Read this story on Crypto Briefing.\nSummaries, ticker tags and the full news feed are in the Crypto Briefing News API, with a free key: cryptobriefing.com/api",
-    "hasSummary": true,
-    "link": "https://cryptobriefing.com/texas-ercot-data-center-audit-no-customers/",
-    "source": "CryptoBriefing",
     "tags": [
       "Texas"
     ],
+    "source": "CryptoBriefing",
     "origin": "rss",
-    "pubDate": "2026-12-11T18:10:10.000Z",
-    "fetchedAt": "2026-12-11T18:31:30.154Z",
-    "isDuplicateOf": null,
-    "content": "A recent audit of the Texas power grid reveals that hundreds of data center projects were cleared without proper checks regarding their potential customers. This oversight raises concerns about energy consumption and grid stability as large-scale technological and cryptocurrency operations continue to expand across the region.",
-    "content_ta": "Texas மின் கட்டமைப்பு தொடர்பான சமீபத்திய தணிக்கை அறிக்கையில், நூற்றுக்கணக்கான தரவு மைய திட்டங்கள் உரிய வாடிக்கையாளர் சரிபார்ப்பு இல்லாமல் அனுமதிக்கப்பட்டுள்ளது தெரியவந்துள்ளது. இப்பகுதியில் தொழில்நுட்ப மற்றும் கிரிப்டோகரன்சி செயல்பாடுகள் விரிவடைந்து வரும் நிலையில், இந்த கவனக்குறைவு மின் நுகர்வு மற்றும் கட்டமைப்பு நிலைத்தன்மை குறித்த கவலைகளை எழுப்பியுள்ளது.",
-    "slug": "texas-grid-audit-cleared-344-data-center-projects-without-checking-for-customers"
+    "hasContent": true,
+    "pubDate": "2026-12-11T18:10:10.000Z"
   },
   {
     "id": "d25a7559ec2b14bc",
@@ -370,438 +795,5 @@
     "origin": "rss",
     "hasContent": true,
     "pubDate": "2026-12-11T17:00:11.000Z"
-  },
-  {
-    "id": "1c6b126d33d3fc55",
-    "slug": "bitcoin-etfs-were-built-to-track-its-price-but-could-end-up-shaping-its-future",
-    "title": "Bitcoin ETFs were built to track its price but could end up shaping its future",
-    "tags": [
-      "Bitcoin"
-    ],
-    "source": "CryptoSlate",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-11T17:00:01.000Z"
-  },
-  {
-    "id": "7f280251a8c2da96",
-    "slug": "goldman-sachs-scraps-plans-for-bitcoin-income-etf-after-closing-neos-deal",
-    "title": "Goldman Sachs scraps plans for Bitcoin income ETF after closing NEOS deal",
-    "tags": [
-      "Goldman Sachs",
-      "Bitcoin",
-      "NEOS"
-    ],
-    "source": "CryptoBriefing",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-11T16:55:06.000Z"
-  },
-  {
-    "id": "4f9fce38b35f9331",
-    "slug": "zutacore-grows-series-c-to-125-million-as-ntt-finance-and-mitsubishi-chemical-join",
-    "title": "ZutaCore grows Series C to $125 million as NTT Finance and Mitsubishi Chemical join",
-    "tags": [
-      "ZutaCore",
-      "NTT Finance",
-      "Mitsubishi Chemical"
-    ],
-    "source": "CryptoBriefing",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-11T16:42:23.000Z"
-  },
-  {
-    "id": "b160725982da1188",
-    "slug": "rep-dina-titus-plans-resolution-to-overturn-cftc-prediction-market-rule",
-    "title": "Rep. Dina Titus plans resolution to overturn CFTC prediction market rule",
-    "tags": [
-      "Dina Titus",
-      "Commodity Futures Trading Commission",
-      "United States"
-    ],
-    "source": "CryptoBriefing",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-11T16:40:48.000Z"
-  },
-  {
-    "id": "999a0f3b62280720",
-    "slug": "amazon-could-move-its-operations-out-of-america-s-largest-city-will-the-stock-feel-it",
-    "title": "Amazon Could Move Its Operations Out of America's Largest City. Will the Stock Feel It?",
-    "tags": [
-      "Amazon",
-      "New York City"
-    ],
-    "source": "BeInCrypto",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-11T16:33:39.000Z"
-  },
-  {
-    "id": "55d093dedf72cee4",
-    "slug": "blackrock-s-ishares-opens-a-physical-etf-pop-up-in-manhattan-s-meatpacking-district",
-    "title": "BlackRock’s iShares opens a physical ETF pop-up in Manhattan’s Meatpacking District",
-    "tags": [
-      "BlackRock",
-      "iShares",
-      "Manhattan"
-    ],
-    "source": "CryptoBriefing",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-11T16:32:38.000Z"
-  },
-  {
-    "id": "8817ae380a9aa5e3",
-    "slug": "bitwise-and-janus-henderson-launch-ai-infrastructure-credit-etf",
-    "title": "Bitwise and Janus Henderson launch AI infrastructure credit ETF",
-    "tags": [
-      "Bitwise",
-      "Janus Henderson"
-    ],
-    "source": "CryptoBriefing",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-11T16:31:39.000Z"
-  },
-  {
-    "id": "70ade76a179d0984",
-    "slug": "openai-adds-us-shopping-option-for-merchandise-made-with-chatgpt-images",
-    "title": "OpenAI adds US shopping option for merchandise made with ChatGPT Images",
-    "tags": [
-      "OpenAI",
-      "ChatGPT",
-      "United States"
-    ],
-    "source": "CryptoBriefing",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-11T16:26:56.000Z"
-  },
-  {
-    "id": "7bde70e01d60ab5c",
-    "slug": "bill-ackman-warns-fed-rate-hike-could-trigger-us-recession",
-    "title": "Bill Ackman warns Fed rate hike could trigger US recession",
-    "tags": [
-      "Bill Ackman",
-      "Federal Reserve",
-      "United States"
-    ],
-    "source": "CryptoBriefing",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-11T16:18:36.000Z"
-  },
-  {
-    "id": "4cbbf50fe76af820",
-    "slug": "high-court-freezes-assets-of-hunter-jones",
-    "title": "High Court freezes assets of Hunter Jones",
-    "tags": [
-      "Hunter Jones",
-      "Reece Mennie"
-    ],
-    "source": "Crowdfund Insider",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-11T16:13:55.000Z"
-  },
-  {
-    "id": "31ec63691f4e9679",
-    "slug": "samsung-electronics-and-adyen-expand-partnershp",
-    "title": "Samsung Electronics and Adyen expand partnershp",
-    "tags": [
-      "Samsung Electronics",
-      "Adyen",
-      "Europe",
-      "Asia",
-      "United States",
-      "Canada"
-    ],
-    "source": "Finextra",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-11T16:09:00.000Z"
-  },
-  {
-    "id": "a8f9bac5503fa2e1",
-    "slug": "kraken-owner-payward-offered-to-buy-falconx-for-around-2-billion-last-year",
-    "title": "Kraken owner Payward offered to buy FalconX for around $2 billion last year",
-    "tags": [
-      "Payward",
-      "Kraken",
-      "FalconX"
-    ],
-    "source": "CoinDesk",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-11T16:03:00.000Z"
-  },
-  {
-    "id": "20bf318a23a620d0",
-    "slug": "bnpl-provider-affirm-gets-fdic-approval-to-establish-a-bank",
-    "title": "BNPL provider Affirm gets FDIC approval to establish a bank",
-    "tags": [
-      "Affirm",
-      "FDIC"
-    ],
-    "source": "Finextra",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-11T15:56:00.000Z"
-  },
-  {
-    "id": "8bbb2bfd7c47aa57",
-    "slug": "ai-is-solving-the-math-that-once-seemed-impossible-what-does-that-mean-for-bitcoin-in-2027",
-    "title": "AI is solving the math that once seemed impossible. What does that mean for Bitcoin in 2027?",
-    "tags": [],
-    "source": "CoinDesk",
-    "origin": "rss",
-    "hasContent": false,
-    "pubDate": "2026-12-11T15:54:34.000Z"
-  },
-  {
-    "id": "14ae25af60f3a1b9",
-    "slug": "western-union-can-t-halt-intermex-deal-court-says",
-    "title": "Western Union can’t halt Intermex deal, court says",
-    "tags": [
-      "Western Union",
-      "International Money Express",
-      "Delaware Court of Chancery"
-    ],
-    "source": "Payments Dive",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-11T15:52:00.000Z"
-  },
-  {
-    "id": "3a200aa987dc5d9e",
-    "slug": "bitcoin-may-have-a-6-billion-quantum-blind-spot-hiding-on-another-blockchain",
-    "title": "Bitcoin may have a $6 billion quantum blind spot hiding on another blockchain",
-    "tags": [
-      "Bitcoin"
-    ],
-    "source": "CryptoSlate",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-11T15:50:53.000Z"
-  },
-  {
-    "id": "ee079d7275bc4b66",
-    "slug": "birkenstock-hits-record-low-after-authorities-search-its-office",
-    "title": "Birkenstock hits record low after authorities search its office",
-    "tags": [
-      "Birkenstock"
-    ],
-    "source": "Protos",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-11T15:46:37.000Z"
-  },
-  {
-    "id": "8ea933aa18a3b42a",
-    "slug": "stablecoins-in-2027-five-things-the-payments-industry-should-be-watching",
-    "title": "Stablecoins in 2027, Five things the Payments Industry Should be Watching",
-    "tags": [
-      "Stablecoins"
-    ],
-    "source": "Finextra",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-11T15:43:26.000Z"
-  },
-  {
-    "id": "e062da7815af4d14",
-    "slug": "bitcoin-plunges-to-3-year-low-fed-spoils-recovery-btc-on-verge-of-unwanted-record-weekly-crypto",
-    "title": "Bitcoin Plunges to 3-Year Low, Fed Spoils Recovery, BTC on Verge of Unwanted Record: Weekly Crypto Recap",
-    "tags": [
-      "Bitcoin",
-      "Federal Reserve"
-    ],
-    "source": "CryptoPotato",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-11T15:33:52.000Z"
-  },
-  {
-    "id": "19723d5091cde58e",
-    "slug": "visa-picks-france-for-new-european-data-centre",
-    "title": "Visa picks France for new European data centre",
-    "tags": [
-      "Visa",
-      "France"
-    ],
-    "source": "Finextra",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-11T15:29:00.000Z"
-  },
-  {
-    "id": "b85bb9fc78402e20",
-    "slug": "reap-and-mosta-to-lunch-stabelcoin-business-cards-in-160-countries",
-    "title": "Reap and Mosta to lunch stabelcoin business cards in 160 countries",
-    "tags": [
-      "Mosta",
-      "Reap"
-    ],
-    "source": "Finextra",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-11T15:25:00.000Z"
-  },
-  {
-    "id": "7926c6c05f011ef7",
-    "slug": "bitcoin-s-2022-repeat-threatens-u-s-stocks-with-20-correction",
-    "title": "Bitcoin's 2022 Repeat Threatens U.S. Stocks With 20% Correction",
-    "tags": [
-      "Bitcoin",
-      "Bloomberg",
-      "Mike McGlone",
-      "United States"
-    ],
-    "source": "U.Today",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-11T15:23:50.000Z"
-  },
-  {
-    "id": "01e16c620cc12fea",
-    "slug": "satoshi-s-50-billion-in-bitcoin-never-moved-and-his-code-style-points-to-microsoft",
-    "title": "Satoshi's $50 Billion in Bitcoin Never Moved, and His Code Style Points to Microsoft",
-    "tags": [
-      "Bitcoin",
-      "BitOK",
-      "Microsoft"
-    ],
-    "source": "BeInCrypto",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-11T15:19:42.000Z"
-  },
-  {
-    "id": "7fc135d64c83689a",
-    "slug": "fwdi-s-solana-holdings-are-73-underwater-it-needs-a-272-sol-rally-to-break-even",
-    "title": "FWDI’s Solana holdings are 73% underwater – It needs a 272% SOL rally to break even",
-    "tags": [],
-    "source": "AMBCrypto",
-    "origin": "rss",
-    "hasContent": false,
-    "pubDate": "2026-12-11T15:00:12.000Z"
-  },
-  {
-    "id": "fe4c9d25f6c4635b",
-    "slug": "grok-bot-is-reportedly-adding-shared-projects-for-teams",
-    "title": "Grok Bot is reportedly adding shared projects for teams",
-    "tags": [
-      "Grok Bot"
-    ],
-    "source": "CryptoBriefing",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-11T14:55:23.000Z"
-  },
-  {
-    "id": "579b0f31a2e83c52",
-    "slug": "volkswagen-plans-semiconductor-r-d-hub-in-dresden-s-silicon-saxony",
-    "title": "Volkswagen plans semiconductor R&D hub in Dresden’s Silicon Saxony",
-    "tags": [
-      "Volkswagen",
-      "Dresden",
-      "Silicon Saxony"
-    ],
-    "source": "CryptoBriefing",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-11T14:54:37.000Z"
-  },
-  {
-    "id": "13cc810094870600",
-    "slug": "goolsbee-supports-rate-increase-amid-fed-s-tightening-policy",
-    "title": "Goolsbee supports rate increase amid Fed’s tightening policy",
-    "tags": [],
-    "source": "CryptoBriefing",
-    "origin": "rss",
-    "hasContent": false,
-    "pubDate": "2026-12-11T14:51:43.000Z"
-  },
-  {
-    "id": "e5173ea879e67d5e",
-    "slug": "how-bitcoin-traders-can-get-liquidated-even-when-their-bets-break-even",
-    "title": "How Bitcoin traders can get liquidated even when their bets break even",
-    "tags": [
-      "Bitcoin",
-      "ICE",
-      "USDC"
-    ],
-    "source": "CryptoSlate",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-11T14:50:02.000Z"
-  },
-  {
-    "id": "e1d77450ae632bc2",
-    "slug": "bill-gates-warns-ai-could-break-bitcoin",
-    "title": "Bill Gates Warns AI Could Break Bitcoin",
-    "tags": [
-      "Microsoft",
-      "Bill Gates",
-      "CNBC"
-    ],
-    "source": "U.Today",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-11T14:47:15.000Z"
-  },
-  {
-    "id": "0b9ff1a3f54aee46",
-    "slug": "dell-shares-fall-8-as-nvidia-plans-to-keep-ownership-of-some-ai-systems",
-    "title": "Dell shares fall 8% as Nvidia plans to keep ownership of some AI systems",
-    "tags": [
-      "Dell",
-      "Nvidia"
-    ],
-    "source": "CryptoBriefing",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-11T14:45:46.000Z"
-  },
-  {
-    "id": "e0e487fa07094b06",
-    "slug": "amazon-plans-3-billion-data-center-campus-in-sidney-ohio",
-    "title": "Amazon plans $3 billion data center campus in Sidney, Ohio",
-    "tags": [
-      "Amazon",
-      "Sidney",
-      "Ohio"
-    ],
-    "source": "CryptoBriefing",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-11T14:44:37.000Z"
-  },
-  {
-    "id": "b8862425d0dbdaa3",
-    "slug": "nvidia-crisis-reportedly-weighs-on-tech-stocks",
-    "title": "Nvidia crisis reportedly weighs on tech stocks",
-    "tags": [
-      "Nvidia"
-    ],
-    "source": "CryptoBriefing",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-11T14:41:12.000Z"
-  },
-  {
-    "id": "c090ef7991b4f7a1",
-    "slug": "lido-unveils-lido-lens-to-add-continuous-monitoring-on-top-of-code-audits",
-    "title": "Lido unveils Lido Lens to add continuous monitoring on top of code audits",
-    "tags": [
-      "Lido",
-      "Lido Lens"
-    ],
-    "source": "CryptoBriefing",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-11T14:40:52.000Z"
   }
 ]
