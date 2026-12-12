@@ -1,22 +1,368 @@
 [
   {
-    "id": "8026b949a115f288",
-    "title": "Coinbase plans quantum-resistant Bitcoin storage by January 2027",
+    "id": "b75a6d1a2f77d8a7",
+    "slug": "bill-gates-ai-could-break-bitcoin-s-cryptographic-algorithm",
+    "title": "Bill Gates: AI could break Bitcoin’s cryptographic algorithm",
+    "tags": [
+      "Bill Gates",
+      "Bitcoin",
+      "Microsoft"
+    ],
+    "source": "CryptoBriefing",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-12T02:48:08.000Z"
+  },
+  {
+    "id": "5a85199f52cf745b",
+    "slug": "payment-processor-breach-exposes-ryanair-and-jet2-passenger-data-wizz-air-reports-separate-account",
+    "title": "Payment processor breach exposes Ryanair and Jet2 passenger data, Wizz Air reports separate account access",
+    "tags": [
+      "Ryanair",
+      "Jet2",
+      "Wizz Air"
+    ],
+    "source": "CryptoBriefing",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-12T02:34:22.000Z"
+  },
+  {
+    "id": "3a74e57022e01de0",
+    "slug": "users-reportedly-exploit-xbt-bitcoin-fork-via-coinbase-claiming-2-million-in-coins",
+    "title": "Users reportedly exploit XBT Bitcoin fork via Coinbase, claiming $2 million in coins",
+    "tags": [
+      "Coinbase",
+      "Bitcoin",
+      "XBT"
+    ],
+    "source": "CryptoBriefing",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-12T02:16:33.000Z"
+  },
+  {
+    "id": "3d3c29f268541301",
+    "slug": "ny-fed-to-restart-reserve-management-purchases",
+    "title": "NY Fed to restart reserve management purchases",
+    "tags": [
+      "Federal Reserve",
+      "New York"
+    ],
+    "source": "CryptoBriefing",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-12T02:11:35.000Z"
+  },
+  {
+    "id": "8c4a05fef8bc5208",
+    "slug": "us-senate-passes-temporary-spending-package-to-avert-government-shutdown",
+    "title": "US Senate passes temporary spending package to avert government shutdown",
+    "tags": [
+      "US Senate",
+      "United States"
+    ],
+    "source": "CryptoBriefing",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-12T02:07:17.000Z"
+  },
+  {
+    "id": "a6e9f759b462768f",
+    "slug": "grayscale-predicts-that-tokenized-assets-could-surge-100x-in-2027-report",
+    "title": "Grayscale predicts that tokenized assets could surge 100x in 2027 – Report",
+    "tags": [
+      "Grayscale"
+    ],
+    "source": "AMBCrypto",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-12T02:00:20.000Z"
+  },
+  {
+    "id": "d20ad2f843df7c46",
+    "slug": "bitcoin-treasury-firm-sold-27-5-million-in-btc-and-is-now-raising-thousands-to-buy-it-back",
+    "title": "Bitcoin treasury firm sold £27.5 million in BTC and is now raising thousands to buy it back",
+    "tags": [
+      "Bitcoin"
+    ],
+    "source": "CryptoSlate",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-12T01:50:03.000Z"
+  },
+  {
+    "id": "ed43afbd0ec5a515",
+    "slug": "ledger-bitcoin-app-update-changes-how-taproot-nonces-are-generated",
+    "title": "Ledger Bitcoin app update changes how Taproot nonces are generated",
+    "tags": [
+      "Ledger",
+      "Bitcoin",
+      "Taproot"
+    ],
+    "source": "CryptoBriefing",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-12T01:49:39.000Z"
+  },
+  {
+    "id": "4f95e7494db16fbd",
+    "slug": "jack-dorsey-s-block-is-airing-buy-bitcoin-commercials-across-the-us",
+    "title": "Jack Dorsey’s Block is airing ‘Buy Bitcoin’ commercials across the US",
+    "tags": [
+      "Block",
+      "Jack Dorsey",
+      "Bitcoin",
+      "United States"
+    ],
+    "source": "CryptoBriefing",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-12T01:36:40.000Z"
+  },
+  {
+    "id": "253813f42357c8e2",
+    "slug": "maryland-declares-state-of-emergency-over-what-it-calls-ai-powered-cyberattacks",
+    "title": "Maryland declares state of emergency over what it calls AI-powered cyberattacks",
+    "tags": [
+      "Maryland"
+    ],
+    "source": "CryptoBriefing",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-12T01:33:36.000Z"
+  },
+  {
+    "id": "6f0f0d3c2c56b316",
+    "slug": "eisenkot-pledges-to-halt-netanyahu-s-judicial-overhaul-restore-israel-s-standing",
+    "title": "Eisenkot pledges to halt Netanyahu’s judicial overhaul, restore Israel’s standing",
+    "tags": [
+      "Eisenkot",
+      "Netanyahu",
+      "Israel"
+    ],
+    "source": "CryptoBriefing",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-12T01:16:30.000Z"
+  },
+  {
+    "id": "918cdd88b3d4d088",
+    "slug": "coreweave-removed-from-nasdaq-100-in-annual-reconstitution",
+    "title": "CoreWeave removed from NASDAQ 100 in annual reconstitution",
+    "tags": [
+      "CoreWeave",
+      "NASDAQ 100"
+    ],
+    "source": "CryptoBriefing",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-12T01:16:28.000Z"
+  },
+  {
+    "id": "0b281c34c597a788",
+    "slug": "nvidia-shifts-from-chip-sales-to-rentals-faces-aging-hardware-risks",
+    "title": "Nvidia shifts from chip sales to rentals, faces aging hardware risks",
+    "tags": [
+      "Nvidia"
+    ],
+    "source": "CryptoBriefing",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-12T01:11:40.000Z"
+  },
+  {
+    "id": "bfe7fe8af45b3d10",
+    "slug": "super-micro-reportedly-hit-by-ai-downturn-impacting-valuation-and-margins",
+    "title": "Super Micro reportedly hit by AI downturn, impacting valuation and margins",
+    "tags": [
+      "Super Micro"
+    ],
+    "source": "CryptoBriefing",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-12T01:11:36.000Z"
+  },
+  {
+    "id": "e7ba89f5eca90bae",
+    "title": "Rent the Runway Boosts Engagement With AI-Powered Personalization and Virtual Try-ons",
+    "summary": "Rent the Runway has seen its new offerings in artificial intelligence (AI)-powered discovery boost engagement among its customers, the company said in a Thursday (Dec. 10) press release reporting its results for the quarter ended Oct. 31. “The discovery features we launched this year are gaining traction,” Rent the Runway CEO and President Paige Thomas said during a […]\nThe post Rent the Runway Boosts Engagement With AI-Powered Personalization and Virtual Try-ons appeared first on PYMNTS.com.",
+    "hasSummary": true,
+    "link": "https://www.pymnts.com/earnings/2026/rent-the-runway-boosts-engagement-with-ai-powered-personalization-and-virtual-try-ons/",
+    "source": "PYMNTS",
+    "tags": [
+      "Rent the Runway"
+    ],
+    "origin": "rss",
+    "pubDate": "2026-12-12T00:52:25.000Z",
+    "fetchedAt": "2026-12-12T03:01:37.991Z",
+    "isDuplicateOf": null,
+    "content": "Rent the Runway has reported an increase in customer engagement following the launch of new AI-powered discovery features and virtual try-ons. According to the company's recent quarterly earnings report, these technological additions are gaining positive traction among users, helping to improve the overall shopping experience.",
+    "content_ta": "Rent the Runway நிறுவனத்தின் புதிய AI-powered discovery மற்றும் virtual try-ons அம்சங்கள் மூலம் வாடிக்கையாளர் ஈடுபாடு அதிகரித்துள்ளதாக அறிவிக்கப்பட்டுள்ளது. சமீபத்திய காலாண்டு நிதி அறிக்கையின்படி, இந்த தொழில்நுட்ப வசதிகள் பயனர்களிடையே நல்ல வரவேற்பைப் பெற்று வருவதாக நிறுவனம் தெரிவித்துள்ளது.",
+    "slug": "rent-the-runway-boosts-engagement-with-ai-powered-personalization-and-virtual-try-ons"
+  },
+  {
+    "id": "1d6114bd7458f105",
+    "title": "Forensic analysis suggests DeepSeek, Moonshot, MiniMax used banned Nvidia Blackwell chips",
     "summary": "Read this story on Crypto Briefing.\nSummaries, ticker tags and the full news feed are in the Crypto Briefing News API, with a free key: cryptobriefing.com/api",
     "hasSummary": true,
-    "link": "https://cryptobriefing.com/coinbase-plans-quantum-resistant-bitcoin-storage-by-january-2027/",
+    "link": "https://cryptobriefing.com/deepseek-moonshot-minimax-nvidia-blackwell-chips/",
     "source": "CryptoBriefing",
+    "tags": [
+      "DeepSeek",
+      "Moonshot",
+      "MiniMax",
+      "Nvidia"
+    ],
+    "origin": "rss",
+    "pubDate": "2026-12-12T00:48:55.000Z",
+    "fetchedAt": "2026-12-12T03:01:37.991Z",
+    "isDuplicateOf": null,
+    "content": "Forensic analysis indicates that artificial intelligence companies including DeepSeek, Moonshot, and MiniMax may have utilized banned Nvidia Blackwell chips. The findings raise questions regarding export controls and compliance within the global technology sector as investigations into semiconductor supply chains continue.",
+    "content_ta": "ஃபொரென்சிக் பகுப்பாய்வு படி, DeepSeek, Moonshot மற்றும் MiniMax உள்ளிட்ட செயற்கை நுண்ணறிவு நிறுவனங்கள் தடைசெய்யப்பட்ட Nvidia Blackwell சிப்களைப் பயன்படுத்தியிருக்கலாம் என்று கூறப்பட்டுள்ளது. செமிபக்டார் விநியோகச் சங்கிலிகள் மீதான விசாரணைகள் தொடரும் நிலையில், இந்த முடிவுகள் ஏற்றுமதி கட்டுப்பாடுகள் மற்றும் இணக்கம் குறித்து கேள்விகளை எழுப்புகின்றன.",
+    "slug": "forensic-analysis-suggests-deepseek-moonshot-minimax-used-banned-nvidia-blackwell-chips"
+  },
+  {
+    "id": "f8100deeeaa78919",
+    "slug": "xrp-borrowing-costs-could-rise-even-if-demand-for-new-loans-stops-growing",
+    "title": "XRP borrowing costs could rise even if demand for new loans stops growing",
+    "tags": [
+      "XRP",
+      "Ethereum",
+      "CryptoSlate"
+    ],
+    "source": "CryptoSlate",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-12T00:40:40.000Z"
+  },
+  {
+    "id": "efa65a5d6de769b7",
+    "title": "Gregory Maxwell says Bitcoin migration could be about 20 times slower without a P-521 option",
+    "summary": "Read this story on Crypto Briefing.\nSummaries, ticker tags and the full news feed are in the Crypto Briefing News API, with a free key: cryptobriefing.com/api",
+    "hasSummary": true,
+    "link": "https://cryptobriefing.com/gregory-maxwell-bitcoin-p521-migration/",
+    "source": "CryptoBriefing",
+    "tags": [
+      "Gregory Maxwell",
+      "Bitcoin"
+    ],
+    "origin": "rss",
+    "pubDate": "2026-12-12T00:40:38.000Z",
+    "fetchedAt": "2026-12-12T03:01:37.991Z",
+    "isDuplicateOf": null,
+    "content": "Gregory Maxwell discussed potential scaling challenges regarding Bitcoin migration. According to Maxwell, the network migration process could face significant delays, moving approximately twenty times slower if a specific P-521 option is not utilized. The remarks highlight ongoing technical considerations within the cryptocurrency ecosystem as developers evaluate network upgrades and transition mechanisms.",
+    "content_ta": "Bitcoin migration குறித்து Gregory Maxwell சில முக்கிய கருத்துக்களைத் தெரிவித்தார். குறிப்பிட்ட P-521 option பயன்படுத்தப்படவில்லை என்றால், network migration process கணிசமாக தாமதமாகலாம் என்றும், அது சுமார் இருபது மடங்கு மெதுவாக நடக்கக்கூடும் என்றும் அவர் குறிப்பிட்டார்.",
+    "slug": "gregory-maxwell-says-bitcoin-migration-could-be-about-20-times-slower-without-a-p-521-option"
+  },
+  {
+    "id": "a1146b541304ae6d",
+    "title": "GPT-6.3 Astra posts record 96 on Artificial Analysis robotics benchmark",
+    "summary": "Read this story on Crypto Briefing.\nSummaries, ticker tags and the full news feed are in the Crypto Briefing News API, with a free key: cryptobriefing.com/api",
+    "hasSummary": true,
+    "link": "https://cryptobriefing.com/gpt-6-3-astra-record-robotics-benchmark/",
+    "source": "CryptoBriefing",
+    "tags": [
+      "Artificial Analysis",
+      "Crypto Briefing",
+      "GPT-6.3 Astra"
+    ],
+    "origin": "rss",
+    "pubDate": "2026-12-12T00:38:10.000Z",
+    "fetchedAt": "2026-12-12T03:01:37.991Z",
+    "isDuplicateOf": null,
+    "content": "GPT-6.3 Astra has achieved a record-breaking score of 96 on the Artificial Analysis robotics benchmark, according to a recent report by Crypto Briefing. This milestone highlights significant advancements in artificial intelligence and robotics performance, reflecting ongoing technological progress within the industry.",
+    "content_ta": "Crypto Briefing வெளியிட்டுள்ள சமீபத்திய செய்தியின்படி, GPT-6.3 Astra ரோபாட்டிக்ஸ் பெஞ்ச்மார்க்கில் சாதனை படைத்து 96 மதிப்பெண்களைப் பெற்றுள்ளது. இந்த சாதனை செயற்கை நுண்ணறிவு மற்றும் ரோபாட்டிக்ஸ் துறையில் ஏற்பட்டுள்ள குறிப்பிடத்தக்க முன்னேற்றங்களை வெளிப்படுத்துகிறது.",
+    "slug": "gpt-6-3-astra-posts-record-96-on-artificial-analysis-robotics-benchmark"
+  },
+  {
+    "id": "7c098abdc0fac97d",
+    "title": "OpenAI’s first hardware device won’t ship before February 2027, filing shows",
+    "summary": "Read this story on Crypto Briefing.\nSummaries, ticker tags and the full news feed are in the Crypto Briefing News API, with a free key: cryptobriefing.com/api",
+    "hasSummary": true,
+    "link": "https://cryptobriefing.com/openai-hardware-device-delayed-2027/",
+    "source": "CryptoBriefing",
+    "tags": [
+      "OpenAI"
+    ],
+    "origin": "rss",
+    "pubDate": "2026-12-12T00:37:24.000Z",
+    "fetchedAt": "2026-12-12T03:01:37.991Z",
+    "isDuplicateOf": null,
+    "content": "Recent filing information indicates that the first hardware device from OpenAI will not ship to users before February 2027. Further details regarding the specific nature, specifications, and pricing of the anticipated device remain limited as the company continues its development and planning phases leading up to the projected release timeline.",
+    "content_ta": "சமீபத்திய ஆவணத் தகவல்களின்படி, OpenAI நிறுவனத்தின் முதல் ஹார்டுவேர் சாதனம் பிப்ரவரி 2027-க்கு முன்பு ஷிப்பிங் செய்யப்படாது என்று தெரியவந்துள்ளது. இந்த எதிர்பார்க்கப்படும் சாதனத்தின் குறிப்பிட்ட தன்மைகள் மற்றும் விலை விவரங்கள் பற்றிய கூடுதல் தகவல்கள் தற்போதைக்கு குறைவாகவே உள்ளன.",
+    "slug": "openai-s-first-hardware-device-won-t-ship-before-february-2027-filing-shows"
+  },
+  {
+    "id": "de7eb6a3630378cc",
+    "title": "Sam Altman pitches GPT-6.3 Astra as the case for a $100 ChatGPT plan",
+    "summary": "Read this story on Crypto Briefing.\nSummaries, ticker tags and the full news feed are in the Crypto Briefing News API, with a free key: cryptobriefing.com/api",
+    "hasSummary": true,
+    "link": "https://cryptobriefing.com/sam-altman-gpt-6-3-astra-100-chatgpt-plan/",
+    "source": "CryptoBriefing",
+    "tags": [
+      "Sam Altman",
+      "ChatGPT",
+      "OpenAI"
+    ],
+    "origin": "rss",
+    "pubDate": "2026-12-12T00:30:50.000Z",
+    "fetchedAt": "2026-12-12T03:01:37.991Z",
+    "isDuplicateOf": null,
+    "content": "Sam Altman recently discussed plans regarding GPT-6.3 Astra, highlighting it as a justification for a potential $100 ChatGPT subscription plan. The proposal has sparked interest and discussion within the technology sector regarding the future pricing, capabilities, and monetization strategies of advanced artificial intelligence models and their accessibility to users worldwide.",
+    "content_ta": "Sam Altman சமீபத்தில் GPT-6.3 Astra பற்றிய திட்டங்களைப் பற்றி விவாதித்தார், இது சாத்தியமான $100 ChatGPT சந்தா திட்டத்திற்கான நியாயப்படுத்தலாக அதை முன்னிலைப்படுத்தியது. இந்த முன்மொழிவு தொழில்நுட்ப துறையில் எதிர்கால விலை நிர்ணயம், திறன்கள் மற்றும் மேம்பட்ட செயற்கை நுண்ணறிவு மாதிரிகளின் பணமாக்கல் உத்திகள் குறித்து ஆர்ரத்தையும் விவாதத்தையும் ஏற்படுத்தியுள்ளது.",
+    "slug": "sam-altman-pitches-gpt-6-3-astra-as-the-case-for-a-100-chatgpt-plan"
+  },
+  {
+    "id": "692348b451fc3769",
+    "title": "SharkNinja Uses AI to Track Social Chatter",
+    "summary": "SharkNinja sells in dozens of product categories, and online shoppers struggled to compare options or find the right accessories, enterprise software company Salesforce said in a June customer story. SharkNinja’s answer is an artificial intelligence (AI) shopping agent. A shopper can now ask the agent which blender is best for smoothies. It compares products and […]\nThe post SharkNinja Uses AI to Track Social Chatter appeared first on PYMNTS.com.",
+    "hasSummary": true,
+    "link": "https://www.pymnts.com/news/artificial-intelligence/2026/sharkninja-uses-ai-to-track-social-chatter/",
+    "source": "PYMNTS",
+    "tags": [
+      "SharkNinja",
+      "Salesforce"
+    ],
+    "origin": "rss",
+    "pubDate": "2026-12-12T00:10:35.000Z",
+    "fetchedAt": "2026-12-12T03:01:37.991Z",
+    "isDuplicateOf": null,
+    "content": "SharkNinja is utilizing artificial intelligence to help online shoppers navigate its wide range of product categories. According to Salesforce, the company developed an AI shopping agent that assists customers in comparing options and finding suitable accessories. Shoppers can interact with the agent to receive personalized recommendations, such as identifying the best blender for making smoothies, improving the overall digital retail experience.",
+    "content_ta": "SharkNinja நிறுவனம், ஆன்லைன் வாடிக்கையாளர்கள் தங்களுக்குத் தேவையான தயாரிப்புகளை எளிதாகத் தேர்ந்தெடுக்க செயற்கை நுண்ணறிவைப் (AI) பயன்படுத்தி வருகிறது. Salesforce நிறுவனத்தின் தகவல்படி, வாடிக்கையாளர்கள் பல்வேறு தயாரிப்புகளை ஒப்பிட்டுப் பார்த்து சரியான உபகரணங்களைத் தேர்வு செய்ய உதவும் வகையில் புதிய AI ஷாப்பிங் ஏஜென்ட்டை இந்நிறுவனம் உருவாக்கியுள்ளது. இதன் மூலம் வாடிக்கையாளர்கள் ஸ்மூத்தி செய்ய எந்த ப்ளெண்டர் சிறந்தது என்பது போன்ற கேள்விகளைக் கேட்டு தங்களுக்கு ஏற்ற பரிந்துரைகளைப் பெற முடியும்.",
+    "slug": "sharkninja-uses-ai-to-track-social-chatter"
+  },
+  {
+    "id": "9246a332e1e85cb1",
+    "title": "BNB Chain says 81% of tokenized rates issuance happened outside US hours",
+    "summary": "Read this story on Crypto Briefing.\nSummaries, ticker tags and the full news feed are in the Crypto Briefing News API, with a free key: cryptobriefing.com/api",
+    "hasSummary": true,
+    "link": "https://cryptobriefing.com/bnb-chain-tokenized-rates-outside-us-hours/",
+    "source": "CryptoBriefing",
+    "tags": [
+      "BNB Chain",
+      "United States"
+    ],
+    "origin": "rss",
+    "pubDate": "2026-12-12T00:04:55.000Z",
+    "fetchedAt": "2026-12-12T03:01:37.991Z",
+    "isDuplicateOf": null,
+    "content": "BNB Chain has reported that the vast majority, approximately 81%, of tokenized rates issuance activity occurred outside of traditional United States trading hours. This highlights the global nature of decentralized finance and tokenized asset markets, as international participants continue to drive significant volume and engagement in these digital financial products outside the standard U.S. business day.",
+    "content_ta": "பாரம்பரிய அமெரிக்க வர்த்தக நேரங்களுக்கு வெளியே, டோக்கனைஸ் செய்யப்பட்ட ரேட்ஸ் வெளியீட்டு நடவடிக்கைகளில் பெரும்பான்மையான 81% பகுதி நடந்துள்ளதாக BNB Chain தெரிவித்துள்ளது.",
+    "slug": "bnb-chain-says-81-of-tokenized-rates-issuance-happened-outside-us-hours"
+  },
+  {
+    "id": "8026b949a115f288",
+    "slug": "coinbase-plans-quantum-resistant-bitcoin-storage-by-january-2027",
+    "title": "Coinbase plans quantum-resistant Bitcoin storage by January 2027",
     "tags": [
       "Coinbase",
       "Bitcoin"
     ],
+    "source": "CryptoBriefing",
     "origin": "rss",
-    "pubDate": "2026-12-12T00:00:12.000Z",
-    "fetchedAt": "2026-12-12T00:01:35.613Z",
-    "isDuplicateOf": null,
-    "content": "Coinbase has announced plans to implement quantum-resistant storage for Bitcoin by January 2027. This proactive security measure aims to protect digital assets against potential future threats posed by advancements in quantum computing. The initiative highlights the exchange's ongoing commitment to safeguarding user funds and ensuring the long-term security of the leading cryptocurrency.",
-    "content_ta": "2027 ஜனவரி மாதத்திற்குள் Bitcoin சேமிப்பிற்கான குவாண்டம்-எதிர்ப்பு (quantum-resistant) பாதுகாப்பை அறிமுகப்படுத்த திட்டமிட்டுள்ளதாக Coinbase அறிவித்துள்ளது. குவாண்டம் கம்ப்யூட்டிங்கின் எதிர்கால அச்சுறுத்தல்களிடமிருந்து டிஜிட்டல் சொத்துக்களைப் பாதுகாப்பதே இந்த பாதுகாப்பு நடவடிக்கையின் நோக்கமாகும்.",
-    "slug": "coinbase-plans-quantum-resistant-bitcoin-storage-by-january-2027"
+    "hasContent": true,
+    "pubDate": "2026-12-12T00:00:12.000Z"
   },
   {
     "id": "9493a433d753bb9c",
@@ -485,297 +831,5 @@
     "origin": "rss",
     "hasContent": true,
     "pubDate": "2026-12-11T18:20:07.000Z"
-  },
-  {
-    "id": "c74343d01eee4bc5",
-    "slug": "texas-grid-audit-cleared-344-data-center-projects-without-checking-for-customers",
-    "title": "Texas grid audit cleared 344 data center projects without checking for customers",
-    "tags": [
-      "Texas"
-    ],
-    "source": "CryptoBriefing",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-11T18:10:10.000Z"
-  },
-  {
-    "id": "d25a7559ec2b14bc",
-    "slug": "alibaba-s-qwen-team-unveils-qwen-svg-a-model-that-builds-cartoons-entirely-as-code",
-    "title": "Alibaba’s Qwen team unveils Qwen-SVG, a model that builds cartoons entirely as code",
-    "tags": [
-      "Alibaba"
-    ],
-    "source": "CryptoBriefing",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-11T17:52:55.000Z"
-  },
-  {
-    "id": "a66e7444d387a9be",
-    "slug": "bitcoin-slips-toward-45k-as-oil-falls-to-lowest-level-since-early-august",
-    "title": "Bitcoin slips toward $45K as oil falls to lowest level since early August",
-    "tags": [
-      "Bitcoin"
-    ],
-    "source": "CryptoBriefing",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-11T17:51:44.000Z"
-  },
-  {
-    "id": "f180618c80f91e2a",
-    "slug": "newsom-signs-executive-order-advancing-emergency-shutoffs-for-dangerous-ai-models",
-    "title": "Newsom signs executive order advancing emergency shutoffs for dangerous AI models",
-    "tags": [
-      "California",
-      "Gavin Newsom"
-    ],
-    "source": "CryptoBriefing",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-11T17:51:37.000Z"
-  },
-  {
-    "id": "edff49c25088d9ce",
-    "slug": "bitcoin-eyes-45k-as-oil-tumbles-tech-stocks-rebound",
-    "title": "Bitcoin eyes $45K as oil tumbles, tech stocks rebound",
-    "tags": [
-      "Bitcoin",
-      "United States"
-    ],
-    "source": "Cointelegraph",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-11T17:43:44.000Z"
-  },
-  {
-    "id": "2a59d244ea164124",
-    "slug": "clear-street-launches-24-7-trading-for-us-listed-stocks-and-etfs",
-    "title": "Clear Street launches 24/7 trading for US-listed stocks and ETFs",
-    "tags": [
-      "Clear Street",
-      "United States"
-    ],
-    "source": "CryptoBriefing",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-11T17:42:04.000Z"
-  },
-  {
-    "id": "d55c55d06e9c7e41",
-    "slug": "coreweave-details-more-than-9-5-billion-in-financing-as-cnbc-calls-bankruptcy-fears-overdone",
-    "title": "CoreWeave details more than $9.5 billion in financing as CNBC calls bankruptcy fears overdone",
-    "tags": [
-      "CoreWeave",
-      "CNBC"
-    ],
-    "source": "CryptoBriefing",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-11T17:41:38.000Z"
-  },
-  {
-    "id": "162851c6169004ee",
-    "slug": "senate-clears-hurdle-to-avert-us-government-shutdown-into-march",
-    "title": "Senate clears hurdle to avert US government shutdown into March",
-    "tags": [
-      "United States Senate",
-      "United States"
-    ],
-    "source": "CryptoBriefing",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-11T17:37:49.000Z"
-  },
-  {
-    "id": "12b9729b266a9a69",
-    "slug": "global-equity-funds-see-7-31-billion-outflows-on-ai-worries-and-fed-hike-bets",
-    "title": "Global equity funds see $7.31 billion outflows on AI worries and Fed hike bets",
-    "tags": [
-      "Federal Reserve"
-    ],
-    "source": "CryptoBriefing",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-11T17:36:19.000Z"
-  },
-  {
-    "id": "09548cc2baf6ef3b",
-    "slug": "goldman-sachs-hits-750b-sustainable-finance-goal-early",
-    "title": "Goldman Sachs hits $750B sustainable finance goal early",
-    "tags": [],
-    "source": "Banking Dive",
-    "origin": "rss",
-    "hasContent": false,
-    "pubDate": "2026-12-11T17:36:00.000Z"
-  },
-  {
-    "id": "7866ffd6ff69c5db",
-    "slug": "openai-and-anthropic-could-hit-1-trillion-run-rate-by-2027-only-with-a-larger-than-usual-surge",
-    "title": "OpenAI and Anthropic could hit $1 trillion run-rate by 2027 only with a larger-than-usual surge, Epoch AI says",
-    "tags": [
-      "OpenAI",
-      "Anthropic",
-      "Epoch AI"
-    ],
-    "source": "CryptoBriefing",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-11T17:35:18.000Z"
-  },
-  {
-    "id": "070271657b130db6",
-    "slug": "meta-executive-tasked-with-making-zuckerberg-s-ai-bets-pay-off-wsj-reports",
-    "title": "Meta executive tasked with making Zuckerberg’s AI bets pay off, WSJ reports",
-    "tags": [
-      "Meta",
-      "Mark Zuckerberg",
-      "Wall Street Journal"
-    ],
-    "source": "CryptoBriefing",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-11T17:33:58.000Z"
-  },
-  {
-    "id": "c7756d8b16f0f3e5",
-    "slug": "gop-revolt-blocks-mike-johnson-s-legislative-push-in-house",
-    "title": "GOP revolt blocks Mike Johnson’s legislative push in House",
-    "tags": [
-      "Mike Johnson",
-      "United States"
-    ],
-    "source": "CryptoBriefing",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-11T17:25:34.000Z"
-  },
-  {
-    "id": "a8499f6479c783eb",
-    "slug": "bitgo-ceo-mike-belshe-says-regulators-apply-a-double-standard-to-on-chain-privacy",
-    "title": "BitGo CEO Mike Belshe says regulators apply a double standard to on-chain privacy",
-    "tags": [
-      "BitGo",
-      "Mike Belshe"
-    ],
-    "source": "CryptoBriefing",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-11T17:25:29.000Z"
-  },
-  {
-    "id": "2b4286855751c69a",
-    "slug": "ledger-patches-seven-more-apps-tells-some-users-to-move-funds",
-    "title": "Ledger patches seven more apps, tells some users to move funds",
-    "tags": [
-      "Ledger"
-    ],
-    "source": "CryptoBriefing",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-11T17:24:29.000Z"
-  },
-  {
-    "id": "198d965f95dd7463",
-    "slug": "fdic-cuts-budget-and-staff-finalizes-stablecoin-rule",
-    "title": "FDIC cuts budget and staff, finalizes stablecoin rule",
-    "tags": [
-      "FDIC",
-      "Travis Hill"
-    ],
-    "source": "Banking Dive",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-11T17:12:29.000Z"
-  },
-  {
-    "id": "0235785a1970f048",
-    "slug": "banking-cannabis-doesn-t-always-warrant-a-sar-fincen-says",
-    "title": "Banking cannabis doesn’t always warrant a SAR, FinCEN says",
-    "tags": [
-      "FinCEN"
-    ],
-    "source": "Banking Dive",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-11T17:11:04.000Z"
-  },
-  {
-    "id": "ae266d970860e482",
-    "slug": "gold-s-19-five-year-annualized-return-beat-bitcoin-s-6-per-cointelegraph",
-    "title": "Gold’s 19% five-year annualized return beat Bitcoin’s 6%, per Cointelegraph",
-    "tags": [
-      "Gold",
-      "Bitcoin",
-      "Cointelegraph"
-    ],
-    "source": "CryptoBriefing",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-11T17:09:42.000Z"
-  },
-  {
-    "id": "f023e3bf72bf0079",
-    "slug": "goldman-sachs-scraps-bitcoin-income-etf-as-acquisitions-change-the-playbook",
-    "title": "Goldman Sachs scraps Bitcoin income ETF as acquisitions change the playbook",
-    "tags": [
-      "Goldman Sachs",
-      "Bitcoin",
-      "NEOS"
-    ],
-    "source": "Cointelegraph",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-11T17:05:44.000Z"
-  },
-  {
-    "id": "5476ac72b1368667",
-    "slug": "galaxy-tracks-19-800-early-mined-bitcoin-moved-to-new-addresses-including-5-600-btc-tied-to-anti",
-    "title": "Galaxy tracks 19,800 early-mined Bitcoin moved to new addresses, including 5,600 BTC tied to anti-Craig Wright message",
-    "tags": [
-      "Galaxy",
-      "Bitcoin",
-      "Craig Wright"
-    ],
-    "source": "CryptoBriefing",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-11T17:02:31.000Z"
-  },
-  {
-    "id": "f19918b68e5b6e63",
-    "slug": "bitcoin-miners-face-revenue-squeeze-as-hashprice-hits-record-low",
-    "title": "Bitcoin miners face revenue squeeze as hashprice hits record low",
-    "tags": [
-      "Bitcoin"
-    ],
-    "source": "CryptoBriefing",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-11T17:01:15.000Z"
-  },
-  {
-    "id": "0c5c06057e665171",
-    "slug": "openai-to-shut-down-gpt-5-and-o3-api-models-points-developers-to-gpt-6-2-sol",
-    "title": "OpenAI to shut down GPT-5 and o3 API models, points developers to GPT-6.2 Sol",
-    "tags": [
-      "OpenAI"
-    ],
-    "source": "CryptoBriefing",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-11T17:00:55.000Z"
-  },
-  {
-    "id": "79d27d9c058cd79f",
-    "slug": "fdic-clears-bank-stablecoin-rules-but-excludes-token-holders-from-deposit-insurance",
-    "title": "FDIC clears bank stablecoin rules but excludes token holders from deposit insurance",
-    "tags": [
-      "FDIC"
-    ],
-    "source": "AMBCrypto",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-11T17:00:46.000Z"
   }
 ]
