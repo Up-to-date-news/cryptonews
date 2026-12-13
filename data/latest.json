@@ -1,118 +1,214 @@
 [
   {
-    "id": "a33de9b54eb0d69f",
-    "title": "Spot XRP ETFs have logged net outflows in 21% of months, Cointelegraph says",
+    "id": "8187d0c38db53fef",
+    "title": "NUS researchers show hidden Unicode markers in memory can trigger harmful behavior in Qwen3 agents",
     "summary": "Read this story on Crypto Briefing.\nSummaries, ticker tags and the full news feed are in the Crypto Briefing News API, with a free key: cryptobriefing.com/api",
     "hasSummary": true,
-    "link": "https://cryptobriefing.com/spot-xrp-etfs-21-percent-months-outflows/",
+    "link": "https://cryptobriefing.com/nus-unicode-memory-backdoor-qwen3-agents/",
     "source": "CryptoBriefing",
+    "tags": [
+      "NUS",
+      "Qwen3"
+    ],
+    "origin": "rss",
+    "pubDate": "2026-12-13T04:44:03.000Z",
+    "fetchedAt": "2026-12-13T04:47:14.318Z",
+    "isDuplicateOf": null,
+    "content": "Researchers at NUS have discovered that hidden Unicode markers in memory can trigger harmful behavior in Qwen3 agents. This security vulnerability highlights potential risks associated with manipulating agent inputs and memory systems, raising concerns for AI safety and prompt injection vulnerabilities in advanced language models.",
+    "content_ta": "NUS-ஐச் சேர்ந்த ஆராய்ச்சியாளர்கள், மெமரியில் உள்ள மறைக்கப்பட்ட Unicode markers-கள் Qwen3 agents-களில் தீங்கு விளைவிக்கும் நடத்தையைத் தூண்டக்கூடும் என்பதைக் கண்டறிந்துள்ளனர். இந்த பாதுகாப்பு குறைபாடு AI பாதுகாப்புக் குறித்த கவலைகளை எழுப்புகிறது.",
+    "slug": "nus-researchers-show-hidden-unicode-markers-in-memory-can-trigger-harmful-behavior-in-qwen3-agents"
+  },
+  {
+    "id": "97bf1ce421f366cb",
+    "title": "Trump Media moves another 150 Bitcoin to Binance, bringing eight-day total to 450",
+    "summary": "Read this story on Crypto Briefing.\nSummaries, ticker tags and the full news feed are in the Crypto Briefing News API, with a free key: cryptobriefing.com/api",
+    "hasSummary": true,
+    "link": "https://cryptobriefing.com/trump-media-450-bitcoin-binance-eight-days/",
+    "source": "CryptoBriefing",
+    "tags": [
+      "Trump Media",
+      "Bitcoin",
+      "Binance"
+    ],
+    "origin": "rss",
+    "pubDate": "2026-12-13T04:34:35.000Z",
+    "fetchedAt": "2026-12-13T04:47:14.318Z",
+    "isDuplicateOf": null,
+    "content": "Trump Media has transferred another 150 Bitcoin to the cryptocurrency exchange Binance. This recent transaction brings the total amount moved by the company over an eight-day period to 450 Bitcoin. The ongoing transfers highlight significant asset movement by the firm into the exchange platform.",
+    "content_ta": "Trump Media நிறுவனம் மேலும் 150 Bitcoin-களை Binance கிரிப்டோகரன்சி பரிமாற்ற தளத்திற்கு மாற்றியுள்ளது. இந்த சமீபத்திய பரிமாற்றம் மூலம், எட்டு நாட்களில் நிறுவனம் மாற்றிய மொத்த Bitcoin-களின் எண்ணிக்கை 450 ஆக உயர்ந்துள்ளது. இந்த தொடர்ச்சியான மாற்றங்கள் பரிமாற்ற தளத்திற்குள் நிறுவனத்தின் குறிப்பிடத்தக்க சொத்து நகர்வை வெளிப்படுத்துகின்றன.",
+    "slug": "trump-media-moves-another-150-bitcoin-to-binance-bringing-eight-day-total-to-450"
+  },
+  {
+    "id": "bf4f387f5f4e8189",
+    "title": "Oxford study reportedly finds all 10 AI business agents tested could lose money",
+    "summary": "Read this story on Crypto Briefing.\nSummaries, ticker tags and the full news feed are in the Crypto Briefing News API, with a free key: cryptobriefing.com/api",
+    "hasSummary": true,
+    "link": "https://cryptobriefing.com/oxford-study-ai-agents-lose-money/",
+    "source": "CryptoBriefing",
+    "tags": [
+      "Oxford"
+    ],
+    "origin": "rss",
+    "pubDate": "2026-12-13T03:49:17.000Z",
+    "fetchedAt": "2026-12-13T04:47:14.318Z",
+    "isDuplicateOf": null,
+    "content": "A recent Oxford study reportedly reveals that all 10 tested AI business agents ended up losing money in operational tests. The findings highlight potential financial risks and performance challenges associated with deploying autonomous artificial intelligence agents for business and trading tasks without proper oversight.",
+    "content_ta": "Oxford நடத்திய புதிய ஆய்வில், பரிசோதிக்கப்பட்ட 10 AI business agents-ம் பணத்தை இழந்துள்ளதாகத் தெரியவந்துள்ளது. முறையான மேற்பார்வை இல்லாமல் வணிகப் பணிகளுக்கு autonomous artificial intelligence agents-ஐப் பயன்படுத்துவதில் உள்ள நிதி ஆபத்துகளையும் சவால்களையும் இந்த முடிவுகள் சுட்டிக்காட்டுகின்றன.",
+    "slug": "oxford-study-reportedly-finds-all-10-ai-business-agents-tested-could-lose-money"
+  },
+  {
+    "id": "c1264449e07f0822",
+    "title": "Bitcoin ETFs Shed $197 Million, Hedge Funds Add Shorts Again",
+    "summary": "Bitcoin ETFs finished the week with fresh outflows on Friday, while CME leveraged funds increased net shorts in the latest weekly report. The two figures reveal a more complicated picture of institutional demand.",
+    "hasSummary": true,
+    "link": "https://www.newsbtc.com/bitcoin-news/bitcoin-etf-cme-short-unwind/",
+    "source": "NewsBTC",
+    "tags": [
+      "Bitcoin",
+      "CME"
+    ],
+    "origin": "rss",
+    "pubDate": "2026-12-13T03:42:21.000Z",
+    "fetchedAt": "2026-12-13T04:47:14.318Z",
+    "isDuplicateOf": null,
+    "content": "Bitcoin exchange-traded funds recorded fresh outflows totaling $197 million as the week concluded. Meanwhile, the latest weekly report from the CME shows that leveraged hedge funds have increased their net short positions. These combined developments suggest a more complex and shifting landscape for institutional demand in the cryptocurrency market.",
+    "content_ta": "Bitcoin ETFs வார இறுதியில் $197 மில்லியன் அளவிலான முதலீட்டு வெளியேற்றத்தைச் சந்தித்துள்ளன. இதற்கிடையில், CME-இன் வாராந்திர அறிக்கையின்படி, லெவரேஜ் செய்யப்பட்ட hedge funds மீண்டும் தங்கள் net short நிலைகளை அதிகரித்துள்ளன. இந்த இரண்டு தரவுகளும் நிறுவன முதலீட்டாளர்களின் தேவையில் உள்ள சிக்கலான மற்றும் மாறுபட்ட சூழலை வெளிப்படுத்துகின்றன.",
+    "slug": "bitcoin-etfs-shed-197-million-hedge-funds-add-shorts-again"
+  },
+  {
+    "id": "f344eb9d945900cb",
+    "title": "Bitcoin Spot Demand Hits 500,000 BTC. Why Is Price Still Below $50K?",
+    "summary": "Bitcoin spot demand has climbed to around 500,000 BTC, but weakness in the futures market and mixed ETF flows complicate the recovery.",
+    "hasSummary": true,
+    "link": "https://bitcoinist.com/bitcoin-spot-demand-500000-btc-price-recovery/",
+    "source": "Bitcoinist",
+    "tags": [
+      "Bitcoin"
+    ],
+    "origin": "rss",
+    "pubDate": "2026-12-13T03:37:13.000Z",
+    "fetchedAt": "2026-12-13T04:47:14.318Z",
+    "isDuplicateOf": null,
+    "content": "Bitcoin spot demand has climbed to around 500,000 BTC, reflecting strong interest among investors. However, the price of Bitcoin remains below the $50,000 mark. Analysts point to persistent weakness in the futures market and mixed ETF flows as key factors complicating the recovery and holding back further upward price momentum.",
+    "content_ta": "Bitcoin ஸ்பாட் தேவை சுமார் 500,000 BTC ஆக உயர்ந்துள்ளது, இது முதலீட்டாளர்கள் மத்தியில் வலுவான ஆர்வத்தைக் காட்டுகிறது. இருப்பினும், Bitcoin விலை இன்னும் $50,000 அளவுக்கு கீழே உள்ளது. ஃபியூச்சர்ஸ் சந்தையில் தொடரும் பலவீனம் மற்றும் கலவையான ETF flujo ஆகியவை மீட்சியைச் சிக்கலாக்கி, விலை உயர்வைத் தடுக்கும் முக்கிய காரணங்களாக ஆய்வாளர்கள் குறிப்பிடுகின்றனர்.",
+    "slug": "bitcoin-spot-demand-hits-500-000-btc-why-is-price-still-below-50k"
+  },
+  {
+    "id": "5ee1305f2995ed13",
+    "title": "Major Kaspa wallet emptied, on-chain message cites Ledger signing bug",
+    "summary": "Read this story on Crypto Briefing.\nSummaries, ticker tags and the full news feed are in the Crypto Briefing News API, with a free key: cryptobriefing.com/api",
+    "hasSummary": true,
+    "link": "https://cryptobriefing.com/kaspa-wallet-emptied-ledger-signing-bug/",
+    "source": "CryptoBriefing",
+    "tags": [
+      "Kaspa",
+      "Ledger"
+    ],
+    "origin": "rss",
+    "pubDate": "2026-12-13T03:34:21.000Z",
+    "fetchedAt": "2026-12-13T04:47:14.318Z",
+    "isDuplicateOf": null,
+    "content": "A major Kaspa wallet was reportedly emptied, according to recent on-chain data and reports. The transactions included an on-chain message pointing to a potential Ledger signing bug as the cause of the security breach. Further details regarding the exact amount lost and the scope of the vulnerability are currently emerging as the investigation continues.",
+    "content_ta": "சமீபத்திய ஆன்-செயின் தரவுகளின்படி, ஒரு முக்கிய Kaspa வாலட் காலியாக்கப்பட்டுள்ளதாகத் தகவல்கள் வெளியாகியுள்ளன. இந்த பாதுகாப்பு மீறலுக்கான காரணமாக Ledger சைனிங் பக் (signing bug) இருக்கலாம் என்று ஆன்-செயின் செய்தி குறிப்பிடுகிறது. இது தொடர்பான கூடுதல் விவரங்கள் மற்றும் இழக்கப்பட்ட தொகை குறித்த தகவல்கள் விசாரணை நடைபெற்று வருவதால் விரைவில் வெளிவரும்.",
+    "slug": "major-kaspa-wallet-emptied-on-chain-message-cites-ledger-signing-bug"
+  },
+  {
+    "id": "dab4dc33adad95cb",
+    "title": "Jesse Pollak says Coinbase manages AI agent risk with controls, not fear",
+    "summary": "Read this story on Crypto Briefing.\nSummaries, ticker tags and the full news feed are in the Crypto Briefing News API, with a free key: cryptobriefing.com/api",
+    "hasSummary": true,
+    "link": "https://cryptobriefing.com/jesse-pollak-coinbase-ai-agent-controls/",
+    "source": "CryptoBriefing",
+    "tags": [
+      "Coinbase",
+      "Jesse Pollak"
+    ],
+    "origin": "rss",
+    "pubDate": "2026-12-13T03:14:30.000Z",
+    "fetchedAt": "2026-12-13T04:47:14.318Z",
+    "isDuplicateOf": null,
+    "content": "Coinbase executive Jesse Pollak stated that the company manages risks associated with artificial intelligence agents by implementing practical controls rather than operating out of fear. The approach focuses on balancing innovation and safety in the rapidly evolving technology landscape.",
+    "content_ta": "Coinbase நிறுவனத்தின் அதிகாரி Jesse Pollak, AI agent ஆபத்துகளை பயத்தினால் அல்லாமல் நடைமுறை கட்டுப்பாடுகள் மூலம் நிர்வகிப்பதாகத் தெரிவித்தார். தொழில்நுட்பத் துறையில் பாதுகாப்பையும் புதுமையையும் சமநிலைப்படுத்துவதில் இந்த அணுகுமுறை கவனம் செலுத்துகிறது.",
+    "slug": "jesse-pollak-says-coinbase-manages-ai-agent-risk-with-controls-not-fear"
+  },
+  {
+    "id": "a33de9b54eb0d69f",
+    "slug": "spot-xrp-etfs-have-logged-net-outflows-in-21-of-months-cointelegraph-says",
+    "title": "Spot XRP ETFs have logged net outflows in 21% of months, Cointelegraph says",
     "tags": [
       "XRP",
       "Cointelegraph"
     ],
+    "source": "CryptoBriefing",
     "origin": "rss",
-    "pubDate": "2026-12-13T02:34:08.000Z",
-    "fetchedAt": "2026-12-13T03:01:22.830Z",
-    "isDuplicateOf": null,
-    "content": "According to Cointelegraph, spot XRP ETFs have experienced net outflows in 21% of their operating months. This data highlights periods of negative investor sentiment and capital withdrawal for the cryptocurrency investment products. Further details and market tracking tools are available through financial news providers and API services.",
-    "content_ta": "Cointelegraph-ன்படி, spot XRP ETF-கள் தங்களது செயல்பாட்டு மாதங்களில் 21% அளவுக்கு நிகர முதலீட்டு வெளியேற்றத்தை சந்தித்துள்ளன. இந்தத் தரவு கிரிப்டோகரன்சி முதலீட்டு தயாரிப்புகளுக்கான முதலீட்டாளர்களின் எதிர்மறை மனப்பான்மை மற்றும் தலைநகர் விலகல் காலங்களை எடுத்துக்காட்டுகிறது.",
-    "slug": "spot-xrp-etfs-have-logged-net-outflows-in-21-of-months-cointelegraph-says"
+    "hasContent": true,
+    "pubDate": "2026-12-13T02:34:08.000Z"
   },
   {
     "id": "0e50817a73e58ee7",
+    "slug": "bitcoin-leverage-ratio-on-binance-hits-4-year-low-is-the-worst-over",
     "title": "Bitcoin Leverage Ratio on Binance Hits 4 Year Low: Is the Worst Over?",
-    "summary": "Binance's Bitcoin futures exposure relative to realized cap has dropped to its lowest level since June 2022. Wider futures data shows why the market is not necessarily out of trouble.",
-    "hasSummary": true,
-    "link": "https://bitcoinist.com/bitcoin-leverage-ratio-binance-four-year-low/",
-    "source": "Bitcoinist",
     "tags": [
       "Binance",
       "Bitcoin"
     ],
+    "source": "Bitcoinist",
     "origin": "rss",
-    "pubDate": "2026-12-13T02:25:52.000Z",
-    "fetchedAt": "2026-12-13T03:01:22.830Z",
-    "isDuplicateOf": null,
-    "content": "Binance's Bitcoin futures exposure relative to its realized cap has dropped to a four-year low, reaching levels not seen since June 2022. While this reduction in leverage suggests lower immediate risk of cascading liquidations, broader futures data indicates that the market may still face underlying volatility and is not entirely out of trouble yet.",
-    "content_ta": "Binance-ல் Bitcoin ஃபியூச்சர்ஸ் லீவரேஜ் விகிதம் கடந்த நான்கு ஆண்டுகளில் இல்லாத அளவுக்கு மிகக் குறைந்த சரிவை சந்தித்துள்ளது. ஜூன் 2022-க்குப் பிறகு இந்த நிலை எட்டப்பட்டுள்ளது. லீவரேஜ் குறைந்துள்ளது உடனடி அபாயத்தைக் குறைத்தாலும், பரந்த அளவிலான ஃபியூச்சர்ஸ் தரவுகள் சந்தை இன்னும் முழுமையாக சிக்கலில் இருந்து மீளவில்லை என்பதைக் காட்டுகின்றன.",
-    "slug": "bitcoin-leverage-ratio-on-binance-hits-4-year-low-is-the-worst-over"
+    "hasContent": true,
+    "pubDate": "2026-12-13T02:25:52.000Z"
   },
   {
     "id": "981cdb79b3abddaf",
+    "slug": "uk-s-burnham-to-push-for-human-control-over-ai-at-g20-summit-in-miami",
     "title": "UK’s Burnham to push for human control over AI at G20 summit in Miami",
-    "summary": "Read this story on Crypto Briefing.\nSummaries, ticker tags and the full news feed are in the Crypto Briefing News API, with a free key: cryptobriefing.com/api",
-    "hasSummary": true,
-    "link": "https://cryptobriefing.com/burnham-human-control-ai-g20-miami/",
-    "source": "CryptoBriefing",
     "tags": [
       "UK",
       "G20",
       "Miami"
     ],
+    "source": "CryptoBriefing",
     "origin": "rss",
-    "pubDate": "2026-12-13T02:14:16.000Z",
-    "fetchedAt": "2026-12-13T03:01:22.830Z",
-    "isDuplicateOf": null,
-    "content": "UK's Burnham plans to advocate for human control over artificial intelligence during the upcoming G20 summit held in Miami. The discussion highlights growing international interest in establishing proper governance and regulatory oversight for advanced AI technologies as they continue to develop globally.",
-    "content_ta": "மியாமி நகரில் நடைபெறவுள்ள G20 உச்சிமாநாட்டில் செயற்கை நுண்ணறிவு மீதான மனிதக் கட்டுப்பாட்டை வலியுறுத்த UK-வைச் சேர்ந்த Burnham திட்டமிட்டுள்ளார். உலகளவில் AI தொழில்நுட்பங்கள் தொடர்ந்து வளர்ச்சியடைந்து வருவதால், அவற்றுக்கான முறையான ஆளுமை மற்றும் ஒழுங்குமுறை மேற்பார்வையை உருவாக்குவதில் சர்வதேச அளவில் அதிகரித்து வரும் ஆர்வத்தை இந்த விவாதம் எடுத்துக்காட்டுகிறது.",
-    "slug": "uk-s-burnham-to-push-for-human-control-over-ai-at-g20-summit-in-miami"
+    "hasContent": true,
+    "pubDate": "2026-12-13T02:14:16.000Z"
   },
   {
     "id": "352cb87139b307a1",
+    "slug": "blackrock-fidelity-to-defend-bitcoin-against-ai-quantum-threats-wsj",
     "title": "BlackRock, Fidelity to defend Bitcoin against AI, quantum threats: WSJ",
-    "summary": "Read this story on Crypto Briefing.\nSummaries, ticker tags and the full news feed are in the Crypto Briefing News API, with a free key: cryptobriefing.com/api",
-    "hasSummary": true,
-    "link": "https://cryptobriefing.com/blackrock-fidelity-to-defend-bitcoin-against-ai-quantum-threats-wsj/",
-    "source": "CryptoBriefing",
     "tags": [
       "BlackRock",
       "Fidelity",
       "Bitcoin"
     ],
+    "source": "CryptoBriefing",
     "origin": "rss",
-    "pubDate": "2026-12-13T02:11:44.000Z",
-    "fetchedAt": "2026-12-13T03:01:22.830Z",
-    "isDuplicateOf": null,
-    "content": "Major financial institutions including BlackRock and Fidelity are reportedly preparing to defend Bitcoin against future technological challenges. According to reports from the Wall Street Journal, these industry giants are looking into potential cybersecurity risks posed by advancements in artificial intelligence and quantum computing to protect digital assets.",
-    "content_ta": "BlackRock மற்றும் Fidelity உள்ளிட்ட முக்கிய நிதி நிறுவனங்கள், எதிர்கால தொழில்நுட்ப சவால்களுக்கு எதிராக Bitcoin-ஐப் பாதுகாக்க தயாராகி வருவதாகத் தகவல்கள் வெளியாகியுள்ளன. Wall Street Journal வெளியிட்ட தகவலின்படி, டிஜிட்டல் சொத்துக்களைப் பாதுகாக்க செயற்கை நுண்ணறிவு மற்றும் குவாண்டம் கம்ப்யூட்டிங் ஆகியவற்றால் ஏற்படும் சாத்தியமான சைபர் பாதுகாப்பு அபாயங்களை இந்த நிறுவனங்கள் ஆராய்ந்து வருகின்றன.",
-    "slug": "blackrock-fidelity-to-defend-bitcoin-against-ai-quantum-threats-wsj"
+    "hasContent": true,
+    "pubDate": "2026-12-13T02:11:44.000Z"
   },
   {
     "id": "23733c14d760f047",
+    "slug": "is-the-bitcoin-bottom-in-key-metric-nears-its-2022-low",
     "title": "Is the Bitcoin Bottom In? Key Metric Nears Its 2022 Low",
-    "summary": "Bitcoin’s P&L Index came within 0.09 points of its November 2022 floor. The December rebound is encouraging, but investor losses and realized price tell a more complicated story.",
-    "hasSummary": true,
-    "link": "https://www.newsbtc.com/bitcoin-news/bitcoin-bottom-2022-low/",
-    "source": "NewsBTC",
     "tags": [
       "Bitcoin"
     ],
+    "source": "NewsBTC",
     "origin": "rss",
-    "pubDate": "2026-12-13T01:53:44.000Z",
-    "fetchedAt": "2026-12-13T03:01:22.830Z",
-    "isDuplicateOf": null,
-    "content": "Bitcoin is facing critical market scrutiny as a key profitability metric nears lows not seen since November 2022. While a recent December rebound has brought some encouragement to the market, a closer look at investor losses and realized prices reveals a more complex picture regarding whether a definitive market bottom has been reached.",
-    "content_ta": "Bitcoin சந்தையில் முக்கிய லாப அளவு கோடு 2022 நவம்பர் மாதத்திற்குப் பிறகு மிகக் குறைந்த அளவை நெருங்கியுள்ளது. டிசம்பர் மாத மீள்எழுச்சி சந்தைக்குச் சில உற்சாகத்தைத் தந்தாலும், முதலீட்டாளர்களின் இழப்புகள் மற்றும் உணரப்பட்ட விலைகள் பற்றிய விரிவான ஆய்வு, சந்தையின் அடிப்பகுதி எட்டப்பட்டுவிட்டதா என்பதில் சிக்கலான நிலையைக் காட்டுகிறது.",
-    "slug": "is-the-bitcoin-bottom-in-key-metric-nears-its-2022-low"
+    "hasContent": true,
+    "pubDate": "2026-12-13T01:53:44.000Z"
   },
   {
     "id": "6a8abd78fda7bb54",
+    "slug": "bitcoin-bears-take-a-hit-nearly-8-000-btc-in-shorts-liquidated-on-binance",
     "title": "Bitcoin Bears Take a Hit: Nearly 8,000 BTC in Shorts Liquidated on Binance",
-    "summary": "Binance recorded a reported average of 1,131 BTC in daily short liquidations over seven days. Nearly 8,000 BTC in forced closures raises questions over how much of Bitcoin’s rebound can last.",
-    "hasSummary": true,
-    "link": "https://bitcoinist.com/bitcoin-short-liquidations-binance/",
-    "source": "Bitcoinist",
     "tags": [
       "Bitcoin",
       "Binance"
     ],
+    "source": "Bitcoinist",
     "origin": "rss",
-    "pubDate": "2026-12-13T01:48:42.000Z",
-    "fetchedAt": "2026-12-13T03:01:22.830Z",
-    "isDuplicateOf": null,
-    "content": "Bitcoin bears faced significant pressure as nearly 8,000 BTC in short positions were liquidated on Binance over a seven-day period. This forced closure averaged 1,131 BTC daily, raising questions among market observers about the sustainability of Bitcoin's recent price rebound.",
-    "content_ta": "Binance-ல் ஏழு நாட்களுக்குள் சுமார் 8,000 BTC ஷார்ட் பொசிஷன்கள் லிக்விட் செய்யப்பட்டதால், Bitcoin கரடிகள் கடும் அழுத்தத்தை எதிர்கொண்டன. தினசரி சராசரியாக 1,131 BTC கட்டாயமாக மூடப்பட்டிருப்பது, Bitcoin-ன் தற்போதைய விலை உயர்வு எவ்வளவு காலம் நீடிக்கும் என்ற கேள்விகளை எழுப்பியுள்ளது.",
-    "slug": "bitcoin-bears-take-a-hit-nearly-8-000-btc-in-shorts-liquidated-on-binance"
+    "hasContent": true,
+    "pubDate": "2026-12-13T01:48:42.000Z"
   },
   {
     "id": "06ca27177b29fd0c",
@@ -713,91 +809,5 @@
     "origin": "rss",
     "hasContent": true,
     "pubDate": "2026-12-12T16:03:31.000Z"
-  },
-  {
-    "id": "0cec68d67dee53e9",
-    "slug": "why-one-day-lasts-72-hours-for-the-new-3x-bitcoin-etf",
-    "title": "Why one day lasts 72 hours for the new 3x Bitcoin ETF",
-    "tags": [],
-    "source": "CryptoSlate",
-    "origin": "rss",
-    "hasContent": false,
-    "pubDate": "2026-12-12T16:00:32.000Z"
-  },
-  {
-    "id": "cc200d4a7b76acce",
-    "slug": "20-000-btc-shift-explained-binance-cofounder-reveals-wallet-reorganization",
-    "title": "20,000 BTC Shift Explained: Binance Cofounder Reveals Wallet Reorganization",
-    "tags": [
-      "Binance",
-      "Bitcoin"
-    ],
-    "source": "U.Today",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-12T16:00:30.000Z"
-  },
-  {
-    "id": "0390fdb14a8b0b5a",
-    "slug": "eric-trump-calls-oil-s-25-drop-since-the-midterms-manipulated",
-    "title": "Eric Trump Calls Oil's 25% Drop Since the Midterms “Manipulated”",
-    "tags": [],
-    "source": "BeInCrypto",
-    "origin": "rss",
-    "hasContent": false,
-    "pubDate": "2026-12-12T15:46:04.000Z"
-  },
-  {
-    "id": "0fe1eae9f44ac109",
-    "slug": "stellar-xlm-beats-xrp-ledger-in-tokenized-funds-growth-by-over-8x",
-    "title": "Stellar (XLM) Beats XRP Ledger in Tokenized Funds Growth by Over 8X",
-    "tags": [
-      "Stellar",
-      "XRP Ledger"
-    ],
-    "source": "U.Today",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-12T15:34:57.000Z"
-  },
-  {
-    "id": "6e208ea813ef2313",
-    "slug": "openai-model-reportedly-solves-80-year-old-planar-unit-distance-problem",
-    "title": "OpenAI model reportedly solves 80-year-old planar unit distance problem",
-    "tags": [
-      "OpenAI"
-    ],
-    "source": "CryptoBriefing",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-12T15:22:00.000Z"
-  },
-  {
-    "id": "565d9c60503e97e8",
-    "slug": "echotrade-completed-200-token-launches-in-2026-numbers-and-growth-report",
-    "title": "EchoTrade Completed 200 Token Launches in 2026: Numbers and Growth Report",
-    "tags": [
-      "EchoTrade",
-      "Binance",
-      "Dubai"
-    ],
-    "source": "CryptoSlate",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-12T15:19:28.000Z"
-  },
-  {
-    "id": "4028a21fb8e7d96d",
-    "slug": "polish-aviation-group-reports-cyberattack-on-lot-polish-airlines-claims-provider",
-    "title": "Polish Aviation Group reports cyberattack on LOT Polish Airlines’ claims provider",
-    "tags": [
-      "Polish Aviation Group",
-      "LOT Polish Airlines",
-      "Poland"
-    ],
-    "source": "CryptoBriefing",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-12T15:14:28.000Z"
   }
 ]
