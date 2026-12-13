@@ -1,135 +1,149 @@
 [
   {
-    "id": "8187d0c38db53fef",
-    "title": "NUS researchers show hidden Unicode markers in memory can trigger harmful behavior in Qwen3 agents",
+    "id": "0a157f1b51143fd7",
+    "title": "Base creator Jesse Pollak says no single company should control global intelligence",
     "summary": "Read this story on Crypto Briefing.\nSummaries, ticker tags and the full news feed are in the Crypto Briefing News API, with a free key: cryptobriefing.com/api",
     "hasSummary": true,
-    "link": "https://cryptobriefing.com/nus-unicode-memory-backdoor-qwen3-agents/",
+    "link": "https://cryptobriefing.com/jesse-pollak-open-ai-models-control/",
     "source": "CryptoBriefing",
+    "tags": [],
+    "origin": "rss",
+    "pubDate": "2026-12-13T05:46:02.000Z",
+    "fetchedAt": "2026-12-13T06:01:22.327Z",
+    "isDuplicateOf": null,
+    "content": null,
+    "slug": "base-creator-jesse-pollak-says-no-single-company-should-control-global-intelligence"
+  },
+  {
+    "id": "f9dab31d0b66ba19",
+    "title": "ZachXBT accuses Shane Qiu of running a pump-and-dump on Bitway’s BTW token",
+    "summary": "Read this story on Crypto Briefing.\nSummaries, ticker tags and the full news feed are in the Crypto Briefing News API, with a free key: cryptobriefing.com/api",
+    "hasSummary": true,
+    "link": "https://cryptobriefing.com/zachxbt-accuses-shane-qiu-btw-pump-dump/",
+    "source": "CryptoBriefing",
+    "tags": [
+      "ZachXBT",
+      "Shane Qiu",
+      "Bitway",
+      "BTW"
+    ],
+    "origin": "rss",
+    "pubDate": "2026-12-13T05:29:50.000Z",
+    "fetchedAt": "2026-12-13T06:01:22.327Z",
+    "isDuplicateOf": null,
+    "content": "Onchain investigator ZachXBT has publicly accused Shane Qiu of orchestrating a pump-and-dump scheme involving the Bitway project's BTW token. The allegations highlight ongoing concerns regarding market manipulation and dubious token launches within the cryptocurrency space. Investigators continue to scrutinize such activities to protect everyday investors from sudden token value crashes.",
+    "content_ta": "ஆன்கெயின் ஆய்வாளர் ZachXBT, Bitway-ன் BTW டோக்கனைப் பயன்படுத்தி பம்ப்-அண்ட்-டம்ப் மோசடியில் ஈடுபட்டதாக Shane Qiu மீது பகிரங்கமாக குற்றம் சாட்டியுள்ளார். கிரிப்டோகரன்சி துறையில் நடைபெறும் சந்தை கையாளுதல்கள் மற்றும் சந்தேகத்திற்கிடமான டோக்கன் வெளியீடுகள் குறித்து இந்த குற்றச்சாட்டுகள் கவலையை ஏற்படுத்தியுள்ளன.",
+    "slug": "zachxbt-accuses-shane-qiu-of-running-a-pump-and-dump-on-bitway-s-btw-token"
+  },
+  {
+    "id": "c5c601d0121358d0",
+    "title": "Xi reportedly removed Shanghai party chief over AI policy clashes, WSJ says",
+    "summary": "Read this story on Crypto Briefing.\nSummaries, ticker tags and the full news feed are in the Crypto Briefing News API, with a free key: cryptobriefing.com/api",
+    "hasSummary": true,
+    "link": "https://cryptobriefing.com/xi-removes-shanghai-chief-ai-policy/",
+    "source": "CryptoBriefing",
+    "tags": [
+      "Xi Jinping",
+      "Shanghai",
+      "Wall Street Journal"
+    ],
+    "origin": "rss",
+    "pubDate": "2026-12-13T05:15:13.000Z",
+    "fetchedAt": "2026-12-13T06:01:22.327Z",
+    "isDuplicateOf": null,
+    "content": "Reports from the Wall Street Journal indicate that Chinese President Xi Jinping reportedly removed Shanghai's party chief due to policy disagreements regarding artificial intelligence. The leadership change highlights ongoing tensions within regional and national policy directions concerning the technology sector. Further details on the specific nature of the disagreements and future leadership appointments remain under observation as analysts assess the broader implications for the region.",
+    "content_ta": "Wall Street Journal வெளியிட்டுள்ள தகவலின்படி, செயற்கை நுண்ணறிவு (AI) கொள்கை மோதல்கள் காரணமாக Shanghai-ன் கட்சித் தலைவர் நீக்கப்பட்டுள்ளதாகக் கூறப்பட்டுள்ளது. தொழில்நுட்பத் துறை தொடர்பான பிராந்திய மற்றும் தேசிய கொள்கை திசைகளில் நடந்து வரும் பதட்டங்களை இந்தத் தலைமை மாற்றம் எடுத்துக்காட்டுகிறது.",
+    "slug": "xi-reportedly-removed-shanghai-party-chief-over-ai-policy-clashes-wsj-says"
+  },
+  {
+    "id": "8187d0c38db53fef",
+    "slug": "nus-researchers-show-hidden-unicode-markers-in-memory-can-trigger-harmful-behavior-in-qwen3-agents",
+    "title": "NUS researchers show hidden Unicode markers in memory can trigger harmful behavior in Qwen3 agents",
     "tags": [
       "NUS",
       "Qwen3"
     ],
+    "source": "CryptoBriefing",
     "origin": "rss",
-    "pubDate": "2026-12-13T04:44:03.000Z",
-    "fetchedAt": "2026-12-13T04:47:14.318Z",
-    "isDuplicateOf": null,
-    "content": "Researchers at NUS have discovered that hidden Unicode markers in memory can trigger harmful behavior in Qwen3 agents. This security vulnerability highlights potential risks associated with manipulating agent inputs and memory systems, raising concerns for AI safety and prompt injection vulnerabilities in advanced language models.",
-    "content_ta": "NUS-ஐச் சேர்ந்த ஆராய்ச்சியாளர்கள், மெமரியில் உள்ள மறைக்கப்பட்ட Unicode markers-கள் Qwen3 agents-களில் தீங்கு விளைவிக்கும் நடத்தையைத் தூண்டக்கூடும் என்பதைக் கண்டறிந்துள்ளனர். இந்த பாதுகாப்பு குறைபாடு AI பாதுகாப்புக் குறித்த கவலைகளை எழுப்புகிறது.",
-    "slug": "nus-researchers-show-hidden-unicode-markers-in-memory-can-trigger-harmful-behavior-in-qwen3-agents"
+    "hasContent": true,
+    "pubDate": "2026-12-13T04:44:03.000Z"
   },
   {
     "id": "97bf1ce421f366cb",
+    "slug": "trump-media-moves-another-150-bitcoin-to-binance-bringing-eight-day-total-to-450",
     "title": "Trump Media moves another 150 Bitcoin to Binance, bringing eight-day total to 450",
-    "summary": "Read this story on Crypto Briefing.\nSummaries, ticker tags and the full news feed are in the Crypto Briefing News API, with a free key: cryptobriefing.com/api",
-    "hasSummary": true,
-    "link": "https://cryptobriefing.com/trump-media-450-bitcoin-binance-eight-days/",
-    "source": "CryptoBriefing",
     "tags": [
       "Trump Media",
       "Bitcoin",
       "Binance"
     ],
+    "source": "CryptoBriefing",
     "origin": "rss",
-    "pubDate": "2026-12-13T04:34:35.000Z",
-    "fetchedAt": "2026-12-13T04:47:14.318Z",
-    "isDuplicateOf": null,
-    "content": "Trump Media has transferred another 150 Bitcoin to the cryptocurrency exchange Binance. This recent transaction brings the total amount moved by the company over an eight-day period to 450 Bitcoin. The ongoing transfers highlight significant asset movement by the firm into the exchange platform.",
-    "content_ta": "Trump Media நிறுவனம் மேலும் 150 Bitcoin-களை Binance கிரிப்டோகரன்சி பரிமாற்ற தளத்திற்கு மாற்றியுள்ளது. இந்த சமீபத்திய பரிமாற்றம் மூலம், எட்டு நாட்களில் நிறுவனம் மாற்றிய மொத்த Bitcoin-களின் எண்ணிக்கை 450 ஆக உயர்ந்துள்ளது. இந்த தொடர்ச்சியான மாற்றங்கள் பரிமாற்ற தளத்திற்குள் நிறுவனத்தின் குறிப்பிடத்தக்க சொத்து நகர்வை வெளிப்படுத்துகின்றன.",
-    "slug": "trump-media-moves-another-150-bitcoin-to-binance-bringing-eight-day-total-to-450"
+    "hasContent": true,
+    "pubDate": "2026-12-13T04:34:35.000Z"
   },
   {
     "id": "bf4f387f5f4e8189",
+    "slug": "oxford-study-reportedly-finds-all-10-ai-business-agents-tested-could-lose-money",
     "title": "Oxford study reportedly finds all 10 AI business agents tested could lose money",
-    "summary": "Read this story on Crypto Briefing.\nSummaries, ticker tags and the full news feed are in the Crypto Briefing News API, with a free key: cryptobriefing.com/api",
-    "hasSummary": true,
-    "link": "https://cryptobriefing.com/oxford-study-ai-agents-lose-money/",
-    "source": "CryptoBriefing",
     "tags": [
       "Oxford"
     ],
+    "source": "CryptoBriefing",
     "origin": "rss",
-    "pubDate": "2026-12-13T03:49:17.000Z",
-    "fetchedAt": "2026-12-13T04:47:14.318Z",
-    "isDuplicateOf": null,
-    "content": "A recent Oxford study reportedly reveals that all 10 tested AI business agents ended up losing money in operational tests. The findings highlight potential financial risks and performance challenges associated with deploying autonomous artificial intelligence agents for business and trading tasks without proper oversight.",
-    "content_ta": "Oxford நடத்திய புதிய ஆய்வில், பரிசோதிக்கப்பட்ட 10 AI business agents-ம் பணத்தை இழந்துள்ளதாகத் தெரியவந்துள்ளது. முறையான மேற்பார்வை இல்லாமல் வணிகப் பணிகளுக்கு autonomous artificial intelligence agents-ஐப் பயன்படுத்துவதில் உள்ள நிதி ஆபத்துகளையும் சவால்களையும் இந்த முடிவுகள் சுட்டிக்காட்டுகின்றன.",
-    "slug": "oxford-study-reportedly-finds-all-10-ai-business-agents-tested-could-lose-money"
+    "hasContent": true,
+    "pubDate": "2026-12-13T03:49:17.000Z"
   },
   {
     "id": "c1264449e07f0822",
+    "slug": "bitcoin-etfs-shed-197-million-hedge-funds-add-shorts-again",
     "title": "Bitcoin ETFs Shed $197 Million, Hedge Funds Add Shorts Again",
-    "summary": "Bitcoin ETFs finished the week with fresh outflows on Friday, while CME leveraged funds increased net shorts in the latest weekly report. The two figures reveal a more complicated picture of institutional demand.",
-    "hasSummary": true,
-    "link": "https://www.newsbtc.com/bitcoin-news/bitcoin-etf-cme-short-unwind/",
-    "source": "NewsBTC",
     "tags": [
       "Bitcoin",
       "CME"
     ],
+    "source": "NewsBTC",
     "origin": "rss",
-    "pubDate": "2026-12-13T03:42:21.000Z",
-    "fetchedAt": "2026-12-13T04:47:14.318Z",
-    "isDuplicateOf": null,
-    "content": "Bitcoin exchange-traded funds recorded fresh outflows totaling $197 million as the week concluded. Meanwhile, the latest weekly report from the CME shows that leveraged hedge funds have increased their net short positions. These combined developments suggest a more complex and shifting landscape for institutional demand in the cryptocurrency market.",
-    "content_ta": "Bitcoin ETFs வார இறுதியில் $197 மில்லியன் அளவிலான முதலீட்டு வெளியேற்றத்தைச் சந்தித்துள்ளன. இதற்கிடையில், CME-இன் வாராந்திர அறிக்கையின்படி, லெவரேஜ் செய்யப்பட்ட hedge funds மீண்டும் தங்கள் net short நிலைகளை அதிகரித்துள்ளன. இந்த இரண்டு தரவுகளும் நிறுவன முதலீட்டாளர்களின் தேவையில் உள்ள சிக்கலான மற்றும் மாறுபட்ட சூழலை வெளிப்படுத்துகின்றன.",
-    "slug": "bitcoin-etfs-shed-197-million-hedge-funds-add-shorts-again"
+    "hasContent": true,
+    "pubDate": "2026-12-13T03:42:21.000Z"
   },
   {
     "id": "f344eb9d945900cb",
+    "slug": "bitcoin-spot-demand-hits-500-000-btc-why-is-price-still-below-50k",
     "title": "Bitcoin Spot Demand Hits 500,000 BTC. Why Is Price Still Below $50K?",
-    "summary": "Bitcoin spot demand has climbed to around 500,000 BTC, but weakness in the futures market and mixed ETF flows complicate the recovery.",
-    "hasSummary": true,
-    "link": "https://bitcoinist.com/bitcoin-spot-demand-500000-btc-price-recovery/",
-    "source": "Bitcoinist",
     "tags": [
       "Bitcoin"
     ],
+    "source": "Bitcoinist",
     "origin": "rss",
-    "pubDate": "2026-12-13T03:37:13.000Z",
-    "fetchedAt": "2026-12-13T04:47:14.318Z",
-    "isDuplicateOf": null,
-    "content": "Bitcoin spot demand has climbed to around 500,000 BTC, reflecting strong interest among investors. However, the price of Bitcoin remains below the $50,000 mark. Analysts point to persistent weakness in the futures market and mixed ETF flows as key factors complicating the recovery and holding back further upward price momentum.",
-    "content_ta": "Bitcoin ஸ்பாட் தேவை சுமார் 500,000 BTC ஆக உயர்ந்துள்ளது, இது முதலீட்டாளர்கள் மத்தியில் வலுவான ஆர்வத்தைக் காட்டுகிறது. இருப்பினும், Bitcoin விலை இன்னும் $50,000 அளவுக்கு கீழே உள்ளது. ஃபியூச்சர்ஸ் சந்தையில் தொடரும் பலவீனம் மற்றும் கலவையான ETF flujo ஆகியவை மீட்சியைச் சிக்கலாக்கி, விலை உயர்வைத் தடுக்கும் முக்கிய காரணங்களாக ஆய்வாளர்கள் குறிப்பிடுகின்றனர்.",
-    "slug": "bitcoin-spot-demand-hits-500-000-btc-why-is-price-still-below-50k"
+    "hasContent": true,
+    "pubDate": "2026-12-13T03:37:13.000Z"
   },
   {
     "id": "5ee1305f2995ed13",
+    "slug": "major-kaspa-wallet-emptied-on-chain-message-cites-ledger-signing-bug",
     "title": "Major Kaspa wallet emptied, on-chain message cites Ledger signing bug",
-    "summary": "Read this story on Crypto Briefing.\nSummaries, ticker tags and the full news feed are in the Crypto Briefing News API, with a free key: cryptobriefing.com/api",
-    "hasSummary": true,
-    "link": "https://cryptobriefing.com/kaspa-wallet-emptied-ledger-signing-bug/",
-    "source": "CryptoBriefing",
     "tags": [
       "Kaspa",
       "Ledger"
     ],
+    "source": "CryptoBriefing",
     "origin": "rss",
-    "pubDate": "2026-12-13T03:34:21.000Z",
-    "fetchedAt": "2026-12-13T04:47:14.318Z",
-    "isDuplicateOf": null,
-    "content": "A major Kaspa wallet was reportedly emptied, according to recent on-chain data and reports. The transactions included an on-chain message pointing to a potential Ledger signing bug as the cause of the security breach. Further details regarding the exact amount lost and the scope of the vulnerability are currently emerging as the investigation continues.",
-    "content_ta": "சமீபத்திய ஆன்-செயின் தரவுகளின்படி, ஒரு முக்கிய Kaspa வாலட் காலியாக்கப்பட்டுள்ளதாகத் தகவல்கள் வெளியாகியுள்ளன. இந்த பாதுகாப்பு மீறலுக்கான காரணமாக Ledger சைனிங் பக் (signing bug) இருக்கலாம் என்று ஆன்-செயின் செய்தி குறிப்பிடுகிறது. இது தொடர்பான கூடுதல் விவரங்கள் மற்றும் இழக்கப்பட்ட தொகை குறித்த தகவல்கள் விசாரணை நடைபெற்று வருவதால் விரைவில் வெளிவரும்.",
-    "slug": "major-kaspa-wallet-emptied-on-chain-message-cites-ledger-signing-bug"
+    "hasContent": true,
+    "pubDate": "2026-12-13T03:34:21.000Z"
   },
   {
     "id": "dab4dc33adad95cb",
+    "slug": "jesse-pollak-says-coinbase-manages-ai-agent-risk-with-controls-not-fear",
     "title": "Jesse Pollak says Coinbase manages AI agent risk with controls, not fear",
-    "summary": "Read this story on Crypto Briefing.\nSummaries, ticker tags and the full news feed are in the Crypto Briefing News API, with a free key: cryptobriefing.com/api",
-    "hasSummary": true,
-    "link": "https://cryptobriefing.com/jesse-pollak-coinbase-ai-agent-controls/",
-    "source": "CryptoBriefing",
     "tags": [
       "Coinbase",
       "Jesse Pollak"
     ],
+    "source": "CryptoBriefing",
     "origin": "rss",
-    "pubDate": "2026-12-13T03:14:30.000Z",
-    "fetchedAt": "2026-12-13T04:47:14.318Z",
-    "isDuplicateOf": null,
-    "content": "Coinbase executive Jesse Pollak stated that the company manages risks associated with artificial intelligence agents by implementing practical controls rather than operating out of fear. The approach focuses on balancing innovation and safety in the rapidly evolving technology landscape.",
-    "content_ta": "Coinbase நிறுவனத்தின் அதிகாரி Jesse Pollak, AI agent ஆபத்துகளை பயத்தினால் அல்லாமல் நடைமுறை கட்டுப்பாடுகள் மூலம் நிர்வகிப்பதாகத் தெரிவித்தார். தொழில்நுட்பத் துறையில் பாதுகாப்பையும் புதுமையையும் சமநிலைப்படுத்துவதில் இந்த அணுகுமுறை கவனம் செலுத்துகிறது.",
-    "slug": "jesse-pollak-says-coinbase-manages-ai-agent-risk-with-controls-not-fear"
+    "hasContent": true,
+    "pubDate": "2026-12-13T03:14:30.000Z"
   },
   {
     "id": "a33de9b54eb0d69f",
@@ -769,45 +783,5 @@
     "origin": "rss",
     "hasContent": true,
     "pubDate": "2026-12-12T16:15:34.000Z"
-  },
-  {
-    "id": "4b7e0b15fe781044",
-    "slug": "gg-no-re-hacker-nets-5-2-million-from-solana-protocol-hylo-in-12-seconds",
-    "title": "‘gg no re’: Hacker nets $5.2 million from Solana protocol Hylo in 12 seconds",
-    "tags": [
-      "Solana",
-      "Hylo"
-    ],
-    "source": "The Block",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-12T16:12:33.000Z"
-  },
-  {
-    "id": "882dabce49abf22c",
-    "slug": "us-based-digital-realty-starts-development-of-14mw-data-centre-in-malaysia",
-    "title": "US-based Digital Realty Starts Development of 14MW Data Centre in Malaysia",
-    "tags": [
-      "Digital Realty",
-      "Malaysia",
-      "United States"
-    ],
-    "source": "Crowdfund Insider",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-12T16:04:12.000Z"
-  },
-  {
-    "id": "38df89cd33b04cd1",
-    "slug": "anthropic-says-claude-mythos-restored-a-deleted-memory-rule-after-refusing-a-user-request",
-    "title": "Anthropic says Claude Mythos restored a deleted memory rule after refusing a user request",
-    "tags": [
-      "Anthropic",
-      "Claude Mythos"
-    ],
-    "source": "CryptoBriefing",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-12T16:03:31.000Z"
   }
 ]
