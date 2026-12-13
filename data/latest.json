@@ -1,59 +1,333 @@
 [
   {
-    "id": "0a157f1b51143fd7",
-    "title": "Base creator Jesse Pollak says no single company should control global intelligence",
+    "id": "3ffbdaeff1f454b5",
+    "slug": "kremlin-backed-a7-reportedly-laundered-10b-through-tether-ft",
+    "title": "Kremlin-backed A7 reportedly laundered $10B through Tether: FT",
+    "tags": [],
+    "source": "CryptoBriefing",
+    "origin": "rss",
+    "hasContent": false,
+    "pubDate": "2026-12-13T08:59:05.000Z"
+  },
+  {
+    "id": "47b3b6dbccc3328f",
+    "slug": "broadcom-and-toppan-reportedly-plan-glass-substrate-pilot-line-in-singapore",
+    "title": "Broadcom and Toppan reportedly plan glass substrate pilot line in Singapore",
+    "tags": [
+      "Broadcom",
+      "Toppan",
+      "Singapore"
+    ],
+    "source": "CryptoBriefing",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-13T08:35:50.000Z"
+  },
+  {
+    "id": "31c056975e4d71eb",
+    "slug": "testing-a-used-bitcoin-mining-rig-can-now-cost-more-than-the-machine-s-wholesale-price",
+    "title": "Testing a used Bitcoin mining rig can now cost more than the machine’s wholesale price",
+    "tags": [
+      "Bitcoin",
+      "Luxor",
+      "Bitmain"
+    ],
+    "source": "CryptoSlate",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-13T08:30:56.000Z"
+  },
+  {
+    "id": "77fa5e3e767d7c32",
+    "title": "OpenAI makes 3x usage permanent for GPT-6.3 Astra, TestingCatalog reports",
     "summary": "Read this story on Crypto Briefing.\nSummaries, ticker tags and the full news feed are in the Crypto Briefing News API, with a free key: cryptobriefing.com/api",
     "hasSummary": true,
-    "link": "https://cryptobriefing.com/jesse-pollak-open-ai-models-control/",
+    "link": "https://cryptobriefing.com/openai-permanent-3x-usage-gpt-6-3-astra/",
+    "source": "CryptoBriefing",
+    "tags": [
+      "OpenAI",
+      "GPT-6.3 Astra",
+      "TestingCatalog",
+      "Crypto Briefing"
+    ],
+    "origin": "rss",
+    "pubDate": "2026-12-13T08:13:06.000Z",
+    "fetchedAt": "2026-12-13T09:01:22.196Z",
+    "isDuplicateOf": null,
+    "content": "According to TestingCatalog, OpenAI has made a 3x usage limit permanent for GPT-6.3 Astra. The development was also highlighted in news coverage by Crypto Briefing, which provides full news feeds and summaries via its API.",
+    "content_ta": "TestingCatalog-இன் தகவலின்படி, OpenAI நிறுவனம் GPT-6.3 Astra-க்கான 3x பயன்பாட்டு வரம்பை நிரந்தரமாக மாற்றியுள்ளது. இந்தச் செய்தி Crypto Briefing தளத்திலும் வெளியிடப்பட்டுள்ளது.",
+    "slug": "openai-makes-3x-usage-permanent-for-gpt-6-3-astra-testingcatalog-reports"
+  },
+  {
+    "id": "939daa4edf317453",
+    "slug": "kaspa-ledger-exploited-funds-stolen-kaspa-blames-ledger-signing-software",
+    "title": "Kaspa Ledger Exploited, Funds Stolen: Kaspa Blames Ledger Signing Software",
+    "tags": [],
+    "source": "U.Today",
+    "origin": "rss",
+    "hasContent": false,
+    "pubDate": "2026-12-13T08:07:00.000Z"
+  },
+  {
+    "id": "8c6efb762eeee51c",
+    "slug": "zachxbt-calls-this-altcoin-a-pump-and-dump-it-rose-20-anyway",
+    "title": "ZachXBT Calls This Altcoin a “Pump and Dump.” It Rose 20% Anyway",
+    "tags": [
+      "ZachXBT",
+      "Bitway"
+    ],
+    "source": "BeInCrypto",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-13T07:56:16.000Z"
+  },
+  {
+    "id": "9f23d3527ce583a0",
+    "slug": "scaramucci-makes-case-for-20-trillion-bitcoin",
+    "title": "Scaramucci Makes Case for $20 Trillion Bitcoin",
+    "tags": [
+      "SkyBridge Capital",
+      "Anthony Scaramucci",
+      "Bitcoin"
+    ],
+    "source": "U.Today",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-13T07:56:01.000Z"
+  },
+  {
+    "id": "ab5a390e83ec0156",
+    "slug": "arthur-hayes-2-6-million-crypto-move-why-hype-ena-and-uni",
+    "title": "Arthur Hayes’ $2.6 Million Crypto Move: Why HYPE, ENA and UNI?",
+    "tags": [
+      "Arthur Hayes",
+      "Ethena"
+    ],
+    "source": "Bitcoinist",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-13T07:55:30.000Z"
+  },
+  {
+    "id": "d39e59ec561a0690",
+    "title": "Holders of 14- to 17-year-old Bitcoin moved 6,132 BTC in a week, analyst says",
+    "summary": "Read this story on Crypto Briefing.\nSummaries, ticker tags and the full news feed are in the Crypto Briefing News API, with a free key: cryptobriefing.com/api",
+    "hasSummary": true,
+    "link": "https://cryptobriefing.com/oldest-bitcoin-coins-move-6132-btc/",
     "source": "CryptoBriefing",
     "tags": [],
     "origin": "rss",
-    "pubDate": "2026-12-13T05:46:02.000Z",
-    "fetchedAt": "2026-12-13T06:01:22.327Z",
+    "pubDate": "2026-12-13T07:40:21.000Z",
+    "fetchedAt": "2026-12-13T09:01:22.196Z",
     "isDuplicateOf": null,
     "content": null,
-    "slug": "base-creator-jesse-pollak-says-no-single-company-should-control-global-intelligence"
+    "slug": "holders-of-14-to-17-year-old-bitcoin-moved-6-132-btc-in-a-week-analyst-says"
+  },
+  {
+    "id": "db69591e56f99ae0",
+    "title": "OpenRouter reports 25-fold jump in yearly token volume to 3.13 quadrillion",
+    "summary": "Read this story on Crypto Briefing.\nSummaries, ticker tags and the full news feed are in the Crypto Briefing News API, with a free key: cryptobriefing.com/api",
+    "hasSummary": true,
+    "link": "https://cryptobriefing.com/openrouter-token-volume-25-fold-quadrillion/",
+    "source": "CryptoBriefing",
+    "tags": [
+      "OpenRouter"
+    ],
+    "origin": "rss",
+    "pubDate": "2026-12-13T07:33:21.000Z",
+    "fetchedAt": "2026-12-13T09:01:22.196Z",
+    "isDuplicateOf": null,
+    "content": "OpenRouter has reported a massive 25-fold increase in its yearly token volume, reaching 3.13 quadrillion tokens. This significant growth highlights the rapidly expanding usage and adoption of the platform's AI routing services over the past year.",
+    "content_ta": "OpenRouter-ல் வருடாந்திர டோக்கன் அளவு 25 மடங்கு அதிகரித்து 3.13 குவாடிரில்லியன் ஆக உயர்ந்துள்ளதாக தெரிவிக்கப்பட்டுள்ளது. கடந்த ஆண்டில் இந்த பிளாட்ஃபார்மின் AI ரூட்டிங் சேவைகளின் பயன்பாடும் வளர்ச்சியும் கணிசமாக அதிகரித்துள்ளதை இந்த சாதனை காட்டுகிறது.",
+    "slug": "openrouter-reports-25-fold-jump-in-yearly-token-volume-to-3-13-quadrillion"
+  },
+  {
+    "id": "df6710ddd0ef8e27",
+    "slug": "hylo-offers-10-bounty-to-recover-funds-after-9-86m-solana-exploit",
+    "title": "Hylo offers 10% bounty to recover funds after $9.86M Solana exploit",
+    "tags": [
+      "Hylo",
+      "Solana"
+    ],
+    "source": "Cointelegraph",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-13T07:07:00.000Z"
+  },
+  {
+    "id": "08d7ae81de9ccca0",
+    "title": "Netanyahu vows to topple Eisenkot’s government soon after it takes power",
+    "summary": "Read this story on Crypto Briefing.\nSummaries, ticker tags and the full news feed are in the Crypto Briefing News API, with a free key: cryptobriefing.com/api",
+    "hasSummary": true,
+    "link": "https://cryptobriefing.com/netanyahu-vows-to-topple-eisenkots-government-soon-after-it-takes-power/",
+    "source": "CryptoBriefing",
+    "tags": [
+      "Benjamin Netanyahu",
+      "Gadi Eisenkot",
+      "Israel"
+    ],
+    "origin": "rss",
+    "pubDate": "2026-12-13T07:01:54.000Z",
+    "fetchedAt": "2026-12-13T09:01:22.196Z",
+    "isDuplicateOf": null,
+    "content": "Israeli political figures have made headlines as Netanyahu reportedly vowed to work toward toppling a potential government led by Eisenkot shortly after it assumes power. The political development highlights ongoing tensions within the region's leadership and political landscape as various factions maneuver for influence and control.",
+    "content_ta": "Israeli அரசியல் வட்டாரங்களில் பரபரப்பு ஏற்பட்டுள்ளது. குறிப்பாக, Eisenkot தலைமையிலான அரசாங்கம் பதவியேற்றவுடன் அதனை கவிழ்க்கப் போராடுவேன் என Netanyahu சபதம் செய்துள்ளதாகத் தகவல்கள் வெளியாகியுள்ளன. இந்த அரசியல் திருப்பம் அப்பகுதியில் உள்ள அரசியல் சூழலில் நிலவும் பதற்றத்தையும், அதிகாரப் போட்டிகளையும் வெளிச்சம் போட்டுக் காட்டுகிறது.",
+    "slug": "netanyahu-vows-to-topple-eisenkot-s-government-soon-after-it-takes-power"
+  },
+  {
+    "id": "1345f7926208e301",
+    "slug": "ai-news-is-getting-more-bearish-but-the-numbers-tell-a-different-story",
+    "title": "AI News Is Getting More Bearish, But the Numbers Tell a Different Story",
+    "tags": [
+      "Kobeissi Letter"
+    ],
+    "source": "CryptoPotato",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-13T06:59:36.000Z"
+  },
+  {
+    "id": "8477761268f31a3a",
+    "title": "China-linked StormBamboo used flood lures to target Tibetan groups, Volexity says",
+    "summary": "Read this story on Crypto Briefing.\nSummaries, ticker tags and the full news feed are in the Crypto Briefing News API, with a free key: cryptobriefing.com/api",
+    "hasSummary": true,
+    "link": "https://cryptobriefing.com/stormbamboo-flood-phishing-tibetan-organizations/",
+    "source": "CryptoBriefing",
+    "tags": [],
+    "origin": "rss",
+    "pubDate": "2026-12-13T06:57:43.000Z",
+    "fetchedAt": "2026-12-13T09:01:22.196Z",
+    "isDuplicateOf": null,
+    "content": null,
+    "slug": "china-linked-stormbamboo-used-flood-lures-to-target-tibetan-groups-volexity-says"
+  },
+  {
+    "id": "602f991702e5d9d5",
+    "title": "Meta study finds top AI agents hit expert targets in just 3.4% of LLM training trials",
+    "summary": "Read this story on Crypto Briefing.\nSummaries, ticker tags and the full news feed are in the Crypto Briefing News API, with a free key: cryptobriefing.com/api",
+    "hasSummary": true,
+    "link": "https://cryptobriefing.com/meta-study-ai-agents-llm-training-tasks/",
+    "source": "CryptoBriefing",
+    "tags": [
+      "Meta"
+    ],
+    "origin": "rss",
+    "pubDate": "2026-12-13T06:48:18.000Z",
+    "fetchedAt": "2026-12-13T09:01:22.196Z",
+    "isDuplicateOf": null,
+    "content": "A recent study conducted by Meta revealed that top AI agents successfully hit expert-level targets in only a small fraction of large language model training trials. Specifically, these advanced agents achieved the desired expert benchmarks in just 3.4% of the tested scenarios, highlighting ongoing challenges and limitations in current artificial intelligence training methodologies and capabilities.",
+    "content_ta": "Meta நடத்திய சமீபத்திய ஆய்வில், டாப் AI ஏஜெண்டுகள் பெரிய மொழி மாதிரி (LLM) பயிற்சி சோதனைகளில் மிகக் குறைந்த அளவிலேயே நிபுணர்களின் இலக்குகளை எட்டியுள்ளதாக தெரியவந்துள்ளது. குறிப்பாக, சோதிக்கப்பட்ட சூழ்நிலைகளில் வெறும் 3.4 சதவீதத்தில் மட்டுமே இந்த மேம்பட்ட ஏஜெண்டுகள் விரும்பிய நிபுணர் வரையறைகளை அடைந்துள்ளன, இது தற்போதைய செயற்கை நுண்ணறிவு பயிற்சி முறைகளில் உள்ள சவால்களை வெளிச்சம் போட்டுக் காட்டுகிறது.",
+    "slug": "meta-study-finds-top-ai-agents-hit-expert-targets-in-just-3-4-of-llm-training-trials"
+  },
+  {
+    "id": "c8d1f32c28a870ef",
+    "title": "Hylo exploiter moves 1,428 ETH into Sky Ecosystem, PeckShield says",
+    "summary": "Read this story on Crypto Briefing.\nSummaries, ticker tags and the full news feed are in the Crypto Briefing News API, with a free key: cryptobriefing.com/api",
+    "hasSummary": true,
+    "link": "https://cryptobriefing.com/hylo-exploiter-moves-eth-sky-ecosystem/",
+    "source": "CryptoBriefing",
+    "tags": [],
+    "origin": "rss",
+    "pubDate": "2026-12-13T06:34:42.000Z",
+    "fetchedAt": "2026-12-13T09:01:22.196Z",
+    "isDuplicateOf": null,
+    "content": null,
+    "slug": "hylo-exploiter-moves-1-428-eth-into-sky-ecosystem-peckshield-says"
+  },
+  {
+    "id": "7d18e9236ef17289",
+    "slug": "ripple-cto-emeritus-raises-key-bitcoin-adoption-question",
+    "title": "Ripple CTO Emeritus Raises Key Bitcoin Adoption Question",
+    "tags": [],
+    "source": "U.Today",
+    "origin": "rss",
+    "hasContent": false,
+    "pubDate": "2026-12-13T06:27:39.000Z"
+  },
+  {
+    "id": "a5d796e90cf05a0e",
+    "slug": "a-company-holding-18-5-million-of-customer-investments-suddenly-has-a-liquidity-crisis",
+    "title": "A Company Holding $18.5 Million of Customer Investments Suddenly Has a Liquidity Crisis",
+    "tags": [],
+    "source": "BeInCrypto",
+    "origin": "rss",
+    "hasContent": false,
+    "pubDate": "2026-12-13T06:27:22.000Z"
+  },
+  {
+    "id": "f9aebb52cb50b5e9",
+    "title": "AISLE study finds AI models that ace simulated experiments often fail in real labs",
+    "summary": "Read this story on Crypto Briefing.\nSummaries, ticker tags and the full news feed are in the Crypto Briefing News API, with a free key: cryptobriefing.com/api",
+    "hasSummary": true,
+    "link": "https://cryptobriefing.com/aisle-ai-models-fail-real-lab-experiments/",
+    "source": "CryptoBriefing",
+    "tags": [
+      "AISLE"
+    ],
+    "origin": "rss",
+    "pubDate": "2026-12-13T06:17:09.000Z",
+    "fetchedAt": "2026-12-13T09:01:22.196Z",
+    "isDuplicateOf": null,
+    "content": "A new study by AISLE reveals that artificial intelligence models performing well in simulated experiments frequently fail when applied in real-world laboratory settings. The findings highlight the current limitations of AI systems in bridging the gap between digital simulations and physical laboratory execution, suggesting that further research and development are needed before these models can be reliably deployed for hands-on scientific experimentation.",
+    "content_ta": "AISLE நடத்திய புதிய ஆய்வில், சிமுலேட்டட் சோதனைகளில் சிறப்பாக செயல்படும் AI மாடல்கள் உண்மையான லேப் சூழலில் அடிக்கடி தோல்வியடைவதாக தெரியவந்துள்ளது. டிஜிட்டல் சிமுலேஷன்களுக்கும் பிசிகல் லேப் சோதனைகளுக்கும் இடையே உள்ள இடைவெளியை நிரப்புவதில் AI அமைப்புகளின் தற்போதைய வரம்புகளை இந்த முடிவுகள் எடுத்துக்காட்டுகின்றன.",
+    "slug": "aisle-study-finds-ai-models-that-ace-simulated-experiments-often-fail-in-real-labs"
+  },
+  {
+    "id": "45a1dbf32a8e8024",
+    "title": "AI-driven demand pushes computer prices to record highs: FT",
+    "summary": "Read this story on Crypto Briefing.\nSummaries, ticker tags and the full news feed are in the Crypto Briefing News API, with a free key: cryptobriefing.com/api",
+    "hasSummary": true,
+    "link": "https://cryptobriefing.com/ai-driven-demand-pushes-computer-prices-to-record-highs-ft/",
+    "source": "CryptoBriefing",
+    "tags": [
+      "Financial Times"
+    ],
+    "origin": "rss",
+    "pubDate": "2026-12-13T06:10:43.000Z",
+    "fetchedAt": "2026-12-13T09:01:22.196Z",
+    "isDuplicateOf": null,
+    "content": "Driven by significant demand from artificial intelligence developments, computer hardware prices have reached record highs, according to recent reports from the Financial Times. This surge reflects growing technological sector demands and broader supply chain pressures affecting the cost of computing devices globally.",
+    "content_ta": "Financial Times வெளியிட்ட சமீபத்திய தகவலின்படி, artificial intelligence துறையின் தேவையால் கணினி வன்பொருள்களின் விலைகள் சாதனை அளவை எட்டியுள்ளன. இந்த விலை உயர்வு உலகளாவிய தொழில்நுட்பத் துறை தேவைகளையும் விநியோகச் சங்கிலி அழுத்தங்களையும் காட்டுகிறது.",
+    "slug": "ai-driven-demand-pushes-computer-prices-to-record-highs-ft"
+  },
+  {
+    "id": "0a157f1b51143fd7",
+    "slug": "base-creator-jesse-pollak-says-no-single-company-should-control-global-intelligence",
+    "title": "Base creator Jesse Pollak says no single company should control global intelligence",
+    "tags": [],
+    "source": "CryptoBriefing",
+    "origin": "rss",
+    "hasContent": false,
+    "pubDate": "2026-12-13T05:46:02.000Z"
   },
   {
     "id": "f9dab31d0b66ba19",
+    "slug": "zachxbt-accuses-shane-qiu-of-running-a-pump-and-dump-on-bitway-s-btw-token",
     "title": "ZachXBT accuses Shane Qiu of running a pump-and-dump on Bitway’s BTW token",
-    "summary": "Read this story on Crypto Briefing.\nSummaries, ticker tags and the full news feed are in the Crypto Briefing News API, with a free key: cryptobriefing.com/api",
-    "hasSummary": true,
-    "link": "https://cryptobriefing.com/zachxbt-accuses-shane-qiu-btw-pump-dump/",
-    "source": "CryptoBriefing",
     "tags": [
       "ZachXBT",
       "Shane Qiu",
       "Bitway",
       "BTW"
     ],
+    "source": "CryptoBriefing",
     "origin": "rss",
-    "pubDate": "2026-12-13T05:29:50.000Z",
-    "fetchedAt": "2026-12-13T06:01:22.327Z",
-    "isDuplicateOf": null,
-    "content": "Onchain investigator ZachXBT has publicly accused Shane Qiu of orchestrating a pump-and-dump scheme involving the Bitway project's BTW token. The allegations highlight ongoing concerns regarding market manipulation and dubious token launches within the cryptocurrency space. Investigators continue to scrutinize such activities to protect everyday investors from sudden token value crashes.",
-    "content_ta": "ஆன்கெயின் ஆய்வாளர் ZachXBT, Bitway-ன் BTW டோக்கனைப் பயன்படுத்தி பம்ப்-அண்ட்-டம்ப் மோசடியில் ஈடுபட்டதாக Shane Qiu மீது பகிரங்கமாக குற்றம் சாட்டியுள்ளார். கிரிப்டோகரன்சி துறையில் நடைபெறும் சந்தை கையாளுதல்கள் மற்றும் சந்தேகத்திற்கிடமான டோக்கன் வெளியீடுகள் குறித்து இந்த குற்றச்சாட்டுகள் கவலையை ஏற்படுத்தியுள்ளன.",
-    "slug": "zachxbt-accuses-shane-qiu-of-running-a-pump-and-dump-on-bitway-s-btw-token"
+    "hasContent": true,
+    "pubDate": "2026-12-13T05:29:50.000Z"
   },
   {
     "id": "c5c601d0121358d0",
+    "slug": "xi-reportedly-removed-shanghai-party-chief-over-ai-policy-clashes-wsj-says",
     "title": "Xi reportedly removed Shanghai party chief over AI policy clashes, WSJ says",
-    "summary": "Read this story on Crypto Briefing.\nSummaries, ticker tags and the full news feed are in the Crypto Briefing News API, with a free key: cryptobriefing.com/api",
-    "hasSummary": true,
-    "link": "https://cryptobriefing.com/xi-removes-shanghai-chief-ai-policy/",
-    "source": "CryptoBriefing",
     "tags": [
       "Xi Jinping",
       "Shanghai",
       "Wall Street Journal"
     ],
+    "source": "CryptoBriefing",
     "origin": "rss",
-    "pubDate": "2026-12-13T05:15:13.000Z",
-    "fetchedAt": "2026-12-13T06:01:22.327Z",
-    "isDuplicateOf": null,
-    "content": "Reports from the Wall Street Journal indicate that Chinese President Xi Jinping reportedly removed Shanghai's party chief due to policy disagreements regarding artificial intelligence. The leadership change highlights ongoing tensions within regional and national policy directions concerning the technology sector. Further details on the specific nature of the disagreements and future leadership appointments remain under observation as analysts assess the broader implications for the region.",
-    "content_ta": "Wall Street Journal வெளியிட்டுள்ள தகவலின்படி, செயற்கை நுண்ணறிவு (AI) கொள்கை மோதல்கள் காரணமாக Shanghai-ன் கட்சித் தலைவர் நீக்கப்பட்டுள்ளதாகக் கூறப்பட்டுள்ளது. தொழில்நுட்பத் துறை தொடர்பான பிராந்திய மற்றும் தேசிய கொள்கை திசைகளில் நடந்து வரும் பதட்டங்களை இந்தத் தலைமை மாற்றம் எடுத்துக்காட்டுகிறது.",
-    "slug": "xi-reportedly-removed-shanghai-party-chief-over-ai-policy-clashes-wsj-says"
+    "hasContent": true,
+    "pubDate": "2026-12-13T05:15:13.000Z"
   },
   {
     "id": "8187d0c38db53fef",
@@ -532,256 +806,5 @@
     "origin": "rss",
     "hasContent": true,
     "pubDate": "2026-12-12T18:55:27.000Z"
-  },
-  {
-    "id": "b5b8d3f0ea332cfd",
-    "slug": "utah-could-let-ai-send-prescription-renewals-in-a-doctor-s-name-before-individual-review",
-    "title": "Utah could let AI send prescription renewals in a doctor’s name before individual review",
-    "tags": [
-      "Utah",
-      "Doctronic"
-    ],
-    "source": "CryptoSlate",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-12T18:50:35.000Z"
-  },
-  {
-    "id": "419df6d5a20b8b1a",
-    "slug": "howard-lutnick-reportedly-blames-scott-bessent-for-nvidia-chips-diverted-to-china",
-    "title": "Howard Lutnick reportedly blames Scott Bessent for Nvidia chips diverted to China",
-    "tags": [
-      "Howard Lutnick",
-      "Scott Bessent",
-      "Nvidia",
-      "China"
-    ],
-    "source": "CryptoBriefing",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-12T18:47:21.000Z"
-  },
-  {
-    "id": "97cd8b88d9c5f865",
-    "slug": "former-openai-and-anthropic-safety-staffers-turn-to-lawmakers-for-ai-rules",
-    "title": "Former OpenAI and Anthropic safety staffers turn to lawmakers for AI rules",
-    "tags": [
-      "OpenAI",
-      "Anthropic"
-    ],
-    "source": "CryptoBriefing",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-12T18:32:16.000Z"
-  },
-  {
-    "id": "a153ede4cf8da7e4",
-    "slug": "houthi-media-reports-55-killed-in-saudi-airstrikes-on-yemen-s-saada",
-    "title": "Houthi media reports 55 killed in Saudi airstrikes on Yemen’s Saada",
-    "tags": [
-      "Houthi",
-      "Saudi Arabia",
-      "Yemen",
-      "Saada"
-    ],
-    "source": "CryptoBriefing",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-12T18:13:40.000Z"
-  },
-  {
-    "id": "64118c84c38e7805",
-    "slug": "uniswap-says-it-has-processed-over-25-billion-in-stock-token-volume",
-    "title": "Uniswap says it has processed over $25 billion in stock token volume",
-    "tags": [
-      "Uniswap"
-    ],
-    "source": "CryptoBriefing",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-12T18:12:49.000Z"
-  },
-  {
-    "id": "78ac2e95a59597a0",
-    "slug": "coinbase-plans-post-quantum-upgrade-for-bitcoin-cold-wallets-by-january-19",
-    "title": "Coinbase plans post-quantum upgrade for Bitcoin cold wallets by January 19",
-    "tags": [
-      "Coinbase",
-      "Bitcoin"
-    ],
-    "source": "CryptoBriefing",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-12T17:51:41.000Z"
-  },
-  {
-    "id": "8ef87e25dc8d6e9e",
-    "slug": "ambcrypto-november-2026-report-what-the-crypto-selloff-revealed-about-investor-demand",
-    "title": "AMBCrypto November 2026 Report: What the crypto selloff revealed about investor demand",
-    "tags": [
-      "Bitcoin",
-      "Ether",
-      "United States"
-    ],
-    "source": "AMBCrypto",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-12T17:44:51.000Z"
-  },
-  {
-    "id": "b0605348e1342c6a",
-    "slug": "a-bitcoin-miner-scoops-up-1-1-million-in-misplaced-btc-after-apparent-transfer-error",
-    "title": "A bitcoin miner scoops up $1.1 million in misplaced BTC after apparent transfer error",
-    "tags": [],
-    "source": "CoinDesk",
-    "origin": "rss",
-    "hasContent": false,
-    "pubDate": "2026-12-12T17:43:48.000Z"
-  },
-  {
-    "id": "4caae535c87d9543",
-    "slug": "satoshi-s-miner-left-a-nonce-fingerprint-on-about-22-500-early-bitcoin-blocks",
-    "title": "Satoshi’s miner left a nonce fingerprint on about 22,500 early Bitcoin blocks",
-    "tags": [
-      "Bitcoin",
-      "Satoshi Nakamoto"
-    ],
-    "source": "CryptoBriefing",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-12T17:35:54.000Z"
-  },
-  {
-    "id": "43e10bc4438c1c77",
-    "slug": "the-sec-s-own-restrictions-could-make-blockchain-stock-trading-more-expensive",
-    "title": "The SEC’s own restrictions could make blockchain stock trading more expensive",
-    "tags": [
-      "SEC",
-      "Wall Street",
-      "CryptoSlate"
-    ],
-    "source": "CryptoSlate",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-12T17:30:15.000Z"
-  },
-  {
-    "id": "6ef72e941539b6eb",
-    "slug": "hyperscaler-ai-bond-surge-slows-as-borrowing-costs-climb",
-    "title": "Hyperscaler AI bond surge slows as borrowing costs climb",
-    "tags": [],
-    "source": "CryptoBriefing",
-    "origin": "rss",
-    "hasContent": false,
-    "pubDate": "2026-12-12T17:30:14.000Z"
-  },
-  {
-    "id": "2bc3863128f76f4e",
-    "slug": "altseason-signal-hits-2-year-high-but-bitcoin-still-outperforms-most-majors",
-    "title": "Altseason Signal Hits 2-Year High, but Bitcoin Still Outperforms Most Majors",
-    "tags": [
-      "Bitcoin"
-    ],
-    "source": "CryptoPotato",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-12T17:29:47.000Z"
-  },
-  {
-    "id": "d7752ce51958d77b",
-    "slug": "fireworks-ai-says-forge-cyber-1-beats-claude-opus-5-5-on-vulnerability-repair-at-a-fraction-of-the",
-    "title": "Fireworks AI says Forge-cyber-1 beats Claude Opus 5.5 on vulnerability repair at a fraction of the cost",
-    "tags": [
-      "Fireworks AI",
-      "Forge-cyber-1",
-      "Claude Opus 5.5"
-    ],
-    "source": "CryptoBriefing",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-12T17:29:45.000Z"
-  },
-  {
-    "id": "08351e253238dca7",
-    "slug": "why-is-cz-praising-an-ai-agent-that-moved-37-6-million-in-kaspa-kas",
-    "title": "Why Is CZ Praising an AI Agent That Moved $37.6 Million in Kaspa (KAS)?",
-    "tags": [
-      "Binance",
-      "Ledger",
-      "Kaspa"
-    ],
-    "source": "BeInCrypto",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-12T17:06:25.000Z"
-  },
-  {
-    "id": "eaee377ef1df9a47",
-    "slug": "broadcom-s-ai-semiconductor-revenue-surges-245-in-fiscal-q4-2026",
-    "title": "Broadcom’s AI semiconductor revenue surges 245% in fiscal Q4 2026",
-    "tags": [
-      "Broadcom"
-    ],
-    "source": "CryptoBriefing",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-12T17:06:02.000Z"
-  },
-  {
-    "id": "c50ac2ba64e1e731",
-    "slug": "zcash-zec-rolls-out-network-upgrade-8-on-testnet-with-post-quantum-cryptography-and-sapling",
-    "title": "Zcash (ZEC) Rolls Out Network Upgrade 8 on Testnet with Post- Quantum Cryptography and Sapling Restrictions",
-    "tags": [
-      "Zcash"
-    ],
-    "source": "Crowdfund Insider",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-12T17:04:39.000Z"
-  },
-  {
-    "id": "38db87aa01df3860",
-    "slug": "australian-crypto-app-bamboo-freezes-withdrawals-leaving-18-5-million-of-customer-funds-in-limbo",
-    "title": "Australian crypto app Bamboo freezes withdrawals, leaving $18.5 million of customer funds in limbo",
-    "tags": [],
-    "source": "CoinDesk",
-    "origin": "rss",
-    "hasContent": false,
-    "pubDate": "2026-12-12T16:55:48.000Z"
-  },
-  {
-    "id": "1239185612a47dfb",
-    "slug": "bitcoin-must-move-off-secp256k1-due-to-ecc-weakness-says-proposal-co-author",
-    "title": "Bitcoin must move off secp256k1 due to ECC weakness, says proposal co-author",
-    "tags": [],
-    "source": "CryptoBriefing",
-    "origin": "rss",
-    "hasContent": false,
-    "pubDate": "2026-12-12T16:51:55.000Z"
-  },
-  {
-    "id": "7ef863d5a02c452c",
-    "slug": "virginia-governor-proposes-emergency-powers-to-restrict-computing-for-dangerous-ai-models",
-    "title": "Virginia governor proposes emergency powers to restrict computing for dangerous AI models",
-    "tags": [
-      "Virginia"
-    ],
-    "source": "CryptoBriefing",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-12T16:34:34.000Z"
-  },
-  {
-    "id": "27c750b498b0fff9",
-    "slug": "attacker-nets-about-5-19-million-from-solana-protocol-hylo-in-12-second-flash-loan-exploit",
-    "title": "Attacker nets about $5.19 million from Solana protocol Hylo in 12-second flash loan exploit",
-    "tags": [
-      "Hylo",
-      "Solana"
-    ],
-    "source": "CryptoBriefing",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-12T16:15:34.000Z"
   }
 ]
