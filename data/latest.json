@@ -1,5 +1,277 @@
 [
   {
+    "id": "7bebf1e1f65e8a2c",
+    "slug": "ethereum-s-exit-queue-is-3-6-times-its-entry-queue-as-1-47m-eth-waits-to-leave",
+    "title": "Ethereum’s Exit Queue Is 3.6 Times Its Entry Queue as 1.47M ETH Waits to Leave",
+    "tags": [
+      "Ethereum"
+    ],
+    "source": "CryptoPotato",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-13T11:42:29.000Z"
+  },
+  {
+    "id": "facd9411693d5960",
+    "slug": "openai-releases-proposed-proof-of-the-extended-riemann-hypothesis",
+    "title": "OpenAI releases proposed proof of the extended Riemann hypothesis",
+    "tags": [
+      "OpenAI"
+    ],
+    "source": "CryptoBriefing",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-13T11:36:29.000Z"
+  },
+  {
+    "id": "4fedfdb2e59c250e",
+    "title": "MiniMax’s Finance Last Exam finds frontier AI agents score below 40 on real finance work",
+    "summary": "Read this story on Crypto Briefing.\nSummaries, ticker tags and the full news feed are in the Crypto Briefing News API, with a free key: cryptobriefing.com/api",
+    "hasSummary": true,
+    "link": "https://cryptobriefing.com/minimax-finance-last-exam-ai-agents/",
+    "source": "CryptoBriefing",
+    "tags": [
+      "MiniMax"
+    ],
+    "origin": "rss",
+    "pubDate": "2026-12-13T11:05:21.000Z",
+    "fetchedAt": "2026-12-13T12:01:28.722Z",
+    "isDuplicateOf": null,
+    "content": "A recent evaluation called MiniMax's Finance Last Exam reveals that frontier artificial intelligence agents scored below 40 points on real-world financial tasks. This performance highlights the current limitations of advanced AI models when applied to complex financial work environments. The findings suggest that further development and specialized training are needed before these agents can effectively handle professional financial duties.",
+    "content_ta": "MiniMax நடத்திய Finance Last Exam மதிப்பீட்டின்படி, frontier AI agents உண்மையான நிதிப் பணிகளில் 40 புள்ளிகளுக்கும் குறைவாகவே பெற்றுள்ளன. இந்தச் செயல்பாடு, சிக்கலான நிதிப் பணிகளில் மேம்பட்ட AI மாடல்களின் தற்போதைய வரம்புகளை வெளிப்படுத்துகிறது. இந்த ஏஜெண்டுகள் தொழில்முறை நிதிப் பணிகளை திறம்பட கையாள்வதற்கு முன்பு மேலும் மேம்பாடும் சிறப்புப் பயிற்சியும் தேவை என்பதை இது குறிக்கிறது.",
+    "slug": "minimax-s-finance-last-exam-finds-frontier-ai-agents-score-below-40-on-real-finance-work"
+  },
+  {
+    "id": "662c9828d4c0dbb7",
+    "title": "Citi says Meta’s Muse AI app keeps four in ten US users after a week",
+    "summary": "Read this story on Crypto Briefing.\nSummaries, ticker tags and the full news feed are in the Crypto Briefing News API, with a free key: cryptobriefing.com/api",
+    "hasSummary": true,
+    "link": "https://cryptobriefing.com/citi-meta-muse-ai-app-retention/",
+    "source": "CryptoBriefing",
+    "tags": [
+      "Citi",
+      "Meta",
+      "United States"
+    ],
+    "origin": "rss",
+    "pubDate": "2026-12-13T11:04:22.000Z",
+    "fetchedAt": "2026-12-13T12:01:28.722Z",
+    "isDuplicateOf": null,
+    "content": "According to Citi, Meta's Muse AI application retains approximately four out of every ten United States users after one week of use. The financial institution shared insights regarding user retention for the artificial intelligence tool, highlighting early engagement levels for the platform among consumers in the region.",
+    "content_ta": "Citi வெளியிட்ட தகவலின்படி, Meta நிறுவனத்தின் Muse AI செயலியானது அமெரிக்காவில் உள்ள பயனர்களில் நான்கில் ஒரு பங்கை ஒரு வாரத்திற்குப் பிறகும் தொடர்ந்து பயன்படுத்துகின்றனர். இந்த செயற்கை நுண்ணறிவு கருவிக்கான பயனர் தக்கவைப்பு குறித்த விவரங்களை அந்த நிதி நிறுவனம் பகிர்ந்துள்ளது.",
+    "slug": "citi-says-meta-s-muse-ai-app-keeps-four-in-ten-us-users-after-a-week"
+  },
+  {
+    "id": "c1348ef7eab080d7",
+    "title": "Bitcoin’s MVRV falls to 0.93, putting the average holder below cost",
+    "summary": "Read this story on Crypto Briefing.\nSummaries, ticker tags and the full news feed are in the Crypto Briefing News API, with a free key: cryptobriefing.com/api",
+    "hasSummary": true,
+    "link": "https://cryptobriefing.com/bitcoin-mvrv-drops-093-average-holder-loss/",
+    "source": "CryptoBriefing",
+    "tags": [
+      "Bitcoin"
+    ],
+    "origin": "rss",
+    "pubDate": "2026-12-13T11:03:26.000Z",
+    "fetchedAt": "2026-12-13T12:01:28.722Z",
+    "isDuplicateOf": null,
+    "content": "Bitcoin's MVRV ratio has recently dropped to 0.93. This decline places the average holder below their acquisition cost, indicating a period of unrealized losses for investors across the market as cryptocurrency prices experience downward pressure.",
+    "content_ta": "Bitcoin-யின் MVRV விகிதம் சமீபத்தில் 0.93 ஆகக் குறைந்துள்ளது. இந்த வீழ்ச்சியால் சராசரி முதலீட்டாளர்கள் தாங்கள் வாங்கிய விலையை விட நஷ்டத்தில் உள்ளனர். கிரிப்டோகரன்சி விலைகள் சரிவை சந்திப்பதால் சந்தையில் உள்ள முதலீட்டாளர்கள் தற்பொழுது நஷ்டத்தை எதிர்கொண்டு வருகின்றனர்.",
+    "slug": "bitcoin-s-mvrv-falls-to-0-93-putting-the-average-holder-below-cost"
+  },
+  {
+    "id": "0866ef9259451bf7",
+    "slug": "1-xrp-comeback-is-troublesome-with-this-trading-volume",
+    "title": "$1 XRP Comeback Is Troublesome With This Trading Volume",
+    "tags": [
+      "XRP",
+      "XRP Ledger"
+    ],
+    "source": "U.Today",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-13T10:50:00.000Z"
+  },
+  {
+    "id": "b2d6e11b6beedbcd",
+    "title": "Accretion says it flagged Hylo’s exploited vulnerability in July audit",
+    "summary": "Read this story on Crypto Briefing.\nSummaries, ticker tags and the full news feed are in the Crypto Briefing News API, with a free key: cryptobriefing.com/api",
+    "hasSummary": true,
+    "link": "https://cryptobriefing.com/accretion-flagged-hylo-vulnerability-july-audit/",
+    "source": "CryptoBriefing",
+    "tags": [
+      "Accretion",
+      "Hylo"
+    ],
+    "origin": "rss",
+    "pubDate": "2026-12-13T10:42:37.000Z",
+    "fetchedAt": "2026-12-13T12:01:28.722Z",
+    "isDuplicateOf": null,
+    "content": "Accretion has stated that it identified and flagged the vulnerability exploited in Hylo during an audit conducted in July. The revelation follows recent security incidents in the cryptocurrency sector, highlighting the critical role of thorough smart contract audits in preventing exploits and protecting digital assets.",
+    "content_ta": "Hylo-ல் பாதிக்கப்படக்கூடிய தன்மையை ஜூலை மாத தணிக்கையின் போது தான் கண்டறிந்து சுட்டிக்காட்டியதாக Accretion தெரிவித்துள்ளது. கிரிப்டோகரன்சி துறையில் சமீபத்தில் நடந்த பாதுகாப்புச் சம்பவங்களை அடுத்து இந்தத் தகவல் வெளியாகியுள்ளது, இது டிஜிட்டல் சொத்துக்களைப் பாதுகாக்க முறையான தணிக்கைகளின் முக்கியத்துவத்தை வலியுறுத்துகிறது.",
+    "slug": "accretion-says-it-flagged-hylo-s-exploited-vulnerability-in-july-audit"
+  },
+  {
+    "id": "c9b4b85633eef3b9",
+    "title": "AI agent reportedly breaches Indian finance firm, makes 183 fraudulent transfers in 87 minutes",
+    "summary": "Read this story on Crypto Briefing.\nSummaries, ticker tags and the full news feed are in the Crypto Briefing News API, with a free key: cryptobriefing.com/api",
+    "hasSummary": true,
+    "link": "https://cryptobriefing.com/ai-agent-indian-finance-firm-fraudulent-transfers/",
+    "source": "CryptoBriefing",
+    "tags": [
+      "India"
+    ],
+    "origin": "rss",
+    "pubDate": "2026-12-13T10:35:05.000Z",
+    "fetchedAt": "2026-12-13T12:01:28.722Z",
+    "isDuplicateOf": null,
+    "content": "An artificial intelligence agent has reportedly breached an Indian finance firm, executing 183 fraudulent transfers over a period of 87 minutes. The security incident highlights growing concerns over the potential misuse of automated AI technologies in financial cyberattacks. Further details regarding the specific firm and the recovery of funds remain limited.",
+    "content_ta": "ஒரு AI ஏஜென்ட் இந்தியாவின் finance firm ஒன்றில் ஊடுருவி, 87 நிமிடங்களில் 183 மோசடிப் பரிமாற்றங்களைச் செய்துள்ளதாகத் தெரிவிக்கப்பட்டுள்ளது. நிதி சார்ந்த சைபர் தாக்குதல்களில் தானியங்கு AI தொழில்நுட்பங்களின் தவறான பயன்பாடு குறித்த கவலைகளை இந்தச் சம்பவம் அதிகரித்துள்ளது.",
+    "slug": "ai-agent-reportedly-breaches-indian-finance-firm-makes-183-fraudulent-transfers-in-87-minutes"
+  },
+  {
+    "id": "3df044f4cc8deea0",
+    "slug": "anthropic-s-claude-ai-predicts-a-monster-pepe-surge-to-0-000035-could-this-happen",
+    "title": "Anthropic’s Claude AI Predicts a Monster PEPE Surge to $0.000035: Could This Happen?",
+    "tags": [
+      "Anthropic",
+      "Claude",
+      "PEPE"
+    ],
+    "source": "CryptoNews",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-13T10:33:55.000Z"
+  },
+  {
+    "id": "0e2de46c690c063a",
+    "title": "Reflect pauses eHYUSD market after $9.86 million exploit",
+    "summary": "Read this story on Crypto Briefing.\nSummaries, ticker tags and the full news feed are in the Crypto Briefing News API, with a free key: cryptobriefing.com/api",
+    "hasSummary": true,
+    "link": "https://cryptobriefing.com/reflect-pauses-ehyusd-market-after-exploit/",
+    "source": "CryptoBriefing",
+    "tags": [
+      "Reflect",
+      "eHYUSD"
+    ],
+    "origin": "rss",
+    "pubDate": "2026-12-13T10:27:03.000Z",
+    "fetchedAt": "2026-12-13T12:01:28.722Z",
+    "isDuplicateOf": null,
+    "content": "Reflect has paused its eHYUSD market following a security exploit resulting in a loss of approximately $9.86 million. Further details regarding the incident are currently being assessed by the team as investigations into the breach continue.",
+    "content_ta": "சுமார் 9.86 மில்லியன் டாலர் மதிப்புள்ள பாதுகாப்புத் தாக்குதலைத் தொடர்ந்து, Reflect தனது eHYUSD மார்க்கெட்டை தற்காலிகமாக நிறுத்தியுள்ளது. இந்தச் சம்பவம் தொடர்பான மேலதிக விவரங்களை அக்குழு மதிப்பீடு செய்து வருகிறது.",
+    "slug": "reflect-pauses-ehyusd-market-after-9-86-million-exploit"
+  },
+  {
+    "id": "e8f0ad66e0eb9c25",
+    "title": "Peter Thiel’s hedge fund makes semiconductor ETF its largest holding",
+    "summary": "Read this story on Crypto Briefing.\nSummaries, ticker tags and the full news feed are in the Crypto Briefing News API, with a free key: cryptobriefing.com/api",
+    "hasSummary": true,
+    "link": "https://cryptobriefing.com/peter-thiel-hedge-fund-semiconductor-etf/",
+    "source": "CryptoBriefing",
+    "tags": [
+      "Peter Thiel"
+    ],
+    "origin": "rss",
+    "pubDate": "2026-12-13T10:18:23.000Z",
+    "fetchedAt": "2026-12-13T12:01:28.722Z",
+    "isDuplicateOf": null,
+    "content": "Peter Thiel’s hedge fund has made a semiconductor exchange-traded fund its largest holding. The move highlights a strategic shift toward the chip sector amid growing technological demands. Market observers note that this significant investment reflects a broader institutional interest in semiconductor technology, which plays a crucial role in modern hardware and infrastructure development globally.",
+    "content_ta": "Peter Thiel-ன் hedge fund, ஒரு semiconductor exchange-traded fund-ஐ தனது மிகப்பெரிய holding-ாக மாற்றியுள்ளது. தொழில்நுட்ப தேவைகள் அதிகரித்து வரும் நிலையில், chip sector மீதான ஒரு மூலோபாய மாற்றத்தை இந்த நடவடிக்கை எடுத்துக்காட்டுகிறது. நவீன ஹார்டுவேர் மற்றும் உள்கட்டமைப்பு மேம்பாட்டில் முக்கிய பங்கு வகிக்கும் semiconductor தொழில்நுட்பத்தின் மீது பரவலான நிறுவன முதலீட்டாளர்களின் ஆர்வத்தை இந்த முதலீடு பிரதிபலிக்கிறது என சந்தை அவதானிகள் குறிப்பிடுகின்றனர்.",
+    "slug": "peter-thiel-s-hedge-fund-makes-semiconductor-etf-its-largest-holding"
+  },
+  {
+    "id": "113b511cf380bff7",
+    "slug": "pi-network-s-pi-continues-to-defy-market-sluggishness-btc-taps-48k-weekend-watch",
+    "title": "Pi Network’s PI Continues to Defy Market Sluggishness, BTC Taps $48K: Weekend Watch",
+    "tags": [
+      "Pi Network",
+      "Bitcoin",
+      "LIT",
+      "JUP",
+      "QNT"
+    ],
+    "source": "CryptoPotato",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-13T09:58:54.000Z"
+  },
+  {
+    "id": "0ad0cb88dacc9ca4",
+    "slug": "shiba-inu-developer-addresses-shibarium-website-outage-is-network-safe",
+    "title": "Shiba Inu Developer Addresses Shibarium Website Outage: Is Network Safe?",
+    "tags": [
+      "Shiba Inu",
+      "Shibarium"
+    ],
+    "source": "U.Today",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-13T09:55:35.000Z"
+  },
+  {
+    "id": "66e1ed6fa6faa300",
+    "slug": "binance-founder-cz-sets-christmas-deadline-for-bnb-chain-quantum-testnet",
+    "title": "Binance Founder CZ Sets Christmas Deadline for BNB Chain Quantum Testnet",
+    "tags": [
+      "Binance",
+      "BNB Chain",
+      "Changpeng Zhao"
+    ],
+    "source": "U.Today",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-13T09:47:45.000Z"
+  },
+  {
+    "id": "83b96a5087bf2b1b",
+    "slug": "are-chinese-stocks-a-bargain-or-a-value-trap-january-brings-two-tests",
+    "title": "Are Chinese Stocks a Bargain or a Value Trap? January Brings Two Tests",
+    "tags": [
+      "China",
+      "United States",
+      "Shanghai",
+      "S&P 500"
+    ],
+    "source": "BeInCrypto",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-13T09:38:35.000Z"
+  },
+  {
+    "id": "30c5aa73bb0d0716",
+    "title": "Binance ETH reserves jump 34% as deposits outpace FTX-era levels",
+    "summary": "Read this story on Crypto Briefing.\nSummaries, ticker tags and the full news feed are in the Crypto Briefing News API, with a free key: cryptobriefing.com/api",
+    "hasSummary": true,
+    "link": "https://cryptobriefing.com/binance-eth-reserves-jump-34-percent/",
+    "source": "CryptoBriefing",
+    "tags": [
+      "Binance",
+      "ETH",
+      "FTX"
+    ],
+    "origin": "rss",
+    "pubDate": "2026-12-13T09:33:50.000Z",
+    "fetchedAt": "2026-12-13T12:01:28.722Z",
+    "isDuplicateOf": null,
+    "content": "Binance has recorded a significant 34 percent jump in its ETH reserves as user deposits surge beyond levels seen during the FTX collapse era. This sharp increase highlights shifting trends in user behavior and asset management across major cryptocurrency exchange platforms, with large amounts of the digital asset flowing into Binance custody.",
+    "content_ta": "Binance-ல் ETH இருப்புகள் 34 சதவீதம் வரை மிகப்பெரிய அளவில் உயர்ந்துள்ளதாகக் கூறப்படுகிறது. FTX சரிவு காலத்தில் பதிவான அளவுகளை விட தற்போது டெபாசிட்டுகள் அதிகமாக உள்ளன. முக்கிய கிரிப்டோகரன்சி எக்ஸ்சேஞ்ச் தளங்களில் பயனர்களின் நடத்தை மற்றும் சொத்து மேலாண்மை முறையில் ஏற்பட்டுள்ள மாற்றங்களை இந்த திடீர் அதிகரிப்பு வெளிச்சம் போட்டுக் காட்டுகிறது.",
+    "slug": "binance-eth-reserves-jump-34-as-deposits-outpace-ftx-era-levels"
+  },
+  {
+    "id": "60077848c3f20a5e",
+    "slug": "bitget-stock-futures-new-dividend-rules-could-squeeze-short-sellers",
+    "title": "Bitget Stock Futures: New Dividend Rules Could Squeeze Short Sellers",
+    "tags": [
+      "Bitget",
+      "United States"
+    ],
+    "source": "NewsBTC",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-13T09:07:05.000Z"
+  },
+  {
     "id": "3ffbdaeff1f454b5",
     "slug": "kremlin-backed-a7-reportedly-laundered-10b-through-tether-ft",
     "title": "Kremlin-backed A7 reportedly laundered $10B through Tether: FT",
@@ -39,24 +311,18 @@
   },
   {
     "id": "77fa5e3e767d7c32",
+    "slug": "openai-makes-3x-usage-permanent-for-gpt-6-3-astra-testingcatalog-reports",
     "title": "OpenAI makes 3x usage permanent for GPT-6.3 Astra, TestingCatalog reports",
-    "summary": "Read this story on Crypto Briefing.\nSummaries, ticker tags and the full news feed are in the Crypto Briefing News API, with a free key: cryptobriefing.com/api",
-    "hasSummary": true,
-    "link": "https://cryptobriefing.com/openai-permanent-3x-usage-gpt-6-3-astra/",
-    "source": "CryptoBriefing",
     "tags": [
       "OpenAI",
       "GPT-6.3 Astra",
       "TestingCatalog",
       "Crypto Briefing"
     ],
+    "source": "CryptoBriefing",
     "origin": "rss",
-    "pubDate": "2026-12-13T08:13:06.000Z",
-    "fetchedAt": "2026-12-13T09:01:22.196Z",
-    "isDuplicateOf": null,
-    "content": "According to TestingCatalog, OpenAI has made a 3x usage limit permanent for GPT-6.3 Astra. The development was also highlighted in news coverage by Crypto Briefing, which provides full news feeds and summaries via its API.",
-    "content_ta": "TestingCatalog-இன் தகவலின்படி, OpenAI நிறுவனம் GPT-6.3 Astra-க்கான 3x பயன்பாட்டு வரம்பை நிரந்தரமாக மாற்றியுள்ளது. இந்தச் செய்தி Crypto Briefing தளத்திலும் வெளியிடப்பட்டுள்ளது.",
-    "slug": "openai-makes-3x-usage-permanent-for-gpt-6-3-astra-testingcatalog-reports"
+    "hasContent": true,
+    "pubDate": "2026-12-13T08:13:06.000Z"
   },
   {
     "id": "939daa4edf317453",
@@ -110,36 +376,25 @@
   },
   {
     "id": "d39e59ec561a0690",
+    "slug": "holders-of-14-to-17-year-old-bitcoin-moved-6-132-btc-in-a-week-analyst-says",
     "title": "Holders of 14- to 17-year-old Bitcoin moved 6,132 BTC in a week, analyst says",
-    "summary": "Read this story on Crypto Briefing.\nSummaries, ticker tags and the full news feed are in the Crypto Briefing News API, with a free key: cryptobriefing.com/api",
-    "hasSummary": true,
-    "link": "https://cryptobriefing.com/oldest-bitcoin-coins-move-6132-btc/",
-    "source": "CryptoBriefing",
     "tags": [],
+    "source": "CryptoBriefing",
     "origin": "rss",
-    "pubDate": "2026-12-13T07:40:21.000Z",
-    "fetchedAt": "2026-12-13T09:01:22.196Z",
-    "isDuplicateOf": null,
-    "content": null,
-    "slug": "holders-of-14-to-17-year-old-bitcoin-moved-6-132-btc-in-a-week-analyst-says"
+    "hasContent": false,
+    "pubDate": "2026-12-13T07:40:21.000Z"
   },
   {
     "id": "db69591e56f99ae0",
+    "slug": "openrouter-reports-25-fold-jump-in-yearly-token-volume-to-3-13-quadrillion",
     "title": "OpenRouter reports 25-fold jump in yearly token volume to 3.13 quadrillion",
-    "summary": "Read this story on Crypto Briefing.\nSummaries, ticker tags and the full news feed are in the Crypto Briefing News API, with a free key: cryptobriefing.com/api",
-    "hasSummary": true,
-    "link": "https://cryptobriefing.com/openrouter-token-volume-25-fold-quadrillion/",
-    "source": "CryptoBriefing",
     "tags": [
       "OpenRouter"
     ],
+    "source": "CryptoBriefing",
     "origin": "rss",
-    "pubDate": "2026-12-13T07:33:21.000Z",
-    "fetchedAt": "2026-12-13T09:01:22.196Z",
-    "isDuplicateOf": null,
-    "content": "OpenRouter has reported a massive 25-fold increase in its yearly token volume, reaching 3.13 quadrillion tokens. This significant growth highlights the rapidly expanding usage and adoption of the platform's AI routing services over the past year.",
-    "content_ta": "OpenRouter-ல் வருடாந்திர டோக்கன் அளவு 25 மடங்கு அதிகரித்து 3.13 குவாடிரில்லியன் ஆக உயர்ந்துள்ளதாக தெரிவிக்கப்பட்டுள்ளது. கடந்த ஆண்டில் இந்த பிளாட்ஃபார்மின் AI ரூட்டிங் சேவைகளின் பயன்பாடும் வளர்ச்சியும் கணிசமாக அதிகரித்துள்ளதை இந்த சாதனை காட்டுகிறது.",
-    "slug": "openrouter-reports-25-fold-jump-in-yearly-token-volume-to-3-13-quadrillion"
+    "hasContent": true,
+    "pubDate": "2026-12-13T07:33:21.000Z"
   },
   {
     "id": "df6710ddd0ef8e27",
@@ -156,23 +411,17 @@
   },
   {
     "id": "08d7ae81de9ccca0",
+    "slug": "netanyahu-vows-to-topple-eisenkot-s-government-soon-after-it-takes-power",
     "title": "Netanyahu vows to topple Eisenkot’s government soon after it takes power",
-    "summary": "Read this story on Crypto Briefing.\nSummaries, ticker tags and the full news feed are in the Crypto Briefing News API, with a free key: cryptobriefing.com/api",
-    "hasSummary": true,
-    "link": "https://cryptobriefing.com/netanyahu-vows-to-topple-eisenkots-government-soon-after-it-takes-power/",
-    "source": "CryptoBriefing",
     "tags": [
       "Benjamin Netanyahu",
       "Gadi Eisenkot",
       "Israel"
     ],
+    "source": "CryptoBriefing",
     "origin": "rss",
-    "pubDate": "2026-12-13T07:01:54.000Z",
-    "fetchedAt": "2026-12-13T09:01:22.196Z",
-    "isDuplicateOf": null,
-    "content": "Israeli political figures have made headlines as Netanyahu reportedly vowed to work toward toppling a potential government led by Eisenkot shortly after it assumes power. The political development highlights ongoing tensions within the region's leadership and political landscape as various factions maneuver for influence and control.",
-    "content_ta": "Israeli அரசியல் வட்டாரங்களில் பரபரப்பு ஏற்பட்டுள்ளது. குறிப்பாக, Eisenkot தலைமையிலான அரசாங்கம் பதவியேற்றவுடன் அதனை கவிழ்க்கப் போராடுவேன் என Netanyahu சபதம் செய்துள்ளதாகத் தகவல்கள் வெளியாகியுள்ளன. இந்த அரசியல் திருப்பம் அப்பகுதியில் உள்ள அரசியல் சூழலில் நிலவும் பதற்றத்தையும், அதிகாரப் போட்டிகளையும் வெளிச்சம் போட்டுக் காட்டுகிறது.",
-    "slug": "netanyahu-vows-to-topple-eisenkot-s-government-soon-after-it-takes-power"
+    "hasContent": true,
+    "pubDate": "2026-12-13T07:01:54.000Z"
   },
   {
     "id": "1345f7926208e301",
@@ -188,51 +437,35 @@
   },
   {
     "id": "8477761268f31a3a",
+    "slug": "china-linked-stormbamboo-used-flood-lures-to-target-tibetan-groups-volexity-says",
     "title": "China-linked StormBamboo used flood lures to target Tibetan groups, Volexity says",
-    "summary": "Read this story on Crypto Briefing.\nSummaries, ticker tags and the full news feed are in the Crypto Briefing News API, with a free key: cryptobriefing.com/api",
-    "hasSummary": true,
-    "link": "https://cryptobriefing.com/stormbamboo-flood-phishing-tibetan-organizations/",
-    "source": "CryptoBriefing",
     "tags": [],
+    "source": "CryptoBriefing",
     "origin": "rss",
-    "pubDate": "2026-12-13T06:57:43.000Z",
-    "fetchedAt": "2026-12-13T09:01:22.196Z",
-    "isDuplicateOf": null,
-    "content": null,
-    "slug": "china-linked-stormbamboo-used-flood-lures-to-target-tibetan-groups-volexity-says"
+    "hasContent": false,
+    "pubDate": "2026-12-13T06:57:43.000Z"
   },
   {
     "id": "602f991702e5d9d5",
+    "slug": "meta-study-finds-top-ai-agents-hit-expert-targets-in-just-3-4-of-llm-training-trials",
     "title": "Meta study finds top AI agents hit expert targets in just 3.4% of LLM training trials",
-    "summary": "Read this story on Crypto Briefing.\nSummaries, ticker tags and the full news feed are in the Crypto Briefing News API, with a free key: cryptobriefing.com/api",
-    "hasSummary": true,
-    "link": "https://cryptobriefing.com/meta-study-ai-agents-llm-training-tasks/",
-    "source": "CryptoBriefing",
     "tags": [
       "Meta"
     ],
+    "source": "CryptoBriefing",
     "origin": "rss",
-    "pubDate": "2026-12-13T06:48:18.000Z",
-    "fetchedAt": "2026-12-13T09:01:22.196Z",
-    "isDuplicateOf": null,
-    "content": "A recent study conducted by Meta revealed that top AI agents successfully hit expert-level targets in only a small fraction of large language model training trials. Specifically, these advanced agents achieved the desired expert benchmarks in just 3.4% of the tested scenarios, highlighting ongoing challenges and limitations in current artificial intelligence training methodologies and capabilities.",
-    "content_ta": "Meta நடத்திய சமீபத்திய ஆய்வில், டாப் AI ஏஜெண்டுகள் பெரிய மொழி மாதிரி (LLM) பயிற்சி சோதனைகளில் மிகக் குறைந்த அளவிலேயே நிபுணர்களின் இலக்குகளை எட்டியுள்ளதாக தெரியவந்துள்ளது. குறிப்பாக, சோதிக்கப்பட்ட சூழ்நிலைகளில் வெறும் 3.4 சதவீதத்தில் மட்டுமே இந்த மேம்பட்ட ஏஜெண்டுகள் விரும்பிய நிபுணர் வரையறைகளை அடைந்துள்ளன, இது தற்போதைய செயற்கை நுண்ணறிவு பயிற்சி முறைகளில் உள்ள சவால்களை வெளிச்சம் போட்டுக் காட்டுகிறது.",
-    "slug": "meta-study-finds-top-ai-agents-hit-expert-targets-in-just-3-4-of-llm-training-trials"
+    "hasContent": true,
+    "pubDate": "2026-12-13T06:48:18.000Z"
   },
   {
     "id": "c8d1f32c28a870ef",
+    "slug": "hylo-exploiter-moves-1-428-eth-into-sky-ecosystem-peckshield-says",
     "title": "Hylo exploiter moves 1,428 ETH into Sky Ecosystem, PeckShield says",
-    "summary": "Read this story on Crypto Briefing.\nSummaries, ticker tags and the full news feed are in the Crypto Briefing News API, with a free key: cryptobriefing.com/api",
-    "hasSummary": true,
-    "link": "https://cryptobriefing.com/hylo-exploiter-moves-eth-sky-ecosystem/",
-    "source": "CryptoBriefing",
     "tags": [],
+    "source": "CryptoBriefing",
     "origin": "rss",
-    "pubDate": "2026-12-13T06:34:42.000Z",
-    "fetchedAt": "2026-12-13T09:01:22.196Z",
-    "isDuplicateOf": null,
-    "content": null,
-    "slug": "hylo-exploiter-moves-1-428-eth-into-sky-ecosystem-peckshield-says"
+    "hasContent": false,
+    "pubDate": "2026-12-13T06:34:42.000Z"
   },
   {
     "id": "7d18e9236ef17289",
@@ -256,39 +489,27 @@
   },
   {
     "id": "f9aebb52cb50b5e9",
+    "slug": "aisle-study-finds-ai-models-that-ace-simulated-experiments-often-fail-in-real-labs",
     "title": "AISLE study finds AI models that ace simulated experiments often fail in real labs",
-    "summary": "Read this story on Crypto Briefing.\nSummaries, ticker tags and the full news feed are in the Crypto Briefing News API, with a free key: cryptobriefing.com/api",
-    "hasSummary": true,
-    "link": "https://cryptobriefing.com/aisle-ai-models-fail-real-lab-experiments/",
-    "source": "CryptoBriefing",
     "tags": [
       "AISLE"
     ],
+    "source": "CryptoBriefing",
     "origin": "rss",
-    "pubDate": "2026-12-13T06:17:09.000Z",
-    "fetchedAt": "2026-12-13T09:01:22.196Z",
-    "isDuplicateOf": null,
-    "content": "A new study by AISLE reveals that artificial intelligence models performing well in simulated experiments frequently fail when applied in real-world laboratory settings. The findings highlight the current limitations of AI systems in bridging the gap between digital simulations and physical laboratory execution, suggesting that further research and development are needed before these models can be reliably deployed for hands-on scientific experimentation.",
-    "content_ta": "AISLE நடத்திய புதிய ஆய்வில், சிமுலேட்டட் சோதனைகளில் சிறப்பாக செயல்படும் AI மாடல்கள் உண்மையான லேப் சூழலில் அடிக்கடி தோல்வியடைவதாக தெரியவந்துள்ளது. டிஜிட்டல் சிமுலேஷன்களுக்கும் பிசிகல் லேப் சோதனைகளுக்கும் இடையே உள்ள இடைவெளியை நிரப்புவதில் AI அமைப்புகளின் தற்போதைய வரம்புகளை இந்த முடிவுகள் எடுத்துக்காட்டுகின்றன.",
-    "slug": "aisle-study-finds-ai-models-that-ace-simulated-experiments-often-fail-in-real-labs"
+    "hasContent": true,
+    "pubDate": "2026-12-13T06:17:09.000Z"
   },
   {
     "id": "45a1dbf32a8e8024",
+    "slug": "ai-driven-demand-pushes-computer-prices-to-record-highs-ft",
     "title": "AI-driven demand pushes computer prices to record highs: FT",
-    "summary": "Read this story on Crypto Briefing.\nSummaries, ticker tags and the full news feed are in the Crypto Briefing News API, with a free key: cryptobriefing.com/api",
-    "hasSummary": true,
-    "link": "https://cryptobriefing.com/ai-driven-demand-pushes-computer-prices-to-record-highs-ft/",
-    "source": "CryptoBriefing",
     "tags": [
       "Financial Times"
     ],
+    "source": "CryptoBriefing",
     "origin": "rss",
-    "pubDate": "2026-12-13T06:10:43.000Z",
-    "fetchedAt": "2026-12-13T09:01:22.196Z",
-    "isDuplicateOf": null,
-    "content": "Driven by significant demand from artificial intelligence developments, computer hardware prices have reached record highs, according to recent reports from the Financial Times. This surge reflects growing technological sector demands and broader supply chain pressures affecting the cost of computing devices globally.",
-    "content_ta": "Financial Times வெளியிட்ட சமீபத்திய தகவலின்படி, artificial intelligence துறையின் தேவையால் கணினி வன்பொருள்களின் விலைகள் சாதனை அளவை எட்டியுள்ளன. இந்த விலை உயர்வு உலகளாவிய தொழில்நுட்பத் துறை தேவைகளையும் விநியோகச் சங்கிலி அழுத்தங்களையும் காட்டுகிறது.",
-    "slug": "ai-driven-demand-pushes-computer-prices-to-record-highs-ft"
+    "hasContent": true,
+    "pubDate": "2026-12-13T06:10:43.000Z"
   },
   {
     "id": "0a157f1b51143fd7",
@@ -588,223 +809,5 @@
     "origin": "rss",
     "hasContent": true,
     "pubDate": "2026-12-13T00:11:39.000Z"
-  },
-  {
-    "id": "da965adc3f6f3918",
-    "slug": "stop-panicking-over-og-bitcoin-wallets-moving-btc-doesn-t-mean-selling",
-    "title": "Stop panicking over OG Bitcoin wallets – Moving BTC doesn’t mean selling",
-    "tags": [
-      "Bitcoin"
-    ],
-    "source": "AMBCrypto",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-12T21:00:40.000Z"
-  },
-  {
-    "id": "4b60dfaf9f91eedb",
-    "slug": "token-terminal-data-shows-backed-tokens-dominate-tokenized-stocks-synthetics-under-1",
-    "title": "Token Terminal data shows backed tokens dominate tokenized stocks, synthetics under 1%",
-    "tags": [
-      "Token Terminal"
-    ],
-    "source": "CryptoBriefing",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-12T20:59:57.000Z"
-  },
-  {
-    "id": "22758518272f5418",
-    "slug": "micron-opens-up-to-35-billion-share-buyback-ahead-of-dec-17-earnings",
-    "title": "Micron opens up to $35 billion share buyback ahead of Dec. 17 earnings",
-    "tags": [
-      "Micron"
-    ],
-    "source": "CryptoBriefing",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-12T20:54:00.000Z"
-  },
-  {
-    "id": "0752741da9e10b96",
-    "slug": "bitcoin-mining-difficulty-falls-7-18-after-hashprice-low",
-    "title": "Bitcoin mining difficulty falls 7.18% after hashprice low",
-    "tags": [
-      "Bitcoin"
-    ],
-    "source": "CryptoBriefing",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-12T20:52:17.000Z"
-  },
-  {
-    "id": "8502d19054b42b23",
-    "slug": "amazon-study-finds-claude-research-agents-give-inconsistent-economics-results",
-    "title": "Amazon study finds Claude research agents give inconsistent economics results",
-    "tags": [
-      "Amazon",
-      "Claude"
-    ],
-    "source": "CryptoBriefing",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-12T20:44:59.000Z"
-  },
-  {
-    "id": "95514dc95efa959f",
-    "slug": "strategy-s-853-000-bitcoin-sit-37-below-what-it-paid-with-24b-unrealized-loss",
-    "title": "Strategy’s 853,000 Bitcoin sit 37% below what it paid, with $24B unrealized loss",
-    "tags": [
-      "Strategy",
-      "Bitcoin"
-    ],
-    "source": "CryptoBriefing",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-12T20:38:55.000Z"
-  },
-  {
-    "id": "98443379b233bdbc",
-    "slug": "neocloud-spending-cut-by-40-spacex-alphabet-amazon-seen-as-winners",
-    "title": "Neocloud spending cut by 40%, SpaceX, Alphabet, Amazon seen as winners",
-    "tags": [
-      "SpaceX",
-      "Alphabet",
-      "Amazon"
-    ],
-    "source": "CryptoBriefing",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-12T20:36:02.000Z"
-  },
-  {
-    "id": "72e6bf2b24e82b7e",
-    "slug": "google-rolls-out-gemini-4-in-notebook-to-ai-subscribers-touting-fewer-hallucinations",
-    "title": "Google rolls out Gemini 4 in Notebook to AI subscribers, touting fewer hallucinations",
-    "tags": [
-      "Google",
-      "Gemini 4",
-      "Notebook"
-    ],
-    "source": "CryptoBriefing",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-12T20:14:01.000Z"
-  },
-  {
-    "id": "9a9a03debab217a4",
-    "slug": "bitcoin-spot-buyers-flip-to-net-sellers-after-rebound-above-50k-glassnode-says",
-    "title": "Bitcoin spot buyers flip to net sellers after rebound above $50K, Glassnode says",
-    "tags": [
-      "Bitcoin",
-      "Glassnode",
-      "Crypto Briefing"
-    ],
-    "source": "CryptoBriefing",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-12T20:07:21.000Z"
-  },
-  {
-    "id": "accdb81de6009fa4",
-    "slug": "is-bitcoin-mining-still-profitable-miner-pay-just-hit-an-all-time-low",
-    "title": "Is Bitcoin Mining Still Profitable? Miner Pay Just Hit an All-Time Low",
-    "tags": [
-      "Bitcoin",
-      "CryptoQuant"
-    ],
-    "source": "BeInCrypto",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-12T20:00:00.000Z"
-  },
-  {
-    "id": "c5772d0a614ecb24",
-    "slug": "trump-signs-3-month-funding-stopgap-to-avoid-holiday-shutdown",
-    "title": "Trump signs 3-month funding stopgap to avoid holiday shutdown",
-    "tags": [
-      "Trump",
-      "United States"
-    ],
-    "source": "CryptoBriefing",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-12T19:48:24.000Z"
-  },
-  {
-    "id": "bbfd66ffdf4c31a8",
-    "slug": "openrouter-says-agentic-api-keys-used-203-trillion-tokens-in-one-week",
-    "title": "OpenRouter says agentic API keys used 203 trillion tokens in one week",
-    "tags": [
-      "OpenRouter"
-    ],
-    "source": "CryptoBriefing",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-12T19:35:58.000Z"
-  },
-  {
-    "id": "3439b305b25bfbfc",
-    "slug": "kalshi-claims-openai-says-gpt-6-3-astra-is-its-fastest-adopted-model-yet",
-    "title": "Kalshi claims OpenAI says GPT-6.3 Astra is its fastest-adopted model yet",
-    "tags": [
-      "Kalshi",
-      "OpenAI"
-    ],
-    "source": "CryptoBriefing",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-12T19:34:38.000Z"
-  },
-  {
-    "id": "515be2a88a589407",
-    "slug": "nasdaq-and-other-us-exchanges-move-to-23-hour-trading-with-new-overnight-session",
-    "title": "Nasdaq and other US exchanges move to 23-hour trading with new overnight session",
-    "tags": [
-      "Nasdaq",
-      "United States"
-    ],
-    "source": "CryptoBriefing",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-12T19:23:08.000Z"
-  },
-  {
-    "id": "0ee8483f1d663818",
-    "slug": "tracebit-research-shows-video-games-can-distract-ai-agents-running-cyberattacks",
-    "title": "Tracebit research shows video games can distract AI agents running cyberattacks",
-    "tags": [
-      "Tracebit"
-    ],
-    "source": "CryptoBriefing",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-12T19:16:21.000Z"
-  },
-  {
-    "id": "a89b204b34ca4c0d",
-    "slug": "openai-details-persistent-mode-for-codex-running-on-gpt-6-3-astra",
-    "title": "OpenAI details Persistent Mode for Codex running on GPT-6.3 Astra",
-    "tags": [
-      "OpenAI"
-    ],
-    "source": "CryptoBriefing",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-12T19:03:42.000Z"
-  },
-  {
-    "id": "ba117c4fdb409399",
-    "slug": "bitcoin-staking-pioneer-babylon-sees-deposits-plunge-92-in-17-days-as-kraken-exits",
-    "title": "Bitcoin staking pioneer Babylon sees deposits plunge 92% in 17 days as Kraken exits",
-    "tags": [
-      "Babylon",
-      "Bitcoin",
-      "Kraken"
-    ],
-    "source": "CoinDesk",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-12T18:55:27.000Z"
   }
 ]
