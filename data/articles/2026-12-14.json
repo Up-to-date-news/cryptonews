@@ -1015,5 +1015,572 @@
     "content": "Microsoft's Azure cloud services suffered a major outage affecting virtual machines, databases, and web apps across numerous regions. The disruption began after the Host Agent, responsible for managing storage servers, experienced critical crashes and failed to restart. Microsoft identified memory corruption as the underlying issue, pointing to a recent software or configuration change as the likely cause.",
     "content_ta": "Microsoft நிறுவனத்தின் Azure கிளவுட் சேவைகள் பல பகுதிகளில் பாதிக்கப்பட்டு பெரும் தொழில்நுட்பக் கோளாறு ஏற்பட்டுள்ளது. சேமிப்பக சேவையகங்களை நிர்வகிக்கும் Host Agent செயலிழந்ததே இந்த முடக்கத்திற்குக் காரணம் ஆகும். நினைவக சிதைவு (memory corruption) இதற்குக் காரணமாக இருக்கலாம் என்று Microsoft கண்டறிந்துள்ளது.",
     "slug": "microsoft-outage-again-azure-services-hit"
+  },
+  {
+    "id": "f6e7d7459410d7c5",
+    "title": "Bitcoin block packs 11,423 transactions, most since 2015, yet generates just $80 in fees",
+    "summary": "Nearly all of the activity in the historic block came from automated batch-minting of a single Runes memecoin at rock-bottom fee rates.",
+    "hasSummary": true,
+    "link": "https://www.coindesk.com/markets/2026/12/14/bitcoin-block-packs-11-423-transactions-most-since-2015-yet-generates-just-usd80-in-fees",
+    "source": "CoinDesk",
+    "tags": [
+      "Bitcoin"
+    ],
+    "origin": "rss",
+    "pubDate": "2026-12-14T07:54:15.000Z",
+    "fetchedAt": "2026-12-14T08:47:34.393Z",
+    "isDuplicateOf": null,
+    "content": "A recent Bitcoin block successfully processed over 11,400 transactions, marking the highest volume seen since 2015. Despite this massive surge in activity, the block generated a remarkably low fee total of just $80. Analysts report that nearly all of this transactional volume was driven by the automated batch-minting of a single Runes memecoin taking advantage of extremely low fee rates.",
+    "content_ta": "ஒரு சமீபத்திய Bitcoin பிளாக் 11,400-க்கும் மேற்பட்ட பரிவர்த்தனைகளை வெற்றிகரமாகச் செயலாக்கியுள்ளது, இது 2015-க்குப் பிறகு காணப்பட்ட மிக உயர்ந்த அளவாகும். செயல்பாட்டில் இந்த மிகப்பெரிய அதிகரிப்பு இருந்தபோதிலும், இந்த பிளாக் வெறும் 80 டாலர் கட்டணத்தையே ஈட்டியுள்ளது. மிகக் குறைந்த கட்டண விகிதங்களைப் பயன்படுத்தி ஒற்றை Runes memecoin-ன் தானியங்கி முறையில் தொகுதி உருவாக்கப்பட்டதே இந்த பரிவர்த்தனை அளவு அனைத்திற்கும் காரணம் என்று ஆய்வாளர்கள் தெரிவிக்கின்றனர்.",
+    "slug": "bitcoin-block-packs-11-423-transactions-most-since-2015-yet-generates-just-80-in-fees"
+  },
+  {
+    "id": "8e59302b97a12689",
+    "title": "Bitcoin’s forced selling is over, says analyst who called the crash from $126,000",
+    "summary": "Renewed ETF inflows and declining implied volatility suggest the worst may be behind us, 10x Research said.",
+    "hasSummary": true,
+    "link": "https://www.coindesk.com/markets/2026/12/14/bitcoin-s-forced-selling-is-over-says-analyst-who-called-the-crash-from-usd126-000",
+    "source": "CoinDesk",
+    "tags": [
+      "Bitcoin",
+      "10x Research"
+    ],
+    "origin": "rss",
+    "pubDate": "2026-12-14T06:29:54.000Z",
+    "fetchedAt": "2026-12-14T08:47:34.393Z",
+    "isDuplicateOf": null,
+    "content": "Bitcoin's period of forced selling has concluded, according to a prominent analyst at 10x Research who previously anticipated the market crash. Recent indicators point to a potential market stabilization, driven by renewed inflows into exchange-traded funds and a noticeable decline in implied volatility. These positive shifts suggest that the most severe phase of the downturn may now be behind investors.",
+    "content_ta": "Bitcoin-ன் கட்டாய விற்பனை காலம் முடிவுக்கு வந்துள்ளதாக 10x Research நிறுவனத்தின் ஆய்வாளர் தெரிவித்துள்ளார். சந்தையில் மீண்டும் ETF முதலீடுகள் வரத்த தொடங்கியுள்ளதும், நிலையற்ற தன்மை குறைந்திருப்பதும் சந்தை மீண்டு வருவதற்கான அறிகுறிகளாகக் கருதப்படுகின்றன. இந்த நேர்மறையான மாற்றங்கள், கடுமையான சரிவுக்காலம் முடிந்துவிட்டதை உணர்த்துவதாக ஆய்வாளர்கள் கூறுகின்றனர்.",
+    "slug": "bitcoin-s-forced-selling-is-over-says-analyst-who-called-the-crash-from-126-000"
+  },
+  {
+    "id": "5971b9015e7e76da",
+    "title": "Worst December in 13 years? Three things to know in Bitcoin this week",
+    "summary": "Bitcoin enters the final full trading week before Christmas with December losses exceeding 20% and three major central banks expected to raise rates.",
+    "hasSummary": true,
+    "link": "https://cointelegraph.com/markets/worst-december-13-years-three-things-know-bitcoin-this-week?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "source": "Cointelegraph",
+    "tags": [
+      "Bitcoin"
+    ],
+    "origin": "rss",
+    "pubDate": "2026-12-14T08:13:59.000Z",
+    "fetchedAt": "2026-12-14T08:47:34.393Z",
+    "isDuplicateOf": null,
+    "content": "Bitcoin is facing its worst December in 13 years, with monthly losses exceeding 20% as the final full trading week of the year begins. Market participants are closely watching three major central banks that are widely expected to raise interest rates this week, adding potential volatility to the cryptocurrency market ahead of the Christmas holiday.",
+    "content_ta": "Bitcoin-க்கு கடந்த 13 ஆண்டுகளில் இல்லாத அளவுக்கு இந்த டிசம்பர் மாதம் மிக மோசமானதாக உள்ளது. கிறிஸ்துமஸுக்கு முந்தைய கடைசி முழு வர்த்தக வாரம் தொடங்கியுள்ள நிலையில், மாதாந்திர இழப்பு 20 சதவீதத்தை தாண்டியுள்ளது. இந்த வாரம் மூன்று முக்கிய central banks வட்டி விகிதங்களை உயர்த்தக்கூடும் என எதிர்பார்க்கப்படுவதால், சந்தை முதலீட்டாளர்கள் அதனை உன்னிப்பாக கவனித்து வருகின்றனர்.",
+    "slug": "worst-december-in-13-years-three-things-to-know-in-bitcoin-this-week"
+  },
+  {
+    "id": "bc28d491dae696ca",
+    "title": "South Korea’s Kbank partners with SBI Holdings for stablecoin remittance system: reports",
+    "summary": "Through the partnership, Kbank aims to cut overseas remittance times from several days to seconds or minutes while lowering fees.",
+    "hasSummary": true,
+    "link": "https://www.theblock.co/news/business/2026-12-14-kbank-partners-sbi-stablecoin-remittance-455087",
+    "source": "The Block",
+    "tags": [
+      "Kbank",
+      "SBI Holdings",
+      "South Korea"
+    ],
+    "origin": "rss",
+    "pubDate": "2026-12-14T07:26:27.000Z",
+    "fetchedAt": "2026-12-14T08:47:34.393Z",
+    "isDuplicateOf": null,
+    "content": "South Korea’s Kbank has reportedly partnered with SBI Holdings to develop a new stablecoin-based remittance system. Through this collaboration, Kbank aims to significantly reduce overseas remittance processing times from several days down to mere seconds or minutes, while also lowering transaction fees for users.",
+    "content_ta": "தென் கொரியாவைச் சேர்ந்த Kbank நிறுவனம், ஸ்டேபிள்காயின் (stablecoin) அடிப்படையிலான பணப்பரிமாற்ற அமைப்பை உருவாக்க SBI Holdings உடன் கூட்டாண்மைestablishing செய்துள்ளதாகத் தகவல்கள் வெளியாகியுள்ளன. இந்தக் கூட்டாண்மையின் மூலம், வெளிநாட்டுப் பணப்பரிமாற்ற நேரத்தை சில நாட்களில் இருந்து சில வினாடிகள் அல்லது நிமிடங்களாகக் குறைக்க Kbank இலக்கு நிர்ணயித்துள்ளதுடன், கட்டணங்களையும் குறைக்க திட்டமிட்டுள்ளது.",
+    "slug": "south-korea-s-kbank-partners-with-sbi-holdings-for-stablecoin-remittance-system-reports"
+  },
+  {
+    "id": "7d7e11da39bc023b",
+    "title": "Crypto Fear and Greed Index Hits 6/100. Is Crypto a Good Investment?",
+    "summary": "Crypto remains in extreme fear despite the return of Bitcoin ETF inflows. Is the latest sell-off a buying opportunity or a warning of further losses?",
+    "hasSummary": true,
+    "link": "https://www.newsbtc.com/bitcoin-news/is-crypto-a-good-investment/",
+    "source": "NewsBTC",
+    "tags": [
+      "Bitcoin"
+    ],
+    "origin": "rss",
+    "pubDate": "2026-12-14T08:14:01.000Z",
+    "fetchedAt": "2026-12-14T08:47:34.393Z",
+    "isDuplicateOf": null,
+    "content": "The Crypto Fear and Greed Index has dropped significantly to 6 out of 100, signaling extreme fear in the market. This comes despite a recent return of inflows into Bitcoin ETFs. Investors are now questioning whether the ongoing sell-off presents a lucrative buying opportunity or serves as a warning sign of further potential losses ahead.",
+    "content_ta": "Crypto Fear and Greed Index தற்போது 100-க்கு 6 என்ற மிகக் குறைந்த அளவுக்கு சரிந்துள்ளது, இது சந்தையில் தீவிர அச்சத்தை ஏற்படுத்துகிறது. Bitcoin ETF-களில் முதலீடுகள் மீண்டும் வரத் தொடங்கியுள்ள போதிலும் இந்த நிலை நீடிக்கிறது. நடப்பு விலை வீழ்ச்சி ஒரு வாங்கும் வாய்ப்பா அல்லது மேலும் நஷ்டம் ஏற்படுவதற்கான எச்சரிக்கையா என்ற குழப்பத்தில் முதலீட்டாளர்கள் உள்ளனர்.",
+    "slug": "crypto-fear-and-greed-index-hits-6-100-is-crypto-a-good-investment"
+  },
+  {
+    "id": "7d12fa54521c081a",
+    "title": "AI Could Destroy 90% of Vitalik’s Net Worth if Ethereum Breaks, but He’s Not Selling",
+    "summary": "He also compared a potential breakdown of the banking system to a meltdown in crypto.",
+    "hasSummary": true,
+    "link": "https://cryptopotato.com/ai-could-destroy-90-of-vitaliks-net-worth-if-ethereum-breaks-but-hes-not-selling/",
+    "source": "CryptoPotato",
+    "tags": [
+      "Vitalik Buterin",
+      "Ethereum"
+    ],
+    "origin": "rss",
+    "pubDate": "2026-12-14T08:18:39.000Z",
+    "fetchedAt": "2026-12-14T08:47:34.393Z",
+    "isDuplicateOf": null,
+    "content": "Ethereum co-founder Vitalik Buterin faces significant financial exposure if the network experiences a major breakdown, as a vast majority of his net worth is tied to the cryptocurrency. Despite these potential risks, he remains committed and has no plans to sell his holdings. He also recently drew comparisons between potential failures in the traditional banking system and meltdowns in the digital asset sector.",
+    "content_ta": "Ethereum-ன் இணை நிறுவனரான Vitalik Buterin தனது சொத்துக்களில் பெரும்பகுதியை அந்த cryptocurrency-ல் வைத்துள்ளார். network-ல் பெரிய பாதிப்பு ஏற்பட்டால் அவருக்கு பெரும் நிதி இழப்பு ஏற்படலாம். இந்த சாத்தியமான ஆபத்துகள் இருந்தபோதிலும், அவர் தனது holdings-ஐ விற்கும் எண்ணமின்றி உறுதியுடன் உள்ளார். மேலும், பாரம்பரிய banking system-ல் ஏற்படும் தோல்விகளையும் crypto துறையில் ஏற்படும் வீழ்ச்சிகளையும் அவர் அண்மையில் ஒப்பிட்டுக் கூறினார்.",
+    "slug": "ai-could-destroy-90-of-vitalik-s-net-worth-if-ethereum-breaks-but-he-s-not-selling"
+  },
+  {
+    "id": "5a311864054c9331",
+    "title": "Pi Network’s PI Pumps 15% With No Clear Catalyst: What We Know and What We Don’t",
+    "summary": "Is this another impressive but brief pump or will PI's recovery endure this time?",
+    "hasSummary": true,
+    "link": "https://cryptopotato.com/pi-networks-pi-pumps-15-with-no-clear-catalyst-what-we-know-and-what-we-dont/",
+    "source": "CryptoPotato",
+    "tags": [
+      "Pi Network"
+    ],
+    "origin": "rss",
+    "pubDate": "2026-12-14T07:30:13.000Z",
+    "fetchedAt": "2026-12-14T08:47:34.393Z",
+    "isDuplicateOf": null,
+    "content": "Pi Network's PI token recently experienced a notable price increase of 15 percent without any obvious underlying market catalyst. Observers are currently analyzing whether this sudden upward movement marks the beginning of a sustained recovery or if it will prove to be another brief and temporary price spike for the cryptocurrency.",
+    "content_ta": "Pi Network-ன் PI டோக்கன் எந்தவொரு வெளிப்படையான காரணமும் இல்லாமல் சமீபத்தில் 15 சதவீதம் விலை உயர்ந்துள்ளது. இந்த திடீர் விலை உயர்வு ஒரு நிலையான மீட்சியா அல்லது மற்றொரு தற்காலிக விலை உயர்வா என்பதை சந்தை ஆய்வாளர்கள் தற்போது ஆராய்ந்து வருகின்றனர்.",
+    "slug": "pi-network-s-pi-pumps-15-with-no-clear-catalyst-what-we-know-and-what-we-don-t"
+  },
+  {
+    "id": "44e550a19f6a85e8",
+    "title": "DXY has risen 4 straight months and $1T left crypto – This week decides what’s next",
+    "summary": "DXY at a five-year resistance as macro data and Fed liquidity set up a critical crypto market test.",
+    "hasSummary": true,
+    "link": "https://ambcrypto.com/dxy-has-risen-4-straight-months-and-1t-left-crypto-this-week-decides-whats-next/",
+    "source": "AMBCrypto",
+    "tags": [
+      "Federal Reserve",
+      "United States"
+    ],
+    "origin": "rss",
+    "pubDate": "2026-12-14T08:00:01.000Z",
+    "fetchedAt": "2026-12-14T08:47:34.393Z",
+    "isDuplicateOf": null,
+    "content": "The US dollar index, or DXY, has recorded four consecutive months of gains while approximately $1 trillion has exited the cryptocurrency market. As the DXY approaches a five-year resistance level, upcoming macroeconomic data releases and Federal Reserve liquidity developments are setting up a critical market test that will likely determine the near-term trajectory for digital assets.",
+    "content_ta": "டாலர் குறியீடான DXY தொடர்ந்து நான்கு மாதங்களாக உயர்ந்துள்ளதுடன், சுமார் 1 டிரில்லியன் அமெரிக்க டாலர் அளவுக்கு கிரிப்டோ சந்தையில் இருந்து வெளியேறியுள்ளது. ஐந்து ஆண்டுகால எதிர்ப்பு நிலையை DXY நெருங்கி வரும் நிலையில், வரவிருக்கும் மேக்ரோ பொருளாதார தரவுகள் மற்றும் ஃபெடரல் ரிசர்வ் பணப்புழக்க மாற்றங்கள் ஆகியவை டிஜிட்டல் சொத்துகளின் அடுத்த கட்ட போக்கைத் தீர்மானிக்கும் ஒரு முக்கியமான சந்தை சோதனையாக அமைந்துள்ளன.",
+    "slug": "dxy-has-risen-4-straight-months-and-1t-left-crypto-this-week-decides-what-s-next"
+  },
+  {
+    "id": "cb14e4d93029c70c",
+    "title": "Ethereum Climbs Off Its Lows, Yet 3 Signals Point to Lingering Pressure",
+    "summary": "Ethereum (ETH) has spent the past week climbing out of its deepest slump since early 2023. The buying behind that recovery looks thin, though, and many holders still appear ready to sell. The token now trades near $1,473, a little over a week after sinking to $1,243 on Binance. Whether the bounce holds depends on\nThe post Ethereum Climbs Off Its Lows, Yet 3 Signals Point to Lingering Pressure appeared first on BeInCrypto.",
+    "hasSummary": true,
+    "link": "https://beincrypto.com/ethereum-price-binance-inflows-etf-outflows/",
+    "source": "BeInCrypto",
+    "tags": [
+      "Ethereum",
+      "Binance"
+    ],
+    "origin": "rss",
+    "pubDate": "2026-12-14T08:16:07.000Z",
+    "fetchedAt": "2026-12-14T08:47:34.393Z",
+    "isDuplicateOf": null,
+    "content": "Ethereum has recovered slightly from its recent lows, climbing back near $1,473 after previously sinking to $1,243 on Binance. However, market analysts note that the buying momentum behind this recent recovery appears thin. Additionally, various signals indicate that lingering selling pressure remains a concern for holders, leaving the short-term direction of the token uncertain.",
+    "content_ta": "Ethereum அதன் சமீபத்திய வீழ்ச்சியிலிருந்து மீண்டுள்ளது, Binance-ல் $1,243 ஆக சரிந்த பிறகு தற்போது சுமார் $1,473 என்ற விலைக்கு அருகில் வர்த்தகமாகிறது. இருப்பினும், இந்த மீட்சியின் பின்னணியில் வாங்கும் ஆர்வம் குறைவாகவே உள்ளதாக சந்தை ஆய்வாளர்கள் குறிப்பிடுகின்றனர். மேலும், தொடர் விற்பனை அழுத்தம் காரணமாக டோக்கனின் குறுகிய கால நகர்வு குறித்து நிச்சயமற்ற தன்மை நிலவுகிறது.",
+    "slug": "ethereum-climbs-off-its-lows-yet-3-signals-point-to-lingering-pressure"
+  },
+  {
+    "id": "64e3ffa79dd07361",
+    "title": "Why This Week Matters for the Dollar's Seven-Week Winning Streak",
+    "summary": "The US dollar has been one of the few winners in markets this autumn. It has climbed for seven weeks in a row while stocks, gold, and Bitcoin (BTC) fell. Its next test comes from abroad. Europe and Japan are both expected to raise rates this week, and markets will watch what they signal next.\nThe post Why This Week Matters for the Dollar's Seven-Week Winning Streak appeared first on BeInCrypto.",
+    "hasSummary": true,
+    "link": "https://beincrypto.com/dollar-streak-ecb-boj-rate-hikes/",
+    "source": "BeInCrypto",
+    "tags": [
+      "United States",
+      "Europe",
+      "Japan",
+      "Bitcoin"
+    ],
+    "origin": "rss",
+    "pubDate": "2026-12-14T06:58:13.000Z",
+    "fetchedAt": "2026-12-14T08:47:34.393Z",
+    "isDuplicateOf": null,
+    "content": "The US dollar is facing a crucial week that could threaten its seven-week winning streak. While assets like stocks, gold, and Bitcoin fell this autumn, the dollar continued to climb. The currency's next major test comes from international markets, as Europe and Japan are both expected to raise interest rates and signal their future monetary policy directions.",
+    "content_ta": "US dollar-ன் ஏழு வார தொடர் வெற்றித் தொடருக்கு சவால் விடும் வகையில் இந்த வாரம் மிகவும் முக்கியமானதாக பார்க்கப்படுகிறது. இந்த இலையுதிர்காலத்தில் stocks, gold மற்றும் Bitcoin போன்ற சொத்துக்களின் மதிப்பு சரிந்த நிலையில், dollar தொடர்ந்து உயர்ந்து வந்தது. இந்நிலையில், Europe மற்றும் Japan ஆகிய நாடுகள் வட்டி விகிதங்களை உயர்த்தவும், தங்களது எதிர்கால பணக்கொள்கை குறிப்புகளை வெளியிடவும் உள்ளதால், currency-க்கு அடுத்தக்கட்ட பெரிய சோதனை காத்திருக்கிறது.",
+    "slug": "why-this-week-matters-for-the-dollar-s-seven-week-winning-streak"
+  },
+  {
+    "id": "bcdddd91f08258b1",
+    "title": "Samsung reportedly moves HBM4E mass production up to March 2027",
+    "summary": "Read this story on Crypto Briefing.\nSummaries, ticker tags and the full news feed are in the Crypto Briefing News API, with a free key: cryptobriefing.com/api",
+    "hasSummary": true,
+    "link": "https://cryptobriefing.com/samsung-hbm4e-mass-production-march-2027/",
+    "source": "CryptoBriefing",
+    "tags": [
+      "Samsung"
+    ],
+    "origin": "rss",
+    "pubDate": "2026-12-14T08:42:24.000Z",
+    "fetchedAt": "2026-12-14T08:47:34.393Z",
+    "isDuplicateOf": null,
+    "content": "Samsung has reportedly advanced the mass production timeline for its HBM4E memory technology to March 2027. According to recent reports, the tech giant is accelerating its manufacturing plans to meet anticipated market demand for advanced artificial intelligence and high-performance computing hardware, positioning itself competitively in the rapidly evolving semiconductor industry.",
+    "content_ta": "Samsung நிறுவனத்தின் HBM4E மெமரி தொழில்நுட்பத்தின் பெருமளவு உற்பத்தி மார்ச் 2027-க்கு மாற்றப்பட்டுள்ளதாக தகவல்கள் வெளியாகியுள்ளன. மேம்பட்ட செயற்கை நுண்ணறிவு மற்றும் உயர் செயல்திறன் கொண்ட கம்ப்யூட்டிங் ஹார்டுவேர் சந்தையின் தேவையை பூர்த்தி செய்யும் வகையில் இந்த உற்பத்தி திட்டங்கள் துரிதப்படுத்தப்படுவதாக தெரிவிக்கப்பட்டுள்ளது.",
+    "slug": "samsung-reportedly-moves-hbm4e-mass-production-up-to-march-2027"
+  },
+  {
+    "id": "b16fc6ec7a6a9fe9",
+    "title": "Attackers exploit critical Vite flaw to steal AI coding tool credentials",
+    "summary": "Read this story on Crypto Briefing.\nSummaries, ticker tags and the full news feed are in the Crypto Briefing News API, with a free key: cryptobriefing.com/api",
+    "hasSummary": true,
+    "link": "https://cryptobriefing.com/attackers-exploit-vite-flaw-ai-coding-tools/",
+    "source": "CryptoBriefing",
+    "tags": [
+      "Vite"
+    ],
+    "origin": "rss",
+    "pubDate": "2026-12-14T08:41:18.000Z",
+    "fetchedAt": "2026-12-14T08:47:34.393Z",
+    "isDuplicateOf": null,
+    "content": "Attackers are actively exploiting a critical vulnerability found in Vite to target and steal credentials belonging to AI coding tools. Security researchers warn that this flaw poses significant risks to developers utilizing the platform, as unauthorized actors can potentially access sensitive accounts and project data. Users are advised to review their security settings and apply available patches immediately to protect their systems from potential breaches.",
+    "content_ta": "Vite-ல் கண்டறியப்பட்ட ஒரு தீவிரமான குறைபாட்டைப் பயன்படுத்தி AI coding tool சான்றுகளை (credentials) ஹேக்கர்கள் திருடி வருவதாகத் தகவல்கள் வெளியாகியுள்ளன. இந்த பாதுகாப்பு குறைபாடு டெவலப்பர்களுக்கு பெரும் அச்சுறுத்தலை ஏற்படுத்துவதாகவும், முக்கியமான தரவுகள் திருடப்பட வாய்ப்புள்ளதாகவும் பாதுகாப்பு நிபுணர்கள் எச்சரித்துள்ளனர்.",
+    "slug": "attackers-exploit-critical-vite-flaw-to-steal-ai-coding-tool-credentials"
+  },
+  {
+    "id": "e689905e22c0525f",
+    "title": "CryptoQuant data shows Bitcoin spot buyers stepping in near $43K",
+    "summary": "Read this story on Crypto Briefing.\nSummaries, ticker tags and the full news feed are in the Crypto Briefing News API, with a free key: cryptobriefing.com/api",
+    "hasSummary": true,
+    "link": "https://cryptobriefing.com/bitcoin-spot-buyers-accumulation-near-43k/",
+    "source": "CryptoBriefing",
+    "tags": [
+      "CryptoQuant",
+      "Bitcoin"
+    ],
+    "origin": "rss",
+    "pubDate": "2026-12-14T08:31:21.000Z",
+    "fetchedAt": "2026-12-14T08:47:34.393Z",
+    "isDuplicateOf": null,
+    "content": "Data from CryptoQuant indicates that Bitcoin spot buyers are actively entering the market as the price trades near the $43,000 level. This activity highlights growing buyer interest around this price point. Further details and market updates can be accessed through the Crypto Briefing News API.",
+    "content_ta": "CryptoQuant-ன் தரவுகளின்படி, Bitcoin விலை 43,000 டாலர் அளவுக்கு அருகில் வர்த்தகமாகும் போது ஸ்பாட் வாங்குபவர்கள் சந்தையில் தீவிரமாக இறங்குகிறார்கள். இந்த விலை புள்ளிக்கு அருகில் வாங்குபவர்களின் ஆர்வம் அதிகரித்து வருவதை இந்த செயல்பாடு காட்டுகிறது. மேலும் விவரங்களை Crypto Briefிறேன் News API மூலம் தெரிந்து கொள்ளலாம்.",
+    "slug": "cryptoquant-data-shows-bitcoin-spot-buyers-stepping-in-near-43k"
+  },
+  {
+    "id": "77a0c6f0ecfaf509",
+    "title": "Spark says it held 61% of IPOR stETH vault’s credit position in first year",
+    "summary": "Read this story on Crypto Briefing.\nSummaries, ticker tags and the full news feed are in the Crypto Briefing News API, with a free key: cryptobriefing.com/api",
+    "hasSummary": true,
+    "link": "https://cryptobriefing.com/spark-ipor-steth-vault-credit-share/",
+    "source": "CryptoBriefing",
+    "tags": [
+      "Spark",
+      "IPOR",
+      "Ethereum"
+    ],
+    "origin": "rss",
+    "pubDate": "2026-12-14T08:19:00.000Z",
+    "fetchedAt": "2026-12-14T08:47:34.393Z",
+    "isDuplicateOf": null,
+    "content": "Spark reported that it maintained a dominant 61% share of the IPOR stETH vault's credit position throughout its first year of operation. The milestone highlights significant activity within decentralized finance lending markets involving liquid staked Ethereum.",
+    "content_ta": "முதல் ஆண்டு செயல்பாட்டில் IPOR stETH vault-ன் கடன் நிலையில் 61 சதவீத பங்கை Spark தக்க வைத்துக் கொண்டதாக அறிவித்துள்ளது. இந்த மைல்கல் லிக்யூடு ஸ்டேக் செய்யப்பட்ட Ethereum சம்பந்தப்பட்ட பரவலாக்கப்பட்ட நிதி கடன் சந்தைகளில் குறிப்பிடத்தக்க செயல்பாட்டை எடுத்துக்காட்டுகிறது.",
+    "slug": "spark-says-it-held-61-of-ipor-steth-vault-s-credit-position-in-first-year"
+  },
+  {
+    "id": "d6f52544fa117156",
+    "title": "A new rule opens 401(k)s to crypto, Bitcoin fits best",
+    "summary": "Read this story on Crypto Briefing.\nSummaries, ticker tags and the full news feed are in the Crypto Briefing News API, with a free key: cryptobriefing.com/api",
+    "hasSummary": true,
+    "link": "https://cryptobriefing.com/a-new-rule-opens-401ks-to-crypto-bitcoin-fits-best/",
+    "source": "CryptoBriefing",
+    "tags": [
+      "Bitcoin"
+    ],
+    "origin": "rss",
+    "pubDate": "2026-12-14T08:15:22.000Z",
+    "fetchedAt": "2026-12-14T08:47:34.393Z",
+    "isDuplicateOf": null,
+    "content": "A new regulatory rule now allows retirement accounts such as 401(k)s to include digital assets. Among the available options, Bitcoin is widely considered to fit best within these portfolios due to its established market presence and growing adoption. This development provides investors with new opportunities to incorporate cryptocurrency into their long-term retirement savings.",
+    "content_ta": "புதிய விதிமுறைகளின் மூலம் 401(k) போன்ற ஓய்வூதிய கணக்குகளில் டிஜிட்டல் சொத்துக்களை சேர்க்க அனுமதிக்கப்பட்டுள்ளது. கிடைக்கக்கூடிய விருப்பங்களில், Bitcoin அதன் உறுதியான சந்தை நிலை மற்றும் வளர்ந்து வரும் ஏற்றுக்கொள்ளல் காரணமாக இந்த போர்ட்ஃபோலியோக்களுக்கு மிகவும் பொருத்தமானதாகக் கருதப்படுகிறது. இந்த வளர்ச்சி முதலீட்டாளர்களுக்கு நீண்ட கால ஓய்வூதிய சேமிப்பில் cryptocurrency-ஐ சேர்க்க புதிய வாய்ப்புகளை வழங்குகிறது.",
+    "slug": "a-new-rule-opens-401-k-s-to-crypto-bitcoin-fits-best"
+  },
+  {
+    "id": "f78f6b93328447b2",
+    "title": "Anthropic CEO Dario Amodei says halting AI development may be necessary if it stays unsafe",
+    "summary": "Read this story on Crypto Briefing.\nSummaries, ticker tags and the full news feed are in the Crypto Briefing News API, with a free key: cryptobriefing.com/api",
+    "hasSummary": true,
+    "link": "https://cryptobriefing.com/dario-amodei-halting-ai-development-safety/",
+    "source": "CryptoBriefing",
+    "tags": [
+      "Anthropic",
+      "Dario Amodei"
+    ],
+    "origin": "rss",
+    "pubDate": "2026-12-14T07:34:54.000Z",
+    "fetchedAt": "2026-12-14T08:47:34.393Z",
+    "isDuplicateOf": null,
+    "content": "Anthropic CEO Dario Amodei stated that halting artificial intelligence development could become necessary if safety issues persist. As AI technology continues to advance rapidly, industry leaders face growing scrutiny regarding potential risks. Amodei's remarks highlight ongoing debates within the tech sector about balancing innovation with safety protocols to prevent potential harm as systems become more powerful.",
+    "content_ta": "Anthropic நிறுவனத்தின் CEO Dario Amodei, AI தொழில்நுட்பத்தின் பாதுகாப்பு கேள்விகுறியாகவே தொடர்ந்தால் அதன் வளர்ச்சியை தற்காலிகமாக நிறுத்துவது அவசியமாகலாம் என்று தெரிவித்துள்ளார். AI தொழில்நுட்பம் வேகமாக வளர்ச்சியடைந்து வரும் நிலையில், சாத்தியமான ஆபத்துகள் குறித்து துறை சார்ந்த தலைவர்கள் அதிக கவனம் செலுத்தி வருகின்றனர். அமைப்புகளின் சக்தி அதிகரிக்கும் போது புதுமைகளையும் பாதுகாப்பு நெறிமுறைகளையும் எவ்வாறு சமன் செய்வது என்பது குறித்த விவாதங்களை Dario Amodei-ன் கருத்துக்கள் வெளிச்சம் போட்டுக் காட்டுகின்றன.",
+    "slug": "anthropic-ceo-dario-amodei-says-halting-ai-development-may-be-necessary-if-it-stays-unsafe"
+  },
+  {
+    "id": "bfc805fe7e3e1b5d",
+    "title": "GameStop reportedly sells entire Bitcoin holdings, questions treasury model",
+    "summary": "Read this story on Crypto Briefing.\nSummaries, ticker tags and the full news feed are in the Crypto Briefing News API, with a free key: cryptobriefing.com/api",
+    "hasSummary": true,
+    "link": "https://cryptobriefing.com/gamestop-reportedly-sells-entire-bitcoin-holdings-questions-treasury-model/",
+    "source": "CryptoBriefing",
+    "tags": [
+      "GameStop",
+      "Bitcoin"
+    ],
+    "origin": "rss",
+    "pubDate": "2026-12-14T07:32:42.000Z",
+    "fetchedAt": "2026-12-14T08:47:34.393Z",
+    "isDuplicateOf": null,
+    "content": "Reports indicate that GameStop has sold its entire Bitcoin holdings, raising new questions about the company's treasury strategy. The gaming retailer previously drew attention when it began exploring digital assets as part of its balance sheet management, but this latest move suggests a potential shift in its approach to cryptocurrency investments.",
+    "content_ta": "GameStop தனது முழுமையான Bitcoin இருப்புகளையும் விற்றுவிட்டதாக தகவல்கள் வெளியாகியுள்ளன, இது நிறுவனத்தின் கருவூல உத்தி குறித்து புதிய கேள்விகளை எழுப்பியுள்ளது. கேமிங் சில்லறை விற்பனையாளர் தனது இருப்புநிலை நிர்வாகத்தின் ஒரு பகுதியாக டிஜிட்டல் சொத்துக்களை ஆராயத் தொடங்கியபோது முன்பு கவனத்தை ஈர்த்தது, ஆனால் இந்த சமீபத்திய நடவடிக்கை கிரிப்டோகரன்சி முதலீடுகளில் அதன் அணுகுமுறையில் சாத்தியமான மாற்றத்தைக் குறிக்கிறது.",
+    "slug": "gamestop-reportedly-sells-entire-bitcoin-holdings-questions-treasury-model"
+  },
+  {
+    "id": "78bf5c95118f9300",
+    "title": "Netanyahu supporters block Tel Aviv highway in protest against PM Eisenkot",
+    "summary": "Read this story on Crypto Briefing.\nSummaries, ticker tags and the full news feed are in the Crypto Briefing News API, with a free key: cryptobriefing.com/api",
+    "hasSummary": true,
+    "link": "https://cryptobriefing.com/netanyahu-supporters-block-tel-aviv-highway-in-protest-against-pm-eisenkot/",
+    "source": "CryptoBriefing",
+    "tags": [
+      "Tel Aviv",
+      "Netanyahu"
+    ],
+    "origin": "rss",
+    "pubDate": "2026-12-14T07:03:12.000Z",
+    "fetchedAt": "2026-12-14T08:47:34.393Z",
+    "isDuplicateOf": null,
+    "content": "Supporters of Netanyahu blocked a major highway in Tel Aviv to protest against PM Eisenkot. The demonstration caused significant traffic disruptions as protesters gathered to voice their opposition amid ongoing political tensions.",
+    "content_ta": "Netanyahu-ன் ஆதரவாளர்கள் PM Eisenkot-க்கு எதிராக போராட்டம் நடத்த Tel-ல் உள்ள ஒரு முக்கிய நெடுஞ்சாலையை மறித்தனர். இந்த ஆர்ப்பாட்டத்தால் அப்பகுதியில் போக்குவரத்து கடுமையாக பாதிக்கப்பட்டது.",
+    "slug": "netanyahu-supporters-block-tel-aviv-highway-in-protest-against-pm-eisenkot"
+  },
+  {
+    "id": "7687d5b34aa336d3",
+    "title": "Bitget Wallet adds support for Solana V1 transactions",
+    "summary": "Read this story on Crypto Briefing.\nSummaries, ticker tags and the full news feed are in the Crypto Briefing News API, with a free key: cryptobriefing.com/api",
+    "hasSummary": true,
+    "link": "https://cryptobriefing.com/bitget-wallet-solana-v1-transactions/",
+    "source": "CryptoBriefing",
+    "tags": [
+      "Bitget Wallet",
+      "Solana"
+    ],
+    "origin": "rss",
+    "pubDate": "2026-12-14T06:55:57.000Z",
+    "fetchedAt": "2026-12-14T08:47:34.393Z",
+    "isDuplicateOf": null,
+    "content": "Bitget Wallet has announced the integration of support for Solana V1 transactions. This update allows users to interact more seamlessly with the Solana network within their wallet platform, expanding the range of supported features and improving overall accessibility for cryptocurrency traders and participants utilizing the popular blockchain ecosystem.",
+    "content_ta": "Bitget Wallet தனது தளத்தில் Solana V1 பரிவர்த்தனைகளுக்கான ஆதரவைச் சேர்ப்பதாக அறிவித்துள்ளது. இந்த புதிய அப்டேட் மூலம், பயனர்கள் Solana நெட்வொர்க்குடன் மேலும் எளிதாகச் செயல்பட முடியும். இது பிளாக்செயின் சுற்றுச்சூழல் அமைப்பைப் பயன்படுத்தும் கிரிப்டோகரன்சி வர்த்தகர்களுக்கு கூடுதல் வசதிகளை வழங்குகிறது.",
+    "slug": "bitget-wallet-adds-support-for-solana-v1-transactions"
+  },
+  {
+    "id": "40505df4f50ff4dd",
+    "title": "Etherscan discloses security incident linked to Microsoft IIS vulnerabilities",
+    "summary": "Read this story on Crypto Briefing.\nSummaries, ticker tags and the full news feed are in the Crypto Briefing News API, with a free key: cryptobriefing.com/api",
+    "hasSummary": true,
+    "link": "https://cryptobriefing.com/etherscan-security-incident-microsoft-iis-vulnerabilities/",
+    "source": "CryptoBriefing",
+    "tags": [
+      "Etherscan",
+      "Microsoft"
+    ],
+    "origin": "rss",
+    "pubDate": "2026-12-14T06:50:17.000Z",
+    "fetchedAt": "2026-12-14T08:47:34.393Z",
+    "isDuplicateOf": null,
+    "content": "Blockchain analytics platform Etherscan has disclosed a security incident connected to vulnerabilities within Microsoft IIS. The platform addressed the issue to ensure the safety of its systems and user data. Security alerts and updates regarding such infrastructure risks remain critical for maintaining blockchain services and protecting digital asset ecosystems from potential exploits.",
+    "content_ta": "பிளாக்செயின் பகுப்பாய்வு தளமான Etherscan, Microsoft IIS-ல் உள்ள குறைபாடுகளுடன் தொடர்புடைய பாதுகாப்புச் சம்பவம் ஒன்றை வெளிப்படுத்தியுள்ளது. தனது அமைப்புகள் மற்றும் பயனர் தரவின் பாதுகாப்பை உறுதி செய்வதற்காக இந்தச் சிக்கலைத் தளம் சரிசெய்துள்ளது. உள்கட்டமைப்புச் சவால்களை எதிர்கொள்வது பிளாக்செயின் சேவைகளைப் பாதுகாப்பதில் முக்கிய பங்கு வகிக்கிறது.",
+    "slug": "etherscan-discloses-security-incident-linked-to-microsoft-iis-vulnerabilities"
+  },
+  {
+    "id": "c96c08cbde4965be",
+    "title": "Albanese tells AI chiefs humans must stay in control as cyberattacks hit Australian firms",
+    "summary": "Read this story on Crypto Briefing.\nSummaries, ticker tags and the full news feed are in the Crypto Briefing News API, with a free key: cryptobriefing.com/api",
+    "hasSummary": true,
+    "link": "https://cryptobriefing.com/albanese-ai-human-control-cyberattacks-australia/",
+    "source": "CryptoBriefing",
+    "tags": [
+      "Albanese",
+      "Australia"
+    ],
+    "origin": "rss",
+    "pubDate": "2026-12-14T06:43:30.000Z",
+    "fetchedAt": "2026-12-14T08:47:34.393Z",
+    "isDuplicateOf": null,
+    "content": "Albanese has emphasized that humans must remain in control of artificial intelligence systems as Australian firms face ongoing cyberattacks. The statements highlight growing concerns regarding cybersecurity and the governance of AI technologies in the region.",
+    "content_ta": "Australia நிறுவனங்கள் சைபர் தாக்குதல்களை எதிர்கொள்ளும் நிலையில், AI அமைப்புகளின் மீது மனிதர்களின் கட்டுப்பாடு எப்போதும் இருக்க வேண்டும் என்று Albanese வலியுறுத்தியுள்ளார். இப்பகுதியில் சைபர் பாதுகாப்பு மற்றும் AI தொழில்நுட்பங்களை நிர்வகிப்பது குறித்த கவலைகள் அதிகரித்து வருவதை இந்த அறிக்கைகள் சுட்டிக்காட்டுகின்றன.",
+    "slug": "albanese-tells-ai-chiefs-humans-must-stay-in-control-as-cyberattacks-hit-australian-firms"
+  },
+  {
+    "id": "f659b54e0485e8e9",
+    "title": "H3C reportedly cuts financial support for Nvidia chip purchases",
+    "summary": "Read this story on Crypto Briefing.\nSummaries, ticker tags and the full news feed are in the Crypto Briefing News API, with a free key: cryptobriefing.com/api",
+    "hasSummary": true,
+    "link": "https://cryptobriefing.com/h3c-cuts-financial-support-nvidia-chips/",
+    "source": "CryptoBriefing",
+    "tags": [
+      "H3C",
+      "Nvidia"
+    ],
+    "origin": "rss",
+    "pubDate": "2026-12-14T06:35:52.000Z",
+    "fetchedAt": "2026-12-14T08:47:34.393Z",
+    "isDuplicateOf": null,
+    "content": "Reports indicate that H3C has decided to reduce its financial backing for purchasing Nvidia chips. This development highlights potential shifts in hardware investment and corporate strategies surrounding high-performance semiconductor acquisitions. Further details regarding the exact scope and long-term implications of this funding reduction remain closely watched by industry observers.",
+    "content_ta": "Nvidia சிப்களை வாங்குவதற்கான தனது நிதி உதவியை H3C குறைத்துக் கொண்டுள்ளதாக தகவல்கள் வெளியாகியுள்ளன. இந்த நடவடிக்கை, உயர் செயல்திறன் கொண்ட செமிக்கண்டக்டர் கொள்முதல் தொடர்பான கார்ப்பரேட் உத்திகளில் சாத்தியமான மாற்றங்களை வெளிச்சம் போட்டுக் காட்டுகிறது.",
+    "slug": "h3c-reportedly-cuts-financial-support-for-nvidia-chip-purchases"
+  },
+  {
+    "id": "96a175feaa86c488",
+    "title": "Wikimedia Foundation says its hardware costs have tripled in a year",
+    "summary": "Read this story on Crypto Briefing.\nSummaries, ticker tags and the full news feed are in the Crypto Briefing News API, with a free key: cryptobriefing.com/api",
+    "hasSummary": true,
+    "link": "https://cryptobriefing.com/wikimedia-foundation-hardware-costs-triple/",
+    "source": "CryptoBriefing",
+    "tags": [
+      "Wikimedia Foundation"
+    ],
+    "origin": "rss",
+    "pubDate": "2026-12-14T06:32:36.000Z",
+    "fetchedAt": "2026-12-14T08:47:34.393Z",
+    "isDuplicateOf": null,
+    "content": "The Wikimedia Foundation has reported a significant increase in its operational expenses, revealing that its hardware costs have tripled over the course of a single year. This sharp rise highlights the growing financial demands associated with maintaining and scaling infrastructure for the widely used global knowledge platform.",
+    "content_ta": "Wikimedia Foundation-ன் செயல்பாட்டுச் செலவுகளில் குறிப்பிடத்தக்க அதிகரிப்பு ஏற்பட்டுள்ளது. ஒரு ஆண்டிற்குள் நிறுவனத்தின் ஹார்டுவேர் செலவுகள் மூன்று மடங்காக உயர்ந்துள்ளதாக தெரிவிக்கப்பட்டுள்ளது. பரவலாகப் பயன்படுத்தப்படும் உலகளாவிய அறிவு தளத்திற்கான உள்கட்டமைப்பைப் பராமரிப்பதில் அதிகரித்து வரும் நிதித் தேவைகளை இந்த உயர்வு வெளிப்படுத்துகிறது.",
+    "slug": "wikimedia-foundation-says-its-hardware-costs-have-tripled-in-a-year"
+  },
+  {
+    "id": "3165b33ac33e7f2d",
+    "title": "Analyst says Meta is adding over 1 million CPUs to 2027 orders, countering x86 cut rumors",
+    "summary": "Read this story on Crypto Briefing.\nSummaries, ticker tags and the full news feed are in the Crypto Briefing News API, with a free key: cryptobriefing.com/api",
+    "hasSummary": true,
+    "link": "https://cryptobriefing.com/meta-boosts-2027-cpu-orders-x86/",
+    "source": "CryptoBriefing",
+    "tags": [
+      "Meta"
+    ],
+    "origin": "rss",
+    "pubDate": "2026-12-14T06:23:52.000Z",
+    "fetchedAt": "2026-12-14T08:47:34.393Z",
+    "isDuplicateOf": null,
+    "content": "An analyst reports that Meta is planning to add over 1 million CPUs to its 2027 orders. This development contradicts previous rumors regarding cuts to x86 architecture orders, highlighting continued strong demand for high-performance computing hardware by major technology firms.",
+    "content_ta": "2027 ஆம் ஆண்டுக்கான ஆர்டர்களில் Meta நிறுவனம் 1 மில்லியனுக்கும் அதிகமான CPU-க்களைச் சேர்க்கத் திட்டமிட்டுள்ளதாக ஆய்வாளர் ஒருவர் தெரிவித்துள்ளார். x86 கட்டமைப்பு ஆர்டர்கள் குறைக்கப்படலாம் என்ற முந்தைய வம்புகளுக்கு இந்தத் தகவல் முரணாக அமைந்துள்ளது.",
+    "slug": "analyst-says-meta-is-adding-over-1-million-cpus-to-2027-orders-countering-x86-cut-rumors"
+  },
+  {
+    "id": "3d1c1de5230af0e5",
+    "title": "Crypto Developer Activity Drops 46% as Monthly Contributors Fall to 24,531",
+    "summary": "The post Crypto Developer Activity Drops 46% as Monthly Contributors Fall to 24,531 appeared first on Coinpedia Fintech News\nCrypto developer activity has become an important measure of progress across open-source blockchain ecosystems. Developers write the code behind networks, applications, infrastructure, and other products. Their continued involvement helps determine how quickly these ecosystems develop and maintain their technology. From Electric Capital’s dashboard, this developer report tracks this activity through open-source contributions across hundreds of …",
+    "hasSummary": true,
+    "link": "https://coinpedia.org/research-report/crypto-developer-activity-falls-as-active-developers-drop-to-24531/",
+    "source": "Coinpedia",
+    "tags": [
+      "Electric Capital"
+    ],
+    "origin": "rss",
+    "pubDate": "2026-12-14T08:06:15.000Z",
+    "fetchedAt": "2026-12-14T08:47:34.393Z",
+    "isDuplicateOf": null,
+    "content": "Crypto developer activity has experienced a significant decline, dropping by 46% as the number of monthly contributors fell to 24,531. Open-source contributions across various blockchain ecosystems are tracked to measure progress and ongoing development in the technology sector. Continued involvement from developers is considered crucial for building and maintaining networks, applications, and infrastructure within the industry.",
+    "content_ta": "Crypto developer-들의 activity-ல் குறிப்பிடத்தக்க சரிவு ஏற்பட்டுள்ளது. Monthly contributors-களின் எண்ணிக்கை 24,531 ஆகக் குறைந்துள்ளதால், developer activity 46% வரை சரிந்துள்ளது. Blockchain ecosystems-களில் open-source contributions மூலமாக தொழில்நுட்ப வளர்ச்சி கண்காணிக்கப்படுகிறது. Networks மற்றும் applications-களை பராமரிக்க developer-களின் பங்களிப்பு அவசியமாகக் கருதப்படுகிறது.",
+    "slug": "crypto-developer-activity-drops-46-as-monthly-contributors-fall-to-24-531"
+  },
+  {
+    "id": "16036a094152a27e",
+    "title": "Cowen’s Top Bitcoin Price Prediction: Can It Fall To $39K Before A Bounce?",
+    "summary": "The post Cowen’s Top Bitcoin Price Prediction: Can It Fall To $39K Before A Bounce? appeared first on Coinpedia Fintech News\nBitcoin price prediction discussions are getting intense, as some call it a bottom and some say it is about to get much worse. Amid those talks and POV’s, the latest analysis done by the Macro analyst Crypto Kid’s youtube channel isn’t exactly offering bulls much relief either. A historical cycle comparison points toward a possible …",
+    "hasSummary": true,
+    "link": "https://coinpedia.org/price-analysis/cowens-top-bitcoin-price-prediction-can-it-fall-to-39k-before-a-bounce/",
+    "source": "Coinpedia",
+    "tags": [
+      "Bitcoin"
+    ],
+    "origin": "rss",
+    "pubDate": "2026-12-14T07:03:23.000Z",
+    "fetchedAt": "2026-12-14T08:47:34.393Z",
+    "isDuplicateOf": null,
+    "content": "Bitcoin price predictions are intensifying as analysts debate whether the cryptocurrency has reached its bottom or if further declines are ahead. A recent analysis drawing on historical cycle comparisons suggests Bitcoin could face a significant drop toward thirty-nine thousand dollars before experiencing any potential bounce, offering little immediate relief for market bulls amidst ongoing volatility.",
+    "content_ta": "Bitcoin விலை கணிப்புகள் தீவிரமடைந்து வருகின்றன. இந்த கிரிப்டோகரன்சி அதன் அடிப்பகுதியை எட்டியதா அல்லது மேலும் வீழ்ச்சியைச் சந்திக்குமா என்று ஆய்வாளர்கள் விவாதிக்கின்றனர். வரலாற்று சுழற்சி ஒப்பீடுகளை அடிப்படையாகக் கொண்ட சமீபத்திய பகுப்பாய்வு, Bitcoin எந்தவொரு சாத்தியமான மீட்சிக்கும் முன்பு குறிப்பிடத்தக்க வீழ்ச்சியைச் சந்திக்கக்கூடும் என்று கூறுகின்றது.",
+    "slug": "cowen-s-top-bitcoin-price-prediction-can-it-fall-to-39k-before-a-bounce"
+  },
+  {
+    "id": "598f891dc4e6863d",
+    "title": "Is Microsoft Teams Down ?",
+    "summary": "The post Is Microsoft Teams Down ? appeared first on Coinpedia Fintech News\nMicrosoft Teams is not showing a confirmed widespread outage, but some users may still experience issues linked to Microsoft’s recent Azure Storage disruption. The Azure outage, which began on December 14, affected services across more than 30 regions, including India. Microsoft has deployed recovery measures and says services are gradually returning to normal. However, some …",
+    "hasSummary": true,
+    "link": "https://coinpedia.org/crypto-live-news/is-microsoft-teams-down/",
+    "source": "Coinpedia",
+    "tags": [
+      "Microsoft",
+      "Azure",
+      "India"
+    ],
+    "origin": "rss",
+    "pubDate": "2026-12-14T06:41:12.000Z",
+    "fetchedAt": "2026-12-14T08:47:34.393Z",
+    "isDuplicateOf": null,
+    "content": "Microsoft Teams is not showing a confirmed widespread outage, but some users may still experience issues linked to a recent Azure Storage disruption. The Azure outage affected services across more than 30 regions, including India. Microsoft has deployed recovery measures and states that services are gradually returning to normal.",
+    "content_ta": "Microsoft Teams-ல் பெரிய அளவில் பழுது ஏற்பட்டதாக உறுதிப்படுத்தப்படவில்லை என்றாலும், சமீபத்திய Azure Storage பிரச்சனை காரணமாக சில பயனர்கள் தொடர்ந்து சிரமங்களை சந்திக்க நேரிடலாம். இந்த Azure சேவைத் தடை இந்தியா உட்பட 30-க்கும் மேற்பட்ட பிராந்தியங்களில் உள்ள சேவைகளை பாதித்தது. Microsoft மீட்பு நடவடிக்கைகளை மேற்கொண்டுள்ளதாகவும், சேவைகள் படிப்படியாக இயல்பு நிலைக்கு திரும்பி வருவதாகவும் தெரிவித்துள்ளது.",
+    "slug": "is-microsoft-teams-down"
+  },
+  {
+    "id": "0593eb5e173631b9",
+    "title": "When Will the Meta Outage Be Fixed?",
+    "summary": "The post When Will the Meta Outage Be Fixed? appeared first on Coinpedia Fintech News\nMeta has not announced an official timeline for restoring Facebook, Instagram, WhatsApp and Messenger after today’s widespread outage. The company has acknowledged disruptions affecting Ads Manager and Ads Reporting, with engineers working on a fix, but has not confirmed when all services will return to normal. Similar Meta outages have often been resolved within a …",
+    "hasSummary": true,
+    "link": "https://coinpedia.org/crypto-live-news/when-will-the-meta-outage-be-fixed/",
+    "source": "Coinpedia",
+    "tags": [
+      "Meta",
+      "Facebook",
+      "Instagram",
+      "WhatsApp"
+    ],
+    "origin": "rss",
+    "pubDate": "2026-12-14T06:20:24.000Z",
+    "fetchedAt": "2026-12-14T08:47:34.393Z",
+    "isDuplicateOf": null,
+    "content": "Meta has not announced an official timeline for restoring Facebook, Instagram, WhatsApp, and Messenger following a widespread outage. The company acknowledged disruptions affecting services like Ads Manager and Ads Reporting, with engineers actively working on a fix. While services are expected to be restored, Meta has not confirmed when full functionality will return to normal for all users globally.",
+    "content_ta": "பரவலான தொழில்நுட்பக் கோளாறு காரணமாக Facebook, Instagram, WhatsApp மற்றும் Messenger சேவைகள் எப்போது முழுமையாக மீட்கப்படும் என்பது குறித்த அதிகாரப்பூர்வ காலக்கெடுவை Meta நிறுவனம் இன்னும் அறிவிக்கவில்லை. Ads Manager மற்றும் Ads Reporting சேவைகளில் ஏற்பட்டுள்ள பாதிப்புகளை நிறுவனம் ஒப்புக்கொண்டுள்ளதுடன், பொறியாளர்கள் அவற்றைச் சரிசெய்யும் பணியில் ஈடுபட்டுள்ளனர்.",
+    "slug": "when-will-the-meta-outage-be-fixed"
+  },
+  {
+    "id": "e36fb7a5631058a7",
+    "title": "Is Meta Hacked?",
+    "summary": "The post Is Meta Hacked? appeared first on Coinpedia Fintech News\nThere is no confirmed evidence that Meta was hacked amid today’s widespread outage affecting Facebook, Instagram and WhatsApp. The disruptions appear to be a service outage, and Meta has not confirmed any cyberattack or data breach. A platform outage does not automatically mean user accounts or personal data have been compromised. Meta has faced separate …",
+    "hasSummary": true,
+    "link": "https://coinpedia.org/crypto-live-news/is-meta-hacked/",
+    "source": "Coinpedia",
+    "tags": [
+      "Meta",
+      "Facebook",
+      "Instagram",
+      "WhatsApp"
+    ],
+    "origin": "rss",
+    "pubDate": "2026-12-14T06:13:56.000Z",
+    "fetchedAt": "2026-12-14T08:47:34.393Z",
+    "isDuplicateOf": null,
+    "content": "Amid a widespread service outage affecting Facebook, Instagram, and WhatsApp, rumors spread questioning if Meta was hacked. However, there is no confirmed evidence of a cyberattack or data breach. Officials indicate the disruptions are standard service outages rather than a hack, and a platform outage does not automatically mean user accounts or personal data have been compromised.",
+    "content_ta": "Facebook, Instagram மற்றும் WhatsApp சேவைகளில் ஏற்பட்ட பரவலான தடையின் காரணமாக Meta நிறுவனத்தின் மீது ஹேக்கர்கள் தாக்குதல் நடத்தப்பட்டதா என்ற சந்தேகம் எழுந்துள்ளது. இருப்பினும், சைபர் தாக்குதல் அல்லது தரவு திருட்டு நடந்ததற்கான எந்தவொரு உறுதியான ஆதாரமும் இல்லை. இது வழக்கமான சேவைத் தடைதான் என்றும், இதன் மூலம் பயனர் கணக்கோ அல்லது தனிப்பட்ட தரவுகளோ பாதிக்கப்படவில்லை என்றும் கூறப்பட்டுள்ளது.",
+    "slug": "is-meta-hacked"
+  },
+  {
+    "id": "682cbf9c2f046825",
+    "title": "Bitcoin Bottom May Be Near as 2018 Signals Return, But Wallet Risks Raise New Concerns",
+    "summary": "The post Bitcoin Bottom May Be Near as 2018 Signals Return, But Wallet Risks Raise New Concerns appeared first on Coinpedia Fintech News\nBitcoin could be approaching a market floor, but don’t mistake a potential bottom for an immediate rally. A recent market analysis done by Dan Gambardello in a youtube video draws striking parallels between December 2018 and current conditions, while in another video on youtube a separate crypto security discussion raises serious questions about hardware wallets, …",
+    "hasSummary": true,
+    "link": "https://coinpedia.org/news/bitcoin-bottom-may-be-near-as-2018-signals-return-but-wallet-risks-raise-new-concerns/",
+    "source": "Coinpedia",
+    "tags": [
+      "Bitcoin"
+    ],
+    "origin": "rss",
+    "pubDate": "2026-12-14T06:08:24.000Z",
+    "fetchedAt": "2026-12-14T08:47:34.393Z",
+    "isDuplicateOf": null,
+    "content": "Recent market analysis suggests Bitcoin may be approaching a bottom, mirroring conditions seen in December 2018. However, market observers warn that a potential floor does not guarantee an immediate rally. Meanwhile, separate discussions highlight growing security concerns regarding cryptocurrency hardware wallets, prompting renewed caution among investors navigating the current market environment.",
+    "content_ta": "சமீபத்திய சந்தை ஆய்வின்படி, டிசம்பர் 2018 இன் நிலைமைகளைப் போலவே Bitcoin அதன் அடிமட்டத்தை நெருங்கக்கூடும் என்று கூறுகிறது. இருப்பினும், சாத்தியமான வீழ்ச்சியின் முடிவு உடனடி விலையேற்றத்திற்கு உத்தரவாதம் அளிக்காது என்று சந்தை ஆய்வாளர்கள் எச்சரிக்கின்றனர். இதற்கிடையில், cryptocurrency ஹார்டுவேர் வாலட்டுகள் தொடர்பான பாதுகாப்பு கவலைகள் அதிகரித்து வருவது குறித்தும் விவாதங்கள் எழுந்துள்ளன.",
+    "slug": "bitcoin-bottom-may-be-near-as-2018-signals-return-but-wallet-risks-raise-new-concerns"
   }
 ]
