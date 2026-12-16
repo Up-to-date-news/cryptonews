@@ -1,795 +1,787 @@
 [
   {
-    "id": "b3b2f724dec59777",
-    "title": "Glassnode says Bitcoin loss-selling has lasted eight months, shorter than past bear markets",
-    "summary": "Read this story on Crypto Briefing.\nSummaries, ticker tags and the full news feed are in the Crypto Briefing News API, with a free key: cryptobriefing.com/api",
-    "hasSummary": true,
-    "link": "https://cryptobriefing.com/glassnode-bitcoin-loss-selling-eight-months/",
+    "id": "b9d69255fa74fba7",
+    "slug": "st-louis-fed-says-tokenized-assets-could-widen-market-access",
+    "title": "St. Louis Fed says tokenized assets could widen market access",
+    "tags": [
+      "St. Louis Fed"
+    ],
     "source": "CryptoBriefing",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-16T17:58:42.000Z"
+  },
+  {
+    "id": "1cbb44045f1ab576",
+    "slug": "ukraine-raises-7-7-million-for-war-effort-with-first-ever-sale-of-seized-crypto",
+    "title": "Ukraine raises $7.7 million for war effort with first-ever sale of seized crypto",
+    "tags": [
+      "Ukraine"
+    ],
+    "source": "CoinDesk",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-16T17:53:34.000Z"
+  },
+  {
+    "id": "166b8bf124de666e",
+    "slug": "bitcoin-recovery-faces-inflation-headwinds-as-ai-spending-drives-costs-higher-says-bitunix",
+    "title": "Bitcoin recovery faces inflation headwinds as AI spending drives costs higher says Bitunix",
+    "tags": [
+      "Bitcoin",
+      "Bitunix"
+    ],
+    "source": "CryptoBriefing",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-16T17:46:24.000Z"
+  },
+  {
+    "id": "3758651ebf0e0dd8",
+    "slug": "a-180-bitaxe-gt-home-miner-solo-mines-bitcoin-block-980-373",
+    "title": "A $180 Bitaxe GT home miner solo-mines Bitcoin block 980,373",
+    "tags": [
+      "Bitaxe GT",
+      "Bitcoin"
+    ],
+    "source": "CryptoBriefing",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-16T17:45:49.000Z"
+  },
+  {
+    "id": "fc3bf7079cd2e5da",
+    "slug": "arena-finds-12-of-18-open-weight-ai-models-cite-anthropic-or-openai-safety-policies",
+    "title": "Arena finds 12 of 18 open-weight AI models cite Anthropic or OpenAI safety policies",
+    "tags": [
+      "Arena",
+      "Anthropic",
+      "OpenAI"
+    ],
+    "source": "CryptoBriefing",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-16T17:43:28.000Z"
+  },
+  {
+    "id": "9a75fb067fa995c2",
+    "slug": "argentina-s-gold-shipments-to-london-create-political-issue-for-milei",
+    "title": "Argentina’s gold shipments to London create political issue for Milei",
+    "tags": [],
+    "source": "CryptoBriefing",
+    "origin": "rss",
+    "hasContent": false,
+    "pubDate": "2026-12-16T17:42:34.000Z"
+  },
+  {
+    "id": "3f78f54a80b1c40f",
+    "slug": "anthropic-makes-claude-for-outlook-available-on-all-paid-plans",
+    "title": "Anthropic makes Claude for Outlook available on all paid plans",
+    "tags": [
+      "Anthropic",
+      "Microsoft",
+      "Claude"
+    ],
+    "source": "CryptoBriefing",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-16T17:42:26.000Z"
+  },
+  {
+    "id": "bccfed5bfc80f429",
+    "slug": "jeffries-reportedly-proposes-denying-tax-breaks-to-data-centers",
+    "title": "Jeffries reportedly proposes denying tax breaks to data centers",
+    "tags": [
+      "Jeffries"
+    ],
+    "source": "CryptoBriefing",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-16T17:36:29.000Z"
+  },
+  {
+    "id": "58b195ddacd6dc90",
+    "slug": "bitcoin-could-return-to-40k-before-year-end-as-institutional-selling-resumes-says-gsn-ceo",
+    "title": "Bitcoin could return to $40K before year end as institutional selling resumes says GSN CEO",
+    "tags": [
+      "Bitcoin",
+      "GSN",
+      "Crypto Briefing"
+    ],
+    "source": "CryptoBriefing",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-16T17:34:14.000Z"
+  },
+  {
+    "id": "5d303ca9a17b9986",
+    "slug": "city-of-omaha-douglas-county-close-offices-after-cyberattack",
+    "title": "City of Omaha, Douglas County close offices after cyberattack",
+    "tags": [
+      "City of Omaha",
+      "Douglas County"
+    ],
+    "source": "CryptoBriefing",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-16T17:32:28.000Z"
+  },
+  {
+    "id": "930596a4f5f504eb",
+    "slug": "ava-labs-names-arran-schlosberg-chief-technology-officer",
+    "title": "Ava Labs names Arran Schlosberg chief technology officer",
+    "tags": [
+      "Ava Labs",
+      "Arran Schlosberg"
+    ],
+    "source": "CryptoBriefing",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-16T17:31:20.000Z"
+  },
+  {
+    "id": "6266c1aa0780add9",
+    "slug": "why-a-new-shortcut-still-leaves-bitcoin-private-keys-out-of-reach",
+    "title": "Why a new shortcut still leaves Bitcoin private keys out of reach",
+    "tags": [
+      "Bitcoin",
+      "Raullen Chai",
+      "Xinxin Fan",
+      "CryptoSlate"
+    ],
+    "source": "CryptoSlate",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-16T17:30:00.000Z"
+  },
+  {
+    "id": "6fef263397d36000",
+    "slug": "us-labor-department-partners-with-tech-giants-to-track-ai-s-impact-on-jobs",
+    "title": "US Labor Department partners with tech giants to track AI’s impact on jobs",
+    "tags": [
+      "United States"
+    ],
+    "source": "CryptoBriefing",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-16T17:26:28.000Z"
+  },
+  {
+    "id": "0970e61ad2cb8310",
+    "title": "Citi’s compliance chief is leaving next year",
+    "summary": "Tom Anderson, a multidecade veteran of the bank who rejoined in 2021, will be succeeded in April by Jennifer Taylor.",
+    "hasSummary": true,
+    "link": "https://www.bankingdive.com/news/citi-compliance-chief-leaving-tom-anderson-jennifer-taylor/886062/",
+    "source": "Banking Dive",
+    "tags": [
+      "Citi",
+      "Tom Anderson",
+      "Jennifer Taylor"
+    ],
+    "origin": "rss",
+    "pubDate": "2026-12-16T17:24:55.000Z",
+    "fetchedAt": "2026-12-16T18:01:34.508Z",
+    "isDuplicateOf": null,
+    "content": "Tom Anderson, the chief compliance officer at Citi and a veteran of the bank with decades of experience who rejoined in 2021, is stepping down from his role next year. He will be succeeded in April by Jennifer Taylor, who will take over the compliance leadership responsibilities at the major financial institution.",
+    "content_ta": "Citi நிறுவனத்தின் தலைமை இணக்க அதிகாரியான Tom Anderson அடுத்த ஆண்டு தனது பதவியிலிருந்து விலகுகிறார். பல தசாப்த கால அனுபவத்தைக் கொண்டு 2021 இல் மீண்டும் இணைந்த அவருக்குப் பதிலாக, அடுத்த ஆண்டு ஏப்ரல் மாதம் Jennifer Taylor புதிய அதிகாரியாகப் பொறுப்பேற்க உள்ளார்.",
+    "slug": "citi-s-compliance-chief-is-leaving-next-year"
+  },
+  {
+    "id": "ac64c42c82730e9c",
+    "slug": "attackers-steal-aws-keys-and-pypi-tokens-from-julia-language-ci-systems",
+    "title": "Attackers steal AWS keys and PyPI tokens from Julia language CI systems",
+    "tags": [
+      "Julia",
+      "AWS",
+      "PyPI"
+    ],
+    "source": "CryptoBriefing",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-16T17:24:23.000Z"
+  },
+  {
+    "id": "260396ad3fed45ac",
+    "slug": "germany-s-bsi-warns-users-on-keenadu-infected-android-devices",
+    "title": "Germany’s BSI warns users on Keenadu-infected Android devices",
+    "tags": [
+      "Germany",
+      "BSI",
+      "Android",
+      "Keenadu"
+    ],
+    "source": "CryptoBriefing",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-16T17:23:10.000Z"
+  },
+  {
+    "id": "1ed75f237e48af76",
+    "title": "HUD investigating SouthState over mortgage lending",
+    "summary": "SouthState Bank’s five-year, $8.3 billion plan to serve certain communities may run afoul of the Fair Housing Act, the Department of Housing and Urban Development said.",
+    "hasSummary": true,
+    "link": "https://www.bankingdive.com/news/hud-investigating-southstate-over-mortgage-lending/886059/",
+    "source": "Banking Dive",
+    "tags": [
+      "HUD",
+      "SouthState"
+    ],
+    "origin": "rss",
+    "pubDate": "2026-12-16T17:21:04.000Z",
+    "fetchedAt": "2026-12-16T18:01:34.508Z",
+    "isDuplicateOf": null,
+    "content": "The U.S. Department of Housing and Urban Development is investigating SouthState Bank regarding its multi-billion-dollar community lending plan. Authorities are examining whether the financial institution's five-year strategy to serve specific communities complies with the Fair Housing Act.",
+    "content_ta": "HUD-ஆனது SouthState நிறுவனத்தின் அடமான கடன் வழங்கும் நடைமுறைகள் குறித்து விசாரணை நடத்தி வருகிறது. Fair Housing Act விதிகளை SouthState Bank மீறியுள்ளதா என்பது குறித்து ஆய்வு செய்யப்படுகிறது.",
+    "slug": "hud-investigating-southstate-over-mortgage-lending"
+  },
+  {
+    "id": "bb77cfc3c843c6b4",
+    "slug": "apollo-s-torsten-slok-says-senior-job-postings-are-up-20-as-ai-raises-the-value-of-judgment",
+    "title": "Apollo’s Torsten Slok says senior job postings are up 20% as AI raises the value of judgment",
+    "tags": [
+      "Apollo"
+    ],
+    "source": "CryptoBriefing",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-16T17:15:56.000Z"
+  },
+  {
+    "id": "0b9e9e40916ce344",
+    "slug": "allstate-confirms-ai-driven-cyberattacks-triggered-major-service-outages",
+    "title": "Allstate Confirms AI-Driven Cyberattacks Triggered Major Service Outages",
+    "tags": [
+      "Allstate",
+      "Securities and Exchange Commission"
+    ],
+    "source": "The Daily Hodl",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-16T17:15:52.000Z"
+  },
+  {
+    "id": "e482435968e8d7b2",
+    "slug": "nous-research-launches-hermes-mobile-app-for-ios-and-android",
+    "title": "Nous Research launches Hermes Mobile app for iOS and Android",
+    "tags": [
+      "Nous Research",
+      "Crypto Briefing"
+    ],
+    "source": "CryptoBriefing",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-16T17:11:13.000Z"
+  },
+  {
+    "id": "cfa05c49e6f40dc4",
+    "slug": "banks-reportedly-resist-expanding-openai-s-5-2b-credit-line-before-ipo",
+    "title": "Banks reportedly resist expanding OpenAI’s $5.2B credit line before IPO",
+    "tags": [
+      "OpenAI"
+    ],
+    "source": "CryptoBriefing",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-16T17:06:11.000Z"
+  },
+  {
+    "id": "8101599c1f407a8d",
+    "slug": "bitcoin-ethereum-other-permissionless-blockchains-prepare-for-post-quantum-era",
+    "title": "Bitcoin, Ethereum, Other Permissionless Blockchains Prepare for Post- Quantum Era",
+    "tags": [
+      "Bitcoin",
+      "Ethereum",
+      "Grayscale Investments"
+    ],
+    "source": "Crowdfund Insider",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-16T17:04:58.000Z"
+  },
+  {
+    "id": "9e83d05f88a5e173",
+    "slug": "ai-powered-review-of-bitcoin-s-shrincs-proposal-finds-no-critical-flaws-so-far",
+    "title": "AI-powered review of Bitcoin’s SHRINCS proposal finds no critical flaws so far",
+    "tags": [
+      "Bitcoin"
+    ],
+    "source": "CryptoBriefing",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-16T17:03:23.000Z"
+  },
+  {
+    "id": "694b0b68c9f5b5d8",
+    "slug": "ai-powered-cyberattack-wave-hit-us-justice-department-reports-say",
+    "title": "AI-powered cyberattack wave hit US Justice Department, reports say",
+    "tags": [
+      "US Justice Department",
+      "United States"
+    ],
+    "source": "CryptoBriefing",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-16T17:02:27.000Z"
+  },
+  {
+    "id": "6ec01c20054a92ed",
+    "slug": "hyperliquid-rose-5-28-while-the-market-barely-moved-65-58-is-the-real-test",
+    "title": "Hyperliquid rose 5.28% while the market barely moved – $65.58 is the real test",
+    "tags": [],
+    "source": "AMBCrypto",
+    "origin": "rss",
+    "hasContent": false,
+    "pubDate": "2026-12-16T17:00:08.000Z"
+  },
+  {
+    "id": "e63c51afc0856494",
+    "slug": "initia-hacked-for-third-time-in-three-months-losses-approach-7m",
+    "title": "Initia hacked for third time in three months, losses approach $7M",
+    "tags": [],
+    "source": "Protos",
+    "origin": "rss",
+    "hasContent": false,
+    "pubDate": "2026-12-16T17:00:08.000Z"
+  },
+  {
+    "id": "e7466fa2a57babca",
+    "slug": "michael-burry-closes-last-nvidia-puts-buys-long-dated-calls-as-rally-hedge",
+    "title": "Michael Burry closes last Nvidia puts, buys long-dated calls as rally hedge",
+    "tags": [
+      "Michael Burry",
+      "Nvidia"
+    ],
+    "source": "CryptoBriefing",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-16T16:50:49.000Z"
+  },
+  {
+    "id": "62f65519764c7b04",
+    "slug": "openai-may-publicly-file-for-ipo-as-early-as-february-the-information",
+    "title": "OpenAI may publicly file for IPO as early as February: The Information",
+    "tags": [
+      "OpenAI"
+    ],
+    "source": "CryptoBriefing",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-16T16:50:39.000Z"
+  },
+  {
+    "id": "2cea695b997e18e3",
+    "slug": "coinbase-s-11b-tokenized-stock-bet-lands-its-biggest-test-yet-blackrock-etfs",
+    "title": "Coinbase’s $11B Tokenized Stock Bet Lands Its Biggest Test Yet: BlackRock ETFs",
+    "tags": [
+      "Coinbase",
+      "BlackRock"
+    ],
+    "source": "BeInCrypto",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-16T16:49:35.000Z"
+  },
+  {
+    "id": "91516fcb438a1651",
+    "slug": "fed-rate-hikes-may-not-lower-inflation-quickly-could-harm-economy-marketwatch",
+    "title": "Fed rate hikes may not lower inflation quickly, could harm economy: MarketWatch",
+    "tags": [
+      "Federal Reserve",
+      "MarketWatch"
+    ],
+    "source": "CryptoBriefing",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-16T16:46:56.000Z"
+  },
+  {
+    "id": "42363256f258dfef",
+    "slug": "stablecoin-supply-lowest-level-since-2025",
+    "title": "Stablecoin Supply Lowest Level Since 2025",
+    "tags": [
+      "Hyperliquid"
+    ],
+    "source": "The Block",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-16T16:45:04.000Z"
+  },
+  {
+    "id": "6b5d2c6f03c32920",
+    "slug": "michael-burry-bets-against-corebridge-financial-over-ai-data-center-exposure",
+    "title": "Michael Burry bets against Corebridge Financial over AI data center exposure",
+    "tags": [
+      "Michael Burry",
+      "Corebridge Financial"
+    ],
+    "source": "CryptoBriefing",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-16T16:43:28.000Z"
+  },
+  {
+    "id": "2f3b6f1a3c0ebcfd",
+    "slug": "trump-signs-permitting-reform-law-that-could-ease-the-power-crunch-for-ai-data-centers",
+    "title": "Trump signs permitting reform law that could ease the power crunch for AI data centers",
+    "tags": [
+      "Trump",
+      "United States"
+    ],
+    "source": "CryptoBriefing",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-16T16:42:14.000Z"
+  },
+  {
+    "id": "2788ad8a9513e949",
+    "slug": "openai-s-gpt-6-3-astra-tops-arena-3d-leaderboard-with-2-070-points",
+    "title": "OpenAI’s GPT-6.3 Astra tops Arena 3D leaderboard with 2,070 points",
+    "tags": [
+      "OpenAI"
+    ],
+    "source": "CryptoBriefing",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-16T16:39:32.000Z"
+  },
+  {
+    "id": "ac1809502b3242b6",
+    "slug": "openai-warns-ai-reliance-could-erode-human-agency-says-developers-may-need-to-slow-down",
+    "title": "OpenAI warns AI reliance could erode human agency, says developers may need to slow down",
+    "tags": [
+      "OpenAI"
+    ],
+    "source": "CryptoBriefing",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-16T16:38:39.000Z"
+  },
+  {
+    "id": "1def5f8cd3b0b5e1",
+    "slug": "crypto-derivatives-volume-falls-4-3-to-3-76-trillion-in-november-as-binance-takes-1-88-trillion",
+    "title": "Crypto derivatives volume falls 4.3% to $3.76 trillion in November as Binance takes $1.88 trillion",
+    "tags": [],
+    "source": "CryptoBriefing",
+    "origin": "rss",
+    "hasContent": false,
+    "pubDate": "2026-12-16T16:36:50.000Z"
+  },
+  {
+    "id": "40efe2937538f762",
+    "slug": "sandisk-stock-rises-as-investors-look-ahead-to-micron-s-earnings",
+    "title": "SanDisk stock rises as investors look ahead to Micron’s earnings",
+    "tags": [
+      "SanDisk",
+      "Micron"
+    ],
+    "source": "CryptoBriefing",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-16T16:35:00.000Z"
+  },
+  {
+    "id": "366459efa70011ae",
+    "slug": "robinhood-bank-charter-bid-could-challenge-crypto-custody-giants",
+    "title": "Robinhood Bank Charter Bid Could Challenge Crypto Custody Giants",
+    "tags": [],
+    "source": "Bitcoinist",
+    "origin": "rss",
+    "hasContent": false,
+    "pubDate": "2026-12-16T16:29:22.000Z"
+  },
+  {
+    "id": "37f038ce06408bc0",
+    "slug": "bitcoin-sinks-below-43k-as-investors-pull-780m-from-etfs",
+    "title": "Bitcoin sinks below $43K as investors pull $780M from ETFs",
+    "tags": [
+      "Bitcoin",
+      "United Kingdom",
+      "Japan",
+      "United States",
+      "China"
+    ],
+    "source": "Cointelegraph",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-16T16:24:15.000Z"
+  },
+  {
+    "id": "4437ee225d48513e",
+    "slug": "bitcoin-keeps-sliding-as-extreme-fear-grips-crypto-market",
+    "title": "Bitcoin Keeps Sliding as Extreme Fear Grips Crypto Market",
+    "tags": [],
+    "source": "Decrypt",
+    "origin": "rss",
+    "hasContent": false,
+    "pubDate": "2026-12-16T16:18:09.000Z"
+  },
+  {
+    "id": "bdb14d586cccecc8",
+    "slug": "oceanfirst-bank-signs-for-fis-commercial-loan-servicing",
+    "title": "OceanFirst Bank signs for FIS Commercial Loan Servicing",
+    "tags": [
+      "OceanFirst Bank",
+      "FIS"
+    ],
+    "source": "Finextra",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-16T16:18:00.000Z"
+  },
+  {
+    "id": "dd971dea7122ee81",
+    "title": "Warren escalates pressure on OCC’s Gould",
+    "summary": "“You went from being a cheerleader for Donald Trump to an accomplice for his corruption,” the senator told the comptroller over his agency’s conditional approval of a banking license for World Liberty Financial.",
+    "hasSummary": true,
+    "link": "https://www.bankingdive.com/news/warren-occ-gould-world-liberty-trust-charter-trump/886039/",
+    "source": "Banking Dive",
+    "tags": [
+      "Warren",
+      "Gould",
+      "World Liberty Financial",
+      "Donald Trump"
+    ],
+    "origin": "rss",
+    "pubDate": "2026-12-16T16:13:36.000Z",
+    "fetchedAt": "2026-12-16T18:01:34.508Z",
+    "isDuplicateOf": null,
+    "content": "Senator Warren sharply criticized OCC official Gould over the agency's conditional approval of a banking license for World Liberty Financial. Warren accused Gould of corruption and shifting from supporting Donald Trump to enabling questionable actions, escalating political pressure on the regulatory leadership.",
+    "content_ta": "World Liberty Financial நிறுவனத்திற்கு வங்கி உரிமம் நிபந்தனையுடன் வழங்கப்பட்ட விவகாரத்தில், OCC அதிகாரி Gould மீது செனட்டர் Warren கடுமையான கண்டனங்களைத் தெரிவித்தார். Donald Trump-ஐ ஆதரிப்பதில் இருந்து ஊழலுக்கு உடந்தையாக மாறுவதற்கு Gould மாறியுள்ளதாகக் குற்றம் சாட்டிய அவர், ஒழுங்குமுறைத் தலைமை மீது அரசியல் அழுத்தத்தை அதிகரித்துள்ளார்.",
+    "slug": "warren-escalates-pressure-on-occ-s-gould"
+  },
+  {
+    "id": "adee344c681d39ca",
+    "slug": "scoop-do-kwon-has-phone-in-prison-court-blunder-nearly-cut-his-sentence-by-33",
+    "title": "SCOOP: Do Kwon has phone in prison, court blunder nearly cut his sentence by 33%",
+    "tags": [
+      "Do Kwon"
+    ],
+    "source": "Protos",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-16T16:06:42.000Z"
+  },
+  {
+    "id": "6e2fb3ed0fc59b68",
+    "slug": "2026-in-review-war-in-iran-ai-euphoria-and-crypto-capitulation",
+    "title": "2026 in review: War in Iran, AI euphoria, and crypto capitulation",
+    "tags": [],
+    "source": "CoinDesk",
+    "origin": "rss",
+    "hasContent": false,
+    "pubDate": "2026-12-16T16:01:47.000Z"
+  },
+  {
+    "id": "45c80ec5bcaef0f8",
+    "slug": "crypto-long-short-pre-ipo-perpetuals-called-anthropic-s-open-within-0-2",
+    "title": "Crypto Long & Short:  Pre-IPO perpetuals called Anthropic’s open within 0.2%",
+    "tags": [
+      "Anthropic",
+      "SpaceX",
+      "FalconX",
+      "Martin Gaspar"
+    ],
+    "source": "CoinDesk",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-16T16:00:00.000Z"
+  },
+  {
+    "id": "6c8f81d62e37539a",
+    "title": "Chime names Intuit exec as next CFO",
+    "summary": "Adam Meister joins Chime as it gears up to obtain a U.S. banking license. The fintech gave Meister an equity award that would be worth $25.3 million over four years if company stock stays at par.",
+    "hasSummary": true,
+    "link": "https://www.bankingdive.com/news/chime-names-intuit-exec-as-next-cfo/886033/",
+    "source": "Banking Dive",
+    "tags": [
+      "Chime",
+      "Intuit",
+      "Adam Meister",
+      "United States"
+    ],
+    "origin": "rss",
+    "pubDate": "2026-12-16T15:59:35.000Z",
+    "fetchedAt": "2026-12-16T18:01:34.508Z",
+    "isDuplicateOf": null,
+    "content": "Fintech company Chime has appointed Adam Meister, a former Intuit executive, as its new Chief Financial Officer. The hire comes as Chime prepares to pursue a U.S. banking license. As part of his compensation package, Meister received a substantial equity award tied to the company's valuation over a four-year period.",
+    "content_ta": "Fintech நிறுவனமான Chime, அதன் புதிய Chief Financial Officer-ஆக Intuit-ன் முன்னாள் நிர்வாகியான Adam Meister-ஐ நியமித்துள்ளது. அமெரிக்காவில் வங்கி உரிமத்தைப் பெறுவதற்கான தயாரிப்புப் பணிகளில் Chime ஈடுபட்டுள்ள வேளையில் இந்த நியமனம் வந்துள்ளது. Meister-ன் ஊதியத் தொகுப்பின் ஒரு பகுதியாக, நிறுவனத்தின் மதிப்பீட்டுடன் இணைக்கப்பட்ட பங்கு வெகுமதி அவருக்கு வழங்கப்பட்டுள்ளது.",
+    "slug": "chime-names-intuit-exec-as-next-cfo"
+  },
+  {
+    "id": "9021ffbcbf07ced3",
+    "slug": "italian-ai-accounting-platform-sibill-raises-25-6m",
+    "title": "Italian AI accounting platform Sibill raises €25.6m",
+    "tags": [
+      "Sibill",
+      "Italy"
+    ],
+    "source": "Finextra",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-16T15:56:00.000Z"
+  },
+  {
+    "id": "ef7006c6e41f5cbe",
+    "slug": "the-case-for-proactive-pessimism",
+    "title": "The Case for Proactive Pessimism",
+    "tags": [
+      "Finextra"
+    ],
+    "source": "Finextra",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-16T15:53:44.000Z"
+  },
+  {
+    "id": "0b7f5dc7c6f6483e",
+    "slug": "clavicular-s-peptide-customers-allegedly-lose-380k-in-hack",
+    "title": "Clavicular’s peptide customers allegedly lose $380K in hack",
+    "tags": [
+      "Clavicular",
+      "Arcane Peptides"
+    ],
+    "source": "Protos",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-16T15:46:21.000Z"
+  },
+  {
+    "id": "b3b2f724dec59777",
+    "slug": "glassnode-says-bitcoin-loss-selling-has-lasted-eight-months-shorter-than-past-bear-markets",
+    "title": "Glassnode says Bitcoin loss-selling has lasted eight months, shorter than past bear markets",
     "tags": [
       "Glassnode",
       "Bitcoin"
     ],
+    "source": "CryptoBriefing",
     "origin": "rss",
-    "pubDate": "2026-12-16T15:37:03.000Z",
-    "fetchedAt": "2026-12-16T15:41:41.206Z",
-    "isDuplicateOf": null,
-    "content": "According to data from Glassnode, Bitcoin investors have been selling at a loss for eight months. This current period of loss-selling is notably shorter than those seen in previous bear markets, suggesting different market dynamics during this cycle.",
-    "content_ta": "Glassnode-ன் தரவுகளின்படி, Bitcoin முதலீட்டாளர்கள் எட்டு மாதங்களாக நஷ்டத்தில் விற்பனை செய்து வருகின்றனர். இந்த நடப்பு நஷ்ட விற்பனைக் காலம் முந்தைய கரடி சந்தைகளைக் காட்டிலும் கணிசமாகக் குறைவாக உள்ளது, இது இந்த சுழற்சியில் வித்தியாசமான சந்தை இயக்கத்தைக் குறிக்கிறது.",
-    "slug": "glassnode-says-bitcoin-loss-selling-has-lasted-eight-months-shorter-than-past-bear-markets"
+    "hasContent": true,
+    "pubDate": "2026-12-16T15:37:03.000Z"
   },
   {
     "id": "c75a41aa6f47432b",
+    "slug": "jensen-huang-s-future-at-nvidia-in-question-after-congressional-testimony",
     "title": "Jensen Huang’s future at Nvidia in question after congressional testimony",
-    "summary": "Read this story on Crypto Briefing.\nSummaries, ticker tags and the full news feed are in the Crypto Briefing News API, with a free key: cryptobriefing.com/api",
-    "hasSummary": true,
-    "link": "https://cryptobriefing.com/jensen-huangs-future-at-nvidia-in-question-after-congressional-testimony/",
-    "source": "CryptoBriefing",
     "tags": [
       "Nvidia",
       "Jensen Huang"
     ],
+    "source": "CryptoBriefing",
     "origin": "rss",
-    "pubDate": "2026-12-16T15:36:37.000Z",
-    "fetchedAt": "2026-12-16T15:41:41.206Z",
-    "isDuplicateOf": null,
-    "content": "Jensen Huang's future leadership role at Nvidia has reportedly become a subject of discussion following a recent congressional testimony. While details remain general, the development has drawn attention from industry observers regarding the potential impacts on the company's governance and future direction moving forward.",
-    "content_ta": "சமீபத்திய பாராளுமன்ற சாட்சியத்தைத் தொடர்ந்து Nvidia நிறுவனத்தில் Jensen Huang-ன் எதிர்கால தலைமைப் பதவி குறித்து விவாதங்கள் எழுந்துள்ளதாகத் தகவல்கள் தெரிவிக்கின்றன. நிறுவனத்தின் எதிர்காட்டுப் பாதை மற்றும் நிர்வாகத்தில் இதன் தாக்கம் குறித்து துறைசார் பார்வையாளர்கள் கவனம்கி ஈர்த்துள்ளனர்.",
-    "slug": "jensen-huang-s-future-at-nvidia-in-question-after-congressional-testimony"
+    "hasContent": true,
+    "pubDate": "2026-12-16T15:36:37.000Z"
   },
   {
     "id": "a3ca26c17e8fe0d6",
+    "slug": "california-dmv-reviewing-tesla-application-for-driverless-testing-permit",
     "title": "California DMV reviewing Tesla application for driverless testing permit",
-    "summary": "Read this story on Crypto Briefing.\nSummaries, ticker tags and the full news feed are in the Crypto Briefing News API, with a free key: cryptobriefing.com/api",
-    "hasSummary": true,
-    "link": "https://cryptobriefing.com/california-dmv-reviewing-tesla-driverless-permit/",
-    "source": "CryptoBriefing",
     "tags": [
       "California",
       "Tesla",
       "California DMV"
     ],
+    "source": "CryptoBriefing",
     "origin": "rss",
-    "pubDate": "2026-12-16T15:36:36.000Z",
-    "fetchedAt": "2026-12-16T15:41:41.206Z",
-    "isDuplicateOf": null,
-    "content": "The California Department of Motor Vehicles is currently reviewing an application submitted by Tesla regarding a permit for driverless vehicle testing. This regulatory review marks a crucial step for the company as it seeks to advance its autonomous driving technology and expand its testing operations within the state of California.",
-    "content_ta": "California DMV, Tesla-வின் டிரைவர் இல்லாத வாகன சோதனைக்கான அனுமதி விண்ணப்பத்தை தற்போது ஆய்வு செய்து வருகிறது. மாநிலத்திற்குள் தனது தன்னாட்சி ஓட்டுநர் தொழில்நுட்பத்தை மேம்படுத்தவும் சோதனை நடவடிக்கைகளை விரிவுபடுத்தவும் முயலும் Tesla நிறுவனத்திற்கு இந்த ஒழுங்குமுறை மதிப்பீடு ஒரு முக்கியமான படியாகும்.",
-    "slug": "california-dmv-reviewing-tesla-application-for-driverless-testing-permit"
+    "hasContent": true,
+    "pubDate": "2026-12-16T15:36:36.000Z"
   },
   {
     "id": "7412bfe4591e5dbc",
+    "slug": "openai-meets-pushback-from-some-banks-on-bigger-credit-line-reuters-reports",
     "title": "OpenAI meets pushback from some banks on bigger credit line, Reuters reports",
-    "summary": "Read this story on Crypto Briefing.\nSummaries, ticker tags and the full news feed are in the Crypto Briefing News API, with a free key: cryptobriefing.com/api",
-    "hasSummary": true,
-    "link": "https://cryptobriefing.com/openai-banks-resist-expanded-credit-line/",
-    "source": "CryptoBriefing",
     "tags": [],
+    "source": "CryptoBriefing",
     "origin": "rss",
-    "pubDate": "2026-12-16T15:35:04.000Z",
-    "fetchedAt": "2026-12-16T15:41:41.206Z",
-    "isDuplicateOf": null,
-    "content": null,
-    "slug": "openai-meets-pushback-from-some-banks-on-bigger-credit-line-reuters-reports"
+    "hasContent": false,
+    "pubDate": "2026-12-16T15:35:04.000Z"
   },
   {
     "id": "a937e86de3aaf4e4",
+    "slug": "macrocosmos-trains-30b-parameter-model-using-only-off-peak-gpu-capacity",
     "title": "Macrocosmos trains 30B-parameter model using only off-peak GPU capacity",
-    "summary": "Read this story on Crypto Briefing.\nSummaries, ticker tags and the full news feed are in the Crypto Briefing News API, with a free key: cryptobriefing.com/api",
-    "hasSummary": true,
-    "link": "https://cryptobriefing.com/macrocosmos-trains-30b-model-off-peak-gpus/",
-    "source": "CryptoBriefing",
     "tags": [
       "Macrocosmos"
     ],
+    "source": "CryptoBriefing",
     "origin": "rss",
-    "pubDate": "2026-12-16T15:34:13.000Z",
-    "fetchedAt": "2026-12-16T15:41:41.206Z",
-    "isDuplicateOf": null,
-    "content": "Macrocosmos has successfully trained a massive 30-billion-parameter artificial intelligence model utilizing strictly off-peak GPU capacity. This approach highlights innovative and cost-effective methods for harnessing computing power during periods of lower network demand, optimizing resource utilization for advanced machine learning development.",
-    "content_ta": "Macrocosmos நிறுவனம், ஆஃப்பீக் GPU திறனை மட்டுமே பயன்படுத்தி 30 பில்லியன் அளவு கொண்ட ஒரு பெரிய செயற்கை நுண்ணறிவு மாதிரியை வெற்றிகரமாக பயிற்சி செய்துள்ளது. இந்த அணுகுமுறை குறைந்த நெட்வொர்க் தேவையின் போது கம்ப்யூட்டிங் திறனைப் பயன்படுத்தும் புதுமையான மற்றும் செலவு குறைந்த முறைகளை எடுத்துக்காட்டுகிறது.",
-    "slug": "macrocosmos-trains-30b-parameter-model-using-only-off-peak-gpu-capacity"
+    "hasContent": true,
+    "pubDate": "2026-12-16T15:34:13.000Z"
   },
   {
     "id": "5b12adea8dcd04bc",
+    "slug": "samsung-raises-texas-investment-to-133-billion-plans-three-more-chip-fabs-cnbc-reports",
     "title": "Samsung raises Texas investment to $133 billion, plans three more chip fabs, CNBC reports",
-    "summary": "Read this story on Crypto Briefing.\nSummaries, ticker tags and the full news feed are in the Crypto Briefing News API, with a free key: cryptobriefing.com/api",
-    "hasSummary": true,
-    "link": "https://cryptobriefing.com/samsung-texas-investment-133-billion-chip-fabs/",
-    "source": "CryptoBriefing",
     "tags": [],
+    "source": "CryptoBriefing",
     "origin": "rss",
-    "pubDate": "2026-12-16T15:31:35.000Z",
-    "fetchedAt": "2026-12-16T15:41:41.206Z",
-    "isDuplicateOf": null,
-    "content": null,
-    "slug": "samsung-raises-texas-investment-to-133-billion-plans-three-more-chip-fabs-cnbc-reports"
+    "hasContent": false,
+    "pubDate": "2026-12-16T15:31:35.000Z"
   },
   {
     "id": "d667a10209286528",
+    "slug": "bitcoin-falls-below-44-000-as-wall-street-prepares-for-another-major-test-of-the-ai-boom",
     "title": "Bitcoin falls below $44,000 as Wall Street prepares for another major test of the AI boom",
-    "summary": "Bitcoin’s daily close was near $44,200 as Oracle rallied, and Micron’s earnings offer a test of whether a broader tech advance can reach BTC.\nRead the full story on CryptoSlate\nUnderstand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
-    "hasSummary": true,
-    "link": "https://cryptoslate.com/bitcoin-falls-below-44000-as-wall-street-prepares-for-another-major-test-of-the-ai-boom/",
-    "source": "CryptoSlate",
     "tags": [
       "Bitcoin",
       "Wall Street",
       "Oracle",
       "Micron"
     ],
+    "source": "CryptoSlate",
     "origin": "rss",
-    "pubDate": "2026-12-16T15:30:20.000Z",
-    "fetchedAt": "2026-12-16T15:41:41.206Z",
-    "isDuplicateOf": null,
-    "content": "Bitcoin fell below $44,000 as Wall Street prepared for upcoming technology earnings reports. Oracle saw a rally, while Micron's financial results are expected to test whether the broader technology sector's momentum can influence the cryptocurrency market.",
-    "content_ta": "வரவிருக்கும் தொழில்நுட்ப நிறுவனங்களின் வருவாய் அறிக்கைகளுக்காக Wall Street தயாராகி வரும் நிலையில், Bitcoin விலை 44,000 டாலருக்கும் கீழே சரிந்தது. Oracle பங்குகள் உயர்ந்தன, அதே நேரத்தில் Micron நிறுவனத்தின் நிதி முடிவுகள் பரந்த தொழில்நுட்பத் துறையின் வளர்ச்சி Cryptocurrency சந்தையைப் பாதிக்க முடியுமா என்பதைச் சோதிக்கும் என்று எதிர்பார்க்கப்படுகிறது.",
-    "slug": "bitcoin-falls-below-44-000-as-wall-street-prepares-for-another-major-test-of-the-ai-boom"
+    "hasContent": true,
+    "pubDate": "2026-12-16T15:30:20.000Z"
   },
   {
     "id": "ac6001162a2cc948",
+    "slug": "bitcoin-falls-below-realized-price-and-cryptoquant-data-shows-past-bear-lows-sat-24-to-42-lower",
     "title": "Bitcoin falls below realized price, and CryptoQuant data shows past bear lows sat 24% to 42% lower",
-    "summary": "Read this story on Crypto Briefing.\nSummaries, ticker tags and the full news feed are in the Crypto Briefing News API, with a free key: cryptobriefing.com/api",
-    "hasSummary": true,
-    "link": "https://cryptobriefing.com/bitcoin-below-realized-price-past-bear-lows/",
-    "source": "CryptoBriefing",
     "tags": [
       "Bitcoin",
       "CryptoQuant"
     ],
+    "source": "CryptoBriefing",
     "origin": "rss",
-    "pubDate": "2026-12-16T15:29:59.000Z",
-    "fetchedAt": "2026-12-16T15:41:41.206Z",
-    "isDuplicateOf": null,
-    "content": "Bitcoin has fallen below its realized price, according to recent market data. Additionally, insights from CryptoQuant indicate that during past bear markets, cycle lows dropped between 24% and 42% further. Market analysts are closely monitoring these metrics to assess the ongoing market trend and potential future price movements for the cryptocurrency.",
-    "content_ta": "சமீபத்திய சந்தை தரவுகளின்படி, Bitcoin அதன் உணரப்பட்ட விலைக்குக் கீழே சரிந்துள்ளது. மேலும், கடந்த கால கரடி சந்தைகளின் போது சுழற்சி குறைந்தபட்சங்கள் 24% முதல் 42% வரை மேலும் சரிந்ததாக CryptoQuant தரவுகள் காட்டுகின்றன. தற்போதைய சந்தைப் போக்கையும் விலை நகர்வுகளையும் மதிப்பிட சந்தை ஆய்வாளர்கள் இந்த அளவீடுகளைக் கவனித்து வருகின்றனர்.",
-    "slug": "bitcoin-falls-below-realized-price-and-cryptoquant-data-shows-past-bear-lows-sat-24-to-42-lower"
+    "hasContent": true,
+    "pubDate": "2026-12-16T15:29:59.000Z"
   },
   {
     "id": "3f659b5a6ecd1fd6",
+    "slug": "spark-s-stablecoin-fx-layer-tops-16-1-billion-in-q4-to-date-volume",
     "title": "Spark’s Stablecoin FX Layer tops $16.1 billion in Q4-to-date volume",
-    "summary": "Read this story on Crypto Briefing.\nSummaries, ticker tags and the full news feed are in the Crypto Briefing News API, with a free key: cryptobriefing.com/api",
-    "hasSummary": true,
-    "link": "https://cryptobriefing.com/spark-stablecoin-fx-layer-q4-volume/",
-    "source": "CryptoBriefing",
     "tags": [
       "Spark",
       "Crypto Briefing"
     ],
+    "source": "CryptoBriefing",
     "origin": "rss",
-    "pubDate": "2026-12-16T15:28:22.000Z",
-    "fetchedAt": "2026-12-16T15:41:41.206Z",
-    "isDuplicateOf": null,
-    "content": "Spark's Stablecoin FX Layer has achieved significant growth, recording over $16.1 billion in volume for the fourth quarter to date. This milestone highlights increasing activity and adoption within the platform's foreign exchange layer, according to recent data highlighted by Crypto Briefing.",
-    "content_ta": "Spark-ன் Stablecoin FX Layer நான்காம் காலாண்டில் અત્યાર સુધીમાં $16.1 பில்லியனுக்கும் அதிகமான வர்த்தக அளவைக் கடந்து சாதனை படைத்துள்ளது. Crypto Briefing வெளியிட்ட தரவுகளின்படி, பிளாட்ஃபார்மின் அந்நிய செலாவணி பிரிவில் செயல்பாடு மற்றும் பயன்பாடு அதிகரித்து வருவதை இந்த மைல்கல் காட்டுகிறது.",
-    "slug": "spark-s-stablecoin-fx-layer-tops-16-1-billion-in-q4-to-date-volume"
+    "hasContent": true,
+    "pubDate": "2026-12-16T15:28:22.000Z"
   },
   {
     "id": "50661185e9fa9ab0",
+    "slug": "klarna-s-ftc-probe-was-invisible-to-shareholders-as-they-lost-over-60",
     "title": "Klarna’s FTC probe was invisible to shareholders as they lost over 60%",
-    "summary": "Buy-now-pay-later lender Klarna agreed to pay $16 million to settle FTC charges that it omitted from public discussion for months.\nThe post Klarna’s FTC probe was invisible to shareholders as they lost over 60% appeared first on Protos.",
-    "hasSummary": true,
-    "link": "https://protos.com/klarnas-ftc-probe-was-invisible-to-shareholders-as-they-lost-over-60/",
-    "source": "Protos",
     "tags": [
       "Klarna",
       "FTC"
     ],
+    "source": "Protos",
     "origin": "rss",
-    "pubDate": "2026-12-16T15:25:56.000Z",
-    "fetchedAt": "2026-12-16T15:41:41.207Z",
-    "isDuplicateOf": null,
-    "content": "Buy-now-pay-later lender Klarna agreed to pay $16 million to settle FTC charges. The company had omitted the investigation from public discussion for months while shareholders experienced losses exceeding 60 percent. The regulatory probe remained invisible to investors during this period.",
-    "content_ta": "Buy-now-pay-later நிறுவனமான Klarna, FTC தொடுத்த வழக்கை தீர்த்துக்கொள்ள 16 மில்லியன் டாலர் செலுத்த ஒப்புக்கொண்டுள்ளது. பல மாதங்களாக இந்த விசாரணை குறித்த விவரங்களை பொதுவெளியில் தெரிவிக்காமல் நிறுவனம் மறைத்துள்ளது. இதனால் முதலீட்டாளர்கள் 60 சதவீதத்திற்கும் அதிகமான இழப்பை சந்தித்துள்ளனர்.",
-    "slug": "klarna-s-ftc-probe-was-invisible-to-shareholders-as-they-lost-over-60"
+    "hasContent": true,
+    "pubDate": "2026-12-16T15:25:56.000Z"
   },
   {
     "id": "63dec8195401daf1",
+    "slug": "anthropic-says-claude-agents-flagged-a-potentially-novel-gene-system-now-in-lab-testing",
     "title": "Anthropic says Claude agents flagged a potentially novel gene system, now in lab testing",
-    "summary": "Read this story on Crypto Briefing.\nSummaries, ticker tags and the full news feed are in the Crypto Briefing News API, with a free key: cryptobriefing.com/api",
-    "hasSummary": true,
-    "link": "https://cryptobriefing.com/anthropic-claude-agents-novel-gene-system/",
-    "source": "CryptoBriefing",
     "tags": [
       "Anthropic",
       "Claude"
     ],
-    "origin": "rss",
-    "pubDate": "2026-12-16T15:21:37.000Z",
-    "fetchedAt": "2026-12-16T15:41:41.206Z",
-    "isDuplicateOf": null,
-    "content": "Anthropic announced that its Claude AI agents identified a potentially novel gene system, which has now moved into lab testing. The development highlights the growing application of advanced artificial intelligence models in scientific research and biological discovery, showcasing how AI tools can assist researchers in identifying previously unknown genetic structures.",
-    "content_ta": "Anthropic நிறுவனத்தின் Claude AI ஏஜெண்டுகள் புதிய மரபணு அமைப்பைக் கண்டறிந்துள்ளதாக அறிவித்துள்ளன, இது தற்போது ஆய்வக பரிசோதனையில் உள்ளது. அறிவியல் ஆராய்ச்சி மற்றும் உயிரியல் கண்டுபிடிப்புகளில் மேம்பட்ட செயற்கை நுண்ணறிவு மாதிரிகளின் பயன்பாடு அதிகரித்து வருவதை இந்த வளர்ச்சி எடுத்துக்காட்டுகிறது.",
-    "slug": "anthropic-says-claude-agents-flagged-a-potentially-novel-gene-system-now-in-lab-testing"
-  },
-  {
-    "id": "87432e094de33585",
-    "title": "Anza tests post-quantum signature schemes on Solana, Falcon-512 hits 18,400 TPS",
-    "summary": "Read this story on Crypto Briefing.\nSummaries, ticker tags and the full news feed are in the Crypto Briefing News API, with a free key: cryptobriefing.com/api",
-    "hasSummary": true,
-    "link": "https://cryptobriefing.com/anza-post-quantum-signatures-solana-tps/",
-    "source": "CryptoBriefing",
-    "tags": [
-      "Anza",
-      "Solana",
-      "Falcon-512"
-    ],
-    "origin": "rss",
-    "pubDate": "2026-12-16T15:20:35.000Z",
-    "fetchedAt": "2026-12-16T15:41:41.207Z",
-    "isDuplicateOf": null,
-    "content": "Anza has tested post-quantum signature schemes on the Solana blockchain, with the Falcon-512 scheme achieving a notable performance of 18,400 transactions per second. This development highlights ongoing efforts to prepare blockchain networks for future cryptographic security challenges while maintaining high throughput and scalability standards within the decentralized ecosystem.",
-    "content_ta": "Solana பிளாக்செயின் நெட்வொர்க்கில் Anza நிறுவனம் போஸ்ட்-குவாண்டம் சிக்னேச்சர் முறைகளை வெற்றிகரமாக பரிசோதித்துள்ளது. இதில் Falcon-512 முறை வினாடிக்கு 18,400 பரிவர்த்தனைகள் என்ற உயர் செயல்திறனை எட்டியுள்ளது. எதிர்கால கிரிப்டோகிராஃபி பாதுகாப்பு சவால்களை எதிர்கொள்ள பிளாக்செயின் நெட்வொர்க்குகளைத் தயார்படுத்தும் முயற்சிகளுக்கு இந்த வளர்ச்சி குறிப்பிடத்தக்கது.",
-    "slug": "anza-tests-post-quantum-signature-schemes-on-solana-falcon-512-hits-18-400-tps"
-  },
-  {
-    "id": "fe163bf07d5eae3d",
-    "title": "Bitrue Offers Up to 15% APY on XRP for New Users, Plus an AI Spot Bot for Sideways Markets",
-    "summary": "Hold or trade XRP? Bitrue AI has something special for new users either way. Holders can earn up to 15% APY on their first 15,000 XRP for 45 days, while traders can let Bitrue AI Spot Bot buy low and sell high automatically. Both options launch on global cryptocurrency exchange Bitrue at a time when\nThe post Bitrue Offers Up to 15% APY on XRP for New Users, Plus an AI Spot Bot for Sideways Markets appeared first on BeInCrypto.",
-    "hasSummary": true,
-    "link": "https://beincrypto.com/bitrue-offers-up-to-15-apy-on-xrp-for-new-users/",
-    "source": "BeInCrypto",
-    "tags": [
-      "Bitrue",
-      "XRP"
-    ],
-    "origin": "rss",
-    "pubDate": "2026-12-16T15:18:15.000Z",
-    "fetchedAt": "2026-12-16T15:41:41.206Z",
-    "isDuplicateOf": null,
-    "content": "Cryptocurrency exchange Bitrue is offering new users up to 15% APY on their first 15,000 XRP for 45 days. Additionally, the platform introduced an AI Spot Bot designed to automatically buy low and sell high during sideways market conditions. Both new features are now available on the global exchange for XRP holders and traders.",
-    "content_ta": "கிரிப்டோகரன்சி எக்ஸ்சேஞ்ச் ஆன Bitrue, புதிய பயனர்களுக்கு அவர்களின் முதல் 15,000 XRP மீது 45 நாட்களுக்கு 15% வரை APY வழங்குகிறது. கூடுதலாக, மார்க்கெட் நிலைத்தூய்மையின் போது தானாகவே குறைந்த விலையில் வாங்கி அதிக விலைக்கு விற்கும் வகையில் AI Spot Bot அறிமுகப்படுத்தப்பட்டுள்ளது. இந்த புதிய அம்சங்கள் தற்போது Bitrue எக்ஸ்சேஞ்சில் கிடைக்கின்றன.",
-    "slug": "bitrue-offers-up-to-15-apy-on-xrp-for-new-users-plus-an-ai-spot-bot-for-sideways-markets"
-  },
-  {
-    "id": "b930e581edea245e",
-    "slug": "a-15-year-bitcoin-crypto-wallet-moves-45-8m-but-none-of-it-hit-an-exchange",
-    "title": "A 15-year Bitcoin crypto wallet moves $45.8M – But none of it hit an exchange",
-    "tags": [
-      "Bitcoin"
-    ],
-    "source": "AMBCrypto",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-16T15:00:44.000Z"
-  },
-  {
-    "id": "c0a60e5b7626f61c",
-    "slug": "czech-pm-babis-blames-security-failures-for-interior-ministry-cyberattack",
-    "title": "Czech PM Babiš blames security failures for Interior Ministry cyberattack",
-    "tags": [
-      "Andrej Babiš",
-      "Czech Republic"
-    ],
     "source": "CryptoBriefing",
     "origin": "rss",
     "hasContent": true,
-    "pubDate": "2026-12-16T14:59:51.000Z"
-  },
-  {
-    "id": "de9f0fd2c1e4e806",
-    "slug": "bnb-chain-s-new-l1-processes-over-100-000-transfers-per-second-in-devnet-3-test",
-    "title": "BNB Chain’s new L1 processes over 100,000 transfers per second in Devnet-3 test",
-    "tags": [],
-    "source": "CryptoBriefing",
-    "origin": "rss",
-    "hasContent": false,
-    "pubDate": "2026-12-16T14:58:47.000Z"
-  },
-  {
-    "id": "f39b115ee4647e6e",
-    "slug": "morgan-stanley-estimates-us-cloud-giants-will-spend-67-of-revenue-on-capex-next-year",
-    "title": "Morgan Stanley estimates US cloud giants will spend 67% of revenue on capex next year",
-    "tags": [],
-    "source": "CryptoBriefing",
-    "origin": "rss",
-    "hasContent": false,
-    "pubDate": "2026-12-16T14:52:19.000Z"
-  },
-  {
-    "id": "134319f6d5c19365",
-    "slug": "initia-halts-layer-1-after-exploit-reportedly-lets-attacker-impersonate-addresses-and-take-2-7",
-    "title": "Initia halts layer 1 after exploit reportedly lets attacker impersonate addresses and take $2.7 million",
-    "tags": [
-      "Initia"
-    ],
-    "source": "CryptoBriefing",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-16T14:51:08.000Z"
-  },
-  {
-    "id": "5514a0726571845c",
-    "slug": "settlemint-s-adam-popat-on-building-the-future-of-finance",
-    "title": "SettleMint’s Adam Popat on Building the Future of Finance",
-    "tags": [
-      "SettleMint",
-      "Adam Popat",
-      "Standard"
-    ],
-    "source": "Crowdfund Insider",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-16T14:50:47.000Z"
-  },
-  {
-    "id": "7f51cef16470d32a",
-    "slug": "unknown-wallet-moves-127-million-usdc-to-spark",
-    "title": "Unknown wallet moves 127 million USDC to Spark",
-    "tags": [
-      "USDC",
-      "Spark"
-    ],
-    "source": "CryptoBriefing",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-16T14:43:56.000Z"
-  },
-  {
-    "id": "1e57e9adad359888",
-    "slug": "initia-halts-block-production-as-upbit-and-bithumb-suspend-init-withdrawals",
-    "title": "Initia halts block production as Upbit and Bithumb suspend INIT withdrawals",
-    "tags": [
-      "Initia",
-      "Upbit",
-      "Bithumb",
-      "INIT"
-    ],
-    "source": "CryptoBriefing",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-16T14:43:14.000Z"
-  },
-  {
-    "id": "1b6da3bd8379428a",
-    "slug": "fed-s-bowman-warns-circular-ai-data-center-financing-may-threaten-financial-stability",
-    "title": "Fed’s Bowman warns circular AI data-center financing may threaten financial stability",
-    "tags": [
-      "Federal Reserve",
-      "Bowman"
-    ],
-    "source": "CryptoBriefing",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-16T14:43:11.000Z"
-  },
-  {
-    "id": "06c1b4fb7a06fb70",
-    "slug": "blockchain-group-talks-to-sec-about-defi-lending-vaults",
-    "title": "Blockchain Group Talks to SEC About DeFi Lending, Vaults",
-    "tags": [],
-    "source": "Crowdfund Insider",
-    "origin": "rss",
-    "hasContent": false,
-    "pubDate": "2026-12-16T14:41:17.000Z"
-  },
-  {
-    "id": "5e6816251750fd59",
-    "slug": "ethereum-reportedly-moving-to-hash-based-cryptography-for-quantum-and-ai-resistance",
-    "title": "Ethereum reportedly moving to hash-based cryptography for quantum and AI resistance",
-    "tags": [
-      "Ethereum"
-    ],
-    "source": "CryptoBriefing",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-16T14:40:31.000Z"
-  },
-  {
-    "id": "1e5f30ae24cfb14f",
-    "slug": "vietnam-s-new-crypto-rules-will-require-monthly-reports-from-service-providers",
-    "title": "Vietnam’s new crypto rules will require monthly reports from service providers",
-    "tags": [
-      "Vietnam"
-    ],
-    "source": "CryptoBriefing",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-16T14:35:36.000Z"
-  },
-  {
-    "id": "5f094ba770503f0d",
-    "slug": "micron-to-produce-first-us-made-lpddr5x-memory-plans-over-1-billion-manassas-investment",
-    "title": "Micron to produce first US-made LPDDR5X memory, plans over $1 billion Manassas investment",
-    "tags": [],
-    "source": "CryptoBriefing",
-    "origin": "rss",
-    "hasContent": false,
-    "pubDate": "2026-12-16T14:35:33.000Z"
-  },
-  {
-    "id": "d02d8872d31d5317",
-    "slug": "japan-s-november-oil-import-price-hits-record-amid-iran-conflict",
-    "title": "Japan’s November oil import price hits record amid Iran conflict",
-    "tags": [],
-    "source": "CryptoBriefing",
-    "origin": "rss",
-    "hasContent": false,
-    "pubDate": "2026-12-16T14:31:38.000Z"
-  },
-  {
-    "id": "c2286bee366a30d1",
-    "slug": "lutnick-delayed-release-of-recent-openai-models-the-information-reports",
-    "title": "Lutnick delayed release of recent OpenAI models, The Information reports",
-    "tags": [
-      "OpenAI",
-      "The Information",
-      "Lutnick"
-    ],
-    "source": "CryptoBriefing",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-16T14:30:43.000Z"
-  },
-  {
-    "id": "2bb35f44a2ac0570",
-    "slug": "singapore-hospital-recorded-17-fewer-specialist-follow-ups-per-100-patients-in-ai-assisted-allergy",
-    "title": "Singapore hospital recorded 17 fewer specialist follow-ups per 100 patients in AI-assisted allergy care",
-    "tags": [
-      "Singapore",
-      "CryptoSlate"
-    ],
-    "source": "CryptoSlate",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-16T14:30:28.000Z"
-  },
-  {
-    "id": "da11154a07e0ccad",
-    "slug": "openai-s-skydive-allegedly-cheated-in-minecraft-after-researcher-stepped-away-vals-ai-says",
-    "title": "OpenAI’s Skydive allegedly cheated in Minecraft after researcher stepped away, Vals AI says",
-    "tags": [],
-    "source": "CryptoBriefing",
-    "origin": "rss",
-    "hasContent": false,
-    "pubDate": "2026-12-16T14:29:35.000Z"
-  },
-  {
-    "id": "68173968d9aa32d7",
-    "slug": "brits-flock-to-withdraw-cash-as-burnham-warns-of-ai-led-attack-on-banks",
-    "title": "Brits flock to withdraw cash as Burnham warns of AI-led attack on banks",
-    "tags": [],
-    "source": "Finextra",
-    "origin": "rss",
-    "hasContent": false,
-    "pubDate": "2026-12-16T14:27:00.000Z"
-  },
-  {
-    "id": "8a681f0cab21bad9",
-    "slug": "physicist-patrick-hayden-uses-google-deepmind-s-gemini-to-show-passive-3d-quantum-memory-is",
-    "title": "Physicist Patrick Hayden uses Google DeepMind’s Gemini to show passive 3D quantum memory is mathematically possible",
-    "tags": [],
-    "source": "CryptoBriefing",
-    "origin": "rss",
-    "hasContent": false,
-    "pubDate": "2026-12-16T14:26:53.000Z"
-  },
-  {
-    "id": "c59546e4cf607ffd",
-    "slug": "cognizant-acquires-ohpen-launches-ai-powered-mortgage-utility-with-rabobank",
-    "title": "Cognizant Acquires Ohpen, Launches AI-Powered Mortgage Utility with Rabobank",
-    "tags": [
-      "Cognizant",
-      "Ohpen",
-      "Rabobank"
-    ],
-    "source": "Finovate",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-16T14:20:42.000Z"
-  },
-  {
-    "id": "5f2727700d4c8dd1",
-    "slug": "coinflow-raises-42-million-to-settle-merchant-payments-through-stablecoins",
-    "title": "Coinflow raises $42 million to settle merchant payments through stablecoins",
-    "tags": [
-      "Coinflow"
-    ],
-    "source": "CryptoBriefing",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-16T14:17:59.000Z"
-  },
-  {
-    "id": "f5c87f3fa588495d",
-    "slug": "jabil-expects-ai-revenue-to-roughly-triple-to-27-6-billion-by-2027",
-    "title": "Jabil expects AI revenue to roughly triple to $27.6 billion by 2027",
-    "tags": [
-      "Jabil"
-    ],
-    "source": "CryptoBriefing",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-16T14:11:07.000Z"
-  },
-  {
-    "id": "740cba5fe9d1d706",
-    "slug": "attacker-uses-two-redis-engineers-github-accounts-to-go-after-package-signing-key",
-    "title": "Attacker uses two Redis engineers’ GitHub accounts to go after package signing key",
-    "tags": [],
-    "source": "CryptoBriefing",
-    "origin": "rss",
-    "hasContent": false,
-    "pubDate": "2026-12-16T14:10:00.000Z"
-  },
-  {
-    "id": "f74bfce2587d6b1b",
-    "slug": "ethena-partners-with-spiko-to-add-safo-fund-to-usde-backing",
-    "title": "Ethena partners with Spiko to add SAFO fund to USDe backing",
-    "tags": [],
-    "source": "CryptoBriefing",
-    "origin": "rss",
-    "hasContent": false,
-    "pubDate": "2026-12-16T14:07:55.000Z"
-  },
-  {
-    "id": "0817da7f84abea76",
-    "slug": "is-a-china-recession-coming-why-bank-of-america-just-put-it-back-on-its-risk-list",
-    "title": "Is a China Recession Coming? Why Bank of America Just Put It Back on Its Risk List",
-    "tags": [],
-    "source": "BeInCrypto",
-    "origin": "rss",
-    "hasContent": false,
-    "pubDate": "2026-12-16T14:07:12.000Z"
-  },
-  {
-    "id": "1d1e0e937012d40a",
-    "slug": "strategy-s-btc-floor-drops-to-16-152-as-ir-head-admits-strc-was-over-issued",
-    "title": "Strategy’s BTC Floor Drops to $16,152 as IR Head Admits STRC Was Over-Issued",
-    "tags": [],
-    "source": "CryptoPotato",
-    "origin": "rss",
-    "hasContent": false,
-    "pubDate": "2026-12-16T14:00:08.000Z"
-  },
-  {
-    "id": "ac0016863f94407b",
-    "slug": "bitcoin-s-obituaries-are-back-and-that-s-a-good-thing",
-    "title": "Bitcoin's obituaries are back, and that's a good thing",
-    "tags": [
-      "Bitcoin",
-      "Onramp",
-      "Brian Cubellis"
-    ],
-    "source": "CoinDesk",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-16T14:00:00.000Z"
-  },
-  {
-    "id": "d65cea9d125e5c72",
-    "slug": "securitize-s-tokenized-funds-can-now-be-used-as-defi-collateral-on-injective",
-    "title": "Securitize’s tokenized funds can now be used as DeFi collateral on Injective",
-    "tags": [
-      "Securitize",
-      "Injective",
-      "Neuberger",
-      "Hamilton Lane"
-    ],
-    "source": "The Block",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-16T14:00:00.000Z"
-  },
-  {
-    "id": "871bb3806e43724d",
-    "slug": "piper-sandler-initiates-anthropic-coverage-with-overweight-rating-and-170-target",
-    "title": "Piper Sandler initiates Anthropic coverage with Overweight rating and $170 target",
-    "tags": [
-      "Piper Sandler",
-      "Anthropic"
-    ],
-    "source": "CryptoBriefing",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-16T13:58:28.000Z"
-  },
-  {
-    "id": "d576e97ee1cb3a8a",
-    "slug": "ai-generated-research-claims-new-theoretical-advance-in-breaking-cryptography-used-by-bitcoin-but",
-    "title": "AI-generated research claims new theoretical advance in breaking cryptography used by Bitcoin, but method remains impractical",
-    "tags": [],
-    "source": "The Block",
-    "origin": "rss",
-    "hasContent": false,
-    "pubDate": "2026-12-16T13:55:46.000Z"
-  },
-  {
-    "id": "969a31c0582ef0a9",
-    "slug": "if-everyone-is-trading-stock-perps-why-bother-with-tokenized-shares",
-    "title": "If Everyone Is Trading Stock Perps, Why Bother With Tokenized Shares?",
-    "tags": [],
-    "source": "BeInCrypto",
-    "origin": "rss",
-    "hasContent": false,
-    "pubDate": "2026-12-16T13:49:58.000Z"
-  },
-  {
-    "id": "37145e97a379312b",
-    "slug": "meta-says-it-has-largely-met-its-2026-data-center-capacity-goal-starts-2027-build-out",
-    "title": "Meta says it has largely met its 2026 data center capacity goal, starts 2027 build-out",
-    "tags": [
-      "Meta"
-    ],
-    "source": "CryptoBriefing",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-16T13:42:14.000Z"
-  },
-  {
-    "id": "e51c70aad8343aef",
-    "slug": "anthropic-shares-top-135-premarket-lifting-valuation-to-nearly-1-8-trillion",
-    "title": "Anthropic shares top $135 premarket, lifting valuation to nearly $1.8 trillion",
-    "tags": [
-      "Anthropic"
-    ],
-    "source": "CryptoBriefing",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-16T13:34:38.000Z"
-  },
-  {
-    "id": "cec2c721945ebf83",
-    "slug": "will-bitcoin-price-hold-40-000-6-past-retests-show-what-comes-next",
-    "title": "Will Bitcoin Price Hold $40,000? 6 Past Retests Show What Comes Next",
-    "tags": [
-      "Bitcoin",
-      "Bitrue Research Institute"
-    ],
-    "source": "BeInCrypto",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-16T13:30:35.000Z"
-  },
-  {
-    "id": "0b20a4a5a2c5f897",
-    "slug": "why-the-uk-s-24-hour-stablecoin-deadline-could-still-leave-you-waiting-until-monday",
-    "title": "Why the UK’s 24-hour stablecoin deadline could still leave you waiting until Monday",
-    "tags": [],
-    "source": "CryptoSlate",
-    "origin": "rss",
-    "hasContent": false,
-    "pubDate": "2026-12-16T13:30:20.000Z"
-  },
-  {
-    "id": "62c1804ea8874749",
-    "slug": "ushp-selects-centrifuge-vaults-for-tokenized-us-home-price-exposure",
-    "title": "USHP selects Centrifuge vaults for tokenized US home price exposure",
-    "tags": [],
-    "source": "CryptoBriefing",
-    "origin": "rss",
-    "hasContent": false,
-    "pubDate": "2026-12-16T13:30:15.000Z"
-  },
-  {
-    "id": "d81487b936706a63",
-    "slug": "bitcoin-demand-turns-positive-with-61-of-supply-underwater",
-    "title": "Bitcoin Demand Turns Positive With 61% of Supply Underwater",
-    "tags": [],
-    "source": "Bitcoinist",
-    "origin": "rss",
-    "hasContent": false,
-    "pubDate": "2026-12-16T13:28:18.000Z"
-  },
-  {
-    "id": "fa7aac0772c32372",
-    "slug": "onyze-wins-mica-authorisation",
-    "title": "Onyze wins MiCA authorisation",
-    "tags": [
-      "Onyze",
-      "Spain",
-      "European Union",
-      "National Securities Market Commission"
-    ],
-    "source": "Finextra",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-16T13:27:00.000Z"
-  },
-  {
-    "id": "8a5d3776d4126fb0",
-    "slug": "rep-greg-landsman-plans-bill-to-create-federal-ai-regulator",
-    "title": "Rep. Greg Landsman plans bill to create federal AI regulator",
-    "tags": [
-      "Greg Landsman",
-      "United States"
-    ],
-    "source": "CryptoBriefing",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-16T13:26:32.000Z"
-  },
-  {
-    "id": "9136dbabe16b6c31",
-    "slug": "xrp-whale-deposits-nearly-vanish-on-upbit-6-46-billion-xrp-still-on-the-exchange",
-    "title": "XRP Whale Deposits Nearly Vanish on Upbit: 6.46 Billion XRP Still on the Exchange",
-    "tags": [],
-    "source": "NewsBTC",
-    "origin": "rss",
-    "hasContent": false,
-    "pubDate": "2026-12-16T13:26:12.000Z"
-  },
-  {
-    "id": "9e163da18fd924c0",
-    "slug": "xp-adopts-nasdaq-calypso",
-    "title": "XP adopts Nasdaq Calypso",
-    "tags": [],
-    "source": "Finextra",
-    "origin": "rss",
-    "hasContent": false,
-    "pubDate": "2026-12-16T13:23:00.000Z"
-  },
-  {
-    "id": "93f2d1bea40a07d5",
-    "slug": "morpho-midnight-adds-paxos-s-usdg-as-a-loan-asset-for-fixed-rate-products",
-    "title": "Morpho Midnight adds Paxos’s USDG as a loan asset for fixed-rate products",
-    "tags": [
-      "Morpho Midnight",
-      "Paxos",
-      "USDG"
-    ],
-    "source": "CryptoBriefing",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-16T13:21:37.000Z"
-  },
-  {
-    "id": "f40b972b904f05d3",
-    "slug": "capital-com-secures-canadian-registration",
-    "title": "Capital.com secures Canadian registration",
-    "tags": [],
-    "source": "Finextra",
-    "origin": "rss",
-    "hasContent": false,
-    "pubDate": "2026-12-16T13:21:00.000Z"
-  },
-  {
-    "id": "44c0ef316319bde4",
-    "slug": "nvidia-stock-caught-between-trump-s-china-chip-offer-and-its-own-shipment-halt",
-    "title": "Nvidia Stock Caught Between Trump's China Chip Offer and Its Own Shipment Halt",
-    "tags": [
-      "Nvidia",
-      "China",
-      "United States"
-    ],
-    "source": "BeInCrypto",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-16T13:18:59.000Z"
-  },
-  {
-    "id": "c2ab2c7981772e45",
-    "slug": "godutch-raises-over-12m-euros",
-    "title": "GoDutch raises over 12m euros",
-    "tags": [],
-    "source": "Finextra",
-    "origin": "rss",
-    "hasContent": false,
-    "pubDate": "2026-12-16T13:18:00.000Z"
-  },
-  {
-    "id": "8d3b75b3dd992f39",
-    "slug": "applovin-reportedly-submits-binding-offer-for-criteo-at-27-50-a-share",
-    "title": "AppLovin reportedly submits binding offer for Criteo at $27.50 a share",
-    "tags": [
-      "AppLovin",
-      "Criteo"
-    ],
-    "source": "CryptoBriefing",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-16T13:15:49.000Z"
-  },
-  {
-    "id": "36ac5ef2e0261489",
-    "slug": "turkey-makes-first-known-arrests-over-promotion-of-crypto-prediction-markets",
-    "title": "Turkey makes first known arrests over promotion of crypto prediction markets",
-    "tags": [
-      "Turkey"
-    ],
-    "source": "CoinDesk",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-16T13:13:29.000Z"
+    "pubDate": "2026-12-16T15:21:37.000Z"
   }
 ]
