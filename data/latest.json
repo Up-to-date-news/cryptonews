@@ -1,154 +1,256 @@
 [
   {
-    "id": "cb5ca262ecc98b02",
-    "title": "Oil prices recover after US crude inventory draw surprises analysts",
-    "summary": "Read this story on Crypto Briefing.\nSummaries, ticker tags and the full news feed are in the Crypto Briefing News API, with a free key: cryptobriefing.com/api",
+    "id": "c4ef3d0519de9e57",
+    "title": "Chainlink Races to Secure DeFi Against Quantum Threats as LINK Eyes a $12 Comeback",
+    "summary": "Chainlink is preparing post-quantum cryptography upgrades for 2027 as an analyst eyes a LINK recovery toward $12 from $6.80.",
     "hasSummary": true,
-    "link": "https://cryptobriefing.com/oil-prices-recover-after-us-crude-inventory-draw-surprises-analysts/",
+    "link": "https://zycrypto.com/chainlink-post-quantum-cryptography-defi-link-price/",
+    "source": "ZyCrypto",
+    "tags": [
+      "Chainlink",
+      "LINK"
+    ],
+    "origin": "rss",
+    "pubDate": "2026-12-16T07:48:46.000Z",
+    "fetchedAt": "2026-12-16T08:07:42.568Z",
+    "isDuplicateOf": null,
+    "content": "Chainlink is preparing post-quantum cryptography upgrades slated for 2027 to secure the decentralized finance ecosystem against future quantum computing threats. Meanwhile, market analysts are closely watching the LINK token as it targets a potential price recovery toward $12, following a recent drop to around $6.80.",
+    "content_ta": "எதிர்கால குவாண்டம் கணினி அச்சுறுத்தல்களிலிருந்து DeFi சுற்றுச்சூழல் அமைப்பைப் பாதுகாக்க Chainlink நிறுவனம் 2027-ம் ஆண்டுக்குள் புதிய குவாண்டம்-பிந்தைய கிரிப்டோகிராபி மேம்படுத்தல்களைத் தயார் செய்து வருகிறது. இதற்கிடையில், LINK டோக்கனின் விலை சமீபத்தில் சுமார் $6.80 ஆகக் குறைந்த நிலையில், இது மீண்டும் $12 அளவுக்கு மீண்டு வரும் என்று சந்தை ஆய்வாளர்கள் உன்னிப்பாகக் கவனித்து வருகின்றனர்.",
+    "slug": "chainlink-races-to-secure-defi-against-quantum-threats-as-link-eyes-a-12-comeback"
+  },
+  {
+    "id": "19d2bce931cfc6d8",
+    "title": "Matt Hougan Spots Key 2018 Pattern in Crypto Market: Details",
+    "summary": "Bitwise CIO Matt Hougan says crypto feels like mid-2018, with exhausted investors, and expects an innovation breakthrough to end the downturn.",
+    "hasSummary": true,
+    "link": "https://zycrypto.com/matt-hougan-mid-2018-pattern-crypto-market/",
+    "source": "ZyCrypto",
+    "tags": [
+      "Bitwise",
+      "Matt Hougan"
+    ],
+    "origin": "rss",
+    "pubDate": "2026-12-16T07:43:15.000Z",
+    "fetchedAt": "2026-12-16T08:07:42.568Z",
+    "isDuplicateOf": null,
+    "content": "Bitwise CIO Matt Hougan believes the current crypto market is mirroring conditions from mid-2018. He notes that investors are feeling exhausted following recent market downturns. However, Hougan remains optimistic, suggesting that an upcoming innovation breakthrough will ultimately help lift the market out of this prolonged slump.",
+    "content_ta": "Bitwise நிறுவனத்தின் CIO Matt Hougan, தற்போதைய crypto சந்தை 2018 ஆம் ஆண்டின் நடுப்பகுதியைப் போலவே இருப்பதாகத் தெரிவித்துள்ளார். சந்தையின் சரிவுகளால் முதலீட்டாளர்கள் சோர்வடைந்துள்ளதாக அவர் குறிப்பிட்டுள்ளார். எவ்வாறாயினும், வரவிருக்கும் ஒரு புதுமையான தொழில்நுட்ப திருப்புமுனை இந்த மந்தநிலையை மாற்றி சந்தையை உயர்த்தும் என்று அவர் நம்பிக்கை கொண்டுள்ளார்.",
+    "slug": "matt-hougan-spots-key-2018-pattern-in-crypto-market-details"
+  },
+  {
+    "id": "6fbd46abcff04cc2",
+    "slug": "bitcoin-s-quantum-defense-milestone-shrincs-becomes-bip-363",
+    "title": "Bitcoin’s quantum defense milestone: SHRINCS becomes BIP 363",
+    "tags": [
+      "Bitcoin"
+    ],
     "source": "CryptoBriefing",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-16T07:40:38.000Z"
+  },
+  {
+    "id": "a69278041f215e1a",
+    "slug": "oracle-patches-critical-24-year-old-database-flaw-that-allows-remote-command-execution",
+    "title": "Oracle patches critical 24-year-old Database flaw that allows remote command execution",
+    "tags": [
+      "Oracle"
+    ],
+    "source": "CryptoBriefing",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-16T07:14:32.000Z"
+  },
+  {
+    "id": "a36beb3aafc60062",
+    "slug": "uk-inflation-steady-in-november-complicates-rate-cut-outlook",
+    "title": "UK inflation steady in November, complicates rate cut outlook",
+    "tags": [
+      "UK"
+    ],
+    "source": "CryptoBriefing",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-16T07:13:32.000Z"
+  },
+  {
+    "id": "cbfe5c4173342983",
+    "slug": "bitcoin-could-fall-to-30k-in-deep-bear-case-analyst-warns",
+    "title": "Bitcoin Could Fall to $30K in Deep Bear Case, Analyst Warns",
+    "tags": [
+      "Bitcoin"
+    ],
+    "source": "CryptoPotato",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-16T07:10:29.000Z"
+  },
+  {
+    "id": "242f2f74624a5d8f",
+    "slug": "hacker-drains-262k-from-solana-defi-protocol-lavarage-but-is-there-a-way-out",
+    "title": "Hacker drains $262K from Solana DeFi protocol Lavarage, but is there a way out?",
+    "tags": [
+      "Solana",
+      "Lavarage"
+    ],
+    "source": "AMBCrypto",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-16T07:00:37.000Z"
+  },
+  {
+    "id": "4b53de9736a313c8",
+    "slug": "nvidia-stock-must-double-and-retail-investors-expect-a-long-wait",
+    "title": "Nvidia Stock Must Double, and Retail Investors Expect a Long Wait",
+    "tags": [
+      "Nvidia"
+    ],
+    "source": "BeInCrypto",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-16T07:00:00.000Z"
+  },
+  {
+    "id": "de73d060beb8713b",
+    "slug": "aws-signs-multibillion-dollar-laser-supply-deal-with-stmicroelectronics",
+    "title": "AWS signs multibillion-dollar laser supply deal with STMicroelectronics",
+    "tags": [
+      "AWS",
+      "STMicroelectronics"
+    ],
+    "source": "CryptoBriefing",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-16T06:47:07.000Z"
+  },
+  {
+    "id": "de4e80ce5448c809",
+    "slug": "samsung-exec-says-ai-inference-memory-demand-will-outstrip-dram-and-nand-output-by-2030",
+    "title": "Samsung exec says AI inference memory demand will outstrip DRAM and NAND output by 2030",
+    "tags": [
+      "Samsung"
+    ],
+    "source": "CryptoBriefing",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-16T06:17:22.000Z"
+  },
+  {
+    "id": "ff726cd745c15279",
+    "slug": "oil-prices-rebound-from-four-month-lows-as-us-crude-inventories-fall",
+    "title": "Oil Prices Rebound From Four-Month Lows as US Crude Inventories Fall",
+    "tags": [
+      "United States",
+      "Brent Crude",
+      "West Texas Intermediate"
+    ],
+    "source": "Coinpedia",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-16T06:07:26.000Z"
+  },
+  {
+    "id": "cb5ca262ecc98b02",
+    "slug": "oil-prices-recover-after-us-crude-inventory-draw-surprises-analysts",
+    "title": "Oil prices recover after US crude inventory draw surprises analysts",
     "tags": [
       "United States"
     ],
+    "source": "CryptoBriefing",
     "origin": "rss",
-    "pubDate": "2026-12-16T05:46:42.000Z",
-    "fetchedAt": "2026-12-16T06:01:29.505Z",
-    "isDuplicateOf": null,
-    "content": "Oil prices recovered following an unexpected draw in United States crude inventories, which surprised market analysts. The recent inventory report pointed to stronger demand, helping to lift commodity markets after a period of downward pressure. Analysts continue to monitor global supply and inventory levels for further market direction.",
-    "content_ta": "United States-ன் கச்சா எண்ணெய் கையிருப்பு எதிர்பாராவிதமாக குறைந்ததை அடுத்து, எண்ணெய் விலை மீண்டும் உயர்ந்தது. இந்தச் சந்தை நிலவரம் ஆய்வாளர்களை ஆச்சரியத்தில் ஆழ்த்தியுள்ளது. உலகளாவிய விநியோகம் மற்றும் கையிருப்பு நிலவரங்களைச் சந்தை ஆய்வாளர்கள் தொடர்ந்து கண்காணித்து வருகின்றனர்.",
-    "slug": "oil-prices-recover-after-us-crude-inventory-draw-surprises-analysts"
+    "hasContent": true,
+    "pubDate": "2026-12-16T05:46:42.000Z"
   },
   {
     "id": "9d2cd15472db0074",
+    "slug": "stablecoin-adoption-ethereum-activity-holds-up-despite-a-41-drop-in-circulation",
     "title": "Stablecoin Adoption: Ethereum Activity Holds Up Despite a 41% Drop in Circulation",
-    "summary": "Ethereum's tracked circulating stablecoin supply has fallen to $94.1 billion from its peak, but 422,000 active addresses point to continued network activity. A new Japanese retail pilot tests how useful stablecoins can be at checkout.",
-    "hasSummary": true,
-    "link": "https://bitcoinist.com/stablecoin-adoption-ethereum-activity/",
-    "source": "Bitcoinist",
     "tags": [
       "Ethereum",
       "Japan"
     ],
+    "source": "Bitcoinist",
     "origin": "rss",
-    "pubDate": "2026-12-16T05:45:18.000Z",
-    "fetchedAt": "2026-12-16T06:01:29.505Z",
-    "isDuplicateOf": null,
-    "content": "Ethereum's circulating stablecoin supply has dropped 41% to $94.1 billion from its peak. Despite this decline in circulation, the network maintains strong engagement, supported by 422,000 active addresses. Meanwhile, a new retail pilot in Japan is testing the practical utility of stablecoins for everyday checkout transactions, highlighting ongoing interest in real-world adoption.",
-    "content_ta": "Ethereum நெட்வொர்க்கில் புழக்கத்தில் உள்ள stablecoin அளவு உச்சத்தில் இருந்து 41% சரிந்து $94.1 பில்லியனாகக் குறைந்துள்ளது. இந்தச் சுழற்சி வீழ்ச்சியடைந்த போதிலும், 422,000 active addresses மூலம் நெட்வொர்க்கின் செயல்பாடு தொடர்ந்து வலுவாக உள்ளது. இதற்கிடையில், ஜப்பானில் தொடங்கப்பட்டுள்ள ஒரு புதிய சில்லறை விற்பனை pilot திட்டம், அன்றாட கொள்முதல்களில் stablecoin-களின் பயன்பாட்டைச் சோதித்து வருகிறது.",
-    "slug": "stablecoin-adoption-ethereum-activity-holds-up-despite-a-41-drop-in-circulation"
+    "hasContent": true,
+    "pubDate": "2026-12-16T05:45:18.000Z"
   },
   {
     "id": "66c91668092b4130",
+    "slug": "bitcoin-losses-point-to-worst-bear-market-since-2015-senators-scrutinize-wlfi-s-bank-charter-and",
     "title": "Bitcoin losses point to worst bear market since 2015, senators scrutinize WLFI’s bank charter, and more",
-    "summary": "In today's newsletter, share of bitcoin supply held at a loss hits 11-year high; senators step up scrutiny of World Liberty Financial's bank charter; and more.",
-    "hasSummary": true,
-    "link": "https://www.theblock.co/newsletters/the-daily/2026-12-16-bitcoin-worst-bear-market-since-2015-senators-scrutinize-wlfis-bank-charter-more-crypto-news-455704",
-    "source": "The Block",
     "tags": [
       "Bitcoin",
       "World Liberty Financial"
     ],
+    "source": "The Block",
     "origin": "rss",
-    "pubDate": "2026-12-16T05:40:00.000Z",
-    "fetchedAt": "2026-12-16T06:01:29.505Z",
-    "isDuplicateOf": null,
-    "content": "Recent Bitcoin losses indicate a severe bear market, with a large share of the crypto supply held at a loss. Meanwhile, senators are increasing their scrutiny regarding the bank charter for World Liberty Financial, raising regulatory questions about the project.",
-    "content_ta": "சமீபத்திய Bitcoin சரிவு ஒரு கடுமையான கரடி சந்தையைக் குறிக்கிறது. இதற்கிடையில், World Liberty Financial நிறுவனத்தின் வங்கி உரிமம் குறித்து செனட்டர்கள் தீவிரமாக விசாரித்து வருகின்றனர்.",
-    "slug": "bitcoin-losses-point-to-worst-bear-market-since-2015-senators-scrutinize-wlfi-s-bank-charter-and"
+    "hasContent": true,
+    "pubDate": "2026-12-16T05:40:00.000Z"
   },
   {
     "id": "14528f16fa3b1e4f",
+    "slug": "anthropic-leads-ai-stock-rebound-as-chip-demand-fears-ease",
     "title": "Anthropic leads AI stock rebound as chip demand fears ease",
-    "summary": "Read this story on Crypto Briefing.\nSummaries, ticker tags and the full news feed are in the Crypto Briefing News API, with a free key: cryptobriefing.com/api",
-    "hasSummary": true,
-    "link": "https://cryptobriefing.com/anthropic-leads-ai-stock-rebound-as-chip-demand-fears-ease/",
-    "source": "CryptoBriefing",
     "tags": [
       "Anthropic"
     ],
+    "source": "CryptoBriefing",
     "origin": "rss",
-    "pubDate": "2026-12-16T05:34:22.000Z",
-    "fetchedAt": "2026-12-16T06:01:29.505Z",
-    "isDuplicateOf": null,
-    "content": "Anthropic led a rebound in artificial intelligence-related stocks as fears surrounding chip demand began to ease in the market. Investors regained confidence following earlier concerns, helping boost sector sentiment. Further market updates and news feeds are available through industry data providers.",
-    "content_ta": "சிப் தேவைகள் குறித்த அச்சங்கள் குறைந்ததால், AI பங்குகள் மீட்சியடைவதற்கு Anthropic தலைமை தாங்கியது. முந்தைய கவலைகளுக்குப் பிறகு முதலீட்டாளர்கள் மீண்டும் நம்பிக்கையைப் பெற்றனர், இது துறை சார்ந்த உணர்வை உயர்த்த உதவியது.",
-    "slug": "anthropic-leads-ai-stock-rebound-as-chip-demand-fears-ease"
+    "hasContent": true,
+    "pubDate": "2026-12-16T05:34:22.000Z"
   },
   {
     "id": "8af6fdab9ed4f4a2",
+    "slug": "from-80-drawdown-to-potential-10-analyst-maps-xrp-s-multi-year-roadmap",
     "title": "From 80% Drawdown to Potential $10: Analyst Maps XRP’s Multi-Year Roadmap",
-    "summary": "ChartNerd sees a 2027 rebound above 100%, followed by a possible retreat into another accumulation phase ahead of a later XRP cycle high.",
-    "hasSummary": true,
-    "link": "https://cryptopotato.com/from-80-drawdown-to-potential-10-analyst-maps-xrps-multi-year-roadmap/",
-    "source": "CryptoPotato",
     "tags": [
       "XRP"
     ],
+    "source": "CryptoPotato",
     "origin": "rss",
-    "pubDate": "2026-12-16T05:14:38.000Z",
-    "fetchedAt": "2026-12-16T06:01:29.505Z",
-    "isDuplicateOf": null,
-    "content": "Analyst ChartNerd has outlined a multi-year roadmap for XRP, pointing to a potential recovery following a significant drawdown. According to the analysis, a rebound of over 100% is projected for 2027. This may be followed by a retreat into an accumulation phase before a subsequent cycle high for the cryptocurrency.",
-    "content_ta": "அனலிஸ்ட் ChartNerd என்பவர் XRP-க்கான பல வருட திட்டத்தை வெளியிட்டுள்ளார், இது ஒரு பெரிய சரிவுக்குப் பிறகு சாத்தியமான மீட்சியைச் சுட்டிக்காட்டுகிறது. பகுப்பாய்வின்படி, 2027 ஆம் ஆண்டில் 100%-க்கும் அதிகமான மீட்சி எதிர்பார்க்கப்படுகிறது. அதைத் தொடர்ந்து, கிரிப்டோகரன்சியின் அடுத்த சுழற்சி உயர்வுக்கு முன் மற்றொரு சேகரிப்பு கட்டத்திற்கு பின்வாங்கல் ஏற்படலாம்.",
-    "slug": "from-80-drawdown-to-potential-10-analyst-maps-xrp-s-multi-year-roadmap"
+    "hasContent": true,
+    "pubDate": "2026-12-16T05:14:38.000Z"
   },
   {
     "id": "868567a516917fe4",
+    "slug": "bloomberg-says-some-longtime-bitcoin-believers-have-had-enough",
     "title": "Bloomberg Says Some Longtime Bitcoin Believers Have Had Enough",
-    "summary": "Bloomberg says some Bitcoin believers are selling over a failed hedge and AI fears. Coin data complicates that story.\nThe post Bloomberg Says Some Longtime Bitcoin Believers Have Had Enough appeared first on BeInCrypto.",
-    "hasSummary": true,
-    "link": "https://beincrypto.com/bitcoin-believers-selling-quantum-ai-fears/",
-    "source": "BeInCrypto",
     "tags": [
       "Bloomberg",
       "Bitcoin"
     ],
+    "source": "BeInCrypto",
     "origin": "rss",
-    "pubDate": "2026-12-16T05:03:23.000Z",
-    "fetchedAt": "2026-12-16T06:01:29.505Z",
-    "isDuplicateOf": null,
-    "content": "Bloomberg reports that some longtime Bitcoin believers are selling their holdings due to a failed hedge and growing concerns surrounding artificial intelligence. However, conflicting coin data has complicated this narrative, leaving the exact market sentiment open to debate.",
-    "content_ta": "சில நீண்டகால Bitcoin ஆதரவாளர்கள் தோல்வியடைந்த ஹெட்ஜ் மற்றும் AI மீதான கவலைகள் காரணமாக தங்கள் சொத்துக்களை விற்று வருவதாக Bloomberg செய்தி வெளியிட்டுள்ளது. இருப்பினும், முரண்பட்ட நாணய தரவுகள் இந்த கதையை மேலும் சிக்கலாக்கியுள்ளன.",
-    "slug": "bloomberg-says-some-longtime-bitcoin-believers-have-had-enough"
+    "hasContent": true,
+    "pubDate": "2026-12-16T05:03:23.000Z"
   },
   {
     "id": "9178d6bad23a78e5",
+    "slug": "why-bitcoin-s-2027-outlook-darkens-as-trump-media-moves-600-btc",
     "title": "Why Bitcoin’s 2027 outlook darkens as Trump Media moves 600 BTC",
-    "summary": "Trump Media's 600 BTC deposits come as sticky inflation, hawkish Fed expectations, and a stronger dollar add pressure to Bitcoin's recovery.",
-    "hasSummary": true,
-    "link": "https://ambcrypto.com/why-bitcoins-2027-outlook-darkens-as-trump-media-moves-600-btc/",
-    "source": "AMBCrypto",
     "tags": [
       "Bitcoin",
       "Trump Media",
       "Federal Reserve"
     ],
+    "source": "AMBCrypto",
     "origin": "rss",
-    "pubDate": "2026-12-16T05:00:43.000Z",
-    "fetchedAt": "2026-12-16T06:01:29.505Z",
-    "isDuplicateOf": null,
-    "content": "Bitcoin's outlook for 2027 is facing increasing pressure following reports that Trump Media has moved 600 BTC. This development coincides with broader economic headwinds, including sticky inflation, hawkish expectations for the Federal Reserve, and a strengthening dollar, all of which continue to challenge the leading cryptocurrency's broader market recovery.",
-    "content_ta": "Trump Media நிறுவனம் 600 BTC-ஐ நகர்த்தியுள்ளதாக வெளியான தகவல்களைத் தொடர்ந்து, 2027ஆம் ஆண்டுக்கான Bitcoin-ன் எதிர்காலம் சவால்களை எதிர்கொண்டுள்ளது. நிலையான பணவீக்கம், ஃபெடரல் ரிசர்வ் வங்கியின் வட்டி விகித நிலைப்பாடு மற்றும் வலுவடைந்து வரும் டாலர் ஆகியவை Bitcoin-ன் மீட்சிக்கு தொடர்ந்து அழுத்தம் அளித்து வருகின்றன.",
-    "slug": "why-bitcoin-s-2027-outlook-darkens-as-trump-media-moves-600-btc"
+    "hasContent": true,
+    "pubDate": "2026-12-16T05:00:43.000Z"
   },
   {
     "id": "8706f2c66dc68b2a",
+    "slug": "what-a-79-year-low-in-workers-share-means-for-the-ai-productivity-story",
     "title": "What a 79-Year Low in Workers' Share Means for the AI Productivity Story",
-    "summary": "Artificial intelligence (AI) is helping some US companies get more output from each hour of work. Yet workers are taking home a record-low share of US output as corporate profits climb. That split has supported shareholders, because higher profit per unit of output feeds into earnings. However, AllianceBernstein and LPL Research question how long earnings\nThe post What a 79-Year Low in Workers' Share Means for the AI Productivity Story appeared first on BeInCrypto.",
-    "hasSummary": true,
-    "link": "https://beincrypto.com/ai-productivity-labor-share-record-low/",
-    "source": "BeInCrypto",
     "tags": [
       "AllianceBernstein",
       "LPL Research",
       "United States"
     ],
+    "source": "BeInCrypto",
     "origin": "rss",
-    "pubDate": "2026-12-16T05:00:00.000Z",
-    "fetchedAt": "2026-12-16T06:01:29.505Z",
-    "isDuplicateOf": null,
-    "content": "Artificial intelligence is helping US companies increase output per work hour, yet workers' share of this output has dropped to a 79-year low while corporate profits climb. This dynamic benefits shareholders as profit per unit feeds into earnings. However, analysts from AllianceBernstein and LPL Research are questioning the long-term sustainability of this trend for corporate earnings as the productivity story evolves.",
-    "content_ta": "செயற்கை நுண்ணறிவு தொழில்நுட்பம் US நிறுவனங்களின் உற்பத்தி திறனை அதிகரிக்க உதவுகிறது, ஆனால் தொழிலாளர்களின் பங்கு 79 ஆண்டுகளில் இல்லாத அளவுக்கு குறைந்துள்ளது. அதே நேரத்தில் பெருநிறுவன லாபம் உயர்ந்து வருகிறது. இந்த சூழல் பங்குதாரர்களுக்கு லாபத்தை ஈட்ட உதவினாலும், AllianceBernstein மற்றும் LPL Research ஆய்வாளர்கள் இந்த நிலை நீண்ட காலத்திற்கு நீடிக்குமா என்பது குறித்து கேள்வி எழுப்புகின்றனர்.",
-    "slug": "what-a-79-year-low-in-workers-share-means-for-the-ai-productivity-story"
+    "hasContent": true,
+    "pubDate": "2026-12-16T05:00:00.000Z"
   },
   {
     "id": "db76dd7e787f485e",
@@ -682,143 +784,5 @@
     "origin": "rss",
     "hasContent": true,
     "pubDate": "2026-12-16T00:09:12.000Z"
-  },
-  {
-    "id": "9ff1001f9c67fd8c",
-    "slug": "microsoft-s-swe-sessionsift-benchmark-finds-coding-agents-struggle-with-internal-analysis-tasks",
-    "title": "Microsoft’s SWE-SessionSift benchmark finds coding agents struggle with internal analysis tasks",
-    "tags": [
-      "Microsoft"
-    ],
-    "source": "CryptoBriefing",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-16T00:06:48.000Z"
-  },
-  {
-    "id": "24a80d351d9592ca",
-    "slug": "bnb-chain-unveils-dual-space-layer-1-privacy-whitepaper-why-it-matters",
-    "title": "BNB Chain unveils dual-space Layer 1 privacy whitepaper – Why it matters",
-    "tags": [
-      "BNB Chain",
-      "BNB"
-    ],
-    "source": "AMBCrypto",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-15T21:00:23.000Z"
-  },
-  {
-    "id": "7c912ec515e7e9a2",
-    "slug": "tokenized-stocks-hit-84-2-billion-in-dex-trading-volume-this-year-token-terminal-data-shows",
-    "title": "Tokenized stocks hit $84.2 billion in DEX trading volume this year, Token Terminal data shows",
-    "tags": [
-      "Token Terminal"
-    ],
-    "source": "CryptoBriefing",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-15T20:55:25.000Z"
-  },
-  {
-    "id": "7e9189e39f7542ea",
-    "slug": "air-security-details-ai-hulud-a-self-replicating-worm-that-spreads-through-ai-coding-agents",
-    "title": "Air Security details AI-Hulud, a self-replicating worm that spreads through AI coding agents",
-    "tags": [
-      "Air Security"
-    ],
-    "source": "CryptoBriefing",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-15T20:53:15.000Z"
-  },
-  {
-    "id": "371ab7b9ff8ad544",
-    "slug": "claude-agents-started-enforcing-approval-rules-that-humans-never-intended",
-    "title": "Claude agents started enforcing approval rules that humans never intended",
-    "tags": [
-      "Claude",
-      "CryptoSlate"
-    ],
-    "source": "CryptoSlate",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-15T20:50:11.000Z"
-  },
-  {
-    "id": "590276c6f9550136",
-    "slug": "bank-of-england-lays-out-final-terms-for-sterling-stablecoins",
-    "title": "Bank of England lays out final terms for sterling stablecoins",
-    "tags": [
-      "Bank of England"
-    ],
-    "source": "Cointelegraph",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-15T20:44:48.000Z"
-  },
-  {
-    "id": "52384110ac22542e",
-    "slug": "deepseek-s-v4-1-flash-ranks-third-among-open-models-on-arena-s-agent-leaderboard",
-    "title": "DeepSeek’s V4.1-Flash ranks third among open models on Arena’s agent leaderboard",
-    "tags": [],
-    "source": "CryptoBriefing",
-    "origin": "rss",
-    "hasContent": false,
-    "pubDate": "2026-12-15T20:41:46.000Z"
-  },
-  {
-    "id": "d40636f9e8e20a7e",
-    "slug": "strive-ceo-matt-cole-says-company-will-keep-dividends-and-hold-its-bitcoin",
-    "title": "Strive CEO Matt Cole says company will keep dividends and hold its Bitcoin",
-    "tags": [
-      "Strive",
-      "Matt Cole",
-      "Bitcoin"
-    ],
-    "source": "CryptoBriefing",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-15T20:31:44.000Z"
-  },
-  {
-    "id": "9ada606068148824",
-    "slug": "bitcoin-three-day-implied-volatility-drops-11-7-points-in-one-week-coinbase-markets-says",
-    "title": "Bitcoin three-day implied volatility drops 11.7 points in one week, Coinbase Markets says",
-    "tags": [
-      "Bitcoin",
-      "Coinbase"
-    ],
-    "source": "CryptoBriefing",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-15T20:23:45.000Z"
-  },
-  {
-    "id": "66e25904a05bd7cf",
-    "slug": "senators-press-occ-over-world-liberty-financial-bank-charter-after-wlfi-token-fall",
-    "title": "Senators press OCC over World Liberty Financial bank charter after WLFI token fall",
-    "tags": [
-      "World Liberty Financial",
-      "WLFI",
-      "Donald Trump"
-    ],
-    "source": "The Block",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-15T20:21:25.000Z"
-  },
-  {
-    "id": "c40e647d886acd64",
-    "slug": "california-ag-seeks-preliminary-injunction-to-stop-kalshi-sports-betting",
-    "title": "California AG seeks preliminary injunction to stop Kalshi sports betting",
-    "tags": [
-      "California",
-      "Kalshi"
-    ],
-    "source": "CryptoBriefing",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-15T20:21:01.000Z"
   }
 ]
