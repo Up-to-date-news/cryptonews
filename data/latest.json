@@ -1,58 +1,382 @@
 [
   {
-    "id": "90b855218b2d9ae2",
-    "title": "Deel launches termination service, CEO concedes party emoji was a mistake",
-    "summary": "Read this story on Crypto Briefing.\nSummaries, ticker tags and the full news feed are in the Crypto Briefing News API, with a free key: cryptobriefing.com/api",
-    "hasSummary": true,
-    "link": "https://cryptobriefing.com/deel-termination-service-ceo-emoji-backlash/",
-    "source": "CryptoBriefing",
+    "id": "e06bbf153c4ded99",
+    "slug": "driverless-tesla-cybercab-crashes-north-of-austin-weeks-after-robotaxi-expansion",
+    "title": "Driverless Tesla Cybercab crashes north of Austin weeks after robotaxi expansion",
     "tags": [
-      "Deel"
+      "Tesla",
+      "Austin"
     ],
+    "source": "CryptoBriefing",
     "origin": "rss",
-    "pubDate": "2026-12-17T21:24:00.000Z",
-    "fetchedAt": "2026-12-17T21:25:50.519Z",
-    "isDuplicateOf": null,
-    "content": "Global HR and payroll firm Deel has officially launched a new termination service. Amid discussions surrounding the rollout, the company's CEO acknowledged that the use of a party emoji in relation to employee terminations was a mistake.",
-    "content_ta": "குளோபல் எச்ஆர் மற்றும் ஊதிய நிறுவனமான Deel நிறுவனம் அதிகாரப்பூர்வமாக புதிய பணிநீக்க சேவையைத் தொடங்கியுள்ளது. இது தொடர்பான விவாதங்களுக்கு மத்தியில், ஊழியர்களைப் பணிநீக்குவது தொடர்பாக பார்ட்டி ஈமோஜியைப் பயன்படுத்தியது தவறு என்று நிறுவனத்தின் CEO ஒப்புக்கொண்டார்.",
-    "slug": "deel-launches-termination-service-ceo-concedes-party-emoji-was-a-mistake"
+    "hasContent": true,
+    "pubDate": "2026-12-17T23:04:15.000Z"
   },
   {
-    "id": "e82711dd9b73a0f8",
-    "title": "Micron says export licensing, data center rules and weak consumer demand shape its outlook",
-    "summary": "Read this story on Crypto Briefing.\nSummaries, ticker tags and the full news feed are in the Crypto Briefing News API, with a free key: cryptobriefing.com/api",
-    "hasSummary": true,
-    "link": "https://cryptobriefing.com/micron-export-licensing-data-center-consumer-demand/",
+    "id": "1e111093c029e661",
+    "slug": "claude-data-rolls-out-certified-queries-and-live-sharing-to-team-and-enterprise-plans",
+    "title": "Claude Data rolls out certified queries and live sharing to Team and Enterprise plans",
+    "tags": [
+      "Claude Data"
+    ],
     "source": "CryptoBriefing",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-17T23:02:47.000Z"
+  },
+  {
+    "id": "76a894987210550e",
+    "slug": "claude-flagged-proteins-that-appear-to-form-without-genes-amodei-says",
+    "title": "Claude flagged proteins that appear to form without genes, Amodei says",
+    "tags": [
+      "Anthropic",
+      "Claude",
+      "Dario Amodei"
+    ],
+    "source": "CryptoBriefing",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-17T23:02:23.000Z"
+  },
+  {
+    "id": "8d2221fb3824ce6a",
+    "slug": "there-s-a-278m-bitcoin-buy-wall-between-38k-and-41k-the-largest-in-4-months",
+    "title": "There’s a $278M Bitcoin buy wall between $38K and $41K – The largest in 4 months",
+    "tags": [
+      "Bitcoin"
+    ],
+    "source": "AMBCrypto",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-17T23:00:35.000Z"
+  },
+  {
+    "id": "d63a5b9a034a03d1",
+    "slug": "ledger-customer-data-exposed-again-this-time-through-bitcoin-wallet-maker-s-reviews-vendor",
+    "title": "Ledger Customer Data Exposed Again, This Time Through Bitcoin Wallet Maker’s Reviews Vendor",
+    "tags": [
+      "Ledger",
+      "Bitcoin"
+    ],
+    "source": "Decrypt",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-17T22:59:41.000Z"
+  },
+  {
+    "id": "9784c0c67a4a2f5d",
+    "slug": "bitcoin-developers-unveil-waystone-plan-to-quantum-proof-network-with-p-521-curve",
+    "title": "Bitcoin developers unveil Waystone plan to quantum-proof network with P-521 curve",
+    "tags": [
+      "Bitcoin"
+    ],
+    "source": "CryptoBriefing",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-17T22:51:48.000Z"
+  },
+  {
+    "id": "ed70e1854c354386",
+    "slug": "jack-dorsey-s-block-to-pay-nearly-1-billion-over-cash-app-s-money-laundering-failures",
+    "title": "Jack Dorsey's Block to Pay Nearly $1 Billion Over Cash App's Money-Laundering Failures",
+    "tags": [
+      "Jack Dorsey",
+      "Block",
+      "Cash App",
+      "Bitcoin"
+    ],
+    "source": "Decrypt",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-17T22:41:13.000Z"
+  },
+  {
+    "id": "6652da9f6c96f250",
+    "slug": "solana-s-inflation-overhaul-could-cut-staking-issuance-rewards-by-22-over-three-years",
+    "title": "Solana’s inflation overhaul could cut staking issuance rewards by 22% over three years",
+    "tags": [
+      "Solana"
+    ],
+    "source": "CryptoSlate",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-17T22:40:30.000Z"
+  },
+  {
+    "id": "8f76423c305788f5",
+    "slug": "us-democrats-put-anti-crypto-army-in-charge-of-key-committees",
+    "title": "US Democrats Put ‘Anti-Crypto Army’ in Charge of Key Committees",
+    "tags": [
+      "United States",
+      "CFTC"
+    ],
+    "source": "CryptoPotato",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-17T22:37:14.000Z"
+  },
+  {
+    "id": "3fdb11f36a7b44e3",
+    "title": "Cardano’s Ouroboros Leios Nears 93% Completion as Major Q1 2027 Upgrade Approaches",
+    "summary": "Cardano says its Ouroboros Leios scalability upgrade is 93% complete, with activation planned via the Dijkstra hard fork in Q1 2027.",
+    "hasSummary": true,
+    "link": "https://zycrypto.com/cardano-ouroboros-leios-93-completion-q1-2027-upgrade/",
+    "source": "ZyCrypto",
+    "tags": [
+      "Cardano",
+      "Ouroboros Leios"
+    ],
+    "origin": "rss",
+    "pubDate": "2026-12-17T22:35:30.000Z",
+    "fetchedAt": "2026-12-17T23:13:38.290Z",
+    "isDuplicateOf": null,
+    "content": "Cardano’s upcoming Ouroboros Leios scalability upgrade has reached 93% completion. The major development is scheduled for activation through the Dijkstra hard fork, which is currently planned for the first quarter of 2027. This milestone marks significant progress in the network's ongoing efforts to scale performance and transaction processing capabilities.",
+    "content_ta": "Cardano-வின் வரவிருக்கும் Ouroboros Leios அளவிடுதல் மேம்பாடு 93% நிறைவடைந்துள்ளது. இந்த முக்கிய வளர்ச்சி Dijkstra hard fork மூலம் இயக்க திட்டமிடப்பட்டுள்ளது, இது தற்போது 2027 ஆம் ஆண்டின் முதல் காலாண்டில் திட்டமிடப்பட்டுள்ளது. இந்த மைல்கல் நெட்வொர்க்கின் செயல்திறனை அளவிடுவதற்கான தொடர்ச்சியான முயற்சிகளில் குறிப்பிடத்தக்க முன்னேற்றத்தைக் குறிக்கிறது.",
+    "slug": "cardano-s-ouroboros-leios-nears-93-completion-as-major-q1-2027-upgrade-approaches"
+  },
+  {
+    "id": "ec982008284a785b",
+    "slug": "mistral-5-nano-and-flash-land-in-arena-s-agent-and-coding-testbeds",
+    "title": "Mistral 5 Nano and Flash land in Arena’s agent and coding testbeds",
+    "tags": [
+      "Mistral AI",
+      "Crypto Briefing"
+    ],
+    "source": "CryptoBriefing",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-17T22:30:27.000Z"
+  },
+  {
+    "id": "088dc145a28df436",
+    "slug": "google-teams-with-intel-nvidia-and-apple-to-speed-up-on-device-ai",
+    "title": "Google teams with Intel, Nvidia and Apple to speed up on-device AI",
+    "tags": [
+      "Google",
+      "Intel",
+      "Nvidia",
+      "Apple"
+    ],
+    "source": "CryptoBriefing",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-17T22:09:07.000Z"
+  },
+  {
+    "id": "cfcc3fd5eb2bedfa",
+    "slug": "north-korean-hackers-record-8b-haul-ai-ipos-could-hit-crypto-asia-express",
+    "title": "North Korean hackers’ record $8B haul, AI IPOs could hit crypto: Asia Express",
+    "tags": [
+      "North Korea",
+      "Bybit",
+      "DeepSeek",
+      "OpenAI"
+    ],
+    "source": "Cointelegraph",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-17T22:02:28.000Z"
+  },
+  {
+    "id": "c2530e627dfa554e",
+    "slug": "micron-expects-industry-nand-bit-shipments-to-grow-20-to-25-in-2027-and-2028",
+    "title": "Micron expects industry NAND bit shipments to grow 20% to 25% in 2027 and 2028",
     "tags": [
       "Micron"
     ],
+    "source": "CryptoBriefing",
     "origin": "rss",
-    "pubDate": "2026-12-17T21:15:51.000Z",
-    "fetchedAt": "2026-12-17T21:25:50.519Z",
+    "hasContent": true,
+    "pubDate": "2026-12-17T21:59:32.000Z"
+  },
+  {
+    "id": "ec9d1e6550cdd90e",
+    "title": "The 12 Terms That Joined the CFO’s Dictionary in 2026",
+    "summary": "How do you measure a year? For the Office of the CFO, 2026 might just be measured by the sheer number of changes, and their corresponding terms, that the finance function and its lexicon underwent. Agent harnesses. Machine identities. Tokenized deposits. Programmable liquidity. Atomic settlement. Inference economics. Individually, these terms describe advances in technology. Collectively, […]\nThe post The 12 Terms That Joined the CFO’s Dictionary in 2026 appeared first on PYMNTS.com.",
+    "hasSummary": true,
+    "link": "https://www.pymnts.com/back-office/cfo/2026/the-12-terms-that-joined-the-cfos-dictionary-in-2026/",
+    "source": "PYMNTS",
+    "tags": [
+      "PYMNTS.com"
+    ],
+    "origin": "rss",
+    "pubDate": "2026-12-17T21:44:59.000Z",
+    "fetchedAt": "2026-12-17T23:13:38.290Z",
     "isDuplicateOf": null,
-    "content": "Micron reported that export licensing requirements, data center regulations, and softening consumer demand are key factors shaping its future business outlook. These market conditions and regulatory challenges influence the company's strategic planning and operational expectations moving forward.",
-    "content_ta": "ஏற்றுமதி உரிம விதிமுறைகள், டேட்டா சென்டர் ஒழுங்குமுறைகள் மற்றும் நுகர்வோர் தேவை குறைவு ஆகியவை தனது வணிக எதிர்காலத்தை நிர்ணயிக்கும் முக்கிய காரணிகளாக உள்ளதாக Micron தெரிவித்துள்ளது. இந்த சந்தைச் சூழல்களும் ஒழுங்குமுறை சவால்களும் நிறுவனத்தின் எதிர்கால மூலோபாய திட்டமிடலை பாதிக்கின்றன.",
-    "slug": "micron-says-export-licensing-data-center-rules-and-weak-consumer-demand-shape-its-outlook"
+    "content": "The Office of the CFO experienced significant shifts in 2026, leading to the adoption of numerous new financial and technological terms. The finance function lexicon expanded to include concepts like agent harnesses, machine identities, tokenized deposits, programmable liquidity, atomic settlement, and inference economics, reflecting the rapid technological advancements impacting corporate finance today.",
+    "content_ta": "2026-ஆம் ஆண்டில் CFO அலுவலகத்தில் பல முக்கிய மாற்றங்கள் ஏற்பட்டன, இது நிதி மற்றும் தொழில்நுட்பம் சார்ந்த பல புதிய சொற்களை உருவாக்க வழிவகுத்தது. ஏஜென்ட் ஹார்னஸ்கள், மெஷின் அடையாளங்கள், டோக்கனைஸ்டு டெபாசிட்டுகள், ப்ரோக்ராமபிள் லிக்யூடிட்டி, அட்டாமிக் செட்டில்மென்ட் மற்றும் இன்ஃபரன்ஸ் எகனாமிக்ஸ் போன்ற புதிய சொற்கள் நிதித்துறையின் அகராதியில் இணைந்தன.",
+    "slug": "the-12-terms-that-joined-the-cfo-s-dictionary-in-2026"
+  },
+  {
+    "id": "b4ccce4aa1d8d357",
+    "slug": "base-forms-quantum-security-group-with-coinbase-ledger-and-uniswap",
+    "title": "Base forms quantum security group with Coinbase, Ledger and Uniswap",
+    "tags": [
+      "Base",
+      "Coinbase",
+      "Ledger",
+      "Uniswap",
+      "Ethereum"
+    ],
+    "source": "Cointelegraph",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-17T21:44:08.000Z"
+  },
+  {
+    "id": "a8c1b8ab4b7d476e",
+    "slug": "micron-expects-hbm4-shipments-to-overtake-hbm3e-in-early-2027",
+    "title": "Micron expects HBM4 shipments to overtake HBM3E in early 2027",
+    "tags": [
+      "Micron"
+    ],
+    "source": "CryptoBriefing",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-17T21:43:58.000Z"
+  },
+  {
+    "id": "b32b811b43ebab35",
+    "slug": "micron-ceo-says-hbm5-will-need-over-5x-more-wafers-than-standard-dram",
+    "title": "Micron CEO says HBM5 will need over 5x more wafers than standard DRAM",
+    "tags": [
+      "Micron"
+    ],
+    "source": "CryptoBriefing",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-17T21:43:05.000Z"
+  },
+  {
+    "id": "3b1a93dc3d7a7ff5",
+    "slug": "openai-publishes-its-first-public-benefit-impact-report",
+    "title": "OpenAI publishes its first Public Benefit Impact Report",
+    "tags": [
+      "OpenAI"
+    ],
+    "source": "CryptoBriefing",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-17T21:41:06.000Z"
+  },
+  {
+    "id": "cba13bc64843e14f",
+    "slug": "eth-price-jumps-11-as-s-p-ranks-ethereum-lowest-risk-network",
+    "title": "ETH Price Jumps 11% as S&P Ranks Ethereum Lowest-Risk Network",
+    "tags": [
+      "Ethereum",
+      "S&P Global Ratings"
+    ],
+    "source": "U.Today",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-17T21:33:58.000Z"
+  },
+  {
+    "id": "e79739ede70c26b0",
+    "title": "Paystand Looks to Bridge the Gap Between Stablecoins and Agentic Finance",
+    "summary": "Cloud-based billing and payment platform Paystand launched the Paystand Operating Account, powered by USDb, the fintech’s dollar-denominated stablecoin. The offering connects accounts receivable, expense management, AI agents, and enterprise accounting systems through a shared balance. Using USDb, the Operating Account enables 1,000 businesses moving over $10 billion annually to access working capital sooner, reduce the Read more...\nThe post Paystand Looks to Bridge the Gap Between Stablecoins and Agentic Finance appeared first on Finovate.",
+    "hasSummary": true,
+    "link": "https://finovate.com/paystand-looks-to-bridge-the-gap-between-stablecoins-and-agentic-finance/",
+    "source": "Finovate",
+    "tags": [
+      "Paystand",
+      "USDb"
+    ],
+    "origin": "rss",
+    "pubDate": "2026-12-17T21:33:43.000Z",
+    "fetchedAt": "2026-12-17T23:13:38.290Z",
+    "isDuplicateOf": null,
+    "content": "Cloud-based billing and payment platform Paystand has launched the Paystand Operating Account, powered by its dollar-denominated stablecoin, USDb. The new offering connects accounts receivable, expense management, AI agents, and enterprise accounting systems into a shared balance. This enables businesses to access working capital faster and streamline their financial operations using blockchain-based stablecoin technology.",
+    "content_ta": "மேகக்கணி அடிப்படையிலான பில்லிங் மற்றும் கட்டண தளமான Paystand, தனது டாலர் மதிப்புடைய USDb என்ற ஸ்டேபிள்காயின் மூலம் இயக்கப்படும் Paystand Operating Account-ஐ அறிமுகப்படுத்தியுள்ளது. இந்த புதிய சேவையானது கணக்குகள், செலவு மேலாண்மை, AI ஏஜெண்டுகள் மற்றும் நிறுவன கணக்கியல் அமைப்புகளை இணைக்கிறது. இது வணிகங்கள் விரைவாக மூலதனத்தை அணுகவும் மற்றும் ஸ்டேபிள்காயின் தொழில்நுட்பத்தைப் பயன்படுத்தி நிதி நடவடிக்கைகளை எளிதாக்கவும் உதவுகிறது.",
+    "slug": "paystand-looks-to-bridge-the-gap-between-stablecoins-and-agentic-finance"
+  },
+  {
+    "id": "cb93bf0b4140e6e7",
+    "title": "Nodle introduces Mutual Contact Discovery to match contacts without uploading address books",
+    "summary": "Read this story on Crypto Briefing.\nSummaries, ticker tags and the full news feed are in the Crypto Briefing News API, with a free key: cryptobriefing.com/api",
+    "hasSummary": true,
+    "link": "https://cryptobriefing.com/nodle-mutual-contact-discovery-private-connections/",
+    "source": "CryptoBriefing",
+    "tags": [
+      "Nodle"
+    ],
+    "origin": "rss",
+    "pubDate": "2026-12-17T21:32:24.000Z",
+    "fetchedAt": "2026-12-17T23:13:38.290Z",
+    "isDuplicateOf": null,
+    "content": "Nodle has launched a new feature called Mutual Contact Discovery. This tool is designed to help users match contacts directly without needing to upload their personal address books. The update focuses on enhancing user privacy by eliminating the requirement to share sensitive contact lists, offering a secure way for individuals to connect within the network.",
+    "content_ta": "Nodle நிறுவனம் மியூச்சுவல் காண்டாக்ட் டிஸ்கவரி (Mutual Contact Discovery) என்ற புதிய அம்சத்தை அறிமுகப்படுத்தியுள்ளது. பயனர்கள் தங்கள் அட்ரஸ் புக் தகவல்களை பதிவேற்றம் செய்யாமலேயே தொடர்புகளை கண்டறிய இந்த கருவி உதவுகிறது. முக்கியமான தொடர்பு பட்டியல்களை பகிர்வதை தவிர்ப்பதன் மூலம் பயனர் பாதுகாப்பை மேம்படுத்துவதை இந்த அப்டேட் நோக்கமாக கொண்டுள்ளது.",
+    "slug": "nodle-introduces-mutual-contact-discovery-to-match-contacts-without-uploading-address-books"
+  },
+  {
+    "id": "ffefdcbee2889906",
+    "title": "MU is sold out of high-bandwidth memory for 2027, with pricing and volumes finalized",
+    "summary": "Read this story on Crypto Briefing.\nSummaries, ticker tags and the full news feed are in the Crypto Briefing News API, with a free key: cryptobriefing.com/api",
+    "hasSummary": true,
+    "link": "https://cryptobriefing.com/mu-is-sold-out-of-high-bandwidth-memory-for-2027-with-pricing-and-volumes/",
+    "source": "CryptoBriefing",
+    "tags": [
+      "MU"
+    ],
+    "origin": "rss",
+    "pubDate": "2026-12-17T21:31:52.000Z",
+    "fetchedAt": "2026-12-17T23:13:38.290Z",
+    "isDuplicateOf": null,
+    "content": "MU has completely sold out its high-bandwidth memory production for the year 2027. According to recent reports, both pricing and supply volumes for these advanced memory components have already been fully finalized with buyers, highlighting exceptionally strong ongoing demand in the market.",
+    "content_ta": "2027-ம் ஆண்டுக்கான ஹை-பேண்ட்வித் மெமரி உற்பத்தியை MU நிறுவனம் முழுமையாக விற்று தீர்த்துள்ளது. வாங்குபவர்களுடன் விலைகள் மற்றும் விநியோக அளவுகள் ஏற்கனவே முழுமையாக இறுதி செய்யப்பட்டுள்ளதாக சமீபத்திய அறிக்கைகள் தெரிவிக்கின்றன, இது சந்தையில் தொடர்ந்து நிலவும் வலுவான தேவையைக் காட்டுகிறது.",
+    "slug": "mu-is-sold-out-of-high-bandwidth-memory-for-2027-with-pricing-and-volumes-finalized"
+  },
+  {
+    "id": "61597eeb73401054",
+    "slug": "sec-proposal-gives-wall-street-a-980-000-reason-to-favor-one-stablecoin-over-another",
+    "title": "SEC proposal gives Wall Street a $980,000 reason to favor one stablecoin over another",
+    "tags": [
+      "SEC",
+      "Wall Street",
+      "CryptoSlate"
+    ],
+    "source": "CryptoSlate",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-17T21:30:02.000Z"
+  },
+  {
+    "id": "90b855218b2d9ae2",
+    "slug": "deel-launches-termination-service-ceo-concedes-party-emoji-was-a-mistake",
+    "title": "Deel launches termination service, CEO concedes party emoji was a mistake",
+    "tags": [
+      "Deel"
+    ],
+    "source": "CryptoBriefing",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-17T21:24:00.000Z"
+  },
+  {
+    "id": "e82711dd9b73a0f8",
+    "slug": "micron-says-export-licensing-data-center-rules-and-weak-consumer-demand-shape-its-outlook",
+    "title": "Micron says export licensing, data center rules and weak consumer demand shape its outlook",
+    "tags": [
+      "Micron"
+    ],
+    "source": "CryptoBriefing",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-17T21:15:51.000Z"
   },
   {
     "id": "856a15b1596e92a2",
+    "slug": "anthropic-ceo-dario-amodei-warns-of-possible-hackpocalypse-from-ai-cryptography-research",
     "title": "Anthropic CEO Dario Amodei warns of possible ‘hackpocalypse’ from AI cryptography research",
-    "summary": "Read this story on Crypto Briefing.\nSummaries, ticker tags and the full news feed are in the Crypto Briefing News API, with a free key: cryptobriefing.com/api",
-    "hasSummary": true,
-    "link": "https://cryptobriefing.com/dario-amodei-warns-hackpocalypse-cryptography-research/",
-    "source": "CryptoBriefing",
     "tags": [
       "Anthropic",
       "Dario Amodei"
     ],
+    "source": "CryptoBriefing",
     "origin": "rss",
-    "pubDate": "2026-12-17T21:09:59.000Z",
-    "fetchedAt": "2026-12-17T21:25:50.519Z",
-    "isDuplicateOf": null,
-    "content": "Anthropic CEO Dario Amodei has warned about a potential 'hackpocalypse' resulting from advancements in AI cryptography research. According to reports, the intersection of artificial intelligence and cryptographic studies could lead to severe security vulnerabilities, raising concerns for digital security infrastructure across industries.",
-    "content_ta": "Anthropic CEO Dario Amodei, AI cryptography research-ல் ஏற்பட்டுள்ள முன்னேற்றங்கள் காரணமாக ஏற்படக்கூடிய சாத்தியமான 'hackpocalypse' குறித்து எச்சரித்துள்ளார். செயற்கை நுண்ணறிவு மற்றும் கிரிப்டோகிராஃபிக் ஆய்வுகளின் இணைப்பு கடுமையான பாதுகாப்பு குறைபாடுகளுக்கு வழிவகுக்கும் என்று தெரிவிக்கப்பட்டுள்ளது.",
-    "slug": "anthropic-ceo-dario-amodei-warns-of-possible-hackpocalypse-from-ai-cryptography-research"
+    "hasContent": true,
+    "pubDate": "2026-12-17T21:09:59.000Z"
   },
   {
     "id": "ecd09562610c158d",
@@ -489,327 +813,5 @@
     "origin": "rss",
     "hasContent": true,
     "pubDate": "2026-12-17T19:08:38.000Z"
-  },
-  {
-    "id": "1336a8d424b966e9",
-    "slug": "glassnode-estimates-34-4-of-ethereum-supply-sits-behind-exposed-public-keys",
-    "title": "Glassnode estimates 34.4% of Ethereum supply sits behind exposed public keys",
-    "tags": [
-      "Glassnode",
-      "Ethereum",
-      "Crypto Briefing"
-    ],
-    "source": "CryptoBriefing",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-17T19:06:10.000Z"
-  },
-  {
-    "id": "3e5c92c482b25fea",
-    "slug": "offchain-proposes-2027-upgrades-for-quantum-and-ai-resistant-arbitrum-chains",
-    "title": "Offchain proposes 2027 upgrades for quantum and AI-resistant Arbitrum chains",
-    "tags": [
-      "Offchain",
-      "Arbitrum"
-    ],
-    "source": "CryptoBriefing",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-17T19:01:49.000Z"
-  },
-  {
-    "id": "7e59d355334e6d1c",
-    "slug": "anthropic-launches-quick-write-beta-in-claude-desktop-app",
-    "title": "Anthropic launches Quick Write beta in Claude desktop app",
-    "tags": [
-      "Anthropic",
-      "Claude"
-    ],
-    "source": "CryptoBriefing",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-17T19:00:24.000Z"
-  },
-  {
-    "id": "d9a4326f164809ce",
-    "slug": "perplexity-cli-scores-60-on-artificial-analysis-coding-agent-index",
-    "title": "Perplexity CLI scores 60 on Artificial Analysis Coding Agent Index",
-    "tags": [
-      "Perplexity CLI",
-      "Crypto Briefing",
-      "Artificial Analysis"
-    ],
-    "source": "CryptoBriefing",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-17T18:59:40.000Z"
-  },
-  {
-    "id": "eddd9832f1d862b4",
-    "slug": "circle-launches-pq-registry-to-link-wallet-addresses-to-post-quantum-keys",
-    "title": "Circle launches PQ Registry to link wallet addresses to post-quantum keys",
-    "tags": [
-      "Circle"
-    ],
-    "source": "CryptoBriefing",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-17T18:57:55.000Z"
-  },
-  {
-    "id": "1fc11afe07c14095",
-    "slug": "nvidia-proposes-revenue-sharing-terms-with-cloud-providers-bloomberg-reports",
-    "title": "Nvidia proposes revenue-sharing terms with cloud providers, Bloomberg reports",
-    "tags": [
-      "Nvidia",
-      "Bloomberg"
-    ],
-    "source": "CryptoBriefing",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-17T18:54:30.000Z"
-  },
-  {
-    "id": "6d7042ca4f63d466",
-    "slug": "ethereum-crowd-optimism-climbs-to-highest-level-since-july-santiment-data-shows",
-    "title": "Ethereum crowd optimism climbs to highest level since July, Santiment data shows",
-    "tags": [
-      "Ethereum",
-      "Santiment"
-    ],
-    "source": "CryptoBriefing",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-17T18:50:42.000Z"
-  },
-  {
-    "id": "d10a8e0b0b49b55a",
-    "slug": "russia-brazil-move-to-close-gaps-in-crypto-regulation",
-    "title": "Russia, Brazil move to close gaps in crypto regulation",
-    "tags": [
-      "Russia",
-      "Brazil"
-    ],
-    "source": "Cointelegraph",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-17T18:45:33.000Z"
-  },
-  {
-    "id": "44f98e6a00209d77",
-    "slug": "morgan-stanley-projects-ai-training-compute-at-google-meta-and-anthropic-could-reach-about-50-gw-by",
-    "title": "Morgan Stanley projects AI training compute at Google, Meta and Anthropic could reach about 50 GW by 2028",
-    "tags": [
-      "Morgan Stanley",
-      "Google",
-      "Meta",
-      "Anthropic"
-    ],
-    "source": "CryptoBriefing",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-17T18:44:46.000Z"
-  },
-  {
-    "id": "e8f0d9a078b6a310",
-    "slug": "ark-invest-says-bitcoin-developers-answered-a-national-security-advisory-within-12-hours",
-    "title": "ARK Invest says Bitcoin developers answered a national security advisory within 12 hours",
-    "tags": [
-      "ARK Invest",
-      "Bitcoin"
-    ],
-    "source": "CryptoBriefing",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-17T18:43:33.000Z"
-  },
-  {
-    "id": "474763d5a6e4ce54",
-    "slug": "morpho-joins-base-s-post-quantum-working-group-as-a-founding-member",
-    "title": "Morpho joins Base’s Post-Quantum Working Group as a founding member",
-    "tags": [
-      "Morpho",
-      "Base"
-    ],
-    "source": "CryptoBriefing",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-17T18:36:52.000Z"
-  },
-  {
-    "id": "1aab6d504338bfaa",
-    "slug": "bitcoin-s-existential-crisis-is-a-buying-opportunity-frank-corva",
-    "title": "Bitcoin’s “Existential Crisis” is A Buying Opportunity | Frank Corva",
-    "tags": [
-      "Bitcoin",
-      "Frank Corva",
-      "Bitcoin Magazine"
-    ],
-    "source": "Bitcoin Magazine",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-17T18:35:29.000Z"
-  },
-  {
-    "id": "b34e1c7113bab5ed",
-    "slug": "meria-joins-sbtc-signer-set-to-help-secure-bitcoin-transfers-on-stacks",
-    "title": "Meria joins sBTC signer set to help secure Bitcoin transfers on Stacks",
-    "tags": [
-      "Meria",
-      "Bitcoin",
-      "Stacks"
-    ],
-    "source": "CryptoBriefing",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-17T18:33:37.000Z"
-  },
-  {
-    "id": "1f30332b5c971749",
-    "slug": "fireblocks-says-anomaly-detection-flagged-60-compromised-clients-protecting-300-million",
-    "title": "Fireblocks says anomaly detection flagged 60 compromised clients, protecting $300 million",
-    "tags": [
-      "Fireblocks"
-    ],
-    "source": "CryptoBriefing",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-17T18:29:31.000Z"
-  },
-  {
-    "id": "9ec7c22cb5fe5e39",
-    "slug": "arena-s-expanded-tool-use-index-ranks-anthropic-s-claude-models-highest",
-    "title": "Arena’s expanded Tool Use Index ranks Anthropic’s Claude models highest",
-    "tags": [
-      "Anthropic",
-      "Claude",
-      "Crypto Briefing"
-    ],
-    "source": "CryptoBriefing",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-17T18:28:18.000Z"
-  },
-  {
-    "id": "5cad359e2bfdf0bf",
-    "slug": "us-bank-completes-first-stablecoin-enabled-fund-subscription",
-    "title": "US Bank completes first stablecoin-enabled fund subscription",
-    "tags": [
-      "US Bank",
-      "United States"
-    ],
-    "source": "Finextra",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-17T18:22:00.000Z"
-  },
-  {
-    "id": "cd13cd8fa1b1e6a9",
-    "slug": "changpeng-zhao-sold-2b-of-trump-s-usd1-for-bitcoin-and-other-assets-before-3b-slide",
-    "title": "Changpeng Zhao Sold $2B of Trump’s USD1 for Bitcoin and Other Assets Before $3B Slide",
-    "tags": [
-      "Changpeng Zhao",
-      "Binance",
-      "MGX",
-      "Bitcoin"
-    ],
-    "source": "CryptoPotato",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-17T18:18:01.000Z"
-  },
-  {
-    "id": "0427dd01c653d878",
-    "slug": "bitcoin-posts-near-8-bounce-while-fear-index-stays-at-extreme-lows",
-    "title": "Bitcoin posts near-8% bounce while fear index stays at extreme lows",
-    "tags": [
-      "Bitcoin"
-    ],
-    "source": "CryptoBriefing",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-17T18:15:42.000Z"
-  },
-  {
-    "id": "168b390388c88cd3",
-    "slug": "coinbase-s-base-enlists-aave-uniswap-and-31-others-to-prepare-for-quantum-threats",
-    "title": "Coinbase’s Base enlists Aave, Uniswap and 31 others to prepare for quantum threats",
-    "tags": [
-      "Coinbase",
-      "Base",
-      "Aave",
-      "Uniswap",
-      "Ethereum"
-    ],
-    "source": "CoinDesk",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-17T18:00:00.000Z"
-  },
-  {
-    "id": "7f622810c678ec7d",
-    "slug": "openai-says-chatgpt-answered-more-than-20-million-election-questions-with-vetted-info",
-    "title": "OpenAI says ChatGPT answered more than 20 million election questions with vetted info",
-    "tags": [
-      "OpenAI",
-      "ChatGPT"
-    ],
-    "source": "CryptoBriefing",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-17T17:55:30.000Z"
-  },
-  {
-    "id": "ce70f73544444ed4",
-    "slug": "box-and-anthropic-expand-partnership-to-let-claude-agents-work-securely-across-enterprise-files",
-    "title": "Box and Anthropic expand partnership to let Claude agents work securely across enterprise files",
-    "tags": [
-      "Box",
-      "Anthropic"
-    ],
-    "source": "CryptoBriefing",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-17T17:53:59.000Z"
-  },
-  {
-    "id": "55c524fbb2f82c5c",
-    "slug": "ethereum-regains-1-500-after-13-7-jump-in-under-a-day-coingecko-says",
-    "title": "Ethereum regains $1,500 after 13.7% jump in under a day, CoinGecko says",
-    "tags": [
-      "Ethereum",
-      "CoinGecko"
-    ],
-    "source": "CryptoBriefing",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-17T17:53:18.000Z"
-  },
-  {
-    "id": "7781206e046234a3",
-    "slug": "bitcoin-s-exposed-supply-falls-to-30-3-as-530-000-btc-moves-in-six-days",
-    "title": "Bitcoin’s exposed supply falls to 30.3% as 530,000 BTC moves in six days",
-    "tags": [
-      "Bitcoin"
-    ],
-    "source": "CryptoBriefing",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-17T17:52:19.000Z"
-  },
-  {
-    "id": "f040b1c5328cd7c2",
-    "slug": "eu-threatens-court-action-against-poland-and-romania-over-unfinished-crypto-rules",
-    "title": "EU threatens court action against Poland and Romania over unfinished crypto rules",
-    "tags": [
-      "European Union",
-      "Poland",
-      "Romania",
-      "Bitcoin"
-    ],
-    "source": "CryptoSlate",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-17T17:50:20.000Z"
   }
 ]
