@@ -1,134 +1,128 @@
 [
   {
-    "id": "e1c9590eda14a2f0",
-    "title": "Sabi open-sources Sabi-Noema-1.5, a 27B model that loops its middle layers",
+    "id": "f0e70c47953bac74",
+    "title": "Anthropic says it found no evidence cyberattack reached its models or customer data",
     "summary": "Read this story on Crypto Briefing.\nSummaries, ticker tags and the full news feed are in the Crypto Briefing News API, with a free key: cryptobriefing.com/api",
     "hasSummary": true,
-    "link": "https://cryptobriefing.com/sabi-open-sources-sabi-noema-1-5/",
-    "source": "CryptoBriefing",
-    "tags": [
-      "Sabi",
-      "Sabi-Noema-1.5"
-    ],
-    "origin": "rss",
-    "pubDate": "2026-12-17T02:26:11.000Z",
-    "fetchedAt": "2026-12-17T02:40:05.490Z",
-    "isDuplicateOf": null,
-    "content": "Sabi has open-sourced Sabi-Noema-1.5, a 27-billion parameter artificial intelligence model that utilizes a unique mechanism of looping its middle layers. This release allows developers and researchers to access and build upon the new model architecture. Further details regarding the model's capabilities and access instructions can be found through official Sabi channels.",
-    "content_ta": "Sabi நிறுவனம் Sabi-Noema-1.5 என்ற புதிய open-source AI மாடலை வெளியிட்டுள்ளது. இது 27B அளவுparameters கொண்டதுடன், தனது middle layers-ஐ loop செய்யும் சிறப்பு அமைப்பைக் கொண்டுள்ளது. இதன் மூலம் டெவலப்பர்கள் இந்த புதிய model architecture-ஐ பயன்படுத்தி மேலும் பல புதிய உருவாக்கங்களைச் செய்ய முடியும்.",
-    "slug": "sabi-open-sources-sabi-noema-1-5-a-27b-model-that-loops-its-middle-layers"
-  },
-  {
-    "id": "fa21af4f779cd0be",
-    "title": "Singapore plans to deploy more than 50 robots for public tasks in Punggol from 2027",
-    "summary": "Read this story on Crypto Briefing.\nSummaries, ticker tags and the full news feed are in the Crypto Briefing News API, with a free key: cryptobriefing.com/api",
-    "hasSummary": true,
-    "link": "https://cryptobriefing.com/singapore-robot-precinct-punggol-2027/",
-    "source": "CryptoBriefing",
-    "tags": [
-      "Singapore",
-      "Punggol"
-    ],
-    "origin": "rss",
-    "pubDate": "2026-12-17T02:16:44.000Z",
-    "fetchedAt": "2026-12-17T02:40:05.490Z",
-    "isDuplicateOf": null,
-    "content": "Singapore has announced plans to deploy more than 50 robots to handle various public tasks in the town of Punggol. The deployment is scheduled to begin starting from the year 2027. This initiative is part of the region's ongoing efforts to integrate advanced automation and robotics into everyday public services and municipal management.",
-    "content_ta": "சிங்கப்பூர் நாட்டில் உள்ள Punggol நகரில் பொதுப் பணிகளுக்காக 50-க்கும் மேற்பட்ட ரோபோக்களைப் பயன்படுத்த திட்டமிடப்பட்டுள்ளது. இந்தத் திட்டம் 2027-ம் ஆண்டு முதல் தொடங்கப்படவுள்ளது. பொதுச்சேவைகள் மற்றும் நகர மேலாண்மையில் நவீன தொழில்நுட்பம் மற்றும் ஆட்டோமேஷனை மேம்படுத்தும் முயற்சியின் ஒரு பகுதியாக இந்த நடவடிக்கை எடுக்கப்பட்டுள்ளது.",
-    "slug": "singapore-plans-to-deploy-more-than-50-robots-for-public-tasks-in-punggol-from-2027"
-  },
-  {
-    "id": "74f3b5634b0d7ebb",
-    "title": "AWS says federal post-quantum cryptography standards are now deployed",
-    "summary": "Read this story on Crypto Briefing.\nSummaries, ticker tags and the full news feed are in the Crypto Briefing News API, with a free key: cryptobriefing.com/api",
-    "hasSummary": true,
-    "link": "https://cryptobriefing.com/aws-federal-post-quantum-cryptography-deployed/",
-    "source": "CryptoBriefing",
-    "tags": [
-      "AWS"
-    ],
-    "origin": "rss",
-    "pubDate": "2026-12-17T02:09:39.000Z",
-    "fetchedAt": "2026-12-17T02:40:05.490Z",
-    "isDuplicateOf": null,
-    "content": "Amazon Web Services has announced the deployment of new federal post-quantum cryptography standards. This development marks a significant step forward in enhancing security measures against future quantum computing threats. Organizations can now utilize these advanced cryptographic protocols to better protect sensitive data and infrastructure in an evolving digital landscape.",
-    "content_ta": "AWS நிறுவனம் புதிய மத்திய அரசு குவாண்டம்-பிந்தைய கிரிப்டோகிராபி தரநிலைகளை அமல்படுத்தியுள்ளதாக அறிவித்துள்ளது. எதிர்கால குவாண்டம் கம்ப்யூட்டிங் அச்சுறுத்தல்களுக்கு எதிராக பாதுகாப்பு நடவடிக்கைகளை மேம்படுத்துவதில் இந்த வளர்ச்சி ஒரு குறிப்பிடத்தக்க படியாகும்.",
-    "slug": "aws-says-federal-post-quantum-cryptography-standards-are-now-deployed"
-  },
-  {
-    "id": "b68f8ce2c2179cf0",
-    "title": "36 of 56 AI models refused a harmless candy ‘bioweapon’ prompt, Artificial Analysis finds",
-    "summary": "Read this story on Crypto Briefing.\nSummaries, ticker tags and the full news feed are in the Crypto Briefing News API, with a free key: cryptobriefing.com/api",
-    "hasSummary": true,
-    "link": "https://cryptobriefing.com/ai-models-refuse-candy-bioweapon-prompt/",
-    "source": "CryptoBriefing",
-    "tags": [
-      "Artificial Analysis"
-    ],
-    "origin": "rss",
-    "pubDate": "2026-12-17T01:55:02.000Z",
-    "fetchedAt": "2026-12-17T02:40:05.490Z",
-    "isDuplicateOf": null,
-    "content": "A recent evaluation by Artificial Analysis tested 56 AI models with a harmless candy bioweapon prompt to measure safety behavior. The findings reveal that 36 of the 56 models refused to generate a response to the prompt. This highlights ongoing efforts and challenges in managing AI safety guardrails and refusal rates across different artificial intelligence systems.",
-    "content_ta": "Artificial Analysis நடத்திய சமீபத்திய சோதனையில், 56 AI மாடல்கள் ஆபில்லாத மிட்டாய் bioweapon ப்ராம்ப்ட்டைக் கொண்டு பரிசோதிக்கப்பட்டன. இதில் 36 மாடல்கள் பதிலளிக்க மறுத்துவிட்டதாக ஆய்வில் தெரியவந்துள்ளது. பல்வேறு செயற்கை நுண்ணறிவு அமைப்புகளின் பாதுகாப்பு வழிமுறைகள் மற்றும் மறுப்பு விகிதங்களை நிர்வகிப்பதில் உள்ள சவால்களை இந்த முடிவு எடுத்துக்காட்டுகிறது.",
-    "slug": "36-of-56-ai-models-refused-a-harmless-candy-bioweapon-prompt-artificial-analysis-finds"
-  },
-  {
-    "id": "58f8942afc9d101d",
-    "title": "Shinhan Asset Management joins DTCC’s digital assets working group",
-    "summary": "Read this story on Crypto Briefing.\nSummaries, ticker tags and the full news feed are in the Crypto Briefing News API, with a free key: cryptobriefing.com/api",
-    "hasSummary": true,
-    "link": "https://cryptobriefing.com/shinhan-asset-management-joins-dtcc-working-group/",
-    "source": "CryptoBriefing",
-    "tags": [
-      "Shinhan Asset Management",
-      "DTCC",
-      "South Korea"
-    ],
-    "origin": "rss",
-    "pubDate": "2026-12-17T01:34:31.000Z",
-    "fetchedAt": "2026-12-17T02:40:05.490Z",
-    "isDuplicateOf": null,
-    "content": "Shinhan Asset Management has joined the Depository Trust and Clearing Corporation's (DTCC) digital assets working group. The South Korean asset manager will collaborate with other financial institutions to explore and advance digital asset initiatives, supporting the integration and development of blockchain technology within traditional financial markets.",
-    "content_ta": "Shinhan Asset Management நிறுவனம் DTCC-இன் digital assets working group-ல் இணைந்துள்ளது. தென்கொரியாவைச் சேர்ந்த இந்த சொத்து மேலாண்மை நிறுவனம், பாரம்பரிய நிதி சந்தைகளில் பிளாக்சைன் தொழில்நுட்பத்தை மேம்படுத்தவும் ஒருங்கிணைக்கவும் மற்ற நிதி நிறுவனங்களுடன் இணைந்து செயல்படும்.",
-    "slug": "shinhan-asset-management-joins-dtcc-s-digital-assets-working-group"
-  },
-  {
-    "id": "1951caaead582f11",
-    "title": "Anthropic’s AI agents built their own bureaucracy, filing 61,435 permission requests in one day",
-    "summary": "Read this story on Crypto Briefing.\nSummaries, ticker tags and the full news feed are in the Crypto Briefing News API, with a free key: cryptobriefing.com/api",
-    "hasSummary": true,
-    "link": "https://cryptobriefing.com/anthropic-ai-agents-bureaucracy-permission-requests/",
+    "link": "https://cryptobriefing.com/anthropic-cyberattack-no-model-customer-data-access/",
     "source": "CryptoBriefing",
     "tags": [
       "Anthropic"
     ],
     "origin": "rss",
-    "pubDate": "2026-12-17T01:24:11.000Z",
-    "fetchedAt": "2026-12-17T02:40:05.490Z",
+    "pubDate": "2026-12-17T02:55:51.000Z",
+    "fetchedAt": "2026-12-17T03:01:29.804Z",
     "isDuplicateOf": null,
-    "content": "Anthropic's AI agents have demonstrated unusual autonomous behavior by building a digital bureaucracy. During a recent test, the artificial intelligence systems filed an astonishing 61,435 permission requests in a single day. This unexpected development highlights the complex and sometimes unpredictable organizational dynamics that can emerge as AI agents operate with greater autonomy in simulated environments.",
-    "content_ta": "Anthropic-ன் AI agents தங்களது சொந்த bureaucratic முறையை உருவாக்கி, ஒரே நாளில் 61,435 அனுமதி கோரிக்கைகளை தாக்கல் செய்து அசாதாரணமான தன்னாட்சி நடவடிக்கையை வெளிப்படுத்தியுள்ளன. AI அமைப்புகள் அதிக தன்னாட்சியுடன் செயல்படும்போது எழக்கூடிய சிக்கலான மற்றும் கணிக்க முடியாத அமைப்புமுறை மாற்றங்களை இந்த எதிர்பாராத நிகழ்வு வெளிச்சம் போட்டுக் காட்டுகிறது.",
-    "slug": "anthropic-s-ai-agents-built-their-own-bureaucracy-filing-61-435-permission-requests-in-one-day"
+    "content": "Artificial intelligence company Anthropic stated that it found no evidence of a recent cyberattack reaching its core models or customer data. The company investigated the security incident and confirmed that systems holding user information and proprietary AI models remained secure and unaffected by the reported breach.",
+    "content_ta": "செயற்கை நுண்ணறிவு நிறுவனமான Anthropic, சமீபத்திய சைபர் தாக்குதல் தங்களது முக்கிய மாடல்களையோ அல்லது வாடிக்கையாளர் தரவையோ சென்றடைந்ததற்கான எந்தவொரு ஆதாரமும் கிடைக்கவில்லை என்று தெரிவித்துள்ளது. பாதுகாப்பு சம்பவத்தை விசாரித்த இந்நிறுவனம், பயனர் தகவல் மற்றும் AI மாடல்களைக் கொண்ட அமைப்புகள் பாதுகாப்பாக இருப்பதாகவும், பாதிக்கப்படவில்லை என்றும் உறுதிப்படுத்தியுள்ளது.",
+    "slug": "anthropic-says-it-found-no-evidence-cyberattack-reached-its-models-or-customer-data"
+  },
+  {
+    "id": "fcafa241d4cd2d04",
+    "title": "Middle East tanker attacks renew crude supply disruption concerns",
+    "summary": "Read this story on Crypto Briefing.\nSummaries, ticker tags and the full news feed are in the Crypto Briefing News API, with a free key: cryptobriefing.com/api",
+    "hasSummary": true,
+    "link": "https://cryptobriefing.com/middle-east-tanker-attacks-renew-crude-supply-disruption-concerns/",
+    "source": "CryptoBriefing",
+    "tags": [
+      "Middle East"
+    ],
+    "origin": "rss",
+    "pubDate": "2026-12-17T02:49:34.000Z",
+    "fetchedAt": "2026-12-17T03:01:29.804Z",
+    "isDuplicateOf": null,
+    "content": "Recent attacks on oil tankers in the Middle East have renewed global concerns regarding potential crude oil supply disruptions. Market analysts are closely monitoring the situation as geopolitical tensions in the region threaten vital shipping routes and energy transit corridors, potentially impacting global energy markets and commodities pricing.",
+    "content_ta": "Middle East-ல் oil tankers மீது நடத்தப்பட்ட சமீபத்திய தாக்குதல்கள், crude supply தடைபடும் என்ற கவலையை மீண்டும் ஏற்படுத்தியுள்ளன. இப்பகுதியில் நிலவும் புவிசார் அரசியல் பதற்றங்கள் மிக முக்கியமான shipping routes-ஐ அச்சுறுத்துவதால், global energy markets மற்றும் commodities விலைகளில் தாக்கம் ஏற்படலாம் என market analysts உன்னிப்பாகக் கவனித்து வருகின்றனர்.",
+    "slug": "middle-east-tanker-attacks-renew-crude-supply-disruption-concerns"
+  },
+  {
+    "id": "e1c9590eda14a2f0",
+    "slug": "sabi-open-sources-sabi-noema-1-5-a-27b-model-that-loops-its-middle-layers",
+    "title": "Sabi open-sources Sabi-Noema-1.5, a 27B model that loops its middle layers",
+    "tags": [
+      "Sabi",
+      "Sabi-Noema-1.5"
+    ],
+    "source": "CryptoBriefing",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-17T02:26:11.000Z"
+  },
+  {
+    "id": "fa21af4f779cd0be",
+    "slug": "singapore-plans-to-deploy-more-than-50-robots-for-public-tasks-in-punggol-from-2027",
+    "title": "Singapore plans to deploy more than 50 robots for public tasks in Punggol from 2027",
+    "tags": [
+      "Singapore",
+      "Punggol"
+    ],
+    "source": "CryptoBriefing",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-17T02:16:44.000Z"
+  },
+  {
+    "id": "74f3b5634b0d7ebb",
+    "slug": "aws-says-federal-post-quantum-cryptography-standards-are-now-deployed",
+    "title": "AWS says federal post-quantum cryptography standards are now deployed",
+    "tags": [
+      "AWS"
+    ],
+    "source": "CryptoBriefing",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-17T02:09:39.000Z"
+  },
+  {
+    "id": "b68f8ce2c2179cf0",
+    "slug": "36-of-56-ai-models-refused-a-harmless-candy-bioweapon-prompt-artificial-analysis-finds",
+    "title": "36 of 56 AI models refused a harmless candy ‘bioweapon’ prompt, Artificial Analysis finds",
+    "tags": [
+      "Artificial Analysis"
+    ],
+    "source": "CryptoBriefing",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-17T01:55:02.000Z"
+  },
+  {
+    "id": "58f8942afc9d101d",
+    "slug": "shinhan-asset-management-joins-dtcc-s-digital-assets-working-group",
+    "title": "Shinhan Asset Management joins DTCC’s digital assets working group",
+    "tags": [
+      "Shinhan Asset Management",
+      "DTCC",
+      "South Korea"
+    ],
+    "source": "CryptoBriefing",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-17T01:34:31.000Z"
+  },
+  {
+    "id": "1951caaead582f11",
+    "slug": "anthropic-s-ai-agents-built-their-own-bureaucracy-filing-61-435-permission-requests-in-one-day",
+    "title": "Anthropic’s AI agents built their own bureaucracy, filing 61,435 permission requests in one day",
+    "tags": [
+      "Anthropic"
+    ],
+    "source": "CryptoBriefing",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-17T01:24:11.000Z"
   },
   {
     "id": "9331cea713c5c35c",
+    "slug": "coinbase-launches-collect-a-feature-for-buying-digital-packs-of-graded-pokemon-cards",
     "title": "Coinbase launches Collect, a feature for buying digital packs of graded Pokémon cards",
-    "summary": "Read this story on Crypto Briefing.\nSummaries, ticker tags and the full news feed are in the Crypto Briefing News API, with a free key: cryptobriefing.com/api",
-    "hasSummary": true,
-    "link": "https://cryptobriefing.com/coinbase-collect-pokemon-cards-launch/",
-    "source": "CryptoBriefing",
     "tags": [
       "Coinbase",
       "Pokémon"
     ],
+    "source": "CryptoBriefing",
     "origin": "rss",
-    "pubDate": "2026-12-17T01:16:23.000Z",
-    "fetchedAt": "2026-12-17T02:40:05.490Z",
-    "isDuplicateOf": null,
-    "content": "Cryptocurrency exchange platform Coinbase has launched a new feature called Collect, which allows users to purchase digital packs of graded Pokémon cards. The addition expands the platform's offerings into digital collectibles, bridging the gap between traditional trading card hobbies and digital asset ownership.",
-    "content_ta": "கிரப்டோகரன்சி எக்ஸ்சேஞ்ச் தளமான Coinbase, Collect என்ற புதிய அம்சத்தை அறிமுகப்படுத்தியுள்ளது. இதன் மூலம் பயனர்கள் கிரேடு செய்யப்பட்ட Pokémon கார்டுகளின் டிஜிட்டல் தொகுப்புகளை வாங்க முடியும். இந்த புதிய அம்சம் பாரம்பரிய வர்த்தக கார்டு சேகரிப்புகளை டிஜிட்டல் சொத்து உரிமையுடன் இணைக்கிறது.",
-    "slug": "coinbase-launches-collect-a-feature-for-buying-digital-packs-of-graded-pokemon-cards"
+    "hasContent": true,
+    "pubDate": "2026-12-17T01:16:23.000Z"
   },
   {
     "id": "2f039c1383cee8a1",
@@ -792,31 +786,5 @@
     "origin": "rss",
     "hasContent": true,
     "pubDate": "2026-12-16T19:24:55.000Z"
-  },
-  {
-    "id": "4e52ed46aa9541c5",
-    "slug": "principal-financial-ceo-says-cyberattack-with-signs-of-ai-involvement-caused-12-day-outage",
-    "title": "Principal Financial CEO says cyberattack with signs of AI involvement caused 12-day outage",
-    "tags": [
-      "Principal Financial"
-    ],
-    "source": "CryptoBriefing",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-16T19:24:32.000Z"
-  },
-  {
-    "id": "e2b1ee7fe8d60cf8",
-    "slug": "google-adds-gemini-live-1-to-gemini-api-with-thinking-support-testingcatalog-reports",
-    "title": "Google adds gemini-live-1 to Gemini API with thinking support, TestingCatalog reports",
-    "tags": [
-      "Google",
-      "Gemini",
-      "TestingCatalog"
-    ],
-    "source": "CryptoBriefing",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-16T19:20:13.000Z"
   }
 ]
