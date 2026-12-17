@@ -1,39 +1,279 @@
 [
   {
-    "id": "f0e70c47953bac74",
-    "title": "Anthropic says it found no evidence cyberattack reached its models or customer data",
+    "id": "fde10e3aa772d895",
+    "slug": "hyperliquid-hype-21shares-50-8m-position-is-56-staked",
+    "title": "Hyperliquid (HYPE): 21Shares’ $50.8M Position Is 56% Staked",
+    "tags": [
+      "21Shares",
+      "Hyperliquid",
+      "HYPE",
+      "Coinbase"
+    ],
+    "source": "NewsBTC",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-17T05:48:42.000Z"
+  },
+  {
+    "id": "b9c3b045e3197ca1",
+    "slug": "arthur-hayes-seeks-a-charity-before-his-100k-hype-vs-sol-bet-ends",
+    "title": "Arthur Hayes Seeks a Charity Before His $100K HYPE vs SOL Bet Ends",
+    "tags": [
+      "Arthur Hayes",
+      "Kyle Samani",
+      "HYPE",
+      "SOL"
+    ],
+    "source": "Bitcoinist",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-17T05:41:06.000Z"
+  },
+  {
+    "id": "77735c21a1fe5ba7",
+    "slug": "major-privacy-coin-debuts-quantum-defenses-on-its-mainnet",
+    "title": "Major privacy coin debuts quantum defenses on its mainnet",
+    "tags": [
+      "Crypto Briefing"
+    ],
+    "source": "CoinDesk",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-17T05:19:56.000Z"
+  },
+  {
+    "id": "8b5c03a7608bf58f",
+    "title": "Epstein Files Transparency Act II Faces Congressional Override Vote After Trump Veto",
+    "summary": "The post Epstein Files Transparency Act II Faces Congressional Override Vote After Trump Veto appeared first on Coinpedia Fintech News\nPresident Donald Trump has vetoed the Epstein Files Transparency Act, but Congress could still make it law by overriding his decision. Rep. Thomas Massie said the House is expected to debate the override motion on December 17 at 9 a.m. ET, followed by a vote. The bill previously passed the House 419–4 and received unanimous …",
+    "hasSummary": true,
+    "link": "https://coinpedia.org/crypto-live-news/epstein-files-transparency-act-ii-faces-congressional-override-vote-after-trump-veto/",
+    "source": "Coinpedia",
+    "tags": [
+      "Donald Trump",
+      "Thomas Massie",
+      "United States"
+    ],
+    "origin": "rss",
+    "pubDate": "2026-12-17T05:18:59.000Z",
+    "fetchedAt": "2026-12-17T06:01:23.195Z",
+    "isDuplicateOf": null,
+    "content": "President Donald Trump has vetoed the Epstein Files Transparency Act, prompting Congress to consider an override vote. Representative Thomas Massie stated that the House will debate and vote on the override motion. The bipartisan legislation had previously achieved overwhelming support in Congress before facing the presidential veto.",
+    "content_ta": "President Donald Trump அவர்கள் Epstein Files Transparency Act மசோதாவை வீட்டோ செய்துள்ளார், இதனால் காங்கிரஸ் இதனை மீறி வாக்களிக்கும் நடவடிக்கையை பரிசீலித்து வருகிறது. Representative Thomas Massie அவர்கள், இந்த வீட்டோ மீதான விவாதம் மற்றும் வாக்கெடுப்பு House-ல் நடைபெறும் என்று தெரிவித்தார். இதற்கு முன்பு இந்த இரு கட்சி மசோதாவுக்கு காங்கிரஸ் ஆதரவு கிடைத்திருந்தது.",
+    "slug": "epstein-files-transparency-act-ii-faces-congressional-override-vote-after-trump-veto"
+  },
+  {
+    "id": "6156b77afd698914",
+    "slug": "justin-drake-urges-tornado-cash-users-to-exit-over-the-coming-days",
+    "title": "Justin Drake urges Tornado Cash users to exit ‘over the coming days’",
+    "tags": [
+      "Justin Drake",
+      "Tornado Cash",
+      "Ethereum Foundation"
+    ],
+    "source": "Cointelegraph",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-17T05:14:29.000Z"
+  },
+  {
+    "id": "1265f7190cbb69fd",
+    "slug": "nebraska-sues-crypto-com-and-underdog-prediction-markets-over-sports-contracts",
+    "title": "Nebraska sues Crypto.com and Underdog prediction markets over sports contracts",
+    "tags": [
+      "Nebraska",
+      "Crypto.com",
+      "Underdog"
+    ],
+    "source": "The Block",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-17T05:09:21.000Z"
+  },
+  {
+    "id": "8641fdd2110b066c",
+    "slug": "binance-plans-to-seek-ukrainian-crypto-license-and-launch-local-exchange-in-2027",
+    "title": "Binance plans to seek Ukrainian crypto license and launch local exchange in 2027",
+    "tags": [
+      "Binance",
+      "Ukraine"
+    ],
+    "source": "CryptoBriefing",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-17T05:05:54.000Z"
+  },
+  {
+    "id": "91b2ca3de8499f9a",
+    "slug": "algo-the-outlier-after-latest-5-price-hike-but-can-bulls-keep-it-going",
+    "title": "ALGO the outlier after latest 5% price hike, but can bulls keep it going?",
+    "tags": [],
+    "source": "AMBCrypto",
+    "origin": "rss",
+    "hasContent": false,
+    "pubDate": "2026-12-17T05:00:35.000Z"
+  },
+  {
+    "id": "3db7af9c1d30963a",
+    "slug": "redis-says-attackers-stole-credentials-and-accessed-backup-data-from-26-users",
+    "title": "Redis says attackers stole credentials and accessed backup data from 26 users",
+    "tags": [
+      "Redis",
+      "Crypto Briefing"
+    ],
+    "source": "CryptoBriefing",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-17T04:58:54.000Z"
+  },
+  {
+    "id": "18d091876ac73dea",
+    "slug": "china-s-central-bank-sets-yuan-rate-stronger-than-expected-first-since-march",
+    "title": "China’s central bank sets yuan rate stronger than expected, first since March",
+    "tags": [
+      "China",
+      "Yuan"
+    ],
+    "source": "CryptoBriefing",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-17T04:57:32.000Z"
+  },
+  {
+    "id": "e826cd63cfc78cd0",
+    "title": "AI video startup Higgsfield reportedly prepares funding at about $15 billion valuation",
     "summary": "Read this story on Crypto Briefing.\nSummaries, ticker tags and the full news feed are in the Crypto Briefing News API, with a free key: cryptobriefing.com/api",
     "hasSummary": true,
-    "link": "https://cryptobriefing.com/anthropic-cyberattack-no-model-customer-data-access/",
+    "link": "https://cryptobriefing.com/higgsfield-ai-video-15-billion-valuation/",
     "source": "CryptoBriefing",
+    "tags": [
+      "Higgsfield"
+    ],
+    "origin": "rss",
+    "pubDate": "2026-12-17T04:57:15.000Z",
+    "fetchedAt": "2026-12-17T06:01:23.195Z",
+    "isDuplicateOf": null,
+    "content": "AI video startup Higgsfield is reportedly preparing for a new funding round at an estimated valuation of about $15 billion. The development highlights continued investor interest in artificial intelligence and video generation technologies. Further details regarding the funding timeline and participants remain to be fully disclosed as the startup works on its financial preparations.",
+    "content_ta": "AI video ஸ்டார்ட்அப் நிறுவனமான Higgsfield, தோராயமாக $15 பில்லியன் மதிப்பீட்டில் புதிய நிதி திரட்டல் நடவடிக்கைகளுக்கு தயாராகி வருவதாக கூறப்படுகிறது. இந்த வளர்ச்சி செயற்கை நுண்ணறிவு மற்றும் வீடியோ உருவாக்கும் தொழில்நுட்பங்களில் முதலீட்டாளர்களின் தொடர்ச்சியான ஆர்வத்தை வெளிப்படுத்துகிறது.",
+    "slug": "ai-video-startup-higgsfield-reportedly-prepares-funding-at-about-15-billion-valuation"
+  },
+  {
+    "id": "6cdb6a2d6299ebbc",
+    "title": "China’s welfare crackdown risks squeezing consumer demand",
+    "summary": "Read this story on Crypto Briefing.\nSummaries, ticker tags and the full news feed are in the Crypto Briefing News API, with a free key: cryptobriefing.com/api",
+    "hasSummary": true,
+    "link": "https://cryptobriefing.com/chinas-welfare-crackdown-risks-squeezing-consumer-demand/",
+    "source": "CryptoBriefing",
+    "tags": [
+      "China"
+    ],
+    "origin": "rss",
+    "pubDate": "2026-12-17T04:51:28.000Z",
+    "fetchedAt": "2026-12-17T06:01:23.195Z",
+    "isDuplicateOf": null,
+    "content": "Recent policy changes and welfare crackdowns in China pose significant risks to the broader economy by potentially squeezing consumer demand. Observers note that such measures could dampen domestic spending power at a crucial time, impacting various sectors as the government tightens fiscal controls and regulatory oversight.",
+    "content_ta": "சீனாவில் செயல்படுத்தப்பட்டு வரும் புதிய கொள்கைகள் மற்றும் நலத்திட்ட நடவடிக்கைகள் நுகர்வோர் தேவையைப் பாதிக்கக்கூடும் என அச்சுறுத்தல்கள் எழுந்துள்ளன. அரசாங்கம் கடுமையான கட்டுப்பாடுகளை விதித்து வருவதால், உள்நாட்டுச் செலவினத் திறன் குறைந்து பல்வேறு துறைகள் பாதிக்கப்படலாம் என ஆய்வாளர்கள் குறிப்பிடுகின்றனர்.",
+    "slug": "china-s-welfare-crackdown-risks-squeezing-consumer-demand"
+  },
+  {
+    "id": "6ae2976a83d09a75",
+    "title": "SpaceX exempts Musk’s Class A share transfer to Trump accounts from lock-up",
+    "summary": "Read this story on Crypto Briefing.\nSummaries, ticker tags and the full news feed are in the Crypto Briefing News API, with a free key: cryptobriefing.com/api",
+    "hasSummary": true,
+    "link": "https://cryptobriefing.com/spacex-exempts-musk-shares-trump-accounts-lockup/",
+    "source": "CryptoBriefing",
+    "tags": [
+      "SpaceX",
+      "Elon Musk",
+      "Donald Trump"
+    ],
+    "origin": "rss",
+    "pubDate": "2026-12-17T04:32:36.000Z",
+    "fetchedAt": "2026-12-17T06:01:23.195Z",
+    "isDuplicateOf": null,
+    "content": "SpaceX has reportedly exempted a transfer of Class A shares held by Elon Musk into accounts associated with Donald Trump from standard lock-up restrictions. The development highlights a notable exception made within the aerospace company regarding share transfers.",
+    "content_ta": "SpaceX நிறுவனத்தில் உள்ள Elon Musk-ன் Class A பங்க маты (shares) Donald Trump-ன் கணக்குகளுக்கு மாற்றப்படுவதற்கு வழக்கமான லாக்-அப் (lock-up) கட்டுப்பாடுகளிலிருந்து விலக்கு அளிக்கப்பட்டுள்ளதாகத் தகவல்கள் வெளியாகியுள்ளன.",
+    "slug": "spacex-exempts-musk-s-class-a-share-transfer-to-trump-accounts-from-lock-up"
+  },
+  {
+    "id": "767fcce11dc07729",
+    "title": "Brazil Senate approves bill requiring crypto firms to segregate client funds",
+    "summary": "Read this story on Crypto Briefing.\nSummaries, ticker tags and the full news feed are in the Crypto Briefing News API, with a free key: cryptobriefing.com/api",
+    "hasSummary": true,
+    "link": "https://cryptobriefing.com/brazil-senate-crypto-client-funds-bill/",
+    "source": "CryptoBriefing",
+    "tags": [
+      "Brazil"
+    ],
+    "origin": "rss",
+    "pubDate": "2026-12-17T04:10:17.000Z",
+    "fetchedAt": "2026-12-17T06:01:23.195Z",
+    "isDuplicateOf": null,
+    "content": "The Senate in Brazil has approved a new bill that requires cryptocurrency firms to strictly segregate their client funds from company assets. This legislative step aims to enhance consumer protection and increase regulatory oversight within the digital asset sector, bringing more transparency and security to users operating within the country.",
+    "content_ta": "பிரேசில் நாட்டின் Senate, crypto நிறுவனங்கள் தங்கள் வாடிக்கையாளர்களின் நிதியை நிறுவனத்தின் சொத்துக்களிலிருந்து கண்டிப்பாக தனித்தனியாகப் பிரித்து வைக்க வேண்டும் என்ற புதிய மசோதாவை ஒப்புதல் அளித்துள்ளது. இந்த நடவடிக்கை டிஜிட்டல் சொத்துத் துறையில் நுகர்வோர் பாதுகாப்பை மேம்படுத்துவதையும் ஒழுங்குமுறை மேற்பார்வையை அதிகரிப்பதையும் நோக்கமாகக் கொண்டுள்ளது.",
+    "slug": "brazil-senate-approves-bill-requiring-crypto-firms-to-segregate-client-funds"
+  },
+  {
+    "id": "685cd7237c405d54",
+    "title": "Vitalik Buterin says Satoshi’s early Bitcoin may not be recoverable with seed phrases",
+    "summary": "Read this story on Crypto Briefing.\nSummaries, ticker tags and the full news feed are in the Crypto Briefing News API, with a free key: cryptobriefing.com/api",
+    "hasSummary": true,
+    "link": "https://cryptobriefing.com/vitalik-buterin-satoshi-bitcoin-seed-phrases/",
+    "source": "CryptoBriefing",
+    "tags": [
+      "Vitalik Buterin",
+      "Satoshi Nakamoto",
+      "Bitcoin",
+      "Ethereum"
+    ],
+    "origin": "rss",
+    "pubDate": "2026-12-17T04:04:54.000Z",
+    "fetchedAt": "2026-12-17T06:01:23.195Z",
+    "isDuplicateOf": null,
+    "content": "Ethereum co-founder Vitalik Buterin recently stated that the early Bitcoin holdings belonging to pseudonymous creator Satoshi Nakamoto might not be recoverable using standard seed phrases. This addresses long-standing speculation within the digital asset community regarding whether these legendary coins could ever be accessed or moved if the original keys were partially lost or inadequately backed up.",
+    "content_ta": "Ethereum நிறுவனர்களில் ஒருவரான Vitalik Buterin, Satoshi Nakamoto-வின் ஆரம்பகால Bitcoin சொத்துக்களை சாதாரண seed phrases மூலம் மீட்க முடியாமல் போகலாம் என்று சமீபத்தில் தெரிவித்துள்ளார். இந்த விவகாரம் டிஜிட்டல் சொத்து சமூகத்தில் நீண்ட காலமாக நிலவிவரும் யூகங்களுக்கு பதிலளிக்கும் வகையில் அமைந்துள்ளது.",
+    "slug": "vitalik-buterin-says-satoshi-s-early-bitcoin-may-not-be-recoverable-with-seed-phrases"
+  },
+  {
+    "id": "f8aec8778570d7a2",
+    "title": "Nvidia flags internal control weaknesses and regulatory risks after record quarter",
+    "summary": "Read this story on Crypto Briefing.\nSummaries, ticker tags and the full news feed are in the Crypto Briefing News API, with a free key: cryptobriefing.com/api",
+    "hasSummary": true,
+    "link": "https://cryptobriefing.com/nvidia-internal-control-weaknesses-record-quarter/",
+    "source": "CryptoBriefing",
+    "tags": [
+      "Nvidia"
+    ],
+    "origin": "rss",
+    "pubDate": "2026-12-17T03:36:12.000Z",
+    "fetchedAt": "2026-12-17T06:01:23.195Z",
+    "isDuplicateOf": null,
+    "content": "Nvidia has reported strong financial results following a record quarter. However, the company also highlighted internal control weaknesses and potential regulatory risks moving forward. These challenges emerge as tech and hardware companies navigate complex global markets and shifting compliance standards.",
+    "content_ta": "Nvidia சாதனை அளவிலான காலாண்டுக்குப் பிறகு வலுவான நிதி முடிவுகளை அறிவித்துள்ளது. இருப்பினும், நிறுவனம் உள் கட்டுப்பாட்டு குறைபாடுகள் மற்றும் சாத்தியமான ஒழுங்குமுறை அபாயங்களையும் சுட்டிக்காட்டியுள்ளது. தொழில்நுட்ப மற்றும் வன்பொருள் நிறுவனங்கள் சிக்கலான உலகளாவிய சந்தைகளை எதிர்கொள்ளும்போது இந்த சவால்கள் எழுந்துள்ளன.",
+    "slug": "nvidia-flags-internal-control-weaknesses-and-regulatory-risks-after-record-quarter"
+  },
+  {
+    "id": "f0e70c47953bac74",
+    "slug": "anthropic-says-it-found-no-evidence-cyberattack-reached-its-models-or-customer-data",
+    "title": "Anthropic says it found no evidence cyberattack reached its models or customer data",
     "tags": [
       "Anthropic"
     ],
+    "source": "CryptoBriefing",
     "origin": "rss",
-    "pubDate": "2026-12-17T02:55:51.000Z",
-    "fetchedAt": "2026-12-17T03:01:29.804Z",
-    "isDuplicateOf": null,
-    "content": "Artificial intelligence company Anthropic stated that it found no evidence of a recent cyberattack reaching its core models or customer data. The company investigated the security incident and confirmed that systems holding user information and proprietary AI models remained secure and unaffected by the reported breach.",
-    "content_ta": "செயற்கை நுண்ணறிவு நிறுவனமான Anthropic, சமீபத்திய சைபர் தாக்குதல் தங்களது முக்கிய மாடல்களையோ அல்லது வாடிக்கையாளர் தரவையோ சென்றடைந்ததற்கான எந்தவொரு ஆதாரமும் கிடைக்கவில்லை என்று தெரிவித்துள்ளது. பாதுகாப்பு சம்பவத்தை விசாரித்த இந்நிறுவனம், பயனர் தகவல் மற்றும் AI மாடல்களைக் கொண்ட அமைப்புகள் பாதுகாப்பாக இருப்பதாகவும், பாதிக்கப்படவில்லை என்றும் உறுதிப்படுத்தியுள்ளது.",
-    "slug": "anthropic-says-it-found-no-evidence-cyberattack-reached-its-models-or-customer-data"
+    "hasContent": true,
+    "pubDate": "2026-12-17T02:55:51.000Z"
   },
   {
     "id": "fcafa241d4cd2d04",
+    "slug": "middle-east-tanker-attacks-renew-crude-supply-disruption-concerns",
     "title": "Middle East tanker attacks renew crude supply disruption concerns",
-    "summary": "Read this story on Crypto Briefing.\nSummaries, ticker tags and the full news feed are in the Crypto Briefing News API, with a free key: cryptobriefing.com/api",
-    "hasSummary": true,
-    "link": "https://cryptobriefing.com/middle-east-tanker-attacks-renew-crude-supply-disruption-concerns/",
-    "source": "CryptoBriefing",
     "tags": [
       "Middle East"
     ],
+    "source": "CryptoBriefing",
     "origin": "rss",
-    "pubDate": "2026-12-17T02:49:34.000Z",
-    "fetchedAt": "2026-12-17T03:01:29.804Z",
-    "isDuplicateOf": null,
-    "content": "Recent attacks on oil tankers in the Middle East have renewed global concerns regarding potential crude oil supply disruptions. Market analysts are closely monitoring the situation as geopolitical tensions in the region threaten vital shipping routes and energy transit corridors, potentially impacting global energy markets and commodities pricing.",
-    "content_ta": "Middle East-ல் oil tankers மீது நடத்தப்பட்ட சமீபத்திய தாக்குதல்கள், crude supply தடைபடும் என்ற கவலையை மீண்டும் ஏற்படுத்தியுள்ளன. இப்பகுதியில் நிலவும் புவிசார் அரசியல் பதற்றங்கள் மிக முக்கியமான shipping routes-ஐ அச்சுறுத்துவதால், global energy markets மற்றும் commodities விலைகளில் தாக்கம் ஏற்படலாம் என market analysts உன்னிப்பாகக் கவனித்து வருகின்றனர்.",
-    "slug": "middle-east-tanker-attacks-renew-crude-supply-disruption-concerns"
+    "hasContent": true,
+    "pubDate": "2026-12-17T02:49:34.000Z"
   },
   {
     "id": "e1c9590eda14a2f0",
@@ -580,211 +820,5 @@
     "origin": "rss",
     "hasContent": true,
     "pubDate": "2026-12-16T20:14:55.000Z"
-  },
-  {
-    "id": "c0e6393df8c50651",
-    "slug": "bybit-security-woes-return-as-card-processor-breach-exposes-user-data",
-    "title": "Bybit Security Woes Return as Card Processor Breach Exposes User Data",
-    "tags": [
-      "Bybit",
-      "Thredd"
-    ],
-    "source": "BeInCrypto",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-16T20:08:16.000Z"
-  },
-  {
-    "id": "7a0a2ded50705869",
-    "slug": "omantel-leads-consortium-behind-more-than-1-5-billion-ai-data-centre-in-salalah",
-    "title": "Omantel leads consortium behind more than $1.5 billion AI data centre in Salalah",
-    "tags": [
-      "Omantel",
-      "Salalah"
-    ],
-    "source": "CryptoBriefing",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-16T20:04:11.000Z"
-  },
-  {
-    "id": "61b1812721e40631",
-    "slug": "saylor-says-sky-is-not-falling-as-strategy-btc-loss-tops-market-cap",
-    "title": "Saylor says ‘sky is not falling’ as Strategy BTC loss tops market cap",
-    "tags": [
-      "Bitcoin",
-      "Strategy Inc.",
-      "Michael Saylor"
-    ],
-    "source": "Protos",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-16T20:03:38.000Z"
-  },
-  {
-    "id": "6be8be1d744464f9",
-    "slug": "micron-heads-into-earnings-after-8-5-billion-apple-memory-deal-lifts-shares",
-    "title": "Micron heads into earnings after $8.5 billion Apple memory deal lifts shares",
-    "tags": [
-      "Micron",
-      "Apple"
-    ],
-    "source": "CryptoBriefing",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-16T20:03:17.000Z"
-  },
-  {
-    "id": "1edf3c6eb7a5220d",
-    "slug": "treasury-secretary-bessent-says-us-benefits-from-selling-low-end-chips-to-china",
-    "title": "Treasury Secretary Bessent says US benefits from selling low-end chips to China",
-    "tags": [
-      "Treasury Secretary Bessent",
-      "United States",
-      "China"
-    ],
-    "source": "CryptoBriefing",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-16T19:54:53.000Z"
-  },
-  {
-    "id": "6cd48282fee42077",
-    "slug": "strategy-s-mstr-plummets-to-near-3-year-low-as-bitcoin-paper-losses-mount",
-    "title": "Strategy’s MSTR Plummets to Near 3-Year Low as Bitcoin Paper Losses Mount",
-    "tags": [
-      "Strategy",
-      "Bitcoin"
-    ],
-    "source": "CryptoPotato",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-16T19:54:33.000Z"
-  },
-  {
-    "id": "7a5287f5ef5d53bf",
-    "slug": "anthropic-options-draw-about-450-million-in-premium-as-calls-dominate",
-    "title": "Anthropic options draw about $450 million in premium as calls dominate",
-    "tags": [
-      "Anthropic"
-    ],
-    "source": "CryptoBriefing",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-16T19:52:23.000Z"
-  },
-  {
-    "id": "304da972901ce584",
-    "slug": "axiom-s-ai-agents-prove-openssl-s-tls-1-3-client-matches-its-specification",
-    "title": "Axiom’s AI agents prove OpenSSL’s TLS 1.3 client matches its specification",
-    "tags": [
-      "Axiom",
-      "OpenSSL"
-    ],
-    "source": "CryptoBriefing",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-16T19:51:08.000Z"
-  },
-  {
-    "id": "9b60ba680e435417",
-    "slug": "anthropic-refuses-to-share-full-ai-safety-report-with-uk-lawmakers-even-in-confidence",
-    "title": "Anthropic Refuses to Share Full AI Safety Report With UK Lawmakers, Even in Confidence",
-    "tags": [
-      "Anthropic",
-      "United Kingdom"
-    ],
-    "source": "Decrypt",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-16T19:46:03.000Z"
-  },
-  {
-    "id": "6a7b551c98a68261",
-    "slug": "linux-kernel-flaw-dirty-wrap-lets-unprivileged-users-gain-root-access",
-    "title": "Linux kernel flaw Dirty Wrap lets unprivileged users gain root access",
-    "tags": [
-      "Linux"
-    ],
-    "source": "CryptoBriefing",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-16T19:45:31.000Z"
-  },
-  {
-    "id": "6e1372c95e03675d",
-    "slug": "cisco-warns-critical-cvss-10-0-vpn-flaw-in-asa-and-ftd-firewalls-is-being-exploited",
-    "title": "Cisco warns critical CVSS 10.0 VPN flaw in ASA and FTD firewalls is being exploited",
-    "tags": [
-      "Cisco"
-    ],
-    "source": "CryptoBriefing",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-16T19:44:26.000Z"
-  },
-  {
-    "id": "9754f1908b106276",
-    "slug": "senate-banking-to-question-lutnick-on-ai-chip-sales-china-smuggling-risks",
-    "title": "Senate Banking to question Lutnick on AI chip sales, China smuggling risks",
-    "tags": [
-      "Senate Banking Committee",
-      "Lutnick",
-      "China"
-    ],
-    "source": "CryptoBriefing",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-16T19:44:17.000Z"
-  },
-  {
-    "id": "6d947753012ea4d8",
-    "slug": "nearly-6-5-million-in-bitcoin-exposed-by-signing-errors-the-network-could-not-detect",
-    "title": "Nearly $6.5 million in Bitcoin exposed by signing errors the network could not detect",
-    "tags": [
-      "Bitcoin"
-    ],
-    "source": "CryptoSlate",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-16T19:40:22.000Z"
-  },
-  {
-    "id": "d4321bbe28279d9e",
-    "slug": "perplexity-launches-guardian-1-decider-an-ai-model-for-cybersecurity-threat-calls",
-    "title": "Perplexity launches Guardian 1 Decider, an AI model for cybersecurity threat calls",
-    "tags": [
-      "Perplexity"
-    ],
-    "source": "CryptoBriefing",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-16T19:32:19.000Z"
-  },
-  {
-    "id": "4fce521302ed9dd0",
-    "slug": "france-fintech-shares-activity-data-for-2026",
-    "title": "France FinTech Shares Activity Data For 2026",
-    "tags": [
-      "France",
-      "France FinTech",
-      "United Kingdom"
-    ],
-    "source": "Crowdfund Insider",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-16T19:27:23.000Z"
-  },
-  {
-    "id": "13c9fe200ab66134",
-    "slug": "anthropic-reportedly-plans-bond-sale-worth-tens-of-billions-faces-split-credit-rating",
-    "title": "Anthropic reportedly plans bond sale worth tens of billions, faces split credit rating",
-    "tags": [
-      "Anthropic"
-    ],
-    "source": "CryptoBriefing",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-16T19:24:55.000Z"
   }
 ]
