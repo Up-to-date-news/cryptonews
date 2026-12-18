@@ -1,21 +1,350 @@
 [
   {
-    "id": "a314a52c300ae27e",
-    "title": "Mitel confirms attackers are exploiting eight flaws in MiCollab and MiVoice",
+    "id": "3327622208be0548",
+    "slug": "attacker-reportedly-mints-1-4-billion-gala-tokens-in-gala-exploit",
+    "title": "Attacker reportedly mints 1.4 billion GALA tokens in Gala exploit",
+    "tags": [
+      "Gala"
+    ],
+    "source": "CryptoBriefing",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-18T19:15:52.000Z"
+  },
+  {
+    "id": "2ee1d0c6de122e16",
+    "slug": "coinbase-lets-users-connect-portfolios-to-google-search-ai-mode",
+    "title": "Coinbase lets users connect portfolios to Google Search AI Mode",
+    "tags": [
+      "Coinbase",
+      "Google"
+    ],
+    "source": "CryptoBriefing",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-18T19:14:50.000Z"
+  },
+  {
+    "id": "3b661a3ffffe0a1e",
+    "slug": "anthropic-s-internal-models-reportedly-speed-up-ai-research-by-12x",
+    "title": "Anthropic’s internal models reportedly speed up AI research by 12x",
+    "tags": [
+      "Anthropic"
+    ],
+    "source": "CryptoBriefing",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-18T19:13:06.000Z"
+  },
+  {
+    "id": "44e9bee62aa7a37a",
+    "slug": "bullish-equiniti-get-sec-no-action-relief-to-bridge-traditional-and-digital-shares",
+    "title": "Bullish, Equiniti get SEC no-action relief to bridge traditional and digital shares",
+    "tags": [
+      "Bullish",
+      "Equiniti",
+      "SEC"
+    ],
+    "source": "CoinDesk",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-18T19:09:13.000Z"
+  },
+  {
+    "id": "a403998c1568b7de",
+    "slug": "ripple-cto-david-schwartz-backs-open-source-pioneer-s-attack-on-ai-coding-bans",
+    "title": "Ripple CTO David Schwartz Backs Open-Source Pioneer’s Attack on AI Coding Bans",
+    "tags": [
+      "Ripple",
+      "David Schwartz"
+    ],
+    "source": "CryptoPotato",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-18T19:06:16.000Z"
+  },
+  {
+    "id": "2ce3922fcfd5a126",
+    "slug": "arcus-reports-29-billion-in-total-volume-during-six-month-beta",
+    "title": "Arcus reports $29 billion in total volume during six-month beta",
+    "tags": [
+      "Arcus"
+    ],
+    "source": "CryptoBriefing",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-18T19:04:53.000Z"
+  },
+  {
+    "id": "cf0a15c78b09cabf",
+    "slug": "coinbase-taps-former-deribit-ceo-luuk-strijers-to-lead-exchange-business-in-reorganization",
+    "title": "Coinbase taps former Deribit CEO Luuk Strijers to lead exchange business in reorganization",
+    "tags": [
+      "Coinbase",
+      "Deribit",
+      "Luuk Strijers",
+      "Brian Armstrong"
+    ],
+    "source": "CoinDesk",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-18T19:02:37.000Z"
+  },
+  {
+    "id": "be7231feb5a9c2d1",
+    "slug": "ooredoo-pauses-indonesian-data-center-acquisition-talks-after-new-us-ai-chip-rules",
+    "title": "Ooredoo pauses Indonesian data center acquisition talks after new US AI chip rules",
+    "tags": [
+      "Ooredoo",
+      "United States",
+      "Indonesia"
+    ],
+    "source": "CryptoBriefing",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-18T18:43:13.000Z"
+  },
+  {
+    "id": "312fbe275befeba1",
+    "slug": "epoch-ai-study-finds-writing-similarities-suggesting-chinese-models-learned-from-american-ones",
+    "title": "Epoch AI study finds writing similarities suggesting Chinese models learned from American ones",
+    "tags": [
+      "Epoch AI",
+      "China",
+      "United States"
+    ],
+    "source": "CryptoBriefing",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-18T18:41:52.000Z"
+  },
+  {
+    "id": "de06a1b7868a343d",
+    "slug": "traders-are-shorting-blackrock-s-bitcoin-etf-at-record-levels-as-its-assets-shrink-by-30-billion",
+    "title": "Traders are shorting BlackRock’s Bitcoin ETF at record levels as its assets shrink by $30 billion",
+    "tags": [
+      "BlackRock",
+      "Bitcoin"
+    ],
+    "source": "CryptoSlate",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-18T18:40:46.000Z"
+  },
+  {
+    "id": "8175141990be0ef2",
+    "title": "Dormant Bitcoin address holding 3,140 BTC moves after 10.8 years",
     "summary": "Read this story on Crypto Briefing.\nSummaries, ticker tags and the full news feed are in the Crypto Briefing News API, with a free key: cryptobriefing.com/api",
     "hasSummary": true,
-    "link": "https://cryptobriefing.com/mitel-confirms-micollab-mivoice-exploitation/",
+    "link": "https://cryptobriefing.com/dormant-bitcoin-address-3140-btc-moves/",
     "source": "CryptoBriefing",
+    "tags": [
+      "Bitcoin"
+    ],
+    "origin": "rss",
+    "pubDate": "2026-12-18T18:31:35.000Z",
+    "fetchedAt": "2026-12-18T19:20:59.365Z",
+    "isDuplicateOf": null,
+    "content": "A dormant Bitcoin address holding 3,140 BTC has reportedly moved its funds after remaining inactive for nearly 10.8 years. Such movements of early-mined or long-held cryptocurrency often attract significant attention from the digital asset community, as analysts monitor potential market impacts from early holders transferring large balances to new destinations.",
+    "content_ta": "சுமார் 10.8 ஆண்டுகளுக்கு மேலாக இயங்காமல் இருந்த 3,140 BTC கொண்ட செயலற்ற Bitcoin முகவரி ஒன்று தனது நிதியை மாற்றி உள்ளதாகத் தகவல்கள் வெளியாகியுள்ளன. இதுபோன்ற நீண்ட காலமாக முடங்கி கிடந்த கிரிப்டோகரன்சி பரிமாற்றங்கள், கிரிப்டோ சந்தையில் பெரும் கவனத்தை ஈர்க்கின்றன.",
+    "slug": "dormant-bitcoin-address-holding-3-140-btc-moves-after-10-8-years"
+  },
+  {
+    "id": "4eef82868e787bcf",
+    "title": "SEC data shows IPO proceeds up 256% in first three quarters of 2026",
+    "summary": "Read this story on Crypto Briefing.\nSummaries, ticker tags and the full news feed are in the Crypto Briefing News API, with a free key: cryptobriefing.com/api",
+    "hasSummary": true,
+    "link": "https://cryptobriefing.com/sec-ipo-proceeds-up-256-percent-2026/",
+    "source": "CryptoBriefing",
+    "tags": [
+      "SEC"
+    ],
+    "origin": "rss",
+    "pubDate": "2026-12-18T18:30:52.000Z",
+    "fetchedAt": "2026-12-18T19:20:59.365Z",
+    "isDuplicateOf": null,
+    "content": "Data released by the SEC shows that initial public offering proceeds increased by 256% during the first three quarters of 2026. This significant rise highlights growing market activity and capital raising through IPOs. Further details and updates are available through the Crypto Briefing News API.",
+    "content_ta": "SEC வெளியிட்டுள்ள தரவுகளின்படி, 2026 ஆம் ஆண்டின் முதல் மூன்று காலாண்டுகளில் IPO மூலம் திரட்டப்பட்ட நிதி 256 சதவீதம் அதிகரித்துள்ளது. இந்த குறிப்பிடத்தக்க வளர்ச்சி சந்தை செயல்பாடுகள் மற்றும் மூலதன திரட்டல் அதிகரித்துள்ளதை காட்டுகிறது.",
+    "slug": "sec-data-shows-ipo-proceeds-up-256-in-first-three-quarters-of-2026"
+  },
+  {
+    "id": "4c44fbd3d151709c",
+    "title": "Nvidia could earn twice as much renting AI chips as selling them: analysis",
+    "summary": "Read this story on Crypto Briefing.\nSummaries, ticker tags and the full news feed are in the Crypto Briefing News API, with a free key: cryptobriefing.com/api",
+    "hasSummary": true,
+    "link": "https://cryptobriefing.com/nvidia-could-earn-twice-as-much-renting-ai-chips-as-selling-them-analysis/",
+    "source": "CryptoBriefing",
+    "tags": [
+      "Nvidia"
+    ],
+    "origin": "rss",
+    "pubDate": "2026-12-18T18:26:40.000Z",
+    "fetchedAt": "2026-12-18T19:20:59.365Z",
+    "isDuplicateOf": null,
+    "content": "A recent analysis suggests that Nvidia could potentially earn twice as much revenue by renting out its artificial intelligence chips compared to selling them outright. The findings highlight alternative business models for the leading hardware maker as demand for AI infrastructure continues to grow significantly across the global technology sector.",
+    "content_ta": "Nvidia தனது AI சிப்களை விற்பனை செய்வதை விட அவற்றை வாடகைக்கு விடுவதன் மூலம் இரண்டு மடங்கு அதிகமாக வருமானம் ஈட்டக்கூடும் என்று ஒரு புதிய பகுப்பாய்வு தெரிவிக்கிறது. உலகளாவிய தொழில்நுட்பத் துறையில் AI உள்கட்டமைக்கான தேவை தொடர்ந்து அதிகரித்து வருவதால், முன்னணி ஹார்டுவேர் தயாரிப்பாளருக்கு இந்த முடிவுகள் மாற்று வணிக மாதிரிகளை வெளிச்சம் போட்டுக் காட்டுகின்றன.",
+    "slug": "nvidia-could-earn-twice-as-much-renting-ai-chips-as-selling-them-analysis"
+  },
+  {
+    "id": "e7b59e02c97c4e6a",
+    "title": "Is SpaceX a Good Stock to Buy? TD Cowen Shares Its Updated 2027 SPCX Target",
+    "summary": "The post Is SpaceX a Good Stock to Buy? TD Cowen Shares Its Updated 2027 SPCX Target appeared first on Coinpedia Fintech News\nEven though Space Exploration Technologies Corp. (NASDAQ: SPCX) stock has struggled to rally beyond a key resistance level around $171 over the past 5 consecutive months, Gregory Williams, a Wall Street analyst at TD Cowen, expects a bull rally towards an all-time high (ATH) in 2027. On Friday, December 18, 2026, Williams reiterated a ‘Buy’ …",
+    "hasSummary": true,
+    "link": "https://coinpedia.org/news/is-spacex-a-good-stock-to-buy-td-cowen-shares-its-updated-2027-spcx-target/",
+    "source": "Coinpedia",
+    "tags": [
+      "SpaceX",
+      "TD Cowen",
+      "Gregory Williams"
+    ],
+    "origin": "rss",
+    "pubDate": "2026-12-18T18:26:16.000Z",
+    "fetchedAt": "2026-12-18T19:20:59.365Z",
+    "isDuplicateOf": null,
+    "content": "TD Cowen analyst Gregory Williams has reiterated a Buy rating for SpaceX stock, maintaining an updated 2027 target. Despite struggling to break past key resistance levels around $171 over the past five months, the analyst expects a potential bull rally toward an all-time high by 2027.",
+    "content_ta": "SpaceX பங்குகளுக்கு TD Cowen ஆய்வாளர் Gregory Williams ஒரு 'Buy' மதிப்பீட்டை மீண்டும் உறுதிப்படுத்தியுள்ளார் மற்றும் 2027 ஆம் ஆண்டுக்கான புதிய இலக்கை நிர்ணயித்துள்ளார். கடந்த ஐந்து மாதங்களாக பங்கு விலையானது முக்கிய எதிர்ப்பு நிலையைத் தாண்டி உயர சிரமப்பட்ட போதிலும், 2027 ஆம் ஆண்டுக்குள் பங்கு விலையானது சாதனை அளவை எட்டும் என்று ஆய்வாளர் எதிர்பார்க்கிறார்.",
+    "slug": "is-spacex-a-good-stock-to-buy-td-cowen-shares-its-updated-2027-spcx-target"
+  },
+  {
+    "id": "a7a8e8023fd40c0b",
+    "title": "TRON and Axiym Finance launch payment alliance for 24/7 stablecoin settlement",
+    "summary": "Read this story on Crypto Briefing.\nSummaries, ticker tags and the full news feed are in the Crypto Briefing News API, with a free key: cryptobriefing.com/api",
+    "hasSummary": true,
+    "link": "https://cryptobriefing.com/tron-axiym-payment-alliance-stablecoin-settlement/",
+    "source": "CryptoBriefing",
+    "tags": [
+      "TRON",
+      "Axiym Finance"
+    ],
+    "origin": "rss",
+    "pubDate": "2026-12-18T18:24:23.000Z",
+    "fetchedAt": "2026-12-18T19:20:59.365Z",
+    "isDuplicateOf": null,
+    "content": "TRON and Axiym Finance have launched a new payment alliance aimed at providing around-the-clock stablecoin settlement services. The partnership connects the blockchain network with the financial platform to facilitate continuous and efficient transaction processing for users worldwide.",
+    "content_ta": "TRON மற்றும் Axiym Finance நிறுவனங்கள் இணைந்து 24 மணி நேரமும் ஸ்டேபிள்காயின் (stablecoin) மூலம் பணப் பரிமாற்றம் செய்யும் புதியக் கூட்டணி ஒன்றைத் தொடங்கியுள்ளன. இந்த ஒಪ್ಪந்தம் உலகளாவிய பயனர்களுக்குத் தடையற்ற மற்றும் விரைவான பரிவர்த்தனை சேவைகளை வழங்குவதை நோக்கமாகக் கொண்டுள்ளது.",
+    "slug": "tron-and-axiym-finance-launch-payment-alliance-for-24-7-stablecoin-settlement"
+  },
+  {
+    "id": "6e50cdafdb7ba621",
+    "title": "Grok Build’s Cloud Agents can now run in parallel and build iOS apps in Xcode",
+    "summary": "Read this story on Crypto Briefing.\nSummaries, ticker tags and the full news feed are in the Crypto Briefing News API, with a free key: cryptobriefing.com/api",
+    "hasSummary": true,
+    "link": "https://cryptobriefing.com/grok-build-cloud-agents-ios-xcode/",
+    "source": "CryptoBriefing",
+    "tags": [
+      "Grok Build",
+      "Xcode"
+    ],
+    "origin": "rss",
+    "pubDate": "2026-12-18T18:22:36.000Z",
+    "fetchedAt": "2026-12-18T19:20:59.365Z",
+    "isDuplicateOf": null,
+    "content": "Grok Build's Cloud Agents are now capable of running in parallel to build iOS applications directly within Xcode. This development allows for more efficient cloud-based app development workflows, expanding the capabilities of these automated tools for software developers.",
+    "content_ta": "Grok Build-ன் Cloud Agents இப்போது இணையாக இயங்கி Xcode-ல் நேரடியாக iOS செயலிகளை உருவாக்க முடியும். இந்த மேம்பாடு மென்பொருள் உருவாக்குநர்களுக்கு மிகவும் திறமையான கிளவுட் அடிப்படையிலான செயலி உருவாக்கும் பணிகளை வழங்குகிறது.",
+    "slug": "grok-build-s-cloud-agents-can-now-run-in-parallel-and-build-ios-apps-in-xcode"
+  },
+  {
+    "id": "0e47cd32d7ff328a",
+    "title": "Chronicle Labs makes Schroders’ SISF fund data verifiable for DeFi",
+    "summary": "Read this story on Crypto Briefing.\nSummaries, ticker tags and the full news feed are in the Crypto Briefing News API, with a free key: cryptobriefing.com/api",
+    "hasSummary": true,
+    "link": "https://cryptobriefing.com/chronicle-labs-schroders-sisf-defi-data/",
+    "source": "CryptoBriefing",
+    "tags": [
+      "Chronicle Labs",
+      "Schroders"
+    ],
+    "origin": "rss",
+    "pubDate": "2026-12-18T18:17:34.000Z",
+    "fetchedAt": "2026-12-18T19:20:59.365Z",
+    "isDuplicateOf": null,
+    "content": "Chronicle Labs has announced a new integration that brings data from Schroders’ SISF fund into the decentralized finance ecosystem. This development makes traditionally off-chain fund data verifiable on-chain, bridging the gap between traditional asset management and blockchain technology. The partnership aims to enhance transparency and provide reliable data feeds for various DeFi applications utilizing institutional financial products.",
+    "content_ta": "Schroders நிறுவனத்தின் SISF fund தரவுகளை DeFi சுற்றுச்சூழல் அமைப்பில் சரிபார்க்கக்கூடிய வகையில் மாற்றும் புதிய ஒருங்கிணைப்பை Chronicle Labs அறிவித்துள்ளது. இந்த மேம்பாடு பாரம்பரிய நிதி மேலாண்மை மற்றும் பிளாக்சைன் தொழில்நுட்பத்திற்கு இடையேயான இடைவெளியைக் குறைக்கிறது. இந்த கூட்டாண்மை வெளிப்படைத்தன்மையை மேம்படுத்துவதையும் நம்பகமான தரவுகளை வழங்குவதையும் நோக்கமாகக் கொண்டுள்ளது.",
+    "slug": "chronicle-labs-makes-schroders-sisf-fund-data-verifiable-for-defi"
+  },
+  {
+    "id": "75a68b276efa141b",
+    "title": "Tokenized Treasuries lead all asset classes in inflows for third straight week",
+    "summary": "Read this story on Crypto Briefing.\nSummaries, ticker tags and the full news feed are in the Crypto Briefing News API, with a free key: cryptobriefing.com/api",
+    "hasSummary": true,
+    "link": "https://cryptobriefing.com/tokenized-treasuries-lead-inflows-third-week/",
+    "source": "CryptoBriefing",
+    "tags": [
+      "Tokenized Treasuries"
+    ],
+    "origin": "rss",
+    "pubDate": "2026-12-18T18:10:09.000Z",
+    "fetchedAt": "2026-12-18T19:20:59.365Z",
+    "isDuplicateOf": null,
+    "content": "Tokenized Treasuries have captured the lead among all asset classes in net inflows for the third consecutive week, according to recent market reports. This sustained growth highlights increasing investor interest in real-world asset tokenization within the digital asset ecosystem. Industry data indicates strong ongoing demand for these blockchain-based financial products as participants seek stable yields.",
+    "content_ta": "சமீபத்திய சந்தை அறிக்கைகளின்படி, Tokenized Treasuries தொடர்ந்து மூன்றாவது வாரமாகவும் அனைத்து சொத்து வகுப்புகளிலும் (asset classes) அதிக முதலீட்டு வரவை ஈர்த்து முதலிடத்தில் உள்ளது. இந்த தொடர்ச்சியான வளர்ச்சி டிஜிட்டல் சொத்து சுற்றுச்சூழல் அமைப்பில் உண்மையான உலக சொத்து டோக்கனைசேஷன் மீதான முதலீட்டாளர்களின் ஆர்வத்தை எடுத்துக்காட்டுகிறது.",
+    "slug": "tokenized-treasuries-lead-all-asset-classes-in-inflows-for-third-straight-week"
+  },
+  {
+    "id": "a6dc417371490fd4",
+    "title": "Anthropic says FlashProve update makes provable AI inference up to 30 times more efficient",
+    "summary": "Read this story on Crypto Briefing.\nSummaries, ticker tags and the full news feed are in the Crypto Briefing News API, with a free key: cryptobriefing.com/api",
+    "hasSummary": true,
+    "link": "https://cryptobriefing.com/anthropic-flashprove-update-provable-ai-inference/",
+    "source": "CryptoBriefing",
+    "tags": [
+      "Anthropic",
+      "FlashProve"
+    ],
+    "origin": "rss",
+    "pubDate": "2026-12-18T18:09:36.000Z",
+    "fetchedAt": "2026-12-18T19:20:59.365Z",
+    "isDuplicateOf": null,
+    "content": "Anthropic has announced a new update called FlashProve, designed to make provable AI inference significantly more efficient. According to the company, this enhancement can improve efficiency by up to 30 times, marking a major technical development for artificial intelligence systems and their underlying computational processes.",
+    "content_ta": "Anthropic நிறுவனம் FlashProve என்ற புதிய அப்டேட்டை அறிவித்துள்ளது. இது AI இன்ஃபரன்ஸ் செயல்முறையை மிகவும் திறம்பட மாற்றும் வகையில் உருவாக்கப்பட்டுள்ளது. இந்த மேம்பாடு மூலம் செயல்திறன் 30 மடங்கு வரை அதிகரிக்கும் என்று நிறுவனம் தெரிவித்துள்ளது.",
+    "slug": "anthropic-says-flashprove-update-makes-provable-ai-inference-up-to-30-times-more-efficient"
+  },
+  {
+    "id": "27197a969d24bb2f",
+    "title": "Circle reports USDC onchain volume rose 49% to $13.9 trillion in Q3 2026",
+    "summary": "Read this story on Crypto Briefing.\nSummaries, ticker tags and the full news feed are in the Crypto Briefing News API, with a free key: cryptobriefing.com/api",
+    "hasSummary": true,
+    "link": "https://cryptobriefing.com/circle-usdc-onchain-volume-q3-2026/",
+    "source": "CryptoBriefing",
+    "tags": [
+      "Circle",
+      "USDC"
+    ],
+    "origin": "rss",
+    "pubDate": "2026-12-18T18:08:36.000Z",
+    "fetchedAt": "2026-12-18T19:20:59.365Z",
+    "isDuplicateOf": null,
+    "content": "Circle reported that onchain volume for its USDC stablecoin surged 49% during the third quarter of 2026, reaching a total of $13.9 trillion. This significant growth highlights the increasing adoption and usage of the digital dollar across blockchain networks.",
+    "content_ta": "2026-ஆம் ஆண்டின் மூன்றாம் காலாண்டில், Circle நிறுவனத்தின் USDC ஸ்டேபிள்காயினின் ஆன்செயின் (onchain) வர்த்தகம் 49 சதவீதம் அதிகரித்து 13.9 டிரில்லியன் டாலரை எட்டியுள்ளதாக அறிவிக்கப்பட்டுள்ளது. பிளாக்செயின் நெட்வொர்க்குகளில் இந்த டிஜிட்டல் டாலரின் பயன்பாடும் ஏற்பும் அதிகரித்து வருவதை இந்த குறிப்பிடத்தக்க வளர்ச்சி காட்டுகிறது.",
+    "slug": "circle-reports-usdc-onchain-volume-rose-49-to-13-9-trillion-in-q3-2026"
+  },
+  {
+    "id": "7704e29975719abc",
+    "slug": "serial-liar-witkoff-and-justin-sun-continue-to-clash-over-world-liberty-s-usd1-stablecoin",
+    "title": "‘Serial liar’: Witkoff and Justin Sun continue to clash over World Liberty’s USD1 stablecoin",
+    "tags": [
+      "Witkoff",
+      "Justin Sun",
+      "World Liberty",
+      "USD1",
+      "CZ"
+    ],
+    "source": "The Block",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-18T18:06:12.000Z"
+  },
+  {
+    "id": "a314a52c300ae27e",
+    "slug": "mitel-confirms-attackers-are-exploiting-eight-flaws-in-micollab-and-mivoice",
+    "title": "Mitel confirms attackers are exploiting eight flaws in MiCollab and MiVoice",
     "tags": [
       "Mitel"
     ],
+    "source": "CryptoBriefing",
     "origin": "rss",
-    "pubDate": "2026-12-18T18:00:19.000Z",
-    "fetchedAt": "2026-12-18T18:01:41.314Z",
-    "isDuplicateOf": null,
-    "content": "Enterprise communications firm Mitel has confirmed that malicious actors are actively exploiting multiple vulnerabilities affecting its MiCollab and MiVoice software products. Users of these systems are advised to apply necessary security updates and patches promptly to protect their networks and data from potential breaches and unauthorized access.",
-    "content_ta": "எண்டர்பிரைஸ் கம்யூனிகேஷன்ஸ் நிறுவனமான Mitel, அதன் MiCollab மற்றும் MiVoice மென்பொருள் தயாரிப்புகளை பாதிக்கும் பல பலவீனங்களை தீங்கிழைக்கும் நபர்கள் தீவிரமாக பயன்படுத்தி வருவதை உறுதிப்படுத்தியுள்ளது. இந்த கணினிகளைப் பயன்படுத்துபவர்கள் சாத்தியமான மீறல்கள் மற்றும் அங்கீகரிக்கப்படாத அணுகலில் இருந்து தங்கள் நெட்வொர்க்குகளையும் தரவையும் பாதுகாக்க தேவையான பாதுகாப்பு புதுப்பிப்புகளை உடனடியாகப் பயன்படுத்துமாறு அறிவுறுத்தப்படுகிறார்கள்.",
-    "slug": "mitel-confirms-attackers-are-exploiting-eight-flaws-in-micollab-and-mivoice"
+    "hasContent": true,
+    "pubDate": "2026-12-18T18:00:19.000Z"
   },
   {
     "id": "f5fe9e868244a09b",
@@ -472,276 +801,5 @@
     "origin": "rss",
     "hasContent": false,
     "pubDate": "2026-12-18T16:17:55.000Z"
-  },
-  {
-    "id": "4c6fae5cdf175eee",
-    "slug": "i-d-still-keep-buying-btc-if-it-fell-back-to-1-so-what-scares-me-about-this-bitcoin-bear-market",
-    "title": "I’d still keep buying BTC if it fell back to $1. So what scares me about this Bitcoin bear market?",
-    "tags": [
-      "Bitcoin",
-      "CryptoSlate"
-    ],
-    "source": "CryptoSlate",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-18T16:05:42.000Z"
-  },
-  {
-    "id": "200d2fe2ec8ea603",
-    "slug": "google-s-gemini-ai-predicts-a-monster-cardano-reversal-could-ada-hit-0-85",
-    "title": "Google’s Gemini AI Predicts a Monster Cardano Reversal: Could ADA Hit $0.85?",
-    "tags": [
-      "Google",
-      "Cardano",
-      "ADA",
-      "Gemini"
-    ],
-    "source": "CryptoNews",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-18T16:05:01.000Z"
-  },
-  {
-    "id": "ae3ba8ca7c3eacd4",
-    "slug": "block-xyz-charged-with-bank-secrecy-act-violation-agrees-to-964-million-cash-app-deal",
-    "title": "Block (XYZ) Charged With Bank Secrecy Act Violation, Agrees to $964 Million Cash App Deal",
-    "tags": [
-      "Block",
-      "Cash App",
-      "Bitcoin"
-    ],
-    "source": "Bitcoin Magazine",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-18T15:45:00.000Z"
-  },
-  {
-    "id": "d6b45a5256a7f45f",
-    "slug": "whoop-preps-ai-features-to-flag-potential-illness-and-call-doctors",
-    "title": "Whoop Preps AI Features to Flag Potential Illness and Call Doctors",
-    "tags": [
-      "Whoop"
-    ],
-    "source": "PYMNTS",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-18T15:42:48.000Z"
-  },
-  {
-    "id": "cab488821ce407ab",
-    "slug": "coinflow-raises-42-million-strategic-round-to-expand-global-payments-infrastructure",
-    "title": "Coinflow Raises $42 Million Strategic Round to Expand Global Payments Infrastructure",
-    "tags": [
-      "Coinflow",
-      "HSG",
-      "Cohen Private Ventures",
-      "Lightspeed Faction",
-      "United States"
-    ],
-    "source": "Financial IT",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-18T15:39:52.000Z"
-  },
-  {
-    "id": "88d515b0c02bfbb5",
-    "slug": "fca-fines-equifax-for-failing-to-protect-consumer-credit-data",
-    "title": "FCA fines Equifax for failing to protect consumer credit data",
-    "tags": [
-      "Equifax",
-      "Financial Conduct Authority",
-      "United Kingdom"
-    ],
-    "source": "Finextra",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-18T15:32:00.000Z"
-  },
-  {
-    "id": "6707c3f7fd7840b4",
-    "slug": "revolut-launches-uk-credit-cards-with-up-to-50-000-revpoints-welcome-bonus",
-    "title": "Revolut Launches UK Credit Cards With Up to 50,000 RevPoints Welcome Bonus",
-    "tags": [
-      "Revolut",
-      "Visa",
-      "United Kingdom"
-    ],
-    "source": "Financial IT",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-18T15:23:25.000Z"
-  },
-  {
-    "id": "3e59d2b7fc9fb20b",
-    "slug": "world-liberty-s-36-523-fee-deal-won-t-end-justin-sun-s-wlfi-fight",
-    "title": "World Liberty’s $36,523 Fee Deal Won’t End Justin Sun’s WLFI Fight",
-    "tags": [
-      "World Liberty Financial",
-      "Justin Sun",
-      "WLFI"
-    ],
-    "source": "NewsBTC",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-18T15:22:48.000Z"
-  },
-  {
-    "id": "1a55d2a58e433aac",
-    "slug": "payward-launches-xpo-bringing-private-company-capital-raising-and-trading-onchain",
-    "title": "Payward Launches xPO, Bringing Private Company Capital Raising and Trading Onchain",
-    "tags": [
-      "Payward",
-      "Kraken",
-      "Solana"
-    ],
-    "source": "Financial IT",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-18T15:20:40.000Z"
-  },
-  {
-    "id": "6aaf97435b4a63ab",
-    "slug": "td-bank-to-redeem-3-06-medium-term-notes-due-january-26-2032",
-    "title": "TD Bank to Redeem 3.06% Medium-Term Notes Due January 26, 2032",
-    "tags": [
-      "TD Bank",
-      "Office of the Superintendent of Financial Institutions"
-    ],
-    "source": "Financial IT",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-18T15:16:18.000Z"
-  },
-  {
-    "id": "a73c2190d8afdadf",
-    "slug": "bitcoin-needs-to-reclaim-45-250-for-some-efficient-miners-to-cover-electricity-costs",
-    "title": "Bitcoin needs to reclaim $45,250 for some efficient miners to cover electricity costs",
-    "tags": [],
-    "source": "CryptoSlate",
-    "origin": "rss",
-    "hasContent": false,
-    "pubDate": "2026-12-18T15:00:02.000Z"
-  },
-  {
-    "id": "575bb65f05d85f40",
-    "slug": "whistleblower-tells-congress-faa-s-ai-air-traffic-tool-risks-passenger-safety",
-    "title": "Whistleblower tells Congress FAA’s AI air traffic tool risks passenger safety",
-    "tags": [
-      "FAA",
-      "Congress"
-    ],
-    "source": "CryptoBriefing",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-18T14:52:45.000Z"
-  },
-  {
-    "id": "7bdcf9d68848078b",
-    "slug": "solana-leads-blockchain-app-revenue-for-28-of-30-months-since-june-2024",
-    "title": "Solana leads blockchain app revenue for 28 of 30 months since June 2024",
-    "tags": [
-      "Solana"
-    ],
-    "source": "CryptoBriefing",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-18T14:43:37.000Z"
-  },
-  {
-    "id": "2e54840ff3b1075b",
-    "slug": "ny-fed-s-williams-ai-driven-inflation-may-require-higher-interest-rates",
-    "title": "NY Fed’s Williams: AI-driven inflation may require higher interest rates",
-    "tags": [
-      "Federal Reserve"
-    ],
-    "source": "CryptoBriefing",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-18T14:41:48.000Z"
-  },
-  {
-    "id": "852b30c5e8565f42",
-    "slug": "fbi-says-fake-cita-lab-firm-was-a-north-korean-front-targeting-crypto-workers",
-    "title": "FBI says fake ‘CITA Lab’ firm was a North Korean front targeting crypto workers",
-    "tags": [],
-    "source": "CryptoBriefing",
-    "origin": "rss",
-    "hasContent": false,
-    "pubDate": "2026-12-18T14:40:42.000Z"
-  },
-  {
-    "id": "2318a922cf041cac",
-    "slug": "plume-vaults-reaches-159-7-million-in-outside-money-as-credit-strategies-expand",
-    "title": "Plume Vaults reaches $159.7 million in outside money as credit strategies expand",
-    "tags": [
-      "Plume Vaults"
-    ],
-    "source": "CryptoBriefing",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-18T14:39:43.000Z"
-  },
-  {
-    "id": "08b4229bf2fd2106",
-    "slug": "1password-retires-corporate-linux-devices-after-fake-recruiter-breach",
-    "title": "1Password retires corporate Linux devices after fake recruiter breach",
-    "tags": [],
-    "source": "CryptoBriefing",
-    "origin": "rss",
-    "hasContent": false,
-    "pubDate": "2026-12-18T14:37:52.000Z"
-  },
-  {
-    "id": "03d814c4b95cca04",
-    "slug": "bitget-secures-dubai-license-for-spot-and-margin-crypto-trading",
-    "title": "Bitget secures Dubai license for spot and margin crypto trading",
-    "tags": [
-      "Bitget",
-      "Dubai",
-      "United Arab Emirates"
-    ],
-    "source": "Cointelegraph",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-18T14:35:31.000Z"
-  },
-  {
-    "id": "147850d9f65e5501",
-    "slug": "twenty-one-capital-s-enterprise-value-climbs-above-its-bitcoin-holdings",
-    "title": "Twenty One Capital’s enterprise value climbs above its Bitcoin holdings",
-    "tags": [
-      "Twenty One Capital",
-      "Bitcoin"
-    ],
-    "source": "CryptoBriefing",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-18T14:32:37.000Z"
-  },
-  {
-    "id": "4dfb6f3d8730f6b0",
-    "slug": "bitcoin-taproot-transaction-share-falls-to-about-7-from-66-ordinals-peak",
-    "title": "Bitcoin Taproot transaction share falls to about 7% from 66% Ordinals peak",
-    "tags": [
-      "Bitcoin"
-    ],
-    "source": "CryptoBriefing",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-18T14:31:37.000Z"
-  },
-  {
-    "id": "2ab19cdb4044ccbe",
-    "slug": "usd-ai-replaces-layerzero-with-chainlink-for-1-billion-in-assets",
-    "title": "USD.AI replaces LayerZero with Chainlink for $1 billion in assets",
-    "tags": [
-      "USD.AI",
-      "LayerZero",
-      "Chainlink"
-    ],
-    "source": "CryptoBriefing",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-18T14:29:59.000Z"
   }
 ]
