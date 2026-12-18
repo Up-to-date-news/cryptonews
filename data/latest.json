@@ -1,5 +1,629 @@
 [
   {
+    "id": "f5fe9e868244a09b",
+    "slug": "justin-sun-urges-usd1-holders-to-move-to-other-stablecoins-citing-freeze-risk",
+    "title": "Justin Sun urges USD1 holders to move to other stablecoins, citing freeze risk",
+    "tags": [
+      "Justin Sun",
+      "USD1"
+    ],
+    "source": "CryptoBriefing",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-18T17:46:22.000Z"
+  },
+  {
+    "id": "5a069a7c1953ef7b",
+    "slug": "trezor-says-it-is-ready-to-support-post-quantum-bitcoin-signing",
+    "title": "Trezor says it is ready to support post-quantum Bitcoin signing",
+    "tags": [
+      "Trezor",
+      "Bitcoin"
+    ],
+    "source": "CryptoBriefing",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-18T17:39:14.000Z"
+  },
+  {
+    "id": "2b65dadb13c28e1c",
+    "slug": "anthropic-shares-hit-a-new-post-ipo-record-high-at-143-56",
+    "title": "Anthropic shares hit a new post-IPO record high at $143.56",
+    "tags": [],
+    "source": "CryptoBriefing",
+    "origin": "rss",
+    "hasContent": false,
+    "pubDate": "2026-12-18T17:36:35.000Z"
+  },
+  {
+    "id": "17251f0da2d07e4c",
+    "slug": "google-s-gemini-helium-matches-claude-opus-5-5-on-intelligence-index-at-about-one-third-the-cost",
+    "title": "Google’s Gemini Helium matches Claude Opus 5.5 on Intelligence Index at about one-third the cost",
+    "tags": [
+      "Google",
+      "Gemini Helium",
+      "Claude Opus"
+    ],
+    "source": "CryptoBriefing",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-18T17:35:49.000Z"
+  },
+  {
+    "id": "de76684e38bcd9e6",
+    "slug": "polymarket-odds-of-anthropic-hitting-a-2t-valuation-by-dec-31-jump-to-63",
+    "title": "Polymarket odds of Anthropic hitting a $2T valuation by Dec. 31 jump to 63%",
+    "tags": [],
+    "source": "CryptoBriefing",
+    "origin": "rss",
+    "hasContent": false,
+    "pubDate": "2026-12-18T17:30:36.000Z"
+  },
+  {
+    "id": "a84b281b76a614ab",
+    "slug": "gemini-s-thin-xrp-order-book-raises-concerns-over-another-potential-price-spike",
+    "title": "Gemini’s thin XRP order book raises concerns over another potential price spike",
+    "tags": [],
+    "source": "CryptoSlate",
+    "origin": "rss",
+    "hasContent": false,
+    "pubDate": "2026-12-18T17:25:19.000Z"
+  },
+  {
+    "id": "4e7fa8bc9798af8f",
+    "slug": "greg-maxwell-warns-a-well-funded-fork-could-exclude-secp256k1-coins",
+    "title": "Greg Maxwell warns a well-funded fork could exclude secp256k1 coins",
+    "tags": [
+      "Bitcoin",
+      "Greg Maxwell"
+    ],
+    "source": "CryptoBriefing",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-18T17:23:52.000Z"
+  },
+  {
+    "id": "46169413491f381f",
+    "slug": "ether-spot-etfs-gain-49-29-million-as-bitcoin-etfs-shed-89-35-million",
+    "title": "Ether spot ETFs gain $49.29 million as Bitcoin ETFs shed $89.35 million",
+    "tags": [
+      "Ether",
+      "Bitcoin"
+    ],
+    "source": "CryptoBriefing",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-18T17:22:57.000Z"
+  },
+  {
+    "id": "5677837288d3e7bc",
+    "slug": "kalshi-traders-cut-odds-of-lutnick-exit-after-senate-testimony",
+    "title": "Kalshi traders cut odds of Lutnick exit after Senate testimony",
+    "tags": [
+      "Kalshi",
+      "Lutnick",
+      "Senate"
+    ],
+    "source": "CryptoBriefing",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-18T17:17:38.000Z"
+  },
+  {
+    "id": "fd5ce725c39bbcfa",
+    "slug": "schumer-says-new-congress-must-make-ai-guardrails-its-highest-priority",
+    "title": "Schumer says new Congress must make AI guardrails its highest priority",
+    "tags": [
+      "Chuck Schumer",
+      "United States Congress"
+    ],
+    "source": "CryptoBriefing",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-18T17:16:18.000Z"
+  },
+  {
+    "id": "7b737f3eea8dd603",
+    "slug": "does-your-industry-have-its-own-central-bank",
+    "title": "Does Your Industry Have Its Own Central Bank?",
+    "tags": [
+      "Nvidia"
+    ],
+    "source": "PYMNTS",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-18T17:13:48.000Z"
+  },
+  {
+    "id": "d7a41e204f13ac57",
+    "slug": "advancedmd-takes-software-used-by-65-000-providers-offline-over-a-security-concern",
+    "title": "AdvancedMD takes software used by 65,000 providers offline over a security concern",
+    "tags": [
+      "AdvancedMD"
+    ],
+    "source": "CryptoBriefing",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-18T17:12:14.000Z"
+  },
+  {
+    "id": "12f6eaa804fc99fa",
+    "slug": "microsoft-joins-post-quantum-cryptography-alliance-to-standardize-algorithm-swaps",
+    "title": "Microsoft joins Post-Quantum Cryptography Alliance to standardize algorithm swaps",
+    "tags": [],
+    "source": "CryptoBriefing",
+    "origin": "rss",
+    "hasContent": false,
+    "pubDate": "2026-12-18T17:05:27.000Z"
+  },
+  {
+    "id": "3f7cb42ed714459f",
+    "slug": "openai-introduces-chatgpt-for-marketing",
+    "title": "OpenAI introduces ChatGPT for marketing",
+    "tags": [
+      "OpenAI",
+      "ChatGPT"
+    ],
+    "source": "CryptoBriefing",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-18T17:04:40.000Z"
+  },
+  {
+    "id": "177a90c2bee559fe",
+    "slug": "lido-s-final-2026-ics-assessment-round-qualifies-16-more-operators",
+    "title": "Lido’s final 2026 ICS assessment round qualifies 16 more operators",
+    "tags": [
+      "Lido"
+    ],
+    "source": "CryptoBriefing",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-18T17:01:16.000Z"
+  },
+  {
+    "id": "d6855dc268138c3e",
+    "slug": "strategy-says-its-bitcoin-is-worth-nearly-3x-its-net-debt-and-preferred-stock",
+    "title": "Strategy says its Bitcoin is worth nearly 3x its net debt and preferred stock",
+    "tags": [
+      "Strategy",
+      "Bitcoin"
+    ],
+    "source": "CryptoBriefing",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-18T17:00:23.000Z"
+  },
+  {
+    "id": "37ac5cf6a1ea3007",
+    "slug": "utxo-management-says-dropping-the-tripwire-makes-waystone-bullish-for-bitcoin",
+    "title": "UTXO Management Says Dropping the Tripwire Makes Waystone Bullish for Bitcoin",
+    "tags": [
+      "UTXO Management",
+      "Bitcoin"
+    ],
+    "source": "Bitcoin Magazine",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-18T16:55:00.000Z"
+  },
+  {
+    "id": "57d44931d1cb6d59",
+    "slug": "ethereum-developers-dump-20-hegota-proposals-to-prioritize-post-quantum-security",
+    "title": "Ethereum developers dump 20 Hegota proposals to prioritize post-quantum security",
+    "tags": [
+      "Ethereum"
+    ],
+    "source": "The Block",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-18T16:53:55.000Z"
+  },
+  {
+    "id": "ee6eae7b94c1f7a4",
+    "slug": "culper-research-alleges-nvidia-may-be-financing-up-to-80-billion-in-amazon-gpu-sales",
+    "title": "Culper Research alleges Nvidia may be financing up to $80 billion in Amazon GPU sales",
+    "tags": [],
+    "source": "CryptoBriefing",
+    "origin": "rss",
+    "hasContent": false,
+    "pubDate": "2026-12-18T16:48:37.000Z"
+  },
+  {
+    "id": "12c2c8e11a8d42ea",
+    "slug": "why-is-initia-init-price-up-this-week-look-at-the-futures-market",
+    "title": "Why Is Initia (INIT) Price Up This Week? Look at the Futures Market",
+    "tags": [
+      "Initia",
+      "Bitunix",
+      "CoinGecko",
+      "Bitcoin"
+    ],
+    "source": "BeInCrypto",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-18T16:47:58.000Z"
+  },
+  {
+    "id": "06d3a3d5ed9f7856",
+    "slug": "coinshares-research-head-says-liquidity-not-bitcoin-s-network-is-driving-the-sell-off",
+    "title": "CoinShares research head says liquidity, not Bitcoin’s network, is driving the sell-off",
+    "tags": [
+      "CoinShares",
+      "Bitcoin"
+    ],
+    "source": "CryptoBriefing",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-18T16:47:21.000Z"
+  },
+  {
+    "id": "c685c5547904b940",
+    "slug": "ai-boom-is-over-louis-vincent-gave-warns-tech-faces-tough-2027",
+    "title": "AI Boom Is Over: Louis-Vincent Gave Warns Tech Faces Tough 2027",
+    "tags": [
+      "Louis-Vincent Gave",
+      "Gavekal Research"
+    ],
+    "source": "Coinpedia",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-18T16:45:23.000Z"
+  },
+  {
+    "id": "b1f322c4da0ae1cc",
+    "slug": "coinbase-hit-by-another-data-breach",
+    "title": "Coinbase Hit By Another Data Breach",
+    "tags": [
+      "Coinbase",
+      "Au10tix"
+    ],
+    "source": "BeInCrypto",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-18T16:44:13.000Z"
+  },
+  {
+    "id": "eeddb12a06d9f32b",
+    "slug": "senators-seek-more-funding-for-nist-mandatory-ai-testing",
+    "title": "Senators Seek More Funding for NIST, Mandatory AI Testing",
+    "tags": [
+      "White House",
+      "National Institute of Standards and Technology"
+    ],
+    "source": "PYMNTS",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-18T16:42:15.000Z"
+  },
+  {
+    "id": "4127c527ac24248e",
+    "slug": "fiserv-takes-on-quantum-cyber-threat-with-new-security-practice",
+    "title": "Fiserv takes on quantum cyber threat with new security practice",
+    "tags": [
+      "Fiserv"
+    ],
+    "source": "Finextra",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-18T16:42:00.000Z"
+  },
+  {
+    "id": "4ee74a25c03196e1",
+    "slug": "nike-reportedly-plans-hiring-freeze-and-travel-cuts",
+    "title": "Nike reportedly plans hiring freeze and travel cuts",
+    "tags": [
+      "Nike"
+    ],
+    "source": "CryptoBriefing",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-18T16:41:19.000Z"
+  },
+  {
+    "id": "5becf98db8fc3c4e",
+    "slug": "funding-rates-fell-75-in-q4-here-s-what-still-paid-onchain",
+    "title": "Funding Rates Fell 75% in Q4. Here's What Still Paid Onchain",
+    "tags": [],
+    "source": "BeInCrypto",
+    "origin": "rss",
+    "hasContent": false,
+    "pubDate": "2026-12-18T16:40:51.000Z"
+  },
+  {
+    "id": "210055033ba86b58",
+    "title": "Chicago’s Byline Bank set to vault over $10B mark with 2 deals",
+    "summary": "The lender will acquire FNBC Bank & Trust, in the city’s western suburbs, for $66.5 million. That’s on top of an $87.9 million deal the bank announced in October.",
+    "hasSummary": true,
+    "link": "https://www.bankingdive.com/news/byline-fnbc-66-million-acquisition-10-billion-assets-paracchini-chicago-illinois-wealth/886317/",
+    "source": "Banking Dive",
+    "tags": [],
+    "origin": "rss",
+    "pubDate": "2026-12-18T16:36:01.000Z",
+    "fetchedAt": "2026-12-18T17:47:58.909Z",
+    "isDuplicateOf": null,
+    "content": null,
+    "slug": "chicago-s-byline-bank-set-to-vault-over-10b-mark-with-2-deals"
+  },
+  {
+    "id": "c68fcc6c08b67346",
+    "slug": "near-accounts-can-now-hold-lattice-based-and-elliptic-curve-keys-side-by-side",
+    "title": "NEAR accounts can now hold lattice-based and elliptic-curve keys side by side",
+    "tags": [
+      "NEAR"
+    ],
+    "source": "CryptoBriefing",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-18T16:33:30.000Z"
+  },
+  {
+    "id": "9818d3479ec8e4f3",
+    "slug": "the-invisible-heist-the-day-ai-brought-banks-to-their-knees",
+    "title": "The Invisible Heist: The Day AI Brought Banks To Their Knees",
+    "tags": [
+      "Finextra"
+    ],
+    "source": "Finextra",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-18T16:31:29.000Z"
+  },
+  {
+    "id": "af08a628ed6897ca",
+    "slug": "bitcoin-developers-publish-waystone-proposal-to-upgrade-bitcoin-s-cryptography-dropping-tripwire",
+    "title": "Bitcoin Developers Publish Waystone Proposal to Upgrade Bitcoin’s Cryptography, Dropping Tripwire",
+    "tags": [
+      "Bitcoin"
+    ],
+    "source": "Bitcoin Magazine",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-18T16:30:00.000Z"
+  },
+  {
+    "id": "f2b6a0ab9a67cb12",
+    "slug": "bitcoin-continues-to-struggle-at-45k-altcoins-outperform-boj-and-ecb-hike-rates-weekly-recap",
+    "title": "Bitcoin Continues to Struggle at $45K, Altcoins Outperform, BOJ and ECB Hike Rates: Weekly Recap",
+    "tags": [
+      "Bitcoin",
+      "HYPE",
+      "XMR",
+      "LINK"
+    ],
+    "source": "CryptoPotato",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-18T16:29:43.000Z"
+  },
+  {
+    "id": "12eda1cbe23a7aa5",
+    "slug": "coinbase-says-third-party-security-incident-exposed-limited-customer-data",
+    "title": "Coinbase says third-party security incident exposed limited customer data",
+    "tags": [
+      "Coinbase"
+    ],
+    "source": "CryptoBriefing",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-18T16:25:55.000Z"
+  },
+  {
+    "id": "5f83f4e0ff3057fe",
+    "slug": "chipotle-market-cap-loses-billions-after-going-viral-for-nonstick-grills",
+    "title": "Chipotle market cap loses billions after going viral for nonstick grills",
+    "tags": [
+      "Chipotle Mexican Grill"
+    ],
+    "source": "Protos",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-18T16:22:18.000Z"
+  },
+  {
+    "id": "e7767e296db17ac5",
+    "slug": "speed-or-transparency-txflow-defillama-and-ethglobal-on-the-trust-stack-of-onchain-finance",
+    "title": "Speed or Transparency? TxFlow, DefiLlama and ETHGlobal on the Trust Stack of Onchain Finance",
+    "tags": [],
+    "source": "BeInCrypto",
+    "origin": "rss",
+    "hasContent": false,
+    "pubDate": "2026-12-18T16:21:45.000Z"
+  },
+  {
+    "id": "f85804151bf1fc79",
+    "slug": "swedish-police-warn-ledger-leak-victims-of-robbery-attempts-says-jameson-lopp",
+    "title": "Swedish police warn Ledger leak victims of robbery attempts, says Jameson Lopp",
+    "tags": [],
+    "source": "CryptoBriefing",
+    "origin": "rss",
+    "hasContent": false,
+    "pubDate": "2026-12-18T16:19:06.000Z"
+  },
+  {
+    "id": "f5ceaa2485a97c43",
+    "slug": "putin-calls-for-tighter-state-control-and-taxation-of-crypto-trades",
+    "title": "Putin calls for tighter state control and taxation of crypto trades",
+    "tags": [],
+    "source": "CryptoBriefing",
+    "origin": "rss",
+    "hasContent": false,
+    "pubDate": "2026-12-18T16:18:01.000Z"
+  },
+  {
+    "id": "9dddbc4f3edb20aa",
+    "slug": "bitcoin-bounces-off-morning-lows-ahead-of-a-record-8t-options-expiration",
+    "title": "Bitcoin bounces off morning lows ahead of a record $8T options expiration",
+    "tags": [],
+    "source": "CryptoBriefing",
+    "origin": "rss",
+    "hasContent": false,
+    "pubDate": "2026-12-18T16:17:55.000Z"
+  },
+  {
+    "id": "4c6fae5cdf175eee",
+    "slug": "i-d-still-keep-buying-btc-if-it-fell-back-to-1-so-what-scares-me-about-this-bitcoin-bear-market",
+    "title": "I’d still keep buying BTC if it fell back to $1. So what scares me about this Bitcoin bear market?",
+    "tags": [
+      "Bitcoin",
+      "CryptoSlate"
+    ],
+    "source": "CryptoSlate",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-18T16:05:42.000Z"
+  },
+  {
+    "id": "200d2fe2ec8ea603",
+    "slug": "google-s-gemini-ai-predicts-a-monster-cardano-reversal-could-ada-hit-0-85",
+    "title": "Google’s Gemini AI Predicts a Monster Cardano Reversal: Could ADA Hit $0.85?",
+    "tags": [
+      "Google",
+      "Cardano",
+      "ADA",
+      "Gemini"
+    ],
+    "source": "CryptoNews",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-18T16:05:01.000Z"
+  },
+  {
+    "id": "ae3ba8ca7c3eacd4",
+    "slug": "block-xyz-charged-with-bank-secrecy-act-violation-agrees-to-964-million-cash-app-deal",
+    "title": "Block (XYZ) Charged With Bank Secrecy Act Violation, Agrees to $964 Million Cash App Deal",
+    "tags": [
+      "Block",
+      "Cash App",
+      "Bitcoin"
+    ],
+    "source": "Bitcoin Magazine",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-18T15:45:00.000Z"
+  },
+  {
+    "id": "d6b45a5256a7f45f",
+    "slug": "whoop-preps-ai-features-to-flag-potential-illness-and-call-doctors",
+    "title": "Whoop Preps AI Features to Flag Potential Illness and Call Doctors",
+    "tags": [
+      "Whoop"
+    ],
+    "source": "PYMNTS",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-18T15:42:48.000Z"
+  },
+  {
+    "id": "cab488821ce407ab",
+    "title": "Coinflow Raises $42 Million Strategic Round to Expand Global Payments Infrastructure",
+    "summary": "Coinflow, the global payments infrastructure company connecting payment networks around the world, today announced a $42 million funding round led by HSG, with participation from Cohen Private Ventures, Lightspeed Faction, and existing investors.\nThe investment comes just over a year after Coinflow’s initial Series A, a period in which its valuation grew approximately 5x alongside sharp growth in the business:\nVolume: Coinflow reached a $12 billion+ annualized payment and payout volume run-rate in October 2026, with monthly volume growing 18x year-over-year.\nRevenue: Monthly revenue grew 7x over the same period, after Coinflow crossed a nine-figure annualized revenue run-rate earlier in 2026.\nMerchants: The number of merchants processing on Coinflow tripled.\nWith the new capital, Coinflow is expanding its infrastructure across the US, Europe, Asia, and other high-growth markets as it works to connect an increasingly fragmented global payments ecosystem.\n“The global payments system has no common language,” said Daniel Lev, CEO and Co-Founder of Coinflow. “Every market and payment network operates differently, and that fragmentation only grows as new rails, wallets and stablecoins emerge. Coinflow is building the connective infrastructure between these systems, making global money movement simpler, faster and safer.”\nCoinflow’s growth is being fueled by a diverse and expanding set of businesses with increasingly complex global payments needs. That includes startups and scaleups building entirely new categories, such as agentic commerce and collectibles, as well as technology-driven businesses disrupting established categories. Across these companies, instant settlement, seamless global payouts, fraud protection and high approval rates are becoming increasingly critical to operating and scaling globally.\nRather than requiring businesses to manage individual connections across payment networks and markets, Coinflow provides a unified infrastructure layer connecting existing and emerging payment rails. Through a single integration, businesses can access the networks and payment methods they need to transact globally, while Coinflow integrates the underlying connectivity, compliance and risk management.\n“The future of payments will require infrastructure that can connect a rapidly evolving ecosystem of networks, markets and payment methods,” said Rock Wang, Partner at HSG. “The company’s rapid growth across payment volume, revenue and merchant adoption demonstrates the scale and momentum it has built in a relatively short period of time. We believe Coinflow has a significant opportunity to become core infrastructure for how businesses move money globally, and we’re excited to support the team as they enter their next phase of growth.”\nThe partnership complements Coinflow’s existing footprint across the US and Europe, giving the company additional global connectivity as it continues to expand its payments infrastructure.\n“The momentum we’ve built over the past year means we’re entering this next phase from a position of strength,” added Lev. “Payments is inherently global, and we believe the next chapter of Coinflow should be too. We now have an even stronger network of partners around the world to help us build the payments infrastructure for the next generation of global commerce.”\nNoYesFundraising News18 Dec, 2026",
+    "hasSummary": true,
+    "link": "https://financialit.net/news/fundraising-news/coinflow-raises-42-million-strategic-round-expand-global-payments",
+    "source": "Financial IT",
+    "tags": [
+      "Coinflow",
+      "HSG",
+      "Cohen Private Ventures",
+      "Lightspeed Faction",
+      "United States"
+    ],
+    "origin": "rss",
+    "pubDate": "2026-12-18T15:39:52.000Z",
+    "fetchedAt": "2026-12-18T17:47:58.909Z",
+    "isDuplicateOf": null,
+    "content": "Coinflow has raised $42 million in a strategic funding round led by HSG, with participation from Cohen Private Ventures, Lightspeed Faction, and existing investors. The company reported significant growth in payment volume, revenue, and merchant adoption over the past year. Coinflow plans to use the new capital to expand its global payments infrastructure across the US, Europe, Asia, and other key international markets.",
+    "content_ta": "Coinflow நிறுவனம் HSG தலைமையில், Cohen Private Ventures, Lightspeed Faction மற்றும் இதர முதலீட்டாளர்களின் பங்களிப்புடன் 42 மில்லியன் டாலர் மூலோபாய நிதி திரட்டலை வெற்றிகரமாக நிறைவு செய்துள்ளது. கடந்த ஆண்டில் இந்நிறுவனம் வர்த்தக அளவு மற்றும் வருவாயில் குறிப்பிடத்தக்க வளர்ச்சியைப் பெற்றுள்ளது. அமெரிக்கா, ஐரோப்பிய மற்றும் ஆசிய சந்தைகளில் தனது உலகளாவிய கட்டண உள்கட்டமைப்பை விரிவுபடுத்த இந்த புதிய நிதி பயன்படுத்தப்படவுள்ளது.",
+    "slug": "coinflow-raises-42-million-strategic-round-to-expand-global-payments-infrastructure"
+  },
+  {
+    "id": "88d515b0c02bfbb5",
+    "slug": "fca-fines-equifax-for-failing-to-protect-consumer-credit-data",
+    "title": "FCA fines Equifax for failing to protect consumer credit data",
+    "tags": [
+      "Equifax",
+      "Financial Conduct Authority",
+      "United Kingdom"
+    ],
+    "source": "Finextra",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-18T15:32:00.000Z"
+  },
+  {
+    "id": "6707c3f7fd7840b4",
+    "title": "Revolut Launches UK Credit Cards With Up to 50,000 RevPoints Welcome Bonus",
+    "summary": "Revolut is rolling out five new credit cards - aligned with its Standard, Plus, Premium, Metal, and Ultra plans - at no additional cost to customers’ existing plans and representative 24.9% APR (variable)\nCustomers can earn up to 1.5 RevPoints per £1 spent, with additional welcome bonuses from 5,000 up to 50,000 RevPoints (subject to spend eligibility) and no foreign exchange fees (subject to fair usage)\nRevolut’s UK credit cards will initially be available by in-app invitation to selected existing customers, with more customers invited in phases\nRevolut Bank UK has today begun rolling out five credit cards in the UK - one for each of its Standard, Plus, Premium, Metal, and Ultra plans at no additional cost to customers’ existing plans.\nThe new credit cards boost the RevPoints customers can earn on eligible purchases through their existing Revolut plan. Customers will be able to earn up to 1.5 RevPoints per £1 spent and will also receive a welcome bonus of at least 5,000 RevPoints on top of their existing plan’s benefits, subject to the terms of the relevant offer. Customers upgrading from Standard to Ultra will receive a promotional bonus of 50,000 RevPoints (subject to spend eligibility).\nWith rewards a top priority for Brits - with almost a third (32%) of credit card users offering to cover a group bill to collect points - earning, managing and redeeming RevPoints is simple. Customers earn points on their every day spend and can access rewards instantly in the Revolut app, redeeming 1:1 for airline miles with over 40 airlines as well as for gift cards for discounts on their favourite brands, or use points to cover their Revolut mobile plan.\nCustomers will be able to use their Revolut credit card when travelling without additional foreign exchange fees from Revolut, subject to plan allowances, fair-use limits and other terms.\nThe credit cards bring rewards and travel value together, removing the traditional trade-off between earning points and paying extra to spend internationally. With 39% of credit card users in the UK unable to pay at a local pub, restaurant or small business because their type of credit card was not accepted, the Revolut credit cards, issued by Visa, are designed for customers who want to maximise their benefits with minimal hassle, whether at home or overseas.\nCharles Kightley, General Manager of Product, UK Bank at Revolut, said: “A credit card shouldn’t be one-size-fits all. We’re introducing five cards tailored to our customers’ existing Revolut plans, with no additional plan fee. From everyday rewards to travel benefits, we want customers to get the value that fits their lives, without jumping through hoops to earn and use their points. Following the launch of personal loans, our new credit cards give UK customers another way to borrow in the same app they already use for their everyday banking.”\nEligible purchases costing between £100 and £30,000 will benefit from Section 75 protection, helping customers seek a refund from their credit provider if a retailer lets them down. Customers will also be able to freeze their card and use Revolut’s disposable virtual card functionality for additional security when shopping online. All card controls, transaction visibility and repayments will sit directly in the Revolut app.\nEarly access will be by invitation through the Revolut app, with more customers invited in phases. Any customer interested in signing up can search ‘credit cards’ in the Revolut app and register their interest by clicking the ‘notify me’ button.\nAll applications will be subject to eligibility, affordability and creditworthiness assessments.\nNoYesDigital banking18 Dec, 2026",
+    "hasSummary": true,
+    "link": "https://financialit.net/news/digital-banking/revolut-launches-uk-credit-cards-50000-revpoints-welcome-bonus",
+    "source": "Financial IT",
+    "tags": [
+      "Revolut",
+      "Visa",
+      "United Kingdom"
+    ],
+    "origin": "rss",
+    "pubDate": "2026-12-18T15:23:25.000Z",
+    "fetchedAt": "2026-12-18T17:47:58.909Z",
+    "isDuplicateOf": null,
+    "content": "Revolut Bank UK has launched five new credit cards in the UK, tailored to its Standard, Plus, Premium, Metal, and Ultra plans at no additional plan cost. The Visa credit cards allow customers to earn up to 1.5 RevPoints per £1 spent, with welcome bonuses ranging from 5,000 to 50,000 RevPoints. Early access is available by in-app invitation for selected existing customers, with broader rollouts planned in phases.",
+    "content_ta": "Revolut Bank UK நிறுவனம் இங்கிலாந்தில் தங்களது Standard, Plus, Premium, Metal மற்றும் Ultra திட்டங்களுக்கு ஏற்ப கூடுதல் கட்டணமின்றி ஐந்து புதிய கிரெடிட் கார்டுகளை அறிமுகப்படுத்தியுள்ளது. இந்த Visa கிரெடிட் கார்டுகள் மூலம் வாடிக்கையாளர்கள் செலவிடும் ஒவ்வொரு £1-க்கும் 1.5 RevPoints வரை பெறலாம். மேலும் 5,000 முதல் 50,000 RevPoints வரை வெல்கம் போனஸும் வழங்கப்படுகிறது. தேர்ந்தெடுக்கப்பட்ட வாடிக்கையாளர்களுக்கு செயலி மூலம் ஆரம்பக்கட்ட அழைப்புகள் அனுப்பப்பட்டு வருகின்றன.",
+    "slug": "revolut-launches-uk-credit-cards-with-up-to-50-000-revpoints-welcome-bonus"
+  },
+  {
+    "id": "3e59d2b7fc9fb20b",
+    "slug": "world-liberty-s-36-523-fee-deal-won-t-end-justin-sun-s-wlfi-fight",
+    "title": "World Liberty’s $36,523 Fee Deal Won’t End Justin Sun’s WLFI Fight",
+    "tags": [
+      "World Liberty Financial",
+      "Justin Sun",
+      "WLFI"
+    ],
+    "source": "NewsBTC",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-18T15:22:48.000Z"
+  },
+  {
+    "id": "1a55d2a58e433aac",
+    "title": "Payward Launches xPO, Bringing Private Company Capital Raising and Trading Onchain",
+    "summary": "Payward, an integrated financial services and market infrastructure platform, today launched xPO, an offering that enables private companies to access onchain capital through tokenizing their shares for investors across the globe. Initially launching on Solana, alongside other blockchain networks, xPOs are designed to provide private companies with more opportunities to source liquidity and fund their operational growth, connecting private businesses with a global investor base onchain. The first three private companies are lined up to initiate their issuances via Kraken and participating xStocks Alliance partners in January 2027, with Payward targeting over $1 billion in aggregate capital raised through the initial round of sales.\nWhile tokenization is making public markets increasingly accessible worldwide, private markets remain fragmented and largely concentrated among institutional investors. Companies are staying private for longer and at higher valuations, leaving individual investors with limited opportunities to participate in their success as they grow. Meanwhile, private companies have few avenues to attract investment from a more diverse investor base while remaining privately held, and employees and early investors often wait years for an IPO or acquisition to realize the value of their holdings.\nBuilding on xStocks, Payward’s market-leading tokenized equities framework, xPO addresses these structural limitations by unifying the issuance, distribution and secondary trading of tokenized private company shares. Through defined offering windows and an established global distribution network, participating companies can access global pools of capital beyond traditional institutional channels, while retaining control over whether and when to list publicly. Investors, in turn, gain new opportunities to participate in the growth of private businesses through tokenized exposure to the private company’s underlying shares.\n“I thought the private markets would make capital easier for companies to reach as they scale. I was wrong. I thought the public markets would evolve. I was wrong again,” said Arjun Sethi, Co-CEO of Payward. “More than $5 trillion of equity is now locked inside private companies all over the world, out of reach for most people and investors. xPO is one of our first steps toward a global capital market, where a company can reach people around the world and they can trade around the clock.”\nA New Model for Accessing Private Markets\nAs part of the xPO framework, participating private companies will commit to varying levels of public disclosure, which may differ in scope, detail and frequency. Payward will make each respective company’s disclosure commitments and the extent to which they are being fulfilled publicly visible, providing investors with the transparency needed to independently evaluate the tokenized offerings.\nFor each offering, underlying shares will be held in a ring-fenced account of a Bermuda special purpose vehicle (SPV), with tokens minted and backed 1:1 by those shares. Each token issuance will be limited to the size of the offering, with distribution facilitated through participating xStocks Alliance members, including Kraken via its integrated token launchpad, Kraken Launch.\nEligible investors across the globe can submit indications of interest during a defined offering window ahead of the token issuance and distribution. If an offering is oversubscribed, investors may receive a full, partial or no allocation, with any unallocated funds returned. The indications of interest for the first xPO offerings are expected to open in the coming weeks.\nFollowing an xPO issuance, tokens will be available for secondary trading on Kraken, via participating xStocks Alliance partners, as well as without permission onchain, subject to applicable regulatory requirements. Tokens will initially be issued on Solana, Ethereum, Ink, and X Layer with additional blockchain networks to be supported in the coming months.\nAn xPO is not an initial public offering (IPO). xPOs provide economic exposure to private company shares without conferring direct share ownership, voting or governance rights. Tokens are not redeemable while the underlying company remains private. If the underlying company decides to go public through an IPO process, or is acquired by a publicly listed company, the tokens will be exchangeable into xStocks, subject to lock up periods and offering terms.\nBringing Private Capital Markets Onchain at Scale\nThe inaugural xPO issuances in January will mark the beginning of a broader rollout, with the framework designed to support private companies spanning a broad range of industries. Through xPO, Payward aims to establish a new global channel for private capital formation, enabling companies at various stages of growth to reach investors beyond traditional institutional markets.\n“Bringing private company shares onchain opens up access that has been out of reach for most investors. Solana is purpose built for this kind of global, always-on market activity, and we’re eager to see what xPO unlocks for builders and users,” said Amelia Daly, Head of Partnerships, Solana Foundation.\nThese launches broaden Payward’s B2B Services offering, providing tailored opportunities for companies to engage capital markets through tokenization.\nNoYesInfrastructure18 Dec, 2026",
+    "hasSummary": true,
+    "link": "https://financialit.net/news/infrastructure/payward-launches-xpo-bringing-private-company-capital-raising-and-trading",
+    "source": "Financial IT",
+    "tags": [
+      "Payward",
+      "Kraken",
+      "Solana"
+    ],
+    "origin": "rss",
+    "pubDate": "2026-12-18T15:20:40.000Z",
+    "fetchedAt": "2026-12-18T17:47:58.909Z",
+    "isDuplicateOf": null,
+    "content": "Payward has launched xPO, a new platform designed to bring private company capital raising and trading onchain through tokenization. Initially launching on Solana and other networks, xPOs enable private companies to access global capital by tokenizing shares for investors. Kraken and xStocks Alliance partners will facilitate the first issuances in January 2027, with Payward targeting over $1 billion in aggregate capital raised in the initial round.",
+    "content_ta": "பிரைவேட் கம்பெனிகளின் மூலதிரட்டல் மற்றும் வர்த்தகத்தை ஆன்செய்னுக்கு கொண்டுவரும் வகையில் xPO என்ற புதிய தளத்தை Payward அறிமுகப்படுத்தியுள்ளது. ஆரம்பத்தில் Solana மற்றும் பிற நெட்வொர்க்குகளில் தொடங்கப்படும் இந்த xPO-க்கள், நிறுவனங்கள் தங்களது பங்குகளை டோக்கனைஸ் செய்து உலகளாவிய முதலீட்டாளர்களிடமிருந்து மூலதனத்தைப் பெற உதவுகிறது. ஜனவரி 2027-ல் Kraken மற்றும் xStocks Alliance கூட்டாளிகள் மூலம் முதல் வெளியீடுகள் நடைபெறும்.",
+    "slug": "payward-launches-xpo-bringing-private-company-capital-raising-and-trading-onchain"
+  },
+  {
+    "id": "6aaf97435b4a63ab",
+    "title": "TD Bank to Redeem 3.06% Medium-Term Notes Due January 26, 2032",
+    "summary": "The Toronto-Dominion Bank today announced its intention to redeem on January 26, 2027 (the \"Redemption Date\"), all of its outstanding $1.75 billion 3.06% medium term notes due January 26, 2032 (Non-Viability Contingent Capital (NVCC)) constituting subordinated indebtedness of the Bank (the \"Subordinated Notes\"), at a redemption price of 100% of the principal amount, plus accrued and unpaid interest to, but excluding, the Redemption Date.\nThe redemption has been approved by the Office of the Superintendent of Financial Institutions. Notice will be delivered to the holders of the Subordinated Notes in accordance with the terms thereof. Interest on the Subordinated Notes will cease to accrue on and after the Redemption Date. The Subordinated Notes redeemed by the Bank will be cancelled and will not be reissued.\nNoYesBanking18 Dec, 2026",
+    "hasSummary": true,
+    "link": "https://financialit.net/news/banking/td-bank-redeem-306-medium-term-notes-due-january-26-2032",
+    "source": "Financial IT",
+    "tags": [
+      "TD Bank",
+      "Office of the Superintendent of Financial Institutions"
+    ],
+    "origin": "rss",
+    "pubDate": "2026-12-18T15:16:18.000Z",
+    "fetchedAt": "2026-12-18T17:47:58.909Z",
+    "isDuplicateOf": null,
+    "content": "The Toronto-Dominion Bank has announced its intention to redeem all of its outstanding $1.75 billion 3.06% medium-term notes due January 26, 2032. The redemption is scheduled for January 26, 2027, at a price of 100% of the principal amount, plus accrued and unpaid interest. The Office of the Superintendent of Financial Institutions has approved the redemption. The notes constitute subordinated indebtedness and will be cancelled following the redemption.",
+    "content_ta": "TD Bank தனது 1.75 பில்லியன் டாலர் மதிப்பிலான 3.06% மீடியம்-டெர்ம் நோட்ஸ் பத்திரங்களை ஜனவரி 26, 2027 அன்று திரும்பப் பெறவுள்ளதாக அறிவித்துள்ளது. இந்த பத்திரங்கள் ஜனவரி 26, 2032-ல் முதிர்ச்சியடையவிருந்தவை ஆகும். இந்த மறு வாங்குதலுக்கு ஆபிஸ் ஆஃப் தி சூப்பிரெண்டண்ட் ஆஃப் ஃபைனான்சியல் இன்ஸ்டிடியூஷன்ஸ் ஒப்புதல் அளித்துள்ளது. மறு வாங்குதல் விலையானது அசல் தொகையுடன் சேர்த்து வட்டியும் வழங்கப்படும்.",
+    "slug": "td-bank-to-redeem-3-06-medium-term-notes-due-january-26-2032"
+  },
+  {
     "id": "a73c2190d8afdadf",
     "slug": "bitcoin-needs-to-reclaim-45-250-for-some-efficient-miners-to-cover-electricity-costs",
     "title": "Bitcoin needs to reclaim $45,250 for some efficient miners to cover electricity costs",
@@ -142,667 +766,5 @@
     "origin": "rss",
     "hasContent": true,
     "pubDate": "2026-12-18T14:29:13.000Z"
-  },
-  {
-    "id": "7c76312bc585b3af",
-    "slug": "record-7-6-trillion-options-expiry-hides-a-big-s-p-500-test-right-after-christmas",
-    "title": "Record $7.6 Trillion Options Expiry Hides a Big S&P 500 Test Right After Christmas",
-    "tags": [],
-    "source": "BeInCrypto",
-    "origin": "rss",
-    "hasContent": false,
-    "pubDate": "2026-12-18T14:28:59.000Z"
-  },
-  {
-    "id": "b9e73eb13fc80c2e",
-    "slug": "jpmorgan-targets-july-2027-for-post-quantum-encryption-rollout-report",
-    "title": "JPMorgan targets July 2027 for post-quantum encryption rollout: Report",
-    "tags": [
-      "JPMorgan"
-    ],
-    "source": "CryptoBriefing",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-18T14:25:17.000Z"
-  },
-  {
-    "id": "c3a874a54e402b81",
-    "slug": "more-than-half-of-coinbase-s-66-7m-in-tokenized-stocks-on-base-sits-in-defi-token-terminal-says",
-    "title": "More than half of Coinbase’s $66.7M in tokenized stocks on Base sits in DeFi, Token Terminal says",
-    "tags": [
-      "Coinbase",
-      "Base",
-      "Token Terminal"
-    ],
-    "source": "CryptoBriefing",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-18T14:24:24.000Z"
-  },
-  {
-    "id": "533293193b12bdea",
-    "slug": "monaco-adopts-crypto-law-letting-approved-banks-advise-clients-on-digital-assets",
-    "title": "Monaco adopts crypto law letting approved banks advise clients on digital assets",
-    "tags": [
-      "Monaco"
-    ],
-    "source": "CryptoBriefing",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-18T14:23:00.000Z"
-  },
-  {
-    "id": "b939b27b46d839ec",
-    "slug": "astera-labs-stock-jumps-27-in-a-week-of-bullish-analyst-calls",
-    "title": "Astera Labs stock jumps 27% in a week of bullish analyst calls",
-    "tags": [
-      "Astera Labs"
-    ],
-    "source": "CryptoBriefing",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-18T14:22:05.000Z"
-  },
-  {
-    "id": "f70c35c4de3aa7f4",
-    "slug": "how-a-crypto-influencer-says-he-lost-107-bitcoin",
-    "title": "How a Crypto Influencer Says He Lost 107 Bitcoin",
-    "tags": [
-      "Pushpendra Singh",
-      "Bitcoin",
-      "Bitunix"
-    ],
-    "source": "BeInCrypto",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-18T14:21:22.000Z"
-  },
-  {
-    "id": "c4aeb2a2c5953b78",
-    "slug": "brazil-s-largest-fashion-groups-bring-supply-chains-to-cardano-through-blockforce",
-    "title": "Brazil’s largest fashion groups bring supply chains to Cardano through Blockforce",
-    "tags": [
-      "Brazil",
-      "Cardano",
-      "Blockforce"
-    ],
-    "source": "CryptoBriefing",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-18T14:15:09.000Z"
-  },
-  {
-    "id": "9dfba1ffd4f572e2",
-    "slug": "circle-s-2026-review-highlights-usdc-s-push-into-mainstream-finance",
-    "title": "Circle’s 2026 review highlights USDC’s push into mainstream finance",
-    "tags": [],
-    "source": "CryptoBriefing",
-    "origin": "rss",
-    "hasContent": false,
-    "pubDate": "2026-12-18T14:07:01.000Z"
-  },
-  {
-    "id": "c8590ee67f6ea6e5",
-    "slug": "capitalg-s-mo-jomaa-says-going-against-the-grain-landed-his-biggest-wins",
-    "title": "CapitalG’s Mo Jomaa says going against the grain landed his biggest wins",
-    "tags": [
-      "CapitalG",
-      "Mo Jomaa"
-    ],
-    "source": "CryptoBriefing",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-18T14:05:01.000Z"
-  },
-  {
-    "id": "b03252092a26ecde",
-    "slug": "bitcoin-price-falls-below-44-000-as-micron-slides-and-bank-of-japan-hikes-rates",
-    "title": "Bitcoin Price Falls Below $44,000 as Micron Slides and Bank of Japan Hikes Rates",
-    "tags": [
-      "Bitcoin",
-      "Micron",
-      "Strategy",
-      "Strive",
-      "Bank of Japan"
-    ],
-    "source": "Bitcoin Magazine",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-18T14:03:57.000Z"
-  },
-  {
-    "id": "f29b0b17916e458f",
-    "slug": "standard-chartered-sticks-with-bullish-arbitrum-outlook-despite-crypto-selloff",
-    "title": "Standard Chartered sticks with bullish Arbitrum outlook despite crypto selloff",
-    "tags": [
-      "Standard Chartered",
-      "Arbitrum",
-      "Geoffrey Kendrick",
-      "Bitcoin"
-    ],
-    "source": "The Block",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-18T14:00:00.000Z"
-  },
-  {
-    "id": "2b72c7865ea8179f",
-    "slug": "bittensor-moves-validators-to-post-quantum-signatures-can-activate-emergency-switch-in-under-five",
-    "title": "Bittensor moves validators to post-quantum signatures, can activate emergency switch in under five minutes",
-    "tags": [
-      "Bittensor"
-    ],
-    "source": "The Block",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-18T14:00:00.000Z"
-  },
-  {
-    "id": "6b0ca560ec1945c9",
-    "slug": "bitcoin-stuck-in-a-range-bitrue-ai-has-something-special-for-traders",
-    "title": "Bitcoin Stuck in a Range? Bitrue AI Has Something Special for Traders",
-    "tags": [],
-    "source": "BeInCrypto",
-    "origin": "rss",
-    "hasContent": false,
-    "pubDate": "2026-12-18T13:56:49.000Z"
-  },
-  {
-    "id": "17e2e1a5bfd90d67",
-    "slug": "huawei-reportedly-asks-some-customers-to-supply-their-own-hbm-memory-for-ai-chips",
-    "title": "Huawei reportedly asks some customers to supply their own HBM memory for AI chips",
-    "tags": [
-      "Huawei"
-    ],
-    "source": "CryptoBriefing",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-18T13:48:57.000Z"
-  },
-  {
-    "id": "607971175c0573ff",
-    "slug": "congress-overrides-trump-s-veto-on-epstein-files-speaker-johnson-backs-bill",
-    "title": "Congress overrides Trump’s veto on Epstein files, Speaker Johnson backs bill",
-    "tags": [
-      "Congress",
-      "Donald Trump",
-      "Speaker Johnson"
-    ],
-    "source": "CryptoBriefing",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-18T13:47:54.000Z"
-  },
-  {
-    "id": "45e9f8125ee0cc34",
-    "slug": "oracle-says-q2-fy27-revenue-rose-38-to-22-1-billion",
-    "title": "Oracle says Q2 FY27 revenue rose 38% to $22.1 billion",
-    "tags": [
-      "Oracle"
-    ],
-    "source": "CryptoBriefing",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-18T13:47:47.000Z"
-  },
-  {
-    "id": "d503408132fe958e",
-    "slug": "citi-s-72-600-bitcoin-price-target-has-one-catch-zero-net-etf-inflows",
-    "title": "Citi’s $72,600 Bitcoin Price Target Has One Catch: Zero Net ETF Inflows",
-    "tags": [],
-    "source": "NewsBTC",
-    "origin": "rss",
-    "hasContent": false,
-    "pubDate": "2026-12-18T13:45:50.000Z"
-  },
-  {
-    "id": "c39144ae9c76bfe6",
-    "slug": "bitcoin-falls-below-44-000-wiping-out-215-million-in-leveraged-longs",
-    "title": "Bitcoin falls below $44,000, wiping out $215 million in leveraged longs",
-    "tags": [
-      "Bitcoin"
-    ],
-    "source": "CryptoBriefing",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-18T13:45:16.000Z"
-  },
-  {
-    "id": "941bb7de0d304940",
-    "slug": "nvidia-s-30-day-realized-volatility-hits-117-highest-since-april-2020",
-    "title": "Nvidia’s 30-day realized volatility hits 117, highest since April 2020",
-    "tags": [
-      "Nvidia"
-    ],
-    "source": "CryptoBriefing",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-18T13:40:39.000Z"
-  },
-  {
-    "id": "58a7265a70bb8245",
-    "slug": "nvidia-asks-neocloud-providers-to-report-export-control-violations",
-    "title": "Nvidia asks neocloud providers to report export control violations",
-    "tags": [
-      "Nvidia"
-    ],
-    "source": "CryptoBriefing",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-18T13:39:33.000Z"
-  },
-  {
-    "id": "747ba954c59a3133",
-    "slug": "bitcoin-spot-buyers-log-149-9-million-net-their-best-day-since-december-1",
-    "title": "Bitcoin spot buyers log $149.9 million net, their best day since December 1",
-    "tags": [
-      "Bitcoin"
-    ],
-    "source": "CryptoBriefing",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-18T13:38:33.000Z"
-  },
-  {
-    "id": "52bf9076e72c7eb7",
-    "title": "NatWest Opens Nectar Credit Card to New Customers, Making Everyday Spending More Rewarding",
-    "summary": "From festive lighting and decorations to a favourite seasonal treat, it’s often the little extras that help make Christmas special. New research from NatWest reveals the small touches Brits value most, and how building Nectar points through everyday spending could help customers enjoy more of these little moments in the future.\nMore than two-thirds (67%) of Brits who celebrate Christmas agree it’s often the little extras that make Christmas feel special, with festive lighting topping the list of small touches that matter most to almost half of respondents (45%).\nWhile these festive favourites are valued, people are also making choices about which little extras matter most. Seven in ten (70%) expect to leave at least one festive treat off their Christmas shopping list this year.\nGifts for themselves top the list of festive extras people would be willing to sacrifice (37%), followed by a Christmas party or Christmas Day outfit (35%). Premium festive food (31%), Christmas decorations (27%) and a nicer bottle of wine or prosecco (26%) are also among the little extras people would consider leaving off their lists.\nThe research comes as NatWest launch the NatWest Nectar Credit Card, making the card available to new customers for the first time. Customers can apply directly through NatWest, while Sainsbury's Money and Nectar will also promote the card to their customers, giving more people the opportunity to collect Nectar points on eligible everyday spending. This builds on NatWest's wider relationship with Sainsbury's Money, following the introduction of personal loans and savings powered by NatWest Boxed earlier this autumn.\nThe card gives Nectar members another way to collect points, alongside their Nectar card and app, through spending they're already doing in and out of store. Cardholders can collect one Nectar point for every £2 spent at Sainsbury’s, Argos, Habitat and Tu Clothing, and one point for every £5 spent elsewhere on eligible purchases.\nNew customers will also receive a 2,000 Nectar point welcome bonus, worth £10 at Sainsbury’s, after their first eligible purchase*. Points can be spent with brands across the wider Nectar coalition, such as Sainsbury’s, Argos, Uber and Esso, giving customers more ways to use them.\nThe bank’s research shows that rewards are already one way people look to get more from their Christmas spending. Almost half (49%) would be most likely to use loyalty points or vouchers towards their main Christmas food shop, while 42% would put them towards gifts for others and almost a quarter (24%) towards premium food and drink.\nFor some, preparing for Christmas starts early, with 21% saying they regularly put money or rewards aside throughout the year. For customers looking to make more of their everyday spending, collecting Nectar points can provide an opportunity to build towards those future festive ‘little extras’ over time.\nMartin Moore, Credit Cards Lead, at NatWest said, “It’s often the little things that help make Christmas special, whether that’s a favourite festive treat, a new outfit or something extra for the table. Our research shows just how much people value those small touches, even though they can sometimes be the things people choose to go without.\nRewards can offer a way to get a little more value from the everyday spending customers are already doing. With the NatWest Nectar Credit Card now available to new customers, more people can collect Nectar points on their everyday spending, building their points over time to use on the things that matter to them.”\nPatrick Short, Managing Director of Financial Services at Sainsbury’s said: “We want to help our customers get more from the money they already spend. The new NatWest Nectar Credit Card gives Nectar members another way to collect points every day and to put them towards the things that matter to them, from the weekly shop to a little extra at Christmas. It's a good example of how Sainsbury's Money works: NatWest brings its banking expertise, and we bring our understanding of customers and the value of Nectar.”\nNoYesCredit Cards18 Dec, 2026",
-    "hasSummary": true,
-    "link": "https://financialit.net/news/credit-cards/natwest-opens-nectar-credit-card-new-customers-making-everyday-spending-more",
-    "source": "Financial IT",
-    "tags": [
-      "NatWest",
-      "Nectar",
-      "Sainsbury's"
-    ],
-    "origin": "rss",
-    "pubDate": "2026-12-18T13:35:15.000Z",
-    "fetchedAt": "2026-12-18T15:01:37.409Z",
-    "isDuplicateOf": null,
-    "content": "NatWest has launched the NatWest Nectar Credit Card for new customers, allowing them to collect Nectar points on everyday spending. New research from the bank shows that many Brits value festive extras like decorations and treats, though rising costs mean people are cutting back. The new credit card offers a way for customers to build up points over time for future purchases and rewards.",
-    "content_ta": "NatWest புதிய வாடிக்கையாளர்களுக்காக NatWest Nectar Credit Card-ஐ அறிமுகப்படுத்தியுள்ளது. இதன் மூலம் வாடிக்கையாளர்கள் தங்களது அன்றாட செலவுகளுக்கு Nectar புள்ளிகளைப் பெற முடியும். பண்டிகை காலக் கொண்டாட்டங்களுக்கு மக்கள் அதிக முக்கியத்துவம் அளிப்பதாகவும், ஆனால் செலவுகளைக் குறைக்க விரும்புவதாகவும் வங்கியின் புதிய ஆய்வு தெரிவிக்கிறது. எதிர்காலத் தேவைகளுக்காகப் புள்ளிகளைச் சேமிக்க இந்த கிரெடிட் கார்டு உதவுகிறது.",
-    "slug": "natwest-opens-nectar-credit-card-to-new-customers-making-everyday-spending-more-rewarding"
-  },
-  {
-    "id": "3869d917fc05ad4c",
-    "slug": "trump-backed-american-bitcoin-could-see-70-of-its-mining-rigs-go-dark",
-    "title": "Trump Backed American Bitcoin Could See 70% of Its Mining Rigs Go Dark",
-    "tags": [
-      "American Bitcoin",
-      "Eric Trump",
-      "Bitcoin"
-    ],
-    "source": "Bitcoinist",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-18T13:23:04.000Z"
-  },
-  {
-    "id": "0d9963dbffe4ee79",
-    "slug": "concerning-eth-signals-recent-icp-price-predictions-and-more-bits-recap-dec-18",
-    "title": "Concerning ETH Signals, Recent ICP Price Predictions, and More: Bits Recap Dec 18",
-    "tags": [],
-    "source": "CryptoPotato",
-    "origin": "rss",
-    "hasContent": false,
-    "pubDate": "2026-12-18T13:08:28.000Z"
-  },
-  {
-    "id": "30178001a4bba0db",
-    "slug": "morning-minute-anthropic-offers-100m-to-test-claude-s-biology-ideas",
-    "title": "Morning Minute: Anthropic Offers $100M to Test Claude’s Biology Ideas",
-    "tags": [],
-    "source": "Decrypt",
-    "origin": "rss",
-    "hasContent": false,
-    "pubDate": "2026-12-18T13:07:43.000Z"
-  },
-  {
-    "id": "385914ecbc6153d6",
-    "slug": "chainlink-price-rallies-as-nyse-and-aws-expand-adoption-can-the-recovery-continue",
-    "title": "Chainlink Price Rallies as NYSE and AWS Expand Adoption: Can the Recovery Continue?",
-    "tags": [
-      "Chainlink",
-      "New York Stock Exchange",
-      "AWS",
-      "LINK"
-    ],
-    "source": "Coinpedia",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-18T13:03:31.000Z"
-  },
-  {
-    "id": "cc4fb3f5e2840ee2",
-    "title": "Figure’s Karl Samsen says a bank’s route to on-chain yield sets its license needs and limits",
-    "summary": "Karl Samsen manages the stablecoin business at Figure, along with some of the company’s other yield products. His priority is growth, and he is looking for partners. “Distribution is priority number one for us,” he said. I spoke with Samsen at Meridian 2026, Stellar’s conference in Lisbon. Stellar is one of the networks where Figure … \nContinue reading \"Figure’s Karl Samsen says a bank’s route to on-chain yield sets its license needs and limits\"\nThe post Figure’s Karl Samsen says a bank’s route to on-chain yield sets its license needs and limits appeared first on Tearsheet.",
-    "hasSummary": true,
-    "link": "https://tearsheet.co/partner/figures-karl-samsen-says-a-banks-route-to-on-chain-yield-sets-its-license-needs-and-limits/?utm_source=rss&utm_medium=rss&utm_campaign=figures-karl-samsen-says-a-banks-route-to-on-chain-yield-sets-its-license-needs-and-limits",
-    "source": "Tearsheet",
-    "tags": [
-      "Figure",
-      "Karl Samsen",
-      "Stellar"
-    ],
-    "origin": "rss",
-    "pubDate": "2026-12-18T13:00:00.000Z",
-    "fetchedAt": "2026-12-18T15:01:37.409Z",
-    "isDuplicateOf": null,
-    "content": "Karl Samsen of Figure recently discussed how banks venturing into on-chain yield face different licensing requirements and limitations based on their chosen approach. Speaking at the Meridian 2026 conference in Lisbon, Samsen emphasized that distribution remains a top priority for Figure's stablecoin and yield products as the company actively seeks strategic network and business partners.",
-    "content_ta": "Figure நிறுவனத்தின் Karl Samsen, ஆன்-சைன் யீல்டு (on-chain yield) துறையில் இறங்கும் வங்கிகள் தங்களின் வழியைப் பொறுத்து பல்வேறு லைசென்ஸ் தேவைகளையும் கட்டுப்பாடுகளையும் எதிர்கொள்ள வேண்டும் என்று தெரிவித்துள்ளார். லிஸ்பனில் நடைபெற்ற Meridian 2026 மாநாட்டில் பேசிய அவர், Figure நிறுவனத்தின் ஸ்டேபிள்காயின் மற்றும் யீல்டு தயாரிப்புகளுக்கு விநியோகமே முதன்மையான முன்னுரிமை என்று குறிப்பிட்டுள்ளார்.",
-    "slug": "figure-s-karl-samsen-says-a-bank-s-route-to-on-chain-yield-sets-its-license-needs-and-limits"
-  },
-  {
-    "id": "4872ec1f52541c57",
-    "slug": "why-bitcoin-s-40k-zone-is-a-level-to-watch-rather-than-a-line-to-defend",
-    "title": "Why Bitcoin's $40K Zone Is 'A Level to Watch Rather Than a Line to Defend'",
-    "tags": [],
-    "source": "Decrypt",
-    "origin": "rss",
-    "hasContent": false,
-    "pubDate": "2026-12-18T12:55:58.000Z"
-  },
-  {
-    "id": "5957ce1a74453e74",
-    "title": "Horizon Trading Solutions launches prediction market making bundle",
-    "summary": "Horizon Trading Solutions (Horizon), a global provider of electronic trading technology, today announced the launch of its Prediction Market Making Bundle, enabling market makers and proprietary trading firms to accelerate their entry into the rapidly evolving prediction market ecosystem.",
-    "hasSummary": true,
-    "link": "https://www.finextra.com/pressarticle/112006/horizon-trading-solutions-launches-prediction-market-making-bundle?utm_medium=rssfinextra&utm_source=finextrafeed",
-    "source": "Finextra",
-    "tags": [
-      "Horizon Trading Solutions"
-    ],
-    "origin": "rss",
-    "pubDate": "2026-12-18T12:54:00.000Z",
-    "fetchedAt": "2026-12-18T15:01:37.409Z",
-    "isDuplicateOf": null,
-    "content": "Horizon Trading Solutions, a global provider of electronic trading technology, has announced the launch of its new Prediction Market Making Bundle. The offering is designed to help market makers and proprietary trading firms quickly enter and participate in the rapidly growing prediction market ecosystem with advanced technological tools.",
-    "content_ta": "எலக்ட்ரானிக் வர்த்தக தொழில்நுட்ப வழங்குநரான Horizon Trading Solutions, தனது புதிய Prediction Market Making Bundle அறிமுகத்தை அறிவித்துள்ளது. இந்த புதிய தொகுப்பு, மார்க்கெட் மேக்கர்கள் மற்றும் புரோபிரிட்டரி வர்த்தக நிறுவனங்கள் வேகமாக வளர்ந்து வரும் கணிப்பு சந்தை சூழலில் எளிதாகவும் விரைவாகவும் நுழைய உதவும் வகையில் வடிவமைக்கப்பட்டுள்ளது.",
-    "slug": "horizon-trading-solutions-launches-prediction-market-making-bundle"
-  },
-  {
-    "id": "67fc71820ec7bbe7",
-    "slug": "3-stocks-ride-on-spacex-s-sunday-launch-and-td-cowen-still-sees-47-upside",
-    "title": "3 Stocks Ride on SpaceX's Sunday Launch, and TD Cowen Still Sees 47% Upside",
-    "tags": [
-      "SpaceX",
-      "TD Cowen",
-      "Rocket Lab",
-      "Tesla"
-    ],
-    "source": "BeInCrypto",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-18T12:48:31.000Z"
-  },
-  {
-    "id": "ba05d73fff6244d7",
-    "slug": "forward-industries-solana-treasury-loses-518-million-in-just-72-days",
-    "title": "Forward Industries’ Solana Treasury Loses $518 Million in Just 72 Days",
-    "tags": [
-      "Forward Industries",
-      "Solana"
-    ],
-    "source": "NewsBTC",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-18T12:47:38.000Z"
-  },
-  {
-    "id": "dc2e58ea9feee11d",
-    "title": "The questions I’m taking into 2027 from this year’s letters",
-    "summary": "The “Letter from the Editor” is a biweekly series of exclusive insight and opinion-driven analysis from Tearsheet’s Managing Editor Sara Khairi, connecting ideas, questioning assumptions, and tracking shifts across both mature and emerging trends in financial services. This is now PRO-only content. Subscribe to PRO so you never miss a Letter from the Editor exclusive. … \nContinue reading \"The questions I’m taking into 2027 from this year’s letters\"\nThe post The questions I’m taking into 2027 from this year’s letters appeared first on Tearsheet.",
-    "hasSummary": true,
-    "link": "https://tearsheet.co/opinion/the-questions-im-taking-into-2027-from-this-years-letters/?utm_source=rss&utm_medium=rss&utm_campaign=the-questions-im-taking-into-2027-from-this-years-letters",
-    "source": "Tearsheet",
-    "tags": [
-      "Tearsheet",
-      "Sara Khairi"
-    ],
-    "origin": "rss",
-    "pubDate": "2026-12-18T12:45:00.000Z",
-    "fetchedAt": "2026-12-18T15:01:37.409Z",
-    "isDuplicateOf": null,
-    "content": "Tearsheet Managing Editor Sara Khairi reflects on annual insights and trends in financial services through the 'Letter from the Editor' series. Looking toward future shifts in mature and emerging markets, the publication announced that these exclusive analysis pieces are now transitioning to PRO-only content for subscribers.",
-    "content_ta": "Tearsheet-ன் Managing Editor Sara Khairi, 'Letter from the Editor' தொடர் மூலம் நிதிச் சேவைகள் துறையின் போக்குகள் மற்றும் நுண்ணறிவுகளைப் பகிர்ந்துள்ளார். முதிர்ந்த மற்றும் வளர்ந்து வரும் சந்தைகளின் எதிர்கால மாற்றங்களை ஆராயும் இந்தச் பிரத்யேக பகுப்பாய்வுக் கட்டுரைகள் இனி PRO சந்தாதாரர்களுக்கு மட்டுமே கிடைக்கும் என்று அறிவிக்கப்பட்டுள்ளது.",
-    "slug": "the-questions-i-m-taking-into-2027-from-this-year-s-letters"
-  },
-  {
-    "id": "3abb311c5dcb4525",
-    "title": "Citi Commercial Bank Launches Digital Standby Letters of Credit on CitiDirect®",
-    "summary": "Citi Commercial Bank and Citi Services today announced the expansion of its digital trade finance capabilities on CitiDirect® Commercial Banking, making digital Standby Letters of Credit (SBLCs) available to mid-sized companies across the U.S. and Canada through a streamlined, digital-first workflow.\nLaunched within the Lending suite on CitiDirect®, the solution enables businesses to submit and manage SBLC applications and electronically execute the related documentation. The capability is available to existing Citi Commercial Bank clients and eligible businesses establishing new credit relationships.\nStandby Letters of Credit serve as critical risk mitigation and financing instruments for commercial enterprises navigating domestic and international commerce. By embedding the SBLC application directly into CitiDirect® Commercial Banking, Citi removes the traditional friction of paper-based forms and email exchanges, helping reduce cycle times and giving clients greater transparency and control over their SBLC requests.\nMid-sized companies need fast, intuitive digital tools that simplify essential banking operations and help them focus on business growth,” said Wyatt Crowell, Head of North America, Citi Commercial Bank. “By introducing Standby Letters of Credit onto CitiDirect® Commercial Banking, we are removing manual back-and-forth and embedding trade and credit capabilities directly into the primary digital platform our clients use every day.” Wyatt Crowell, Head of North America Citi Commercial Bank (CCB)\n\n\n\n\n\n\n\nKey features of the digital SBLC application process include:\nDigitized, Single-Screen Application: An intuitive online form featuring automatic data pre-population to reduce manual entry and administrative effort\nRule-Based Document Collection & Template Selection: Automated document requests and SBLC form language tailored to the specific transaction, enabling easy and secure upload and seamless client submission\nIntegrated Electronic Signature: Seamless electronic signature capabilities available upon completion of the application form for immediate digital execution\nEnd-to-End Status Tracking & Alerts: Visibility into key stages of the request lifecycle from submission through review, credit decisioning, and issuance, supported by automated notifications across client and Citi teams\nAll credit underwriting standards remain unchanged, while the underlying data exchange and communication process is significantly modernized. SBLC issuance remains subject to applicable credit approval and documentation requirements.  \nLetters of Credit and conditional payment solutions continue to play a vital role in supporting commercial activity, and digitizing the existing process was the need of the hour, especially for our Commercial Bank clients. By combining Citi Commercial Bank’s understanding of clients’ needs with the technology and trade expertise of Services, we are delivering a more seamless and client-centric digital experience.”      Adoniro Cestari, Head of Trade and Working Capital Solutions, Citi\n\n\n\n\n\n\n\nCiti Commercial Bank plans to expand digital SBLC capabilities to additional markets globally and continue digitizing trade solutions across CitiDirect® Commercial Banking as part of its ongoing platform enhancements.\nNoYesDigital banking18 Dec, 2026",
-    "hasSummary": true,
-    "link": "https://financialit.net/news/digital-banking/citi-commercial-bank-launches-digital-standby-letters-credit-citidirectr",
-    "source": "Financial IT",
-    "tags": [
-      "Citi Commercial Bank",
-      "Citi Services",
-      "CitiDirect",
-      "U.S.",
-      "Canada"
-    ],
-    "origin": "rss",
-    "pubDate": "2026-12-18T12:18:38.000Z",
-    "fetchedAt": "2026-12-18T15:01:37.409Z",
-    "isDuplicateOf": null,
-    "content": "Citi Commercial Bank and Citi Services have launched digital Standby Letters of Credit on CitiDirect for mid-sized companies in the U.S. and Canada. The new digital-first workflow streamlines SBLC applications, electronic document execution, and end-to-end status tracking. Designed to remove paper-based friction, the platform enhances transparency and efficiency for commercial clients managing domestic and international trade finance.",
-    "content_ta": "Citi Commercial Bank மற்றும் Citi Services நிறுவனங்கள் U.S. மற்றும் Canada-வில் உள்ள நடுத்தர நிறுவனங்களுக்காக CitiDirect-ல் டிஜிட்டல் Standby Letters of Credit-ஐ அறிமுகப்படுத்தியுள்ளன. இந்த புதிய டிஜிட்டல் முறை SBLC விண்ணப்பங்கள், மின்னணு ஆவண செயலாக்கம் மற்றும் நிலை கண்காணிப்பு ஆகியவற்றை எளிதாக்குகிறது. காகித அடிப்படையிலான நடைமுறைகளை நீக்க வடிவமைக்கப்பட்ட இந்த தளம், வர்த்தக நிதி சேவைகளில் வெளிப்படைத்தன்மையையும் செயல்திறனையும் மேம்படுத்துகிறது.",
-    "slug": "citi-commercial-bank-launches-digital-standby-letters-of-credit-on-citidirect"
-  },
-  {
-    "id": "0b21b3fdc6660964",
-    "slug": "south-korea-court-upholds-4-year-term-for-crypto-influencer-in-meme-coin-rug-pull",
-    "title": "South Korea Court Upholds 4-Year Term for Crypto Influencer in Meme Coin Rug Pull",
-    "tags": [
-      "Seoul High Court",
-      "South Korea",
-      "CATFI"
-    ],
-    "source": "BeInCrypto",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-18T12:18:28.000Z"
-  },
-  {
-    "id": "6249a5d7c65d5025",
-    "title": "U.S. Bank Completes First Stablecoin-Enabled Fund Subscription",
-    "summary": "U.S. Bank today announced it has completed its first live stablecoin-enabled fund subscription for an institutional investor. The transaction demonstrates a new way for investors to use digital assets to access traditional investment products.\nHow the Transaction Worked\nIn this transaction, USDC, a fully reserved U.S. dollar-denominated stablecoin issued by Circle, was used by an investor to subscribe to Victory Park Capital’s AltsABF Tokenized Feeder Fund, L.P. (“VALTS”), which is serviced by U.S. Bank. U.S. Bank converted the USDC into U.S. dollars and facilitated the investment through the fund’s established subscription process. U.S. Bank provides administration, transfer agency and custody services supporting the fund structure.\nThe investor transacted in USDC, while the underlying fund and its books and records remain denominated in U.S. dollars. For eligible investors, this adds a new way to fund subscriptions without changing the fund’s traditional U.S. dollar investment and accounting processes.\n“Clients are increasingly looking for practical ways to connect digital assets with established financial products and infrastructure,” said Alan Flanagan, head of U.S. Bank Global Investment Services. “This stablecoin-enabled fund subscription demonstrates how U.S. Bank can bring those two environments together, providing institutional clients with new ways to serve investors while maintaining the controls, servicing capabilities and operational rigor they expect from us.”\n“Victory Park Capital has specialized in private asset-backed credit for nearly 20 years, and the ways in which investors can participate in this market are rapidly evolving,” said Kinan Hayani, Partner at VPC. “We launched VALTS in recognition of growing demand for on-chain investment products, and this subscription via stablecoin with the support of U.S. Bank is an exciting milestone in realizing that vision.”\nFor eligible investors, fund distributions can also be paid in USDC. U.S. Bank can process U.S. dollars into USDC and facilitate delivery to approved investor wallet addresses.\nU.S. Bank’s Digital Asset Innovation\nThe transaction builds on U.S. Bank’s broader strategic initiatives across digital assets and money movement, including digital asset custody, stablecoins, blockchain-based payments and tokenized assets.\n“Our focus continues to be on solving real client needs by connecting new digital capabilities with the financial infrastructure clients already rely on,” said Jamie Walker, head of Digital Assets and Money Movement at U.S. Bank. “Stablecoins provide another way for institutional investors to move value. This stablecoin-enabled fund subscription demonstrates how that capability can be incorporated into existing fund-servicing models.”\nNoYesCryptocurrencies18 Dec, 2026",
-    "hasSummary": true,
-    "link": "https://financialit.net/news/cryptocurrencies/us-bank-completes-first-stablecoin-enabled-fund-subscription",
-    "source": "Financial IT",
-    "tags": [
-      "U.S. Bank",
-      "Circle",
-      "Victory Park Capital",
-      "USDC",
-      "United States"
-    ],
-    "origin": "rss",
-    "pubDate": "2026-12-18T12:12:22.000Z",
-    "fetchedAt": "2026-12-18T15:01:37.409Z",
-    "isDuplicateOf": null,
-    "content": "U.S. Bank has completed its first live stablecoin-enabled fund subscription for an institutional investor. Using the USDC stablecoin issued by Circle, the investor subscribed to Victory Park Capital’s tokenized feeder fund. U.S. Bank converted the digital asset into U.S. dollars while maintaining traditional fund processes. This milestone highlights growing efforts to connect digital assets with established financial infrastructure.",
-    "content_ta": "institutional முதலீட்டாளருக்கான முதல் stablecoin-enabled fund subscription-ஐ U.S. Bank வெற்றிகரமாக நிறைவு செய்துள்ளது. Circle வெளியிட்ட USDC stablecoin-ஐப் பயன்படுத்தி, Victory Park Capital-ன் tokenized feeder fund-ல் முதலீட்டாளர் இணைந்துள்ளார். பாரம்பரிய நிதி செயல்முறைகளை மாற்றாமல், இந்த digital asset-ஐ U.S. Bank அமெரிக்க டாலராக மாற்றியுள்ளது. digital asset-களை நிறுவப்பட்ட நிதி உள்கட்டமைப்புடன் இணைக்கும் முயற்சிகளை இந்த நடவடிக்கை காட்டுகிறது.",
-    "slug": "u-s-bank-completes-first-stablecoin-enabled-fund-subscription"
-  },
-  {
-    "id": "6d79f350b643ebb3",
-    "title": "Klarna Investor Heartland A/S Acquires 9.2 Million Shares for $128 Million",
-    "summary": "Klarna Group plc today reports the following transaction by a long-time investor in the company.\nHeartland A/S, the Danish investment company, purchased 9,197,414 ordinary shares, as filed with the SEC on December 16, 2026, for a total consideration of c. $128,000,000.\nHeartland A/S is the private holding company of Danish entrepreneur Anders Holch Povlsen, owner of the Bestseller fashion group, and has been a Klarna shareholder since 2017.\nNoYesInvestment18 Dec, 2026",
-    "hasSummary": true,
-    "link": "https://financialit.net/news/investment/klarna-investor-heartland-acquires-92-million-shares-128-million",
-    "source": "Financial IT",
-    "tags": [],
-    "origin": "rss",
-    "pubDate": "2026-12-18T12:09:11.000Z",
-    "fetchedAt": "2026-12-18T15:01:37.409Z",
-    "isDuplicateOf": null,
-    "content": null,
-    "slug": "klarna-investor-heartland-a-s-acquires-9-2-million-shares-for-128-million"
-  },
-  {
-    "id": "a584a33c59a45c8d",
-    "title": "2027 payments predictions: what UK SMEs need to know",
-    "summary": "Author: A finextra community member",
-    "hasSummary": true,
-    "link": "https://www.finextra.com/blogposting/33826/2027-payments-predictions-what-uk-smes-need-to-know?utm_medium=rssfinextra&utm_source=finextrafeed",
-    "source": "Finextra",
-    "tags": [
-      "UK"
-    ],
-    "origin": "rss",
-    "pubDate": "2026-12-18T12:08:05.000Z",
-    "fetchedAt": "2026-12-18T15:01:37.409Z",
-    "isDuplicateOf": null,
-    "content": "A recent Finextra community article highlights key predictions for payments in the year 2027, focusing on what UK small and medium-sized enterprises need to know. As the financial landscape continues to evolve, businesses in the region must prepare for upcoming shifts in payment technologies, consumer habits, and regulatory frameworks. Staying informed about these trends will be crucial for maintaining competitiveness and operational efficiency in the coming years.",
-    "content_ta": "2027-ஆம் ஆண்டிற்கான கட்டண முறைகள் குறித்த முக்கிய கணிப்புகளை ஃபைனெக்ஸ்ட்ரா சமூகக் கட்டுரை ஒன்று விளக்குகிறது. UK-வைச் சேர்ந்த சிறு மற்றும் நடுத்தர வணிக நிறுவனங்கள் தெரிந்து கொள்ள வேண்டிய முக்கிய அம்சங்களை இது மையமாகக் கொண்டுள்ளது. நிதித் துறை தொடர்ந்து மாறிவரும் நிலையில், வரவிருக்கும் கட்டண தொழில்நுட்பங்கள் மற்றும் வாடிக்கையாளர் பழக்கவழக்கங்களுக்கு ஏற்ப வணிகங்கள் தயாராக இருக்க வேண்டும்.",
-    "slug": "2027-payments-predictions-what-uk-smes-need-to-know"
-  },
-  {
-    "id": "e25cff98bb4b943f",
-    "slug": "mistral-5-flash-scores-40-on-intelligence-index-top-open-model-outside-china",
-    "title": "Mistral 5 Flash scores 40 on Intelligence Index, top open model outside China",
-    "tags": [
-      "Mistral 5 Flash",
-      "China"
-    ],
-    "source": "CryptoBriefing",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-18T11:53:18.000Z"
-  },
-  {
-    "id": "90457edb5d96b790",
-    "slug": "bnb-chain-plans-to-bring-hong-kong-gold-exchange-backed-gold-onchain",
-    "title": "BNB Chain plans to bring Hong Kong Gold Exchange-backed gold onchain",
-    "tags": [
-      "BNB Chain",
-      "Hong Kong Gold Exchange",
-      "Hong Kong"
-    ],
-    "source": "CryptoBriefing",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-18T11:50:43.000Z"
-  },
-  {
-    "id": "61589e7747a1650e",
-    "slug": "four-dormant-bitcoin-wallets-move-2-038-btc-worth-91m-all-tagged-in-ny-lawsuit",
-    "title": "Four Dormant Bitcoin Wallets Move 2,038 BTC Worth $91M, All Tagged in NY Lawsuit",
-    "tags": [
-      "Bitcoin",
-      "New York"
-    ],
-    "source": "CryptoPotato",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-18T11:50:07.000Z"
-  },
-  {
-    "id": "e645074046b27d90",
-    "slug": "luigi-mangione-to-be-sentenced-friday-for-fatal-shooting-of-unitedhealth-exec",
-    "title": "Luigi Mangione to be sentenced Friday for fatal shooting of UnitedHealth exec",
-    "tags": [
-      "Luigi Mangione",
-      "UnitedHealth"
-    ],
-    "source": "CryptoBriefing",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-18T11:43:39.000Z"
-  },
-  {
-    "id": "e6562bf9a7864ab0",
-    "slug": "crypto-market-loses-record-1-2t-in-q4-2026",
-    "title": "Crypto market loses record $1.2T in Q4 2026",
-    "tags": [
-      "Crypto Briefing"
-    ],
-    "source": "CryptoBriefing",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-18T11:42:13.000Z"
-  },
-  {
-    "id": "912fbab9cd41730d",
-    "slug": "bitcoin-developers-drop-tripwire-in-revised-quantum-era-upgrade-plan-dubbed-waystone",
-    "title": "Bitcoin Developers Drop 'Tripwire' in Revised Quantum-Era Upgrade Plan Dubbed 'Waystone'",
-    "tags": [
-      "Bitcoin",
-      "Pieter Wuille"
-    ],
-    "source": "Decrypt",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-18T11:40:30.000Z"
-  },
-  {
-    "id": "885cc8af5b0f7174",
-    "slug": "circle-backs-ml-dsa-65-for-ethereum-s-post-quantum-upgrade-as-developers-favor-leansphincs",
-    "title": "Circle backs ML-DSA-65 for Ethereum’s post-quantum upgrade as developers favor leanSPHINCS",
-    "tags": [
-      "Circle",
-      "Ethereum"
-    ],
-    "source": "CryptoBriefing",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-18T11:39:29.000Z"
-  },
-  {
-    "id": "9be112710230d3d1",
-    "slug": "swiss-bitcoin-etf-investors-are-buying-the-dip-says-bit-s-cynthia-wu",
-    "title": "Swiss Bitcoin ETF investors are buying the dip, says BIT’s Cynthia Wu",
-    "tags": [
-      "Bitcoin",
-      "BIT",
-      "Switzerland"
-    ],
-    "source": "CryptoBriefing",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-18T11:38:30.000Z"
-  },
-  {
-    "id": "5f1d1f45bc408b8b",
-    "slug": "morocco-delays-revolut-authorization-as-banks-prepare-for-competition",
-    "title": "Morocco delays Revolut authorization as banks prepare for competition",
-    "tags": [
-      "Morocco",
-      "Revolut"
-    ],
-    "source": "CryptoBriefing",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-18T11:36:38.000Z"
-  },
-  {
-    "id": "846a2369bc99114b",
-    "slug": "bitget-secures-full-licence-from-dubai-s-vara-to-build-an-innovation-hub-for-mena",
-    "title": "Bitget Secures Full Licence from Dubai's VARA to Build an Innovation Hub for MENA",
-    "tags": [
-      "Bitget",
-      "BTGT MENA FZE",
-      "Dubai",
-      "VARA"
-    ],
-    "source": "BeInCrypto",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-18T11:36:04.000Z"
-  },
-  {
-    "id": "c3da945dd2d68155",
-    "slug": "scroll-plans-to-migrate-scr-to-ethereum-mainnet-ahead-of-chain-upgrade",
-    "title": "Scroll plans to migrate SCR to Ethereum mainnet ahead of chain upgrade",
-    "tags": [
-      "Scroll",
-      "Ethereum",
-      "SCR"
-    ],
-    "source": "CryptoBriefing",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-18T11:32:03.000Z"
   }
 ]
