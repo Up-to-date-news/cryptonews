@@ -1,18 +1,129 @@
 [
   {
-    "id": "d4e5598af9ca2dcb",
-    "title": "Goldman Sachs Raises US Recession Odds to 20% as AI and Fed Risks Grow",
-    "summary": "The post Goldman Sachs Raises US Recession Odds to 20% as AI and Fed Risks Grow appeared first on Coinpedia Fintech News\nGlobal investment bank Goldman Sachs has raised its 12-month US recession probability from 15% to 20% and lowered its 2027 GDP growth forecast from 2.3% to 2.0%. The bank points to tighter monetary conditions, weaker hiring signals, rising AI financing risks and growing pressure on household finances. Why has Goldman Sachs raised its recession forecast? …",
+    "id": "f15fb033cc19d72f",
+    "title": "Auditor downgraded pricing flaw 5 months before it cost Hylo depositors $9.9 million",
+    "summary": "An attacker manipulated hyloSOL token backing via direct transfers and exploited stored price discrepancies using flash loans.",
     "hasSummary": true,
-    "link": "https://coinpedia.org/news/goldman-sachs-raises-us-recession-odds-to-20-as-ai-and-fed-risks-grow/",
-    "source": "Coinpedia",
-    "tags": [],
+    "link": "https://www.coindesk.com/business/2026/12/19/auditor-downgraded-pricing-flaw-5-months-before-it-cost-hylo-depositors-usd9-9-million",
+    "source": "CoinDesk",
+    "tags": [
+      "Hylo",
+      "hyloSOL"
+    ],
     "origin": "rss",
-    "pubDate": "2026-12-19T11:25:50.000Z",
-    "fetchedAt": "2026-12-19T12:01:24.838Z",
+    "pubDate": "2026-12-19T15:00:00.000Z",
+    "fetchedAt": "2026-12-19T15:01:38.268Z",
     "isDuplicateOf": null,
-    "content": null,
-    "slug": "goldman-sachs-raises-us-recession-odds-to-20-as-ai-and-fed-risks-grow"
+    "content": "An auditor identified a pricing flaw in Hylo five months before an attacker exploited it, costing depositors $9.9 million. The security vulnerability allowed the attacker to manipulate the hyloSOL token backing through direct transfers and exploit stored price discrepancies using flash loans.",
+    "content_ta": "Hylo-வில் ஒரு பாதுகாப்பு குறைபாடு இருப்பதை தணிக்கையாளர் ஐந்து மாதங்களுக்கு முன்பு கண்டறிந்தார். இந்தத் குறைபாடு காரணமாக டெபாசிட்டர்களுக்கு 9.9 மில்லியன் டாலர் இழப்பு ஏற்பட்டது. தாக்குதல் நடத்துபவர் நேரடிப் பரிமாற்றங்கள் மூலம் hyloSOL டோக்கன் மதிப்பை மாற்றி, ஃபிளாஷ் லோன்களைப் பயன்படுத்தி விலைத் தகவல்களைத் தவறாகப் பயன்படுத்தினார்.",
+    "slug": "auditor-downgraded-pricing-flaw-5-months-before-it-cost-hylo-depositors-9-9-million"
+  },
+  {
+    "id": "7d479b64dea53024",
+    "title": "Paybis Review 2026: Fees and Limits for Small Ethereum Purchases",
+    "summary": "Buying small amounts of cryptocurrency hasn’t always been easy, as high transaction fees and minimum purchase requirements can make the process expensive or even impossible for some investors. Paybis offers a solution. It allows users to buy Ethereum (ETH) on Paybis with relatively small amounts of money. But how much crypto do buyers actually receive […]",
+    "hasSummary": true,
+    "link": "https://cryptopotato.com/paybis-review-2026-fees-and-limits-for-small-ethereum-purchases/",
+    "source": "CryptoPotato",
+    "tags": [
+      "Paybis",
+      "Ethereum"
+    ],
+    "origin": "rss",
+    "pubDate": "2026-12-19T14:53:54.000Z",
+    "fetchedAt": "2026-12-19T15:01:38.268Z",
+    "isDuplicateOf": null,
+    "content": "A new Paybis review for 2026 examines fees and limits for purchasing small amounts of Ethereum. Buying low-value cryptocurrency can often be difficult due to high transaction costs and strict minimum purchase limits. Paybis addresses this challenge by enabling users to buy small amounts of ETH, though investors must consider how much crypto they ultimately receive after fees.",
+    "content_ta": "2026-க்கான புதிய Paybis ஆய்வகம், சிறிய அளவில் Ethereum வாங்குவதற்கான கட்டறணைகளையும் வரம்புகளையும் ஆராய்கிறது. அதிக பரிவர்த்தனை கட்டணங்கள் மற்றும் கடுமையான குறைந்தபட்ச வாங்கும் வரம்புகள் காரணமாக குறைந்த மதிப்புள்ள cryptocurrency வாங்குவது சில நேரங்களில் கடினமாக இருக்கலாம். Paybis இந்த சவாலை எதிர்கொள்ள பயனர்களை சிறிய அளவில் ETH வாங்க அனுமதிக்கிறது.",
+    "slug": "paybis-review-2026-fees-and-limits-for-small-ethereum-purchases"
+  },
+  {
+    "id": "deb2b941cb3dab00",
+    "title": "Flare is retiring two XRP payment routes at year-end. Which addresses change?",
+    "summary": "Wallets using the old routes need to switch to the Core Vault and check the result of each request on Flare.\nRead the full story on CryptoSlate\nUnderstand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
+    "hasSummary": true,
+    "link": "https://cryptoslate.com/flare-is-retiring-two-xrp-payment-routes-at-year-end-which-addresses-change/",
+    "source": "CryptoSlate",
+    "tags": [
+      "Flare",
+      "XRP"
+    ],
+    "origin": "rss",
+    "pubDate": "2026-12-19T14:53:26.000Z",
+    "fetchedAt": "2026-12-19T15:01:38.268Z",
+    "isDuplicateOf": null,
+    "content": "Flare is retiring two XRP payment routes by the end of the year, requiring users to update their setup. Wallet holders currently utilizing these older routes must switch to the Core Vault. Additionally, users are advised to verify the results of each request on Flare to ensure a smooth transition and avoid any potential payment disruptions.",
+    "content_ta": "இந்த ஆண்டின் இறுதிக்குள் இரண்டு XRP கட்டண வழிகளை Flare நிறுவனம் வாபஸ் பெறுகிறது. இதனால் பயனர்கள் தங்கள் அமைப்புகளைப் புதுப்பிக்க வேண்டியுள்ளது. பழைய வழிகளைப் பயன்படுத்தும் வாலட் உரிமையாளர்கள் Core Vault-க்கு மாற வேண்டும். மேலும், எந்தவிதமான கட்டணத் தடைகளையும் தவிர்க்க, Flare தளத்தில் ஒவ்வொரு கோரிக்கையின் முடிவுகளையும் சரிபார்க்குமாறு பயனர்கள் அறிவுறுத்தப்படுகிறார்கள்.",
+    "slug": "flare-is-retiring-two-xrp-payment-routes-at-year-end-which-addresses-change"
+  },
+  {
+    "id": "9c02010c0711cfd7",
+    "title": "Why Are Lawsuit-Tagged Bitcoin Wallets From 2016 Suddenly Moving? 6 Have Now Emptied",
+    "summary": "One of the new wallets was funded in the same 2016 blocks as addresses that moved hours earlier.",
+    "hasSummary": true,
+    "link": "https://cryptopotato.com/why-are-lawsuit-tagged-bitcoin-wallets-from-2016-suddenly-moving-6-have-now-emptied/",
+    "source": "CryptoPotato",
+    "tags": [
+      "Bitcoin"
+    ],
+    "origin": "rss",
+    "pubDate": "2026-12-19T14:38:13.000Z",
+    "fetchedAt": "2026-12-19T15:01:38.268Z",
+    "isDuplicateOf": null,
+    "content": "Several Bitcoin wallets associated with lawsuits dating back to 2016 have suddenly begun moving funds, with six addresses completely emptied. One of the newly active wallets was funded during the same 2016 blocks as other addresses that transferred assets just hours earlier, sparking curiosity across the cryptocurrency community regarding the sudden activity.",
+    "content_ta": "2016 ஆம் ஆண்டைச் சேர்ந்த வழக்குத் தொடரப்பட்ட சில Bitcoin வாலட்டுகள் திடீரென நிதியை மாற்றத் தொடங்கியுள்ளன, மேலும் ஆறு முகவரிகள் முற்றிலும் காலியாக்கப்பட்டுள்ளன. புதிதாகச் செயல்படும் வாலட்டுகளில் ஒன்று, சில மணி நேரங்களுக்கு முன்பு சொத்துக்களை மாற்றிய பிற முகவரிகளின் அதே 2016 பிளாக்குகளில் நிதியளிக்கப்பட்டது, இது கிரிப்டோகரன்சி சமூகத்தில் திடீர் ஆர்ியத்தைத் தூண்டியுள்ளது.",
+    "slug": "why-are-lawsuit-tagged-bitcoin-wallets-from-2016-suddenly-moving-6-have-now-emptied"
+  },
+  {
+    "id": "794797e96712823b",
+    "title": "US Soldier’s $400,000 Polymarket Bet Ends in a Stunning Conviction",
+    "summary": "A US soldier was convicted after betting on the capture of Venezuela’s president Nicolás Maduro.  Gannon Van Dyke allegedly profited $400,000 on Polymarket by placing a bet on Maduro’s capture before Trump announced it.  The New York jury convicted him on one wire-fraud count and acquitted him on four.  What Happened in the Polymarket Maduro\nThe post US Soldier’s $400,000 Polymarket Bet Ends in a Stunning Conviction appeared first on BeInCrypto.",
+    "hasSummary": true,
+    "link": "https://beincrypto.com/us-soldier-polymarket-maduro-bet-conviction/",
+    "source": "BeInCrypto",
+    "tags": [
+      "Polymarket",
+      "Venezuela",
+      "United States"
+    ],
+    "origin": "rss",
+    "pubDate": "2026-12-19T13:09:36.000Z",
+    "fetchedAt": "2026-12-19T15:01:38.268Z",
+    "isDuplicateOf": null,
+    "content": "A US soldier named Gannon Van Dyke was convicted by a New York jury on one wire-fraud count after profiting $400,000 on Polymarket. He placed a bet on the capture of Venezuela's president Nicolás Maduro before Donald Trump announced it. He was acquitted of four other counts.",
+    "content_ta": "US நாட்டைச் சேர்ந்த Gannon Van Dyke என்ற ராணுவ வீரர், Polymarket தளத்தில் $400,000 லாபம் ஈட்டிய வழக்கில் நியூயார்க் நடுவர் மன்றத்தால் வயர்-மோசடி குற்றத்திற்காகத் தண்டிக்கப்பட்டார். வெனிசுலா அதிபர் Nicolás Maduro கைது செய்யப்படுவது குறித்து Donald Trump அறிவிப்பதற்கு முன்பே இவர் பந்தயம் கட்டியுள்ளார். மேலும் இவர் மீதான மற்ற நான்கு குற்றச்சாட்டுகளில் இருந்து விடுவிக்கப்பட்டார்.",
+    "slug": "us-soldier-s-400-000-polymarket-bet-ends-in-a-stunning-conviction"
+  },
+  {
+    "id": "a90f4381d459b5ad",
+    "title": "Crypto Market Cap Adds $100B as BTC Soars Past $47K and ETH Gains 9%: Weekend Watch",
+    "summary": "Alts like SOL and DOGE have marked also massive gains today.",
+    "hasSummary": true,
+    "link": "https://cryptopotato.com/crypto-market-cap-adds-100b-as-btc-soars-past-47k-and-eth-gains-9-weekend-watch/",
+    "source": "CryptoPotato",
+    "tags": [
+      "Bitcoin",
+      "Ethereum",
+      "Solana",
+      "Dogecoin"
+    ],
+    "origin": "rss",
+    "pubDate": "2026-12-19T12:18:23.000Z",
+    "fetchedAt": "2026-12-19T15:01:38.268Z",
+    "isDuplicateOf": null,
+    "content": "The cryptocurrency market capitalization increased by $100 billion over the weekend as Bitcoin surged past $47,000 and Ethereum gained 9 percent. The strong market momentum also boosted alternative cryptocurrencies, with altcoins such as Solana and Dogecoin recording massive price gains during the trading session.",
+    "content_ta": "வார இறுதி நாட்களில் பிட்காயின் மதிப்பு 47,000 டாலரைத் தாண்டியதும், எதிரியம் 9 சதவீதம் வளர்ச்சி பெற்றதும் கிரிப்டோ சந்தை மதிப்பை 100 பில்லியன் டாலர் உயர்த்தியுள்ளது. இந்தச் சந்தை எழுச்சி SOL மற்றும் DOGE போன்ற மாற்று கிரிப்டோகரன்சிகளிலும் பெரும் விலையேற்றத்தை ஏற்படுத்தியுள்ளது.",
+    "slug": "crypto-market-cap-adds-100b-as-btc-soars-past-47k-and-eth-gains-9-weekend-watch"
+  },
+  {
+    "id": "d4e5598af9ca2dcb",
+    "slug": "goldman-sachs-raises-us-recession-odds-to-20-as-ai-and-fed-risks-grow",
+    "title": "Goldman Sachs Raises US Recession Odds to 20% as AI and Fed Risks Grow",
+    "tags": [],
+    "source": "Coinpedia",
+    "origin": "rss",
+    "hasContent": false,
+    "pubDate": "2026-12-19T11:25:50.000Z"
   },
   {
     "id": "f4cc35330893cfdf",
@@ -718,83 +829,5 @@
     "origin": "rss",
     "hasContent": true,
     "pubDate": "2026-12-18T20:44:35.000Z"
-  },
-  {
-    "id": "319cd91e6e604354",
-    "slug": "sec-staff-grants-relief-for-bullish-equiniti-stock-tokenization",
-    "title": "SEC staff grants relief for Bullish, Equiniti stock tokenization",
-    "tags": [
-      "SEC",
-      "Bullish",
-      "Equiniti",
-      "WisdomTree"
-    ],
-    "source": "Cointelegraph",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-18T20:42:03.000Z"
-  },
-  {
-    "id": "b3d84173ae457d3d",
-    "slug": "galaxy-research-says-1-24m-bitcoin-moved-by-custodians-overstated-sell-offs-and-losses",
-    "title": "Galaxy Research says 1.24M Bitcoin moved by custodians overstated sell-offs and losses",
-    "tags": [
-      "Galaxy Research",
-      "Bitcoin"
-    ],
-    "source": "CryptoBriefing",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-18T20:38:45.000Z"
-  },
-  {
-    "id": "ba31ac6c4abe5b58",
-    "slug": "us-restricts-chinese-firms-access-to-advanced-ai-chips-requires-export-licenses",
-    "title": "US restricts Chinese firms’ access to advanced AI chips, requires export licenses",
-    "tags": [
-      "United States",
-      "China"
-    ],
-    "source": "CryptoBriefing",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-18T20:32:53.000Z"
-  },
-  {
-    "id": "44126f0b45a73f36",
-    "slug": "cash-app-previews-zero-fee-bill-pay-using-bitcoin-balances",
-    "title": "Cash App previews zero-fee bill pay using Bitcoin balances",
-    "tags": [
-      "Cash App",
-      "Bitcoin"
-    ],
-    "source": "CryptoBriefing",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-18T20:31:28.000Z"
-  },
-  {
-    "id": "79b775731375f803",
-    "slug": "micron-posts-record-fiscal-q1-but-gross-margins-stall-near-87",
-    "title": "Micron posts record fiscal Q1, but gross margins stall near 87%",
-    "tags": [
-      "Micron"
-    ],
-    "source": "CryptoBriefing",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-18T20:23:28.000Z"
-  },
-  {
-    "id": "e043fa20a801f568",
-    "slug": "bipartisan-trace-act-would-require-id-checks-for-some-ai-model-downloads",
-    "title": "Bipartisan TRACE Act would require ID checks for some AI model downloads",
-    "tags": [
-      "TRACE Act"
-    ],
-    "source": "CryptoBriefing",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-18T20:18:13.000Z"
   }
 ]
