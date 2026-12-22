@@ -1,5 +1,61 @@
 [
   {
+    "id": "a14055923e2aee04",
+    "title": "Binance Account Closures: What European Users Need to Know",
+    "summary": "Users who want out have more than one route, including euro withdrawals, another authorized provider, or a wallet where they hold the keys.",
+    "hasSummary": true,
+    "link": "https://cryptopotato.com/binance-account-closures-what-european-users-need-to-know/",
+    "source": "CryptoPotato",
+    "tags": [
+      "Binance",
+      "Europe"
+    ],
+    "origin": "rss",
+    "pubDate": "2026-12-22T12:12:31.000Z",
+    "fetchedAt": "2026-12-22T12:14:34.894Z",
+    "isDuplicateOf": null,
+    "content": "European users facing Binance account closures have several options to manage their funds. According to the platform, affected users can withdraw Euros directly, transfer assets to another authorized provider, or move their holdings to a personal self-custody wallet where they retain full control of their private keys.",
+    "content_ta": "Binance கணக்குகள் மூடப்படுவதை எதிர்கொள்ளும் ஐரோப்பிய பயனர்கள் தங்கள் நிதியை நிர்வகிக்க பல வழிகள் உள்ளன. பாதிக்கப்பட்ட பயனர்கள் யூரோக்களை நேரடியாகப் பெற்றுக் கொள்ளலாம், மற்றொரு அங்கீகரிக்கப்பட்ட வழங்குநருக்கு மாற்றலாம் அல்லது தங்கள் சொந்த வாலட்-க்கு மாற்றி பாதுகாக்கலாம்.",
+    "slug": "binance-account-closures-what-european-users-need-to-know"
+  },
+  {
+    "id": "ccdba41ce0a3e1a3",
+    "title": "Bitcoin Lightning is modernizing its wallet infrastructure but the transition comes with a catch",
+    "summary": "The beta adds SQLite and PostgreSQL for fresh wallet setups. Operators using a separate signer must choose watch-only mode when creating a SQL wallet.\nRead the full story on CryptoSlate\nUnderstand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
+    "hasSummary": true,
+    "link": "https://cryptoslate.com/bitcoin-lightning-is-modernizing-its-wallet-infrastructure-but-the-transition-comes-with-a-catch/",
+    "source": "CryptoSlate",
+    "tags": [
+      "Bitcoin",
+      "Lightning"
+    ],
+    "origin": "rss",
+    "pubDate": "2026-12-22T12:10:42.000Z",
+    "fetchedAt": "2026-12-22T12:14:34.894Z",
+    "isDuplicateOf": null,
+    "content": "Bitcoin Lightning is updating its wallet infrastructure by introducing support for SQLite and PostgreSQL in its beta release to improve fresh wallet setups. However, this transition comes with a catch for certain operators. Those using a separate signer must select watch-only mode when creating a SQL-based wallet.",
+    "content_ta": "Bitcoin Lightning தனது wallet infrastructure-ஐ modernizing செய்கிறது. புதிய wallet setups-க்காக SQLite மற்றும் PostgreSQL ஆதரவை அதன் beta பதிப்பில் அறிமுகப்படுத்தியுள்ளது. இருப்பினும், இந்த மாற்றத்தில் ஒரு catch உள்ளது. Separate signer-ஐப் பயன்படுத்தும் operators, SQL wallet-ஐ உருவாக்கும்போது watch-only mode-ஐத் தேர்ந்தெடுக்க வேண்டும்.",
+    "slug": "bitcoin-lightning-is-modernizing-its-wallet-infrastructure-but-the-transition-comes-with-a-catch"
+  },
+  {
+    "id": "5b6ff1ad3709fced",
+    "title": "Bitcoin Demand Turns Green. Did Buyers Really Pick Up 600,000 BTC?",
+    "summary": "The annual Bitcoin demand deficit shrank 60%. A look at who moved old coins helps explain why a green demand chart can appear even when buying is weak.",
+    "hasSummary": true,
+    "link": "https://www.newsbtc.com/bitcoin-news/bitcoin-demand-600000-btc/",
+    "source": "NewsBTC",
+    "tags": [
+      "Bitcoin"
+    ],
+    "origin": "rss",
+    "pubDate": "2026-12-22T12:08:55.000Z",
+    "fetchedAt": "2026-12-22T12:14:34.894Z",
+    "isDuplicateOf": null,
+    "content": "Bitcoin demand has turned green as the annual Bitcoin demand deficit shrank significantly by 60 percent. However, analysts are questioning whether buyers actually accumulated massive amounts of coins. A closer look at how older coins were moved helps explain why a demand chart can appear positive even when overall buying pressure remains relatively weak.",
+    "content_ta": "Bitcoin-ன் ஆண்டு தேவையின் பற்றாக்குறை 60 சதவீதம் வரை குறைந்ததை அடுத்து, Bitcoin தேவை மீண்டும் சாதகமான நிலைக்கு மாறியுள்ளது. இருப்பினும், வாங்குபவர்கள் உண்மையில் பெரிய அளவிலான நாணயங்களைச் சேகரித்தார்களா என்ற கேள்வி எழுந்துள்ளது. பழைய நாணயங்கள் நகர்த்தப்பட்ட விதத்தை ஆராய்வது, வாங்கும் அழுத்தம் குறைவாக இருக்கும்போதும் தேவைக்கான விளக்கப்படம் ஏன் சாதகமாகத் தோன்றுகிறது என்பதைப் புரிந்துகொள்ள உதவுகிறது.",
+    "slug": "bitcoin-demand-turns-green-did-buyers-really-pick-up-600-000-btc"
+  },
+  {
     "id": "1536bb08a0423607",
     "slug": "south-korea-s-top-bitcoin-treasury-firm-plans-to-sell-all-its-bitcoin",
     "title": "South Korea’s top Bitcoin treasury firm plans to sell all its Bitcoin",
@@ -296,11 +352,8 @@
   },
   {
     "id": "0deab2b2cb0f3325",
+    "slug": "tradeweb-to-support-the-uk-s-digital-gilt-instrument-pilot",
     "title": "Tradeweb to Support the UK's Digital Gilt Instrument Pilot",
-    "summary": "Tradeweb Markets Inc., a global leader in electronic trading across asset classes, today announced its collaboration with HM Treasury and its partners to support the delivery of the UK's Digital Gilt Instrument (DIGIT) pilot, by facilitating trading of DIGIT on its platform.\nHSBC Orion UK will serve as the issuer and investor digital securities depository (DSD), where DIGIT will be issued and settled, and LSEG DSD will serve as the investor DSD. Market participants will be able to use Tradeweb's electronic platform to execute DIGIT transactions, while the link between the two depositories will allow investors to choose where to access and hold the instrument. Tradeweb intends to extend this trading workflow to other digital securities.\nEnrico Bruni, Co-Head of Global Markets at Tradeweb, said: “Tradeweb helped lead the shift to electronic trading in government bonds, and we are now building the markets for digitally native securities. We have already completed transactions in tokenised U.S. Treasuries and the first fully on-chain repo using a sovereign digital bond. With DIGIT, we are bringing that experience to one of the world’s most established government bond markets. Our role is to give investors a familiar way to trade and finance a new digitally native gilt.”\nLucy Rigby KC MP, Economic Secretary to the Treasury, said: “Digitalisation is central to ensuring the UK remains at the forefront of financial market innovation, and DIGIT is an important part of this ambition. We welcome Tradeweb's support in helping to develop a secondary market for DIGIT, demonstrating how digital technology can transform the way government bonds are traded and supporting our wider ambition to modernise UK capital markets.”\nDIGIT is the UK's first digitally native government bond, with issuance expected by the first quarter of 2027. The short-dated instrument will settle on-chain within the Digital Securities Sandbox (DSS) and will sit outside the government's main debt management program. The pilot will assess whether on-chain settlement can deliver benefits beyond today's arrangements, such as faster settlement and greater collateral mobility.\nTradeweb is also a participant in the UK's DSS, having been approved as a Gate 1 entrant. Operated by the Bank of England and the Financial Conduct Authority, the sandbox allows firms to test the use of distributed ledger technology in the issuance, execution, and settlement of securities, including the activities of a digital securities depository.\nTradeweb is the leading electronic marketplace for UK Gilts. In July 2017, Tradeweb and FTSE Russell succeeded the UK Debt Management Office (DMO) as the provider of benchmark end-of-day gilt prices. For DIGIT, Tradeweb intends to provide pricing transparency from issuance and, as dealer pricing develops, to support benchmark end-of-day prices for the instrument. A pioneer in electronic markets, Tradeweb plays a central role in modernising market structure by developing innovative trading protocols, embedding analytics into execution, and building technology infrastructure that supports the convergence of traditional and digitally native financial markets.\nNoYesInfrastructure22 Dec, 2026",
-    "hasSummary": true,
-    "link": "https://financialit.net/news/infrastructure/tradeweb-support-uks-digital-gilt-instrument-pilot",
-    "source": "Financial IT",
     "tags": [
       "Tradeweb",
       "HM Treasury",
@@ -308,28 +361,20 @@
       "HSBC Orion UK",
       "LSEG"
     ],
+    "source": "Financial IT",
     "origin": "rss",
-    "pubDate": "2026-12-22T09:59:49.000Z",
-    "fetchedAt": "2026-12-22T12:01:33.167Z",
-    "isDuplicateOf": null,
-    "content": "Tradeweb Markets Inc. has announced its collaboration with HM Treasury to support the UK's Digital Gilt Instrument pilot. Tradeweb will facilitate trading of DIGIT, the UK's first digitally native government bond, on its electronic platform. The pilot, expected to launch by the first quarter of 2027, will test whether on-chain settlement within the Digital Securities Sandbox can deliver benefits such as faster settlement and greater collateral mobility.",
-    "content_ta": "UK-யின் Digital Gilt Instrument பைலட்டை ஆதரிக்க HM Treasury-உடன் இணைந்து செயல்படுவதாக Tradeweb Markets Inc. அறிவித்துள்ளது. UK-யின் முதல் டிஜிட்டல் அரசுப் பத்திரம் எனப்படும் DIGIT வர்த்தகத்தை தனது மின்னணு தளத்தில் Tradeweb எளிதாக்கும். 2027-ஆம் ஆண்டின் முதல் காலாண்டிற்குள் தொடங்கப்படும் என்று எதிர்பார்க்கப்படும் இந்த பைலட் திட்டம், பிளாக்செயின் அடிப்படையிலான செட்டில்மென்ட் முறையானது விரைவான தீர்வு மற்றும் அதிக இணை பிணைய நகர்வு போன்ற பலன்களைத் தருகிறதா என்பதைச் சோதிக்கும்.",
-    "slug": "tradeweb-to-support-the-uk-s-digital-gilt-instrument-pilot"
+    "hasContent": true,
+    "pubDate": "2026-12-22T09:59:49.000Z"
   },
   {
     "id": "326d5af2048b116a",
+    "slug": "stacy-ballard-joins-gulf-capital-bank-as-director-of-retail-banking",
     "title": "Stacy Ballard Joins Gulf Capital Bank as Director of Retail Banking",
-    "summary": "Gulf Capital Bank (GCB) announced today that longtime Houston banker, Stacy Ballard, has joined the bank as Senior Vice President and Director of Retail Banking.\n\"This strategic addition of Stacy and her leadership capabilities to our team will strengthen the bank's position in the Houston market as it moves toward becoming the trusted relationship bank of choice for Houstonians and their businesses,\" shared J. Downey Bridgwater, Chairman and CEO. \"I'm looking forward to working with Stacy as she helps us build GCB and its ability to serve the greater Houston community for many years to come.\"\nStacy will strengthen our retail banking presence throughout the greater Houston area by overseeing our Banking Centers and fostering meaningful relationships with individuals, families, and local businesses. Through a dedication to exceptional service and community engagement, she will help advance our vision of becoming the trusted relationship bank of choice for Houstonians and their businesses. \n\"As an independent Texas bank, Gulf Capital Bank is committed to providing competitive banking products and exceptional experiences for the individuals, families and businesses we serve,\" said Ballard. \"I am grateful to be part of this growing company and look forward to strengthening our community banking presence, building lasting relationships, and contributing to the growth and success of Houston's business community.\"\n\"We are excited to have Stacy join our growing team,\" said Jonathan Homeyer, GCB's President and Chief Lending Officer. \"Her lengthy experience and proven success in Houston banking will be invaluable as we strive every day to serve the Houston community through high-touch relationship banking.\"\nNoYesPeople Moves22 Dec, 2026",
-    "hasSummary": true,
-    "link": "https://financialit.net/news/people-moves/stacy-ballard-joins-gulf-capital-bank-director-retail-banking",
-    "source": "Financial IT",
     "tags": [],
+    "source": "Financial IT",
     "origin": "rss",
-    "pubDate": "2026-12-22T09:56:08.000Z",
-    "fetchedAt": "2026-12-22T12:01:33.167Z",
-    "isDuplicateOf": null,
-    "content": null,
-    "slug": "stacy-ballard-joins-gulf-capital-bank-as-director-of-retail-banking"
+    "hasContent": false,
+    "pubDate": "2026-12-22T09:56:08.000Z"
   },
   {
     "id": "0b7f8565818df3a6",
@@ -346,23 +391,17 @@
   },
   {
     "id": "29dca15f912da526",
+    "slug": "visa-and-ubisoft-expand-strategic-partnership-bringing-new-gaming-experiences-and-rewards-to-asia",
     "title": "Visa and Ubisoft Expand Strategic Partnership, Bringing New Gaming Experiences and Rewards to Asia Pacific",
-    "summary": "Visa, a global leader in digital payments, and leading video game creator and publisher Ubisoft today announced the expansion of their partnership into Asia Pacific, enabling Visa's partners in the region to access Ubisoft's premium gaming content, intellectual property (IP), and subscription-based experiences to drive customer engagement and accelerate digital payment activation.\nThe expanded collaboration builds on Visa's existing partnership with Ubisoft in Europe by creating multiple ways for gamers in Asia Pacific to engage and experience Ubisoft games – including Ubisoft+ subscriptions, merchandise from popular titles and exclusive in-game rewards. It is designed to help issuers and partners engage new customer segments, including the fast-growing Gen Z audience – which already makes up more than a quarter of Asia Pacific's workforce and counts gaming among its key passions.\nThrough Visa, financial institutions and partners will gain access to exclusive Ubisoft gaming franchises for use across marketing campaigns, and card programmes. Working with Ubisoft, Visa will enable partners to better connect with the growing gaming audience to deliver more engaging rewards, content, and seamless payment experiences.\nUbisoft is globally recognised for its portfolio of iconic gaming franchises, including Assassin's Creed and Brawlhalla, alongside Ubisoft+, its subscription platform offering access to a broad library of premium games across devices.\nGaming is embedded in the culture and lifestyles of consumers in Asia Pacific. Asia itself is home to some 1.5 billion gamers, making up half of the world's population. Gaming is especially crucial to Gen Z lifestyles, who make up more than a quarter of Asia Pacific's workforce and count gaming among their key passions, according to Visa research[1]. By embedding gaming rewards, subscriptions, and experiences into payment journeys, this collaboration brings more value to everyday spending for this digitally native, gaming-led audience.\nDanielle Jin, Chief Marketing Officer at Visa Asia Pacific, said: \"We are excited to partner with Ubisoft to engage and delight the next generation of gamers. Across Asia Pacific, gaming is more than a hobby; it is a cultural force that shapes how people live, spend, and connect with each other, both virtually and in real life. We look forward to creating new experiences in collaboration with Ubisoft, our issuers, and our partners as we champion the region's vibrant gaming community.\n\"Players are at the heart of what we do, and we are glad to extend our collaboration with Visa to Asia Pacific's vibrant gaming community,\" said Chris Early, Global Brand Partnerships Head, Ubisoft. \"Building on our first steps together in Europe, this partnership will give players more ways to discover and enjoy Ubisoft's worlds, from Ubisoft+ to exclusive in-game rewards.\"\nThe collaboration aligns with Visa's broader efforts to support gaming communities by engaging and rewarding cardholders for being the gamers they want to be. As part of the rollout, Visa and Ubisoft will continue to explore new ways to integrate gaming, commerce, and payments, including deeper engagement models across digital platforms, subscription ecosystems, and emerging player communities.\nNoYesPayments22 Dec, 2026",
-    "hasSummary": true,
-    "link": "https://financialit.net/news/payments/visa-and-ubisoft-expand-strategic-partnership-bringing-new-gaming-experiences-and",
-    "source": "Financial IT",
     "tags": [
       "Visa",
       "Ubisoft",
       "Asia Pacific"
     ],
+    "source": "Financial IT",
     "origin": "rss",
-    "pubDate": "2026-12-22T09:33:44.000Z",
-    "fetchedAt": "2026-12-22T12:01:33.167Z",
-    "isDuplicateOf": null,
-    "content": "Visa and Ubisoft have expanded their strategic partnership into the Asia Pacific region. The collaboration enables Visa partners and financial institutions to access Ubisoft's gaming content, intellectual property, and Ubisoft+ subscriptions for marketing campaigns and card rewards. Aimed at engaging younger audiences like Gen Z, the initiative integrates gaming experiences and rewards into everyday digital payment journeys across the region.",
-    "content_ta": "Visa மற்றும் Ubisoft நிறுவனங்கள் தங்கள் மூலோபாய கூட்டாண்மையை Asia Pacific பகுதிக்கு விரிவுபடுத்தியுள்ளன. இந்த ஒத்துழைப்பின் மூலம், Visa நிறுவனத்தின் பங்குதாரர்கள் மற்றும் நிதி நிறுவனங்கள் Ubisoft நிறுவனத்தின் கேமிங் கன்டென்ட், அறிவுசார் சொத்துக்கள் மற்றும் Ubisoft+ சந்தாக்களை மார்க்கெட்டிங் பிரச்சாரங்களுக்கும் கார்டு வெகுமதிகளுக்கும் பயன்படுத்திக் கொள்ள முடியும். Gen Z போன்ற இளம் தலைமுறையினரை ஈர்ப்பதை நோக்கமாகக் கொண்ட இந்த முயற்சியானது, கேமிங் அனுபவங்களையும் வெகுமதிகளையும் டிஜிட்டல் கட்டணச் சேவைகளுடன் இணைக்கிறது.",
-    "slug": "visa-and-ubisoft-expand-strategic-partnership-bringing-new-gaming-experiences-and-rewards-to-asia"
+    "hasContent": true,
+    "pubDate": "2026-12-22T09:33:44.000Z"
   },
   {
     "id": "1e2a81a80bc3e21b",
@@ -409,11 +448,8 @@
   },
   {
     "id": "8159e7caf4d44d0a",
+    "slug": "otp-bank-strengthens-international-capital-markets-presence-with-another-successful-bond-issuance",
     "title": "OTP Bank Strengthens International Capital Markets Presence With Another Successful Bond Issuance",
-    "summary": "OTP Bank's bond issuance on 10 December involved a diversified group of bookrunners, bookbuilding during Asian trading hours, and anchor investments from Asian banks. Having already secured sufficient funding to meet its MREL requirements for 2026, the Bank will use the proceeds to pre-fund part of its 2027 requirements.\nThe bonds, with a three-year maturity and a call option after two years (3NC2), attracted investor demand exceeding USD 270 million. The bonds were priced at a yield of 6.39%, with a spread of 160 basis points over the two-year US Treasury benchmark.\nThe transaction was jointly arranged by China Construction Bank (Europe) S.A., China International Capital Corporation, China Merchants Bank (Europe) S.A., DBS Bank Ltd., OTP Bank and SMBC Bank EU AG.\nOTP Bank's Global Markets Division played a particularly important role in the successful execution of the transaction, which facilitated the placement of approximately USD 160 million with Hungarian institutional investors. Singapore-headquartered DBS Bank played a crucial role in facilitating the transaction, while its Hong Kong and Singapore entities also subscribed to the bonds. The transaction also attracted participation from investors and banks across Asia, the Middle East and Europe. The bonds will be listed on the Hong Kong and Singapore stock exchanges.\n\"The record level of MREL funding raised this year represents an important milestone for OTP Bank. In 2026, we secured more funding than ever before, while further diversifying our funding sources across currencies, markets and transaction structures. Particularly noteworthy is the fact that nearly a quarter of our total funding raised during the year was secured from Far Eastern sources or through the involvement of Asian arrangers, highlighting the continued strengthening of our international investor relationships,\" said Sándor Pataki, Head of Investor Relations and Capital Markets at OTP Bank.\nNoYesBanking22 Dec, 2026",
-    "hasSummary": true,
-    "link": "https://financialit.net/news/banking/otp-bank-strengthens-international-capital-markets-presence-another-successful-bond",
-    "source": "Financial IT",
     "tags": [
       "OTP Bank",
       "China Construction Bank",
@@ -422,32 +458,23 @@
       "DBS Bank",
       "SMBC Bank"
     ],
+    "source": "Financial IT",
     "origin": "rss",
-    "pubDate": "2026-12-22T09:12:02.000Z",
-    "fetchedAt": "2026-12-22T12:01:33.167Z",
-    "isDuplicateOf": null,
-    "content": "OTP Bank successfully issued a new bond to pre-fund part of its 2027 requirements, strengthening its international capital markets presence. The three-year bonds attracted strong demand from institutional investors across Asia, the Middle East, and Europe. The transaction was jointly arranged by several international financial institutions, marking an important milestone in the bank's strategy to diversify its funding sources and expand its global investor relationships.",
-    "content_ta": "OTP Bank தனது சர்வதேச மூலதன சந்தை இருப்பை வலுப்படுத்தும் வகையில், தனது 2027 தேவைகளின் ஒரு பகுதியை முன்கூட்டியே நிதி வழங்குவதற்காக புதிய பாண்டுகளை வெற்றிகரமாக வெளியிட்டது. மூன்று ஆண்டுகள் கெடு கொண்ட இந்த பாண்டுகள் ஆசியா, மத்திய கிழக்கு மற்றும் ஐரோப்பாவைச் சேர்ந்த முதலீட்டாளர்களிடையே பெரும் வரவேற்பைப் பெற்றன. பல முன்னணி நிதி நிறுவனங்கள் இணைந்து ஏற்பாடு செய்துள்ள இந்த நடவடிக்கை, வங்கியின் நிதி மூலங்களை பன்முகப்படுத்துவதிலும் உலகளாவிய முதலீட்டாளர் உறவுகளை விரிவுபடுத்துவதிலும் ஒரு முக்கிய மைல்கல்லாக அமைந்துள்ளது.",
-    "slug": "otp-bank-strengthens-international-capital-markets-presence-with-another-successful-bond-issuance"
+    "hasContent": true,
+    "pubDate": "2026-12-22T09:12:02.000Z"
   },
   {
     "id": "6d97aac7ea63406e",
+    "slug": "mesh-payments-selects-moonpay-to-bring-stablecoin-infrastructure-to-global-spend-management",
     "title": "Mesh Payments Selects MoonPay to Bring Stablecoin Infrastructure to Global Spend Management",
-    "summary": "Mesh Payments, the intelligent card and expense platform for global organizations, today announced a partnership with MoonPay, the global financial technology company powering the movement of value across fiat and digital assets. Mesh is integrating MoonPay so global companies can pay vendors, contractors and employees in stablecoins and convert between assets, from the same platform they use for cards and expenses. \nMesh serves over 1,500 enterprise customers and processes more than $2 billion in annual volume. Like most global finance platforms, it has been bound by traditional banking with its slow cross-border settlement, and limited reach in regions where opening a bank account is difficult. Stablecoin infrastructure removes both constraints. \nMesh will combine the MoonPay infrastructure with the controls and automation they already provide for corporate cards and expenses, so customers can use stablecoins to fund and pay for operations under the same policies and approvals.\n“A lot of our customers pay people in countries where a transfer can take three or four days, and some of their teams can't easily get a local bank account at all. Stablecoins change that,” said Oded Zehavi, CEO and Co-founder of Mesh Payments. “With MoonPay, they can move money the same day, any day, and still run every payment through the controls they already have in Mesh.”\nFinance teams won't need to learn anything new. Customers hold a stablecoin balance in their Mesh account and can top-up, withdraw, convert and pay from it. Through MoonPay, the integration adds:\nMoonPay Ramps: stablecoin top-ups and withdrawals \nMoonPay Wallets: a non-custodial wallet experience\nMoonPay Virtual Accounts: provide named accounts on local payment rails for fiat collection, conversion, and payouts\nMoonPay Cards: stablecoin-powered cards\nMesh's AI applies the same policy checks, anomaly detection, general ledger coding and reconciliation it runs on card spend to every stablecoin payment.\nMoonPay is also making a strategic investment in Mesh and will be a customer of the latest offering.\n“Mesh is already moving towards a better user experience with its AI workflows, adding MoonPay as a partner will show what’s possible for any business running global payments today,” said Ivan Soto-Wright, CEO and Founder of MoonPay. “Mesh understands that stablecoins can be abstracted underneath the overall user experience to create an even more powerful platform for customers and sets a model other fintech leaders will follow.” \nNoYesPayments22 Dec, 2026",
-    "hasSummary": true,
-    "link": "https://financialit.net/news/payments/mesh-payments-selects-moonpay-bring-stablecoin-infrastructure-global-spend-management",
-    "source": "Financial IT",
     "tags": [
       "Mesh Payments",
       "MoonPay"
     ],
+    "source": "Financial IT",
     "origin": "rss",
-    "pubDate": "2026-12-22T09:06:30.000Z",
-    "fetchedAt": "2026-12-22T12:01:33.167Z",
-    "isDuplicateOf": null,
-    "content": "Mesh Payments has partnered with MoonPay to integrate stablecoin infrastructure into its global spend management platform. The collaboration allows enterprise customers to fund operations, pay vendors, and manage cross-border transactions using stablecoins alongside traditional corporate cards. The integration features MoonPay ramps, wallets, and virtual accounts, with Mesh applying its AI-driven policy controls, automation, and reconciliation to all stablecoin payments.",
-    "content_ta": "Mesh Payments நிறுவனம் தனது உலகளாவிய செலவு மேலாண்மை மேடையில் stablecoin உள்கட்டமைப்பை ஒருங்கிணைக்க MoonPay உடன் கூட்டு சேர்ந்துள்ளது. இந்த கூட்டாட்சியின் மூலம், நிறுவன வாடிக்கையாளர்கள் பாரம்பரிய கார்டுகளுடன் சேர்த்து stablecoinகளைப் பயன்படுத்தி வர்த்தகர்களுக்குப் பணம் செலுத்தவும், எல்லை தாண்டிய பரிவர்த்தனைகளை மேற்கொள்ளவும் முடியும். MoonPay இன் சேவைகளை Mesh இணைத்துள்ளதுடன், தனது AI அடிப்படையிலான கட்டுப்பாடுகள் மற்றும் ஆட்டோமேஷன் வசதிகளையும் இதில் வழங்குகிறது.",
-    "slug": "mesh-payments-selects-moonpay-to-bring-stablecoin-infrastructure-to-global-spend-management"
+    "hasContent": true,
+    "pubDate": "2026-12-22T09:06:30.000Z"
   },
   {
     "id": "6817ae4bed973cde",
@@ -783,46 +810,5 @@
     "origin": "rss",
     "hasContent": false,
     "pubDate": "2026-12-22T03:37:20.000Z"
-  },
-  {
-    "id": "d25aea8cc7dbb7e9",
-    "slug": "bitgo-wins-100m-ruling-against-galaxy-digital-over-failed-merger",
-    "title": "BitGo wins $100M ruling against Galaxy Digital over failed merger",
-    "tags": [
-      "BitGo",
-      "Galaxy Digital",
-      "Delaware"
-    ],
-    "source": "Cointelegraph",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-22T03:36:21.000Z"
-  },
-  {
-    "id": "0b28926916ed5bee",
-    "slug": "73-of-stolen-coldcard-bitcoin-remains-untouched-after-5-months-why",
-    "title": "73% of stolen Coldcard Bitcoin remains untouched after 5 months – Why?",
-    "tags": [
-      "Galaxy",
-      "Coldcard",
-      "Bitcoin"
-    ],
-    "source": "AMBCrypto",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-22T03:00:29.000Z"
-  },
-  {
-    "id": "a3f460b9059ee4d7",
-    "slug": "bitmax-shares-hit-daily-limit-after-plan-to-sell-all-551-5-btc",
-    "title": "Bitmax shares hit daily limit after plan to sell all 551.5 BTC",
-    "tags": [
-      "Bitmax",
-      "Bitcoin"
-    ],
-    "source": "CryptoBriefing",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-22T02:51:41.000Z"
   }
 ]
