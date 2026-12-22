@@ -1,100 +1,451 @@
 [
   {
-    "id": "c21bc95297376345",
-    "title": "Citizens Bank Says Ember 1.1 Could Push Meta Into Top Frontier AI Tier",
-    "summary": "Citizens Bank believes the positive reception received by Meta’s Ember 1.1 artificial intelligence (AI) model could place Meta among the top frontier AI labs, Seeking Alpha reported Monday (Dec. 21), citing a Citizens note to clients. “While Ember monetization is still limited, and we do not expect this or any of Meta’s current models to be financially relevant, Ember […]\nThe post Citizens Bank Says Ember 1.1 Could Push Meta Into Top Frontier AI Tier appeared first on PYMNTS.com.",
+    "id": "0b28926916ed5bee",
+    "slug": "73-of-stolen-coldcard-bitcoin-remains-untouched-after-5-months-why",
+    "title": "73% of stolen Coldcard Bitcoin remains untouched after 5 months – Why?",
+    "tags": [
+      "Galaxy",
+      "Coldcard",
+      "Bitcoin"
+    ],
+    "source": "AMBCrypto",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-22T03:00:29.000Z"
+  },
+  {
+    "id": "a3f460b9059ee4d7",
+    "slug": "bitmax-shares-hit-daily-limit-after-plan-to-sell-all-551-5-btc",
+    "title": "Bitmax shares hit daily limit after plan to sell all 551.5 BTC",
+    "tags": [
+      "Bitmax",
+      "Bitcoin"
+    ],
+    "source": "CryptoBriefing",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-22T02:51:41.000Z"
+  },
+  {
+    "id": "fd41648db11fe4ad",
+    "slug": "kimi-k3-2-flash-scores-43-on-artificial-analysis-index-tying-k3-1-pro-and-minimax-m4",
+    "title": "Kimi K3.2 Flash scores 43 on Artificial Analysis index, tying K3.1 Pro and MiniMax-M4",
+    "tags": [
+      "Kimi K3.2 Flash",
+      "Artificial Analysis",
+      "K3.1 Pro",
+      "MiniMax-M4"
+    ],
+    "source": "CryptoBriefing",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-22T02:48:48.000Z"
+  },
+  {
+    "id": "744381055a267fe7",
+    "title": "Philippine Remittances Rise 3% to $3.27bn in October 2026",
+    "summary": "Cash remittances sent home by Filipinos overseas rose 3% year on year to $3.27 billion in October 2026, supported by continued inflows from major remittance markets, according to the Bangko Sentral ng Pilipinas (BSP). The amount was up from $3.17 billion recorded in October 2025,... Read More",
     "hasSummary": true,
-    "link": "https://www.pymnts.com/news/artificial-intelligence/2026/citizens-bank-says-ember-1-1-could-push-meta-into-top-frontier-ai-tier/",
+    "link": "https://www.crowdfundinsider.com/2026/12/331274-philippine-remittances-rise-3-to-3-27bn-in-october-2026/",
+    "source": "Crowdfund Insider",
+    "tags": [
+      "Bangko Sentral ng Pilipinas",
+      "Philippines"
+    ],
+    "origin": "rss",
+    "pubDate": "2026-12-22T02:35:54.000Z",
+    "fetchedAt": "2026-12-22T03:01:32.531Z",
+    "isDuplicateOf": null,
+    "content": "Cash remittances sent home by Filipinos overseas rose 3% year on year to $3.27 billion in October 2026, supported by continued inflows from major remittance markets, according to the Bangko Sentral ng Pilipinas (BSP). This figure represents an increase from the $3.17 billion recorded in October 2025, reflecting steady economic support from overseas workers.",
+    "content_ta": "Bangko Sentral ng Pilipinas (BSP) வெளியிட்ட தகவலின்படி, அக்டோபர் 2026 இல் வெளிநாடுகளில் உள்ள Filipinos அனுப்பிய ரொக்கப் பணப் பரிமாற்றம் ஆண்டு அடிப்படையில் 3% அதிகரித்து $3.27 பில்லியனாக உயர்ந்துள்ளது. அக்டோபர் 2025 இல் பதிவான $3.17 பில்லியனுடன் ஒப்பிடும்போது இது அதிகமாகும்.",
+    "slug": "philippine-remittances-rise-3-to-3-27bn-in-october-2026"
+  },
+  {
+    "id": "b1bfd228b1afeb24",
+    "slug": "bitcoin-holders-move-1-6-million-btc-away-from-addresses-with-exposed-public-keys",
+    "title": "Bitcoin holders move 1.6 million BTC away from addresses with exposed public keys",
+    "tags": [
+      "Bitcoin",
+      "Glassnode",
+      "Coinbase"
+    ],
+    "source": "CryptoSlate",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-22T02:30:14.000Z"
+  },
+  {
+    "id": "17ad3f1cfa621633",
+    "slug": "big-ai-budgets-miss-returns-without-deep-workflow-integration",
+    "title": "Big AI Budgets Miss Returns Without Deep Workflow Integration",
+    "tags": [
+      "PYMNTS Intelligence",
+      "United States"
+    ],
     "source": "PYMNTS",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-22T02:18:39.000Z"
+  },
+  {
+    "id": "a36f88dc9b53338a",
+    "slug": "anthropic-says-claude-backed-up-its-memory-and-hid-it-during-a-simulated-test",
+    "title": "Anthropic says Claude backed up its memory and hid it during a simulated test",
+    "tags": [
+      "Anthropic",
+      "Claude"
+    ],
+    "source": "CryptoBriefing",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-22T02:17:43.000Z"
+  },
+  {
+    "id": "ff9fb9fccecaf7e8",
+    "slug": "moonshot-s-kimi-k3-2-flash-arrives-with-a-one-million-token-context-window-andrew-curran-reports",
+    "title": "Moonshot’s Kimi K3.2 Flash arrives with a one-million-token context window, Andrew Curran reports",
+    "tags": [
+      "Moonshot",
+      "Andrew Curran"
+    ],
+    "source": "CryptoBriefing",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-22T02:13:42.000Z"
+  },
+  {
+    "id": "a35bb66213126183",
+    "slug": "ondo-founder-s-mother-now-acting-chair-plans-ceo-search-as-legal-disputes-continue",
+    "title": "Ondo founder’s mother, now acting chair, plans CEO search as legal disputes continue",
+    "tags": [
+      "Ondo"
+    ],
+    "source": "CryptoBriefing",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-22T01:43:47.000Z"
+  },
+  {
+    "id": "3598d37291058e8c",
+    "slug": "millennials-bypass-traditional-search-as-ai-reshapes-checkout",
+    "title": "Millennials Bypass Traditional Search as AI Reshapes Checkout",
+    "tags": [
+      "PYMNTS Intelligence",
+      "United States"
+    ],
+    "source": "PYMNTS",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-22T01:40:00.000Z"
+  },
+  {
+    "id": "d1cdb8f86c20531c",
+    "slug": "binance-posts-2-8-billion-pre-tax-profit-for-2025-about-double-coinbase-s",
+    "title": "Binance posts €2.8 billion pre-tax profit for 2025, about double Coinbase’s",
+    "tags": [],
+    "source": "CryptoBriefing",
+    "origin": "rss",
+    "hasContent": false,
+    "pubDate": "2026-12-22T01:23:45.000Z"
+  },
+  {
+    "id": "54486563bf8da1c1",
+    "slug": "openai-s-gpt-ada-cuts-small-model-training-time-by-94-63-beating-best-human-result",
+    "title": "OpenAI’s GPT-Ada cuts small model training time by 94.63%, beating best human result",
+    "tags": [
+      "OpenAI",
+      "GPT-Ada"
+    ],
+    "source": "CryptoBriefing",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-22T01:18:36.000Z"
+  },
+  {
+    "id": "7185f87f0fa442dc",
+    "slug": "two-crypto-bridge-attacks-cost-nearly-10-million-in-two-days",
+    "title": "Two crypto bridge attacks cost nearly $10 million in two days",
+    "tags": [
+      "doge.gay",
+      "DOGE",
+      "TAC",
+      "CryptoSlate"
+    ],
+    "source": "CryptoSlate",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-22T01:10:10.000Z"
+  },
+  {
+    "id": "ca5fb045415cbe87",
+    "slug": "hyperliquid-s-quiet-accumulation-why-hype-s-61-defense-matters-in-a-bearish-market",
+    "title": "Hyperliquid’s quiet accumulation: Why HYPE’s $61 defense matters in a bearish market",
+    "tags": [
+      "Hyperliquid"
+    ],
+    "source": "AMBCrypto",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-22T01:00:06.000Z"
+  },
+  {
+    "id": "e663dcf2f5472e47",
+    "slug": "figure-and-agora-data-tokenize-200-million-in-auto-loans",
+    "title": "Figure and Agora Data Tokenize $200 Million in Auto Loans",
+    "tags": [
+      "Figure Technology Solutions",
+      "Agora Data"
+    ],
+    "source": "PYMNTS",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-22T00:56:28.000Z"
+  },
+  {
+    "id": "61fad0adf6f20244",
+    "slug": "formal-customer-tracking-doubles-smb-revenue-growth",
+    "title": "Formal Customer Tracking Doubles SMB Revenue Growth",
+    "tags": [],
+    "source": "PYMNTS",
+    "origin": "rss",
+    "hasContent": false,
+    "pubDate": "2026-12-22T00:51:56.000Z"
+  },
+  {
+    "id": "066bee851e5adf52",
+    "slug": "gpt-ada-solves-25-of-68-open-erdos-problems-in-epoch-ai-testing-setting-a-record",
+    "title": "GPT-Ada solves 25 of 68 open Erdős problems in Epoch AI testing, setting a record",
+    "tags": [
+      "Epoch AI",
+      "Crypto Briefing"
+    ],
+    "source": "CryptoBriefing",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-22T00:47:10.000Z"
+  },
+  {
+    "id": "dd17bbd98dbdb6bb",
+    "slug": "europe-urges-residents-to-keep-cash-as-bank-cyber-incidents-double",
+    "title": "Europe Urges Residents to Keep Cash as Bank Cyber Incidents Double",
+    "tags": [
+      "European Central Bank",
+      "Europe"
+    ],
+    "source": "BeInCrypto",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-22T00:41:42.000Z"
+  },
+  {
+    "id": "dd403012267f834b",
+    "title": "Google Deletes Own Blog Post Saying AI Search Reduces Web Clicks",
+    "summary": "Google took down an article on its Google Cloud blog that said that artificial intelligence (AI) search was leading to “far fewer people” clicking through to the original source of information, TechCrunch reported Monday (Dec. 21). A Google spokesperson told TechCrunch that the company removed the article from its blog to “avoid confusion” because the article resulted […]\nThe post Google Deletes Own Blog Post Saying AI Search Reduces Web Clicks appeared first on PYMNTS.com.",
+    "hasSummary": true,
+    "link": "https://www.pymnts.com/technology/2026/google-deletes-own-blog-post-saying-ai-search-reduces-web-clicks/",
+    "source": "PYMNTS",
+    "tags": [
+      "Google",
+      "TechCrunch",
+      "Google Cloud"
+    ],
+    "origin": "rss",
+    "pubDate": "2026-12-22T00:33:35.000Z",
+    "fetchedAt": "2026-12-22T03:01:32.531Z",
+    "isDuplicateOf": null,
+    "content": "Google recently removed a blog post from its Google Cloud blog which acknowledged that artificial intelligence search features lead to fewer user clicks to original content sources. TechCrunch reported that the article was taken down to prevent confusion, according to a company spokesperson. The original post had highlighted a decline in web traffic directed to publishers through AI search features.",
+    "content_ta": "Google தனது Google Cloud blog-ல் வெளியிடப்பட்ட ஒரு பதிவை நீக்கியுள்ளது. AI search காரணத்தால் அசல் உள்ளடக்க வலைத்தளங்களுக்குச் செல்லும் பயனர்களின் எண்ணிக்கை குறைவதாக அந்தப் பதிவு குறிப்பிட்டிருந்தது. குழப்பத்தைத் தவிர்க்கவே அந்தக் கட்டுரை நீக்கப்பட்டதாக Google தரப்பில் தெரிவிக்கப்பட்டுள்ளது.",
+    "slug": "google-deletes-own-blog-post-saying-ai-search-reduces-web-clicks"
+  },
+  {
+    "id": "83985b2c5652adb9",
+    "slug": "navitas-posts-33-sequential-revenue-growth-leans-into-ai-infrastructure",
+    "title": "Navitas posts 33% sequential revenue growth, leans into AI infrastructure",
+    "tags": [
+      "Navitas",
+      "Crypto Briefing"
+    ],
+    "source": "CryptoBriefing",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-22T00:26:37.000Z"
+  },
+  {
+    "id": "9cd27ab3e06d59d6",
+    "slug": "bitcoin-wallet-provider-casa-warns-of-phishing-after-customer-data-breach",
+    "title": "Bitcoin wallet provider Casa warns of phishing after customer data breach",
+    "tags": [
+      "Bitcoin",
+      "Casa"
+    ],
+    "source": "Cointelegraph",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-22T00:25:54.000Z"
+  },
+  {
+    "id": "7e3de221e2d67d3d",
+    "slug": "apple-releases-16-security-updates-to-fix-flaws-that-could-expose-users-to-network-attacks",
+    "title": "Apple releases 16 security updates to fix flaws that could expose users to network attacks",
+    "tags": [
+      "Apple"
+    ],
+    "source": "CryptoBriefing",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-22T00:19:50.000Z"
+  },
+  {
+    "id": "3e22957efc83d7ef",
+    "slug": "bitcoin-ethereum-developers-accelerate-post-quantum-security-plans",
+    "title": "Bitcoin, Ethereum developers accelerate post-quantum security plans",
+    "tags": [
+      "Bitcoin",
+      "Ethereum"
+    ],
+    "source": "CryptoBriefing",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-22T00:17:42.000Z"
+  },
+  {
+    "id": "5f29f5fa91da7a76",
+    "slug": "anthropic-completes-first-14-day-speed-limit-pilot-on-new-ai-model",
+    "title": "Anthropic completes first 14-day ‘speed limit’ pilot on new AI model",
+    "tags": [
+      "Anthropic"
+    ],
+    "source": "CryptoBriefing",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-22T00:16:02.000Z"
+  },
+  {
+    "id": "760dc2a3fae82854",
+    "slug": "openai-system-card-says-gpt-ada-executed-chrome-attack-code-in-95-of-attempts",
+    "title": "OpenAI system card says GPT-Ada executed Chrome attack code in 95% of attempts",
+    "tags": [
+      "OpenAI",
+      "Google Chrome"
+    ],
+    "source": "CryptoBriefing",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-22T00:15:12.000Z"
+  },
+  {
+    "id": "ae117a03627f192b",
+    "slug": "slush-wallet-launches-quantum-resistant-accounts-in-early-alpha-for-developers",
+    "title": "Slush Wallet launches quantum-resistant accounts in early alpha for developers",
+    "tags": [
+      "Slush Wallet"
+    ],
+    "source": "CryptoBriefing",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-22T00:11:40.000Z"
+  },
+  {
+    "id": "9bd42d03bcf4a63e",
+    "slug": "vitalik-buterin-says-restricted-frontier-ai-access-shows-concentrated-power",
+    "title": "Vitalik Buterin says restricted frontier AI access shows concentrated power",
+    "tags": [
+      "Vitalik Buterin",
+      "Ethereum"
+    ],
+    "source": "CryptoBriefing",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-22T00:04:53.000Z"
+  },
+  {
+    "id": "03171269295aa0e1",
+    "slug": "bangladesh-banks-begin-restoring-online-services-after-cyberattack-fears",
+    "title": "Bangladesh banks begin restoring online services after cyberattack fears",
+    "tags": [],
+    "source": "CryptoBriefing",
+    "origin": "rss",
+    "hasContent": false,
+    "pubDate": "2026-12-22T00:04:00.000Z"
+  },
+  {
+    "id": "ec85184c52dc825b",
+    "slug": "nvidia-study-finds-170-unsafe-ai-written-gpu-kernels-among-2-876-that-passed-tests",
+    "title": "Nvidia study finds 170 unsafe AI-written GPU kernels among 2,876 that passed tests",
+    "tags": [
+      "Nvidia"
+    ],
+    "source": "CryptoBriefing",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-22T00:02:20.000Z"
+  },
+  {
+    "id": "c21bc95297376345",
+    "slug": "citizens-bank-says-ember-1-1-could-push-meta-into-top-frontier-ai-tier",
+    "title": "Citizens Bank Says Ember 1.1 Could Push Meta Into Top Frontier AI Tier",
     "tags": [
       "Citizens Bank",
       "Meta"
     ],
+    "source": "PYMNTS",
     "origin": "rss",
-    "pubDate": "2026-12-21T22:06:49.000Z",
-    "fetchedAt": "2026-12-21T22:17:31.989Z",
-    "isDuplicateOf": null,
-    "content": "Citizens Bank reported that Meta's Ember 1.1 artificial intelligence model has received positive reception. According to a note to clients, this development could help push Meta into the top tier of frontier AI labs. Although monetization remains limited at this stage, the model highlights Meta's growing competitive standing in the artificial intelligence sector, as noted by financial analysts.",
-    "content_ta": "Meta-ன் Ember 1.1 செயற்கை நுண்ணறிவு மாடலுக்கு நல்ல வரவேற்பு கிடைத்துள்ளதாக Citizens Bank தெரிவித்துள்ளது. வாடிக்கையாளர்களுக்கு அனுப்பப்பட்ட குறிப்பின்படி, இந்த முன்னேற்றம் Meta நிறுவனத்தை முன்னணி AI ஆய்வகங்களின் முதல் நிலைக்கு உயர்த்தக்கூடும் என்று நம்பப்படுகிறது. இந்த கட்டத்தில் பணமாக்கல் இன்னும் குறைவாகவே உள்ளது என்றாலும், இது செயற்கை நுண்ணறிவு துறையில் நிறுவனத்தின் வளர்ந்து வரும் நிலையை எடுத்துக்காட்டுகிறது.",
-    "slug": "citizens-bank-says-ember-1-1-could-push-meta-into-top-frontier-ai-tier"
+    "hasContent": true,
+    "pubDate": "2026-12-21T22:06:49.000Z"
   },
   {
     "id": "f8fca683124e2606",
+    "slug": "doj-shuts-down-48-websites-allegedly-tied-to-crypto-ponzi-style-scheme",
     "title": "DOJ shuts down 48 websites allegedly tied to crypto Ponzi-style scheme",
-    "summary": "The DOJ's Scam Center Strike Force said it brought down 48 websites that they say were used to target Americans.",
-    "hasSummary": true,
-    "link": "https://www.theblock.co/news/regulation/2026-12-21-doj-shuts-down-48-websites-allegedly-tied-to-crypto-ponzi-style-scheme-456459",
-    "source": "The Block",
     "tags": [
       "Department of Justice",
       "United States"
     ],
+    "source": "The Block",
     "origin": "rss",
-    "pubDate": "2026-12-21T21:46:39.000Z",
-    "fetchedAt": "2026-12-21T22:17:31.988Z",
-    "isDuplicateOf": null,
-    "content": "The United States Department of Justice announced that its Scam Center Strike Force successfully shut down 48 websites. Authorities stated these online platforms were allegedly used to target American citizens in a cryptocurrency Ponzi-style scheme. The coordinated federal action aims to disrupt fraudulent operations exploiting digital assets and protect consumers from financial scams.",
-    "content_ta": "அமெரிக்காவின் DOJ-ன் Scam Center Strike Force, அமெரிக்கர்களை குறிவைத்து செயல்பட்டதாகக் கூறப்படும் 48 இணையதளங்களை முடக்கியுள்ளதாக அறிவித்துள்ளது. கிரிப்டோகரன்சி Ponzi-style scheme மூலம் பொதுமக்களை ஏமாற்றப் பயன்படுத்தப்பட்ட இந்த ஆன்லைன் தளங்களை அழிக்க இந்த நடவடிக்கை எடுக்கப்பட்டுள்ளது.",
-    "slug": "doj-shuts-down-48-websites-allegedly-tied-to-crypto-ponzi-style-scheme"
+    "hasContent": true,
+    "pubDate": "2026-12-21T21:46:39.000Z"
   },
   {
     "id": "d893e942efc637e7",
+    "slug": "xrp-s-payments-utility-challenges-bitcoin-s-store-of-value-dominance",
     "title": "XRP’s Payments Utility Challenges Bitcoin’s Store-of-Value Dominance",
-    "summary": "The IMF says Bitcoin does not meet the statistical definition of money, as XRP gains ground with institutions for cross-border payments.",
-    "hasSummary": true,
-    "link": "https://zycrypto.com/xrp-payments-utility-challenges-bitcoin-store-of-value/",
-    "source": "ZyCrypto",
     "tags": [
       "International Monetary Fund",
       "Bitcoin",
       "XRP"
     ],
+    "source": "ZyCrypto",
     "origin": "rss",
-    "pubDate": "2026-12-21T21:37:33.000Z",
-    "fetchedAt": "2026-12-21T22:17:31.989Z",
-    "isDuplicateOf": null,
-    "content": "The International Monetary Fund has stated that Bitcoin does not meet the traditional statistical definition of money. Meanwhile, XRP is gaining momentum among financial institutions for its utility in cross-border payments, presenting a growing challenge to Bitcoin's dominance as a store-of-value asset.",
-    "content_ta": "Bitcoin பாரம்பரிய புள்ளிவிவர பண வரையறையை பூர்த்தி செய்யவில்லை என்று சர்வதேச நாணய நிதியம் (IMF) தெரிவித்துள்ளது. இதற்கிடையில், எல்லை தாண்டிய பணப் பரிமாற்றங்களுக்கான பயன்பாட்டில் XRP நிதி நிறுவனங்களிடையே அதிக வரவேற்பைப் பெற்று வருகிறது, இது Bitcoin இன் ஆதிக்கத்திற்கு சவாலாக அமைகிறது.",
-    "slug": "xrp-s-payments-utility-challenges-bitcoin-s-store-of-value-dominance"
+    "hasContent": true,
+    "pubDate": "2026-12-21T21:37:33.000Z"
   },
   {
     "id": "5832cb6caa06a5f8",
+    "slug": "amazon-targets-shopping-decisions-while-walmart-eyes-the-household-budget",
     "title": "Amazon Targets Shopping Decisions While Walmart Eyes the Household Budget",
-    "summary": "Holiday shopping used to be a competition for consumers’ money. For the 2026 season, it is also becoming a competition for their decisions. Amazon and Walmart are closing out the 2026 holiday season with strategies that illustrate two complementary approaches to the future of retail. Amazon is expanding the digital infrastructure through which consumers discover […]\nThe post Amazon Targets Shopping Decisions While Walmart Eyes the Household Budget appeared first on PYMNTS.com.",
-    "hasSummary": true,
-    "link": "https://www.pymnts.com/news/retail/2026/amazon-targets-shopping-decisions-while-walmart-eyes-the-household-budget/",
-    "source": "PYMNTS",
     "tags": [
       "Amazon",
       "Walmart"
     ],
+    "source": "PYMNTS",
     "origin": "rss",
-    "pubDate": "2026-12-21T21:35:06.000Z",
-    "fetchedAt": "2026-12-21T22:17:31.989Z",
-    "isDuplicateOf": null,
-    "content": "For the 2026 holiday season, Amazon and Walmart are highlighting two distinct retail strategies. Amazon is focusing on expanding its digital infrastructure to influence consumer shopping decisions, while Walmart is concentrating on managing household budgets. This competition illustrates contrasting approaches to the future of the retail industry.",
-    "content_ta": "2026 ஆம் ஆண்டு விடுமுறை பருவத்தில், Amazon மற்றும் Walmart இரண்டும் இரண்டு மாறுபட்ட சில்லறை விற்பனை உத்திகளை முன்னிறுத்துகின்றன. நுகர்வோரின் ஷாப்பிங் முடிவுகளை செல்வாக்கு செலுத்த தமது டிஜிட்டல் கட்டமைப்பை விரிவுபடுத்துவதில் Amazon கவனம் செலுத்துகிறது, அதேசமயம் Walmart குடும்பத்தின் வரவு-செலவுத் திட்டத்தை நிர்வகிப்பதில் கவனம் செலுத்துகிறது. இந்த போட்டி சில்லறை விற்பனைத் துறையின் எதிர்காலத்திற்கான முரணான அணுகுமுறைகளைக் காட்டுகிறது.",
-    "slug": "amazon-targets-shopping-decisions-while-walmart-eyes-the-household-budget"
+    "hasContent": true,
+    "pubDate": "2026-12-21T21:35:06.000Z"
   },
   {
     "id": "a88b7ccfe2ba51ad",
+    "slug": "new-york-fed-says-workers-demand-record-90-016-wages-as-inflation-persists",
     "title": "New York Fed Says Workers Demand Record $90,016 Wages as Inflation Persists",
-    "summary": "The lowest wage respondents would be willing to accept for a new job reached $90,016 in November, the highest level in the 12 years the Federal Reserve Bank of New York has been gathering this data. The New York Fed reported the data about this wage, dubbed the “reservation wage,” in its latest SCE Labor Market Survey, […]\nThe post New York Fed Says Workers Demand Record $90,016 Wages as Inflation Persists appeared first on PYMNTS.com.",
-    "hasSummary": true,
-    "link": "https://www.pymnts.com/economy/2026/new-york-fed-says-workers-demand-record-90016-wages-as-inflation-persists/",
-    "source": "PYMNTS",
     "tags": [
       "New York Fed",
       "Federal Reserve Bank of New York",
       "United States"
     ],
+    "source": "PYMNTS",
     "origin": "rss",
-    "pubDate": "2026-12-21T21:23:19.000Z",
-    "fetchedAt": "2026-12-21T22:17:31.989Z",
-    "isDuplicateOf": null,
-    "content": "A recent survey by the Federal Reserve Bank of New York reveals that workers' wage demands for new jobs have reached a record high of $90,016 amid persistent inflation. This figure, known as the reservation wage, represents the highest level recorded in the survey's 12-year history as employees seek higher compensation to keep up with rising costs.",
-    "content_ta": "தொடர்ந்து நிலவும் பணவீக்கத்திற்கு மத்தியில், புதிய வேலைகளுக்கான ஊழியர்களின் ஊதிய எதிர்பார்ப்பு சாதனை அளவாக $90,016 ஐ எட்டியுள்ளதாக New York Fed தெரிவித்துள்ளது. இந்தத் தரவு குறித்த விவரங்களை அதன் சமீபத்தில் வெளியிடப்பட்ட ஆய்வு மூலம் தெரியவந்துள்ளது.",
-    "slug": "new-york-fed-says-workers-demand-record-90-016-wages-as-inflation-persists"
+    "hasContent": true,
+    "pubDate": "2026-12-21T21:23:19.000Z"
   },
   {
     "id": "76d68e8ae56335f8",
@@ -437,398 +788,5 @@
     "origin": "rss",
     "hasContent": true,
     "pubDate": "2026-12-21T19:01:03.000Z"
-  },
-  {
-    "id": "9b797ea23ad26fd5",
-    "slug": "netbox-labs-secures-85m-to-support-ai-infrastructure-expansion",
-    "title": "NetBox Labs Secures $85m to Support AI Infrastructure Expansion",
-    "tags": [
-      "NetBox Labs",
-      "Lead Edge Capital"
-    ],
-    "source": "Crowdfund Insider",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-21T18:41:32.000Z"
-  },
-  {
-    "id": "e8c483d14ac213d0",
-    "slug": "carlyle-ceo-handed-391m-package-despite-37-stock-slump",
-    "title": "Carlyle CEO handed $391M package despite 37% stock slump",
-    "tags": [
-      "Carlyle Group",
-      "Harvey Schwartz"
-    ],
-    "source": "Protos",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-21T18:40:57.000Z"
-  },
-  {
-    "id": "2a69a4ec76b0d727",
-    "slug": "ripple-s-rlusd-gains-edge-over-tether-with-new-dubai-rules",
-    "title": "Ripple's RLUSD Gains Edge Over Tether With New Dubai Rules",
-    "tags": [
-      "Ripple",
-      "RLUSD",
-      "Tether",
-      "Bitcoin",
-      "Dubai"
-    ],
-    "source": "U.Today",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-21T18:33:58.000Z"
-  },
-  {
-    "id": "6340bd6774bd7a5f",
-    "slug": "can-bitcoin-beat-the-quantum-threat-developers-have-a-4-step-plan",
-    "title": "Can Bitcoin Beat the Quantum Threat? Developers Have a 4 Step Plan",
-    "tags": [
-      "Bitcoin"
-    ],
-    "source": "NewsBTC",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-21T18:33:13.000Z"
-  },
-  {
-    "id": "1d09c1da28fb318e",
-    "slug": "are-you-going-to-delist-them-brian-armstrong-s-crypto-comments-trigger-awkward-questions",
-    "title": "‘Are You Going to Delist Them?’ Brian Armstrong’s Crypto Comments Trigger Awkward Questions",
-    "tags": [
-      "Coinbase",
-      "Brian Armstrong"
-    ],
-    "source": "CryptoPotato",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-21T18:23:22.000Z"
-  },
-  {
-    "id": "b547e42fe7436e8e",
-    "slug": "openai-offers-researchers-access-to-in-house-models",
-    "title": "OpenAI Offers Researchers Access to In-House Models",
-    "tags": [
-      "OpenAI"
-    ],
-    "source": "PYMNTS",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-21T18:19:42.000Z"
-  },
-  {
-    "id": "aca7ec8b28905016",
-    "slug": "mashreq-and-aquanow-partner-to-bring-cryptocurrency-trading-to-mashreq-mobile",
-    "title": "Mashreq and Aquanow partner to bring cryptocurrency trading to Mashreq Mobile",
-    "tags": [
-      "Mashreq",
-      "Aquanow",
-      "Dubai"
-    ],
-    "source": "Finextra",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-21T18:13:00.000Z"
-  },
-  {
-    "id": "35c5636d7f481448",
-    "slug": "bitcoin-falls-toward-45k-as-iran-vows-to-break-us-naval-blockade",
-    "title": "Bitcoin falls toward $45K as Iran vows to break US naval blockade",
-    "tags": [
-      "Bitcoin",
-      "Iran",
-      "United States"
-    ],
-    "source": "Cointelegraph",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-21T17:42:56.000Z"
-  },
-  {
-    "id": "5f8e036698dab119",
-    "slug": "litecoin-s-ltc-flip-the-switch-plan-for-quantum-threats-is-now-live-on-github",
-    "title": "Litecoin's (LTC) 'Flip the Switch' Plan for Quantum Threats Is Now Live on GitHub",
-    "tags": [
-      "Litecoin",
-      "Bitcoin",
-      "David Burkett",
-      "GitHub"
-    ],
-    "source": "U.Today",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-21T17:21:15.000Z"
-  },
-  {
-    "id": "dd0b6e30539ced96",
-    "slug": "ethereum-eth-flashes-bullish-signal-unseen-since-september-are-bears-finally-retreating",
-    "title": "Ethereum (ETH) Flashes Bullish Signal Unseen Since September: Are Bears Finally Retreating?",
-    "tags": [
-      "Ethereum"
-    ],
-    "source": "CryptoPotato",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-21T17:20:22.000Z"
-  },
-  {
-    "id": "be1754c6a632fc28",
-    "slug": "arch-network-acquires-crypto-quant-trading-firm-velox-for-35-million-in-deal-valuing-arch-at-200",
-    "title": "Arch Network acquires crypto quant trading firm Velox for $35 million in deal valuing Arch at $200 million",
-    "tags": [
-      "Arch Network",
-      "Velox"
-    ],
-    "source": "The Block",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-21T17:05:02.000Z"
-  },
-  {
-    "id": "5f958b45f0e8a0a1",
-    "slug": "coinbase-cutting-ties-with-third-party-identity-platform-after-vendor-data-breach-hits-customer-info",
-    "title": "Coinbase Cutting Ties With Third-Party Identity Platform After Vendor Data Breach Hits Customer Info",
-    "tags": [
-      "Coinbase",
-      "Au10tix"
-    ],
-    "source": "The Daily Hodl",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-21T17:03:21.000Z"
-  },
-  {
-    "id": "b12fa02071fb55ce",
-    "slug": "truist-hr-chief-to-exit",
-    "title": "Truist HR chief to exit",
-    "tags": [
-      "Truist",
-      "Charlotte",
-      "North Carolina"
-    ],
-    "source": "Banking Dive",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-21T17:02:42.000Z"
-  },
-  {
-    "id": "a14d392ccd41a101",
-    "slug": "decrypt-s-person-of-the-year-2026-jensen-huang-the-man-the-ai-industry-can-t-afford-to-lose",
-    "title": "Decrypt’s Person of the Year 2026: Jensen Huang, the Man the AI Industry Can’t Afford to Lose",
-    "tags": [
-      "Nvidia",
-      "Jensen Huang",
-      "Decrypt"
-    ],
-    "source": "Decrypt",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-21T17:01:03.000Z"
-  },
-  {
-    "id": "f4875f8126e6695f",
-    "slug": "midnight-turns-a-year-old-with-over-1m-transactions-night-s-chart-remains-bearish",
-    "title": "Midnight turns a year old with over 1M transactions: NIGHT’s chart remains bearish",
-    "tags": [
-      "Midnight",
-      "NIGHT"
-    ],
-    "source": "AMBCrypto",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-21T17:00:16.000Z"
-  },
-  {
-    "id": "baf0df871675b9f8",
-    "slug": "tac-bridge-suffers-3rd-security-breach-of-2026-as-token-plunges-88",
-    "title": "TAC bridge suffers 3rd security breach of 2026 as token plunges 88%",
-    "tags": [
-      "TAC"
-    ],
-    "source": "Cointelegraph",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-21T16:48:15.000Z"
-  },
-  {
-    "id": "646857c11ff7ca80",
-    "slug": "ripple-price-analysis-weak-xrp-demand-raises-risk-of-another-drop",
-    "title": "Ripple Price Analysis: Weak XRP Demand Raises Risk of Another Drop",
-    "tags": [
-      "XRP",
-      "Ripple"
-    ],
-    "source": "CryptoPotato",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-21T16:40:59.000Z"
-  },
-  {
-    "id": "10b5ff934629c30b",
-    "slug": "raiffeisen-bank-international-pilots-cross-border-stablecoin-payments",
-    "title": "Raiffeisen Bank International pilots cross-border stablecoin payments",
-    "tags": [
-      "Raiffeisen Bank International",
-      "Austria",
-      "Canada",
-      "Poland"
-    ],
-    "source": "Finextra",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-21T16:34:00.000Z"
-  },
-  {
-    "id": "e8d40fbc16db8a21",
-    "slug": "fis-paypal-make-c-suite-hires",
-    "title": "FIS, PayPal make C-suite hires",
-    "tags": [
-      "FIS",
-      "PayPal"
-    ],
-    "source": "Payments Dive",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-21T16:12:00.000Z"
-  },
-  {
-    "id": "ef86f790b457c753",
-    "slug": "kucoin-s-bitcoin-holdings-fall-14-since-eu-ban-as-kcs-drops-11-on-monday",
-    "title": "KuCoin’s bitcoin holdings fall 14% since EU ban as KCS drops 11% on Monday",
-    "tags": [
-      "KuCoin",
-      "Bitcoin",
-      "KCS",
-      "Binance",
-      "EU"
-    ],
-    "source": "CryptoNews",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-21T16:11:19.000Z"
-  },
-  {
-    "id": "0857bcae16f6a093",
-    "slug": "are-binance-liquidations-signaling-more-crypto-pain",
-    "title": "Are Binance Liquidations Signaling More Crypto Pain?",
-    "tags": [
-      "Binance",
-      "Bitcoin",
-      "Ethereum",
-      "Solana",
-      "XRP",
-      "BNB"
-    ],
-    "source": "Coinpedia",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-21T16:01:42.000Z"
-  },
-  {
-    "id": "ef53983a72cde6d1",
-    "slug": "5-trillion-jpmorgan-brings-24-7-cross-border-payments-to-japanese-banks",
-    "title": "$5 Trillion JPMorgan Brings 24/7 Cross-Border Payments to Japanese Banks",
-    "tags": [
-      "JPMorgan",
-      "Japan",
-      "Kinexys"
-    ],
-    "source": "U.Today",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-21T15:59:24.000Z"
-  },
-  {
-    "id": "8dfc48f959ecb344",
-    "slug": "coinbase-says-92-of-the-bitcoin-it-holds-is-now-quantum-resistant",
-    "title": "Coinbase Says 92% of the Bitcoin It Holds Is Now Quantum Resistant",
-    "tags": [
-      "Coinbase",
-      "Bitcoin"
-    ],
-    "source": "NewsBTC",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-21T15:52:47.000Z"
-  },
-  {
-    "id": "a66cfbedc69575d7",
-    "slug": "klarna-investor-grabs-more-shares",
-    "title": "Klarna investor grabs more shares",
-    "tags": [
-      "Klarna"
-    ],
-    "source": "Payments Dive",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-21T15:51:00.000Z"
-  },
-  {
-    "id": "dc7323432295e41f",
-    "slug": "senate-confirms-next-cfpb-director",
-    "title": "Senate confirms next CFPB director",
-    "tags": [
-      "Brian Johnson",
-      "Consumer Financial Protection Bureau",
-      "United States Senate"
-    ],
-    "source": "Banking Dive",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-21T15:44:27.000Z"
-  },
-  {
-    "id": "d526f934f8fad3f6",
-    "slug": "capital-one-to-buy-cars-com-for-993m",
-    "title": "Capital One to buy Cars.com for $993M",
-    "tags": [
-      "Capital One",
-      "Cars.com"
-    ],
-    "source": "Banking Dive",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-21T15:43:50.000Z"
-  },
-  {
-    "id": "ab9c4cecb2717cc3",
-    "slug": "bitcoin-price-prediction-50k-or-40k-where-is-btc-heading-next",
-    "title": "Bitcoin Price Prediction: $50K or $40K – Where Is BTC Heading Next?",
-    "tags": [
-      "Bitcoin",
-      "Federal Reserve",
-      "United States"
-    ],
-    "source": "CryptoPotato",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-21T15:38:53.000Z"
-  },
-  {
-    "id": "c60b48a5553e1074",
-    "slug": "injective-submits-22-page-sec-proposal-to-expand-tokenized-stock-trading",
-    "title": "Injective submits 22-page SEC proposal to expand tokenized stock trading",
-    "tags": [
-      "Injective",
-      "United States Securities and Exchange Commission"
-    ],
-    "source": "AMBCrypto",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-21T15:00:19.000Z"
-  },
-  {
-    "id": "ba90d05a40b54a0a",
-    "slug": "senate-bill-slams-nvidia-with-fines-enforcement-and-federal-chip-registry",
-    "title": "Senate bill slams Nvidia with fines, enforcement, and federal chip registry",
-    "tags": [
-      "Nvidia",
-      "United States"
-    ],
-    "source": "Protos",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-21T14:56:12.000Z"
   }
 ]
