@@ -1,58 +1,490 @@
 [
   {
-    "id": "6817ae4bed973cde",
-    "title": "Hoskinson Links Cardano’s Security to ADA’s Price Recovery, Says Midnight Could Become a Billion-Dollar Catalyst for the Ecosystem",
-    "summary": "Charles Hoskinson says ADA may be forming a long-term bottom and expects privacy protocol Midnight to drive demand for Cardano.",
+    "id": "1536bb08a0423607",
+    "slug": "south-korea-s-top-bitcoin-treasury-firm-plans-to-sell-all-its-bitcoin",
+    "title": "South Korea’s top Bitcoin treasury firm plans to sell all its Bitcoin",
+    "tags": [
+      "South Korea",
+      "Bitmax",
+      "Bitcoin",
+      "USDt"
+    ],
+    "source": "Cointelegraph",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-22T11:40:44.000Z"
+  },
+  {
+    "id": "3db3beb943813480",
+    "slug": "xrp-holder-count-adds-over-1-million-despite-difficult-year",
+    "title": "XRP Holder Count Adds Over 1 Million Despite Difficult Year",
+    "tags": [
+      "XRP"
+    ],
+    "source": "U.Today",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-22T11:35:34.000Z"
+  },
+  {
+    "id": "1c22bde5409cc03e",
+    "slug": "what-to-check-before-connecting-a-wallet-to-a-defi-dashboard",
+    "title": "What to Check Before Connecting a Wallet to a DeFi Dashboard",
+    "tags": [
+      "DeFi"
+    ],
+    "source": "Coinpedia",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-22T11:29:25.000Z"
+  },
+  {
+    "id": "ae881a8bf3a696c0",
+    "slug": "dow-jones-futures-gain-while-nasdaq-falls-as-tech-sell-off-deepens",
+    "title": "Dow Jones Futures Gain While Nasdaq Falls as Tech Sell-Off Deepens",
+    "tags": [
+      "Dow Jones",
+      "Nasdaq",
+      "S&P 500",
+      "Nvidia",
+      "United States"
+    ],
+    "source": "Coinpedia",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-22T11:21:17.000Z"
+  },
+  {
+    "id": "34ff46f3549a1f88",
+    "slug": "ethereum-hegota-upgrade-allows-wallets-to-retire-quantum-vulnerable-keys-via-eip-7851-and-eip-8151",
+    "title": "Ethereum Hegotá Upgrade Allows Wallets to Retire Quantum Vulnerable Keys via EIP-7851 and EIP-8151",
+    "tags": [
+      "Ethereum"
+    ],
+    "source": "Crowdfund Insider",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-22T11:17:47.000Z"
+  },
+  {
+    "id": "03bfbd439bc0bf54",
+    "slug": "intc-stock-intel-eyes-22b-china-ai-chip-deal-as-nvidia-faces-restrictions",
+    "title": "INTC Stock: Intel Eyes $22B China AI Chip Deal as Nvidia Faces Restrictions",
+    "tags": [
+      "Intel",
+      "Nvidia",
+      "ByteDance",
+      "Alibaba",
+      "Tencent",
+      "China"
+    ],
+    "source": "Coinpedia",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-22T11:16:25.000Z"
+  },
+  {
+    "id": "4264a7b7a7326823",
+    "slug": "aws-payment-cryptography-now-available-in-asia-pacific-new-zealand",
+    "title": "AWS Payment Cryptography Now Available in Asia Pacific (New Zealand)",
+    "tags": [
+      "AWS",
+      "New Zealand"
+    ],
+    "source": "Financial IT",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-22T11:16:25.000Z"
+  },
+  {
+    "id": "b94ad2dcb49f4208",
+    "slug": "perplexity-ai-predicts-a-wild-eth-price-reversal-to-2-800-could-this-happen",
+    "title": "Perplexity AI Predicts a Wild ETH Price Reversal to $2,800: Could This Happen?",
+    "tags": [
+      "Perplexity AI",
+      "Ethereum"
+    ],
+    "source": "CryptoNews",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-22T11:08:46.000Z"
+  },
+  {
+    "id": "b05f8232368fdc80",
+    "slug": "canton-cc-skyrockets-by-double-digits-bitcoin-btc-defends-45k-market-watch",
+    "title": "Canton (CC) Skyrockets by Double Digits, Bitcoin (BTC) Defends $45K: Market Watch",
+    "tags": [
+      "Canton",
+      "Bitcoin",
+      "ONDO"
+    ],
+    "source": "CryptoPotato",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-22T10:59:17.000Z"
+  },
+  {
+    "id": "86aef723c152c011",
+    "slug": "bittorrent-price-prediction-2026-2027-2030-will-btt-price-record-a-2x-surge-this-year",
+    "title": "BitTorrent Price Prediction 2026, 2027 – 2030: Will BTT Price Record a 2X Surge This Year?",
+    "tags": [
+      "BitTorrent"
+    ],
+    "source": "Coinpedia",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-22T10:54:00.000Z"
+  },
+  {
+    "id": "9ed46f6fc1a1edd4",
+    "slug": "eclipse-announces-wind-down-2-years-after-mainnet-launch",
+    "title": "Eclipse announces wind-down 2 years after mainnet launch",
+    "tags": [
+      "Eclipse",
+      "ETH"
+    ],
+    "source": "Cointelegraph",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-22T10:53:12.000Z"
+  },
+  {
+    "id": "b3fb68b7902558c9",
+    "slug": "xrp-history-jed-mccaleb-s-ledger-reset-happened-on-this-day-14-years-ago",
+    "title": "XRP History: Jed McCaleb’s Ledger Reset Happened on This Day 14 Years Ago",
+    "tags": [
+      "XRP",
+      "Jed McCaleb"
+    ],
+    "source": "U.Today",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-22T10:40:09.000Z"
+  },
+  {
+    "id": "cf0b6e9a158e8075",
+    "slug": "major-court-ruling-who-controls-ondo-finance-founder-s-1-1b-fortune",
+    "title": "Major Court Ruling: Who Controls Ondo Finance Founder’s $1.1B Fortune?",
+    "tags": [
+      "Ondo Finance",
+      "Nate Allman",
+      "Ian De Bode",
+      "Delaware"
+    ],
+    "source": "Bitcoinist",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-22T10:33:58.000Z"
+  },
+  {
+    "id": "651b0a418c401513",
+    "slug": "xerox-stock-jumps-42-as-ai-cyberattacks-spark-an-unexpected-paper-boom",
+    "title": "Xerox Stock Jumps 42% as AI Cyberattacks Spark an Unexpected Paper Boom",
+    "tags": [
+      "Xerox"
+    ],
+    "source": "BeInCrypto",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-22T10:30:47.000Z"
+  },
+  {
+    "id": "34eba343c0ad4238",
+    "slug": "cognizant-brings-openai-to-enterprise-finance-teams-with-launch-of-agentic-finance-transformation",
+    "title": "Cognizant Brings OpenAI to Enterprise Finance Teams With Launch of Agentic Finance Transformation for Oracle",
+    "tags": [],
+    "source": "Financial IT",
+    "origin": "rss",
+    "hasContent": false,
+    "pubDate": "2026-12-22T10:30:27.000Z"
+  },
+  {
+    "id": "aca8b5c04857b372",
+    "slug": "fis-appoints-peter-walker-as-chief-financial-officer",
+    "title": "FIS Appoints Peter Walker as Chief Financial Officer",
+    "tags": [
+      "FIS",
+      "Peter Walker",
+      "Stephanie Ferris",
+      "Corpay",
+      "Alexandra Brooks"
+    ],
+    "source": "Financial IT",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-22T10:26:34.000Z"
+  },
+  {
+    "id": "788b1ec1ff4ea0ed",
+    "slug": "adaptive-posts-24-client-growth-on-capital-markets-tech-shift",
+    "title": "Adaptive posts 24% client growth on capital markets tech shift",
+    "tags": [
+      "Adaptive"
+    ],
+    "source": "The Fintech Times",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-22T10:17:02.000Z"
+  },
+  {
+    "id": "86d1b90355ab17fa",
+    "slug": "bitget-launches-industry-first-omnibus-custody-with-copper",
+    "title": "Bitget Launches Industry-First Omnibus Custody With Copper",
+    "tags": [
+      "Bitget",
+      "Copper"
+    ],
+    "source": "BeInCrypto",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-22T10:11:21.000Z"
+  },
+  {
+    "id": "07c35b63218b9edc",
+    "slug": "7-crypto-trends-that-will-shape-2027",
+    "title": "7 Crypto Trends That Will Shape 2027",
+    "tags": [
+      "Bitcoin",
+      "United States"
+    ],
+    "source": "Coinpedia",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-22T10:08:48.000Z"
+  },
+  {
+    "id": "62fcbdd9640b082f",
+    "slug": "empower-names-nick-lane-president-of-empower-personal-wealth",
+    "title": "Empower Names Nick Lane President of Empower Personal Wealth",
+    "tags": [
+      "Empower",
+      "Nick Lane",
+      "Equitable",
+      "Carol Waddell",
+      "Edmund F. Murphy III"
+    ],
+    "source": "Financial IT",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-22T10:04:38.000Z"
+  },
+  {
+    "id": "6a2d3acf91cdf1f8",
+    "slug": "the-uk-built-the-regulatory-sandbox-now-it-must-make-it-faster",
+    "title": "The UK built the regulatory sandbox. Now it must make it faster",
+    "tags": [
+      "United Kingdom"
+    ],
+    "source": "The Fintech Times",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-22T10:02:02.000Z"
+  },
+  {
+    "id": "3cdacb57d4f67e8d",
+    "slug": "ethereum-loses-another-layer-2-as-eclipse-shuts-down-its-network",
+    "title": "Ethereum Loses Another Layer 2 as Eclipse Shuts Down Its Network",
+    "tags": [
+      "Ethereum",
+      "Eclipse",
+      "Eclipse Labs"
+    ],
+    "source": "BeInCrypto",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-22T10:01:10.000Z"
+  },
+  {
+    "id": "0deab2b2cb0f3325",
+    "title": "Tradeweb to Support the UK's Digital Gilt Instrument Pilot",
+    "summary": "Tradeweb Markets Inc., a global leader in electronic trading across asset classes, today announced its collaboration with HM Treasury and its partners to support the delivery of the UK's Digital Gilt Instrument (DIGIT) pilot, by facilitating trading of DIGIT on its platform.\nHSBC Orion UK will serve as the issuer and investor digital securities depository (DSD), where DIGIT will be issued and settled, and LSEG DSD will serve as the investor DSD. Market participants will be able to use Tradeweb's electronic platform to execute DIGIT transactions, while the link between the two depositories will allow investors to choose where to access and hold the instrument. Tradeweb intends to extend this trading workflow to other digital securities.\nEnrico Bruni, Co-Head of Global Markets at Tradeweb, said: “Tradeweb helped lead the shift to electronic trading in government bonds, and we are now building the markets for digitally native securities. We have already completed transactions in tokenised U.S. Treasuries and the first fully on-chain repo using a sovereign digital bond. With DIGIT, we are bringing that experience to one of the world’s most established government bond markets. Our role is to give investors a familiar way to trade and finance a new digitally native gilt.”\nLucy Rigby KC MP, Economic Secretary to the Treasury, said: “Digitalisation is central to ensuring the UK remains at the forefront of financial market innovation, and DIGIT is an important part of this ambition. We welcome Tradeweb's support in helping to develop a secondary market for DIGIT, demonstrating how digital technology can transform the way government bonds are traded and supporting our wider ambition to modernise UK capital markets.”\nDIGIT is the UK's first digitally native government bond, with issuance expected by the first quarter of 2027. The short-dated instrument will settle on-chain within the Digital Securities Sandbox (DSS) and will sit outside the government's main debt management program. The pilot will assess whether on-chain settlement can deliver benefits beyond today's arrangements, such as faster settlement and greater collateral mobility.\nTradeweb is also a participant in the UK's DSS, having been approved as a Gate 1 entrant. Operated by the Bank of England and the Financial Conduct Authority, the sandbox allows firms to test the use of distributed ledger technology in the issuance, execution, and settlement of securities, including the activities of a digital securities depository.\nTradeweb is the leading electronic marketplace for UK Gilts. In July 2017, Tradeweb and FTSE Russell succeeded the UK Debt Management Office (DMO) as the provider of benchmark end-of-day gilt prices. For DIGIT, Tradeweb intends to provide pricing transparency from issuance and, as dealer pricing develops, to support benchmark end-of-day prices for the instrument. A pioneer in electronic markets, Tradeweb plays a central role in modernising market structure by developing innovative trading protocols, embedding analytics into execution, and building technology infrastructure that supports the convergence of traditional and digitally native financial markets.\nNoYesInfrastructure22 Dec, 2026",
     "hasSummary": true,
-    "link": "https://zycrypto.com/cardano-hoskinson-ada-price-recovery-midnight/",
-    "source": "ZyCrypto",
+    "link": "https://financialit.net/news/infrastructure/tradeweb-support-uks-digital-gilt-instrument-pilot",
+    "source": "Financial IT",
+    "tags": [
+      "Tradeweb",
+      "HM Treasury",
+      "United Kingdom",
+      "HSBC Orion UK",
+      "LSEG"
+    ],
+    "origin": "rss",
+    "pubDate": "2026-12-22T09:59:49.000Z",
+    "fetchedAt": "2026-12-22T12:01:33.167Z",
+    "isDuplicateOf": null,
+    "content": "Tradeweb Markets Inc. has announced its collaboration with HM Treasury to support the UK's Digital Gilt Instrument pilot. Tradeweb will facilitate trading of DIGIT, the UK's first digitally native government bond, on its electronic platform. The pilot, expected to launch by the first quarter of 2027, will test whether on-chain settlement within the Digital Securities Sandbox can deliver benefits such as faster settlement and greater collateral mobility.",
+    "content_ta": "UK-யின் Digital Gilt Instrument பைலட்டை ஆதரிக்க HM Treasury-உடன் இணைந்து செயல்படுவதாக Tradeweb Markets Inc. அறிவித்துள்ளது. UK-யின் முதல் டிஜிட்டல் அரசுப் பத்திரம் எனப்படும் DIGIT வர்த்தகத்தை தனது மின்னணு தளத்தில் Tradeweb எளிதாக்கும். 2027-ஆம் ஆண்டின் முதல் காலாண்டிற்குள் தொடங்கப்படும் என்று எதிர்பார்க்கப்படும் இந்த பைலட் திட்டம், பிளாக்செயின் அடிப்படையிலான செட்டில்மென்ட் முறையானது விரைவான தீர்வு மற்றும் அதிக இணை பிணைய நகர்வு போன்ற பலன்களைத் தருகிறதா என்பதைச் சோதிக்கும்.",
+    "slug": "tradeweb-to-support-the-uk-s-digital-gilt-instrument-pilot"
+  },
+  {
+    "id": "326d5af2048b116a",
+    "title": "Stacy Ballard Joins Gulf Capital Bank as Director of Retail Banking",
+    "summary": "Gulf Capital Bank (GCB) announced today that longtime Houston banker, Stacy Ballard, has joined the bank as Senior Vice President and Director of Retail Banking.\n\"This strategic addition of Stacy and her leadership capabilities to our team will strengthen the bank's position in the Houston market as it moves toward becoming the trusted relationship bank of choice for Houstonians and their businesses,\" shared J. Downey Bridgwater, Chairman and CEO. \"I'm looking forward to working with Stacy as she helps us build GCB and its ability to serve the greater Houston community for many years to come.\"\nStacy will strengthen our retail banking presence throughout the greater Houston area by overseeing our Banking Centers and fostering meaningful relationships with individuals, families, and local businesses. Through a dedication to exceptional service and community engagement, she will help advance our vision of becoming the trusted relationship bank of choice for Houstonians and their businesses. \n\"As an independent Texas bank, Gulf Capital Bank is committed to providing competitive banking products and exceptional experiences for the individuals, families and businesses we serve,\" said Ballard. \"I am grateful to be part of this growing company and look forward to strengthening our community banking presence, building lasting relationships, and contributing to the growth and success of Houston's business community.\"\n\"We are excited to have Stacy join our growing team,\" said Jonathan Homeyer, GCB's President and Chief Lending Officer. \"Her lengthy experience and proven success in Houston banking will be invaluable as we strive every day to serve the Houston community through high-touch relationship banking.\"\nNoYesPeople Moves22 Dec, 2026",
+    "hasSummary": true,
+    "link": "https://financialit.net/news/people-moves/stacy-ballard-joins-gulf-capital-bank-director-retail-banking",
+    "source": "Financial IT",
+    "tags": [],
+    "origin": "rss",
+    "pubDate": "2026-12-22T09:56:08.000Z",
+    "fetchedAt": "2026-12-22T12:01:33.167Z",
+    "isDuplicateOf": null,
+    "content": null,
+    "slug": "stacy-ballard-joins-gulf-capital-bank-as-director-of-retail-banking"
+  },
+  {
+    "id": "0b7f8565818df3a6",
+    "slug": "bitcoin-etfs-are-losing-billions-in-a-reversal-even-the-dot-com-crash-failed-to-produce",
+    "title": "Bitcoin ETFs are losing billions in a reversal even the dot-com crash failed to produce",
+    "tags": [
+      "Bitcoin",
+      "Nasdaq-100"
+    ],
+    "source": "CryptoSlate",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-22T09:50:59.000Z"
+  },
+  {
+    "id": "29dca15f912da526",
+    "title": "Visa and Ubisoft Expand Strategic Partnership, Bringing New Gaming Experiences and Rewards to Asia Pacific",
+    "summary": "Visa, a global leader in digital payments, and leading video game creator and publisher Ubisoft today announced the expansion of their partnership into Asia Pacific, enabling Visa's partners in the region to access Ubisoft's premium gaming content, intellectual property (IP), and subscription-based experiences to drive customer engagement and accelerate digital payment activation.\nThe expanded collaboration builds on Visa's existing partnership with Ubisoft in Europe by creating multiple ways for gamers in Asia Pacific to engage and experience Ubisoft games – including Ubisoft+ subscriptions, merchandise from popular titles and exclusive in-game rewards. It is designed to help issuers and partners engage new customer segments, including the fast-growing Gen Z audience – which already makes up more than a quarter of Asia Pacific's workforce and counts gaming among its key passions.\nThrough Visa, financial institutions and partners will gain access to exclusive Ubisoft gaming franchises for use across marketing campaigns, and card programmes. Working with Ubisoft, Visa will enable partners to better connect with the growing gaming audience to deliver more engaging rewards, content, and seamless payment experiences.\nUbisoft is globally recognised for its portfolio of iconic gaming franchises, including Assassin's Creed and Brawlhalla, alongside Ubisoft+, its subscription platform offering access to a broad library of premium games across devices.\nGaming is embedded in the culture and lifestyles of consumers in Asia Pacific. Asia itself is home to some 1.5 billion gamers, making up half of the world's population. Gaming is especially crucial to Gen Z lifestyles, who make up more than a quarter of Asia Pacific's workforce and count gaming among their key passions, according to Visa research[1]. By embedding gaming rewards, subscriptions, and experiences into payment journeys, this collaboration brings more value to everyday spending for this digitally native, gaming-led audience.\nDanielle Jin, Chief Marketing Officer at Visa Asia Pacific, said: \"We are excited to partner with Ubisoft to engage and delight the next generation of gamers. Across Asia Pacific, gaming is more than a hobby; it is a cultural force that shapes how people live, spend, and connect with each other, both virtually and in real life. We look forward to creating new experiences in collaboration with Ubisoft, our issuers, and our partners as we champion the region's vibrant gaming community.\n\"Players are at the heart of what we do, and we are glad to extend our collaboration with Visa to Asia Pacific's vibrant gaming community,\" said Chris Early, Global Brand Partnerships Head, Ubisoft. \"Building on our first steps together in Europe, this partnership will give players more ways to discover and enjoy Ubisoft's worlds, from Ubisoft+ to exclusive in-game rewards.\"\nThe collaboration aligns with Visa's broader efforts to support gaming communities by engaging and rewarding cardholders for being the gamers they want to be. As part of the rollout, Visa and Ubisoft will continue to explore new ways to integrate gaming, commerce, and payments, including deeper engagement models across digital platforms, subscription ecosystems, and emerging player communities.\nNoYesPayments22 Dec, 2026",
+    "hasSummary": true,
+    "link": "https://financialit.net/news/payments/visa-and-ubisoft-expand-strategic-partnership-bringing-new-gaming-experiences-and",
+    "source": "Financial IT",
+    "tags": [
+      "Visa",
+      "Ubisoft",
+      "Asia Pacific"
+    ],
+    "origin": "rss",
+    "pubDate": "2026-12-22T09:33:44.000Z",
+    "fetchedAt": "2026-12-22T12:01:33.167Z",
+    "isDuplicateOf": null,
+    "content": "Visa and Ubisoft have expanded their strategic partnership into the Asia Pacific region. The collaboration enables Visa partners and financial institutions to access Ubisoft's gaming content, intellectual property, and Ubisoft+ subscriptions for marketing campaigns and card rewards. Aimed at engaging younger audiences like Gen Z, the initiative integrates gaming experiences and rewards into everyday digital payment journeys across the region.",
+    "content_ta": "Visa மற்றும் Ubisoft நிறுவனங்கள் தங்கள் மூலோபாய கூட்டாண்மையை Asia Pacific பகுதிக்கு விரிவுபடுத்தியுள்ளன. இந்த ஒத்துழைப்பின் மூலம், Visa நிறுவனத்தின் பங்குதாரர்கள் மற்றும் நிதி நிறுவனங்கள் Ubisoft நிறுவனத்தின் கேமிங் கன்டென்ட், அறிவுசார் சொத்துக்கள் மற்றும் Ubisoft+ சந்தாக்களை மார்க்கெட்டிங் பிரச்சாரங்களுக்கும் கார்டு வெகுமதிகளுக்கும் பயன்படுத்திக் கொள்ள முடியும். Gen Z போன்ற இளம் தலைமுறையினரை ஈர்ப்பதை நோக்கமாகக் கொண்ட இந்த முயற்சியானது, கேமிங் அனுபவங்களையும் வெகுமதிகளையும் டிஜிட்டல் கட்டணச் சேவைகளுடன் இணைக்கிறது.",
+    "slug": "visa-and-ubisoft-expand-strategic-partnership-bringing-new-gaming-experiences-and-rewards-to-asia"
+  },
+  {
+    "id": "1e2a81a80bc3e21b",
+    "slug": "binance-responds-to-coinbase-s-armstrong-what-looked-like-noise-was-actually-progress-in-technology",
+    "title": "Binance responds to Coinbase's Armstrong: What looked like noise was actually progress in technology",
+    "tags": [
+      "Binance",
+      "Coinbase",
+      "Catherine Chen",
+      "Brian Armstrong",
+      "Bitcoin"
+    ],
+    "source": "CoinDesk",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-22T09:32:09.000Z"
+  },
+  {
+    "id": "a342110bf95f44ab",
+    "slug": "us-congress-takes-aim-at-china-s-ai-ambitions-with-sweeping-new-tech-restrictions",
+    "title": "US Congress Takes Aim at China’s AI Ambitions With Sweeping New Tech Restrictions",
+    "tags": [
+      "United States",
+      "China"
+    ],
+    "source": "CryptoPotato",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-22T09:21:41.000Z"
+  },
+  {
+    "id": "73f8b8ad00691df8",
+    "slug": "hkma-icc-to-establish-global-trade-finance-hub-in-hong-kong",
+    "title": "HKMA, ICC to Establish Global Trade Finance Hub in Hong Kong",
+    "tags": [
+      "Hong Kong Monetary Authority",
+      "International Chamber of Commerce",
+      "Hong Kong"
+    ],
+    "source": "Crowdfund Insider",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-22T09:15:55.000Z"
+  },
+  {
+    "id": "8159e7caf4d44d0a",
+    "title": "OTP Bank Strengthens International Capital Markets Presence With Another Successful Bond Issuance",
+    "summary": "OTP Bank's bond issuance on 10 December involved a diversified group of bookrunners, bookbuilding during Asian trading hours, and anchor investments from Asian banks. Having already secured sufficient funding to meet its MREL requirements for 2026, the Bank will use the proceeds to pre-fund part of its 2027 requirements.\nThe bonds, with a three-year maturity and a call option after two years (3NC2), attracted investor demand exceeding USD 270 million. The bonds were priced at a yield of 6.39%, with a spread of 160 basis points over the two-year US Treasury benchmark.\nThe transaction was jointly arranged by China Construction Bank (Europe) S.A., China International Capital Corporation, China Merchants Bank (Europe) S.A., DBS Bank Ltd., OTP Bank and SMBC Bank EU AG.\nOTP Bank's Global Markets Division played a particularly important role in the successful execution of the transaction, which facilitated the placement of approximately USD 160 million with Hungarian institutional investors. Singapore-headquartered DBS Bank played a crucial role in facilitating the transaction, while its Hong Kong and Singapore entities also subscribed to the bonds. The transaction also attracted participation from investors and banks across Asia, the Middle East and Europe. The bonds will be listed on the Hong Kong and Singapore stock exchanges.\n\"The record level of MREL funding raised this year represents an important milestone for OTP Bank. In 2026, we secured more funding than ever before, while further diversifying our funding sources across currencies, markets and transaction structures. Particularly noteworthy is the fact that nearly a quarter of our total funding raised during the year was secured from Far Eastern sources or through the involvement of Asian arrangers, highlighting the continued strengthening of our international investor relationships,\" said Sándor Pataki, Head of Investor Relations and Capital Markets at OTP Bank.\nNoYesBanking22 Dec, 2026",
+    "hasSummary": true,
+    "link": "https://financialit.net/news/banking/otp-bank-strengthens-international-capital-markets-presence-another-successful-bond",
+    "source": "Financial IT",
+    "tags": [
+      "OTP Bank",
+      "China Construction Bank",
+      "China International Capital Corporation",
+      "China Merchants Bank",
+      "DBS Bank",
+      "SMBC Bank"
+    ],
+    "origin": "rss",
+    "pubDate": "2026-12-22T09:12:02.000Z",
+    "fetchedAt": "2026-12-22T12:01:33.167Z",
+    "isDuplicateOf": null,
+    "content": "OTP Bank successfully issued a new bond to pre-fund part of its 2027 requirements, strengthening its international capital markets presence. The three-year bonds attracted strong demand from institutional investors across Asia, the Middle East, and Europe. The transaction was jointly arranged by several international financial institutions, marking an important milestone in the bank's strategy to diversify its funding sources and expand its global investor relationships.",
+    "content_ta": "OTP Bank தனது சர்வதேச மூலதன சந்தை இருப்பை வலுப்படுத்தும் வகையில், தனது 2027 தேவைகளின் ஒரு பகுதியை முன்கூட்டியே நிதி வழங்குவதற்காக புதிய பாண்டுகளை வெற்றிகரமாக வெளியிட்டது. மூன்று ஆண்டுகள் கெடு கொண்ட இந்த பாண்டுகள் ஆசியா, மத்திய கிழக்கு மற்றும் ஐரோப்பாவைச் சேர்ந்த முதலீட்டாளர்களிடையே பெரும் வரவேற்பைப் பெற்றன. பல முன்னணி நிதி நிறுவனங்கள் இணைந்து ஏற்பாடு செய்துள்ள இந்த நடவடிக்கை, வங்கியின் நிதி மூலங்களை பன்முகப்படுத்துவதிலும் உலகளாவிய முதலீட்டாளர் உறவுகளை விரிவுபடுத்துவதிலும் ஒரு முக்கிய மைல்கல்லாக அமைந்துள்ளது.",
+    "slug": "otp-bank-strengthens-international-capital-markets-presence-with-another-successful-bond-issuance"
+  },
+  {
+    "id": "6d97aac7ea63406e",
+    "title": "Mesh Payments Selects MoonPay to Bring Stablecoin Infrastructure to Global Spend Management",
+    "summary": "Mesh Payments, the intelligent card and expense platform for global organizations, today announced a partnership with MoonPay, the global financial technology company powering the movement of value across fiat and digital assets. Mesh is integrating MoonPay so global companies can pay vendors, contractors and employees in stablecoins and convert between assets, from the same platform they use for cards and expenses. \nMesh serves over 1,500 enterprise customers and processes more than $2 billion in annual volume. Like most global finance platforms, it has been bound by traditional banking with its slow cross-border settlement, and limited reach in regions where opening a bank account is difficult. Stablecoin infrastructure removes both constraints. \nMesh will combine the MoonPay infrastructure with the controls and automation they already provide for corporate cards and expenses, so customers can use stablecoins to fund and pay for operations under the same policies and approvals.\n“A lot of our customers pay people in countries where a transfer can take three or four days, and some of their teams can't easily get a local bank account at all. Stablecoins change that,” said Oded Zehavi, CEO and Co-founder of Mesh Payments. “With MoonPay, they can move money the same day, any day, and still run every payment through the controls they already have in Mesh.”\nFinance teams won't need to learn anything new. Customers hold a stablecoin balance in their Mesh account and can top-up, withdraw, convert and pay from it. Through MoonPay, the integration adds:\nMoonPay Ramps: stablecoin top-ups and withdrawals \nMoonPay Wallets: a non-custodial wallet experience\nMoonPay Virtual Accounts: provide named accounts on local payment rails for fiat collection, conversion, and payouts\nMoonPay Cards: stablecoin-powered cards\nMesh's AI applies the same policy checks, anomaly detection, general ledger coding and reconciliation it runs on card spend to every stablecoin payment.\nMoonPay is also making a strategic investment in Mesh and will be a customer of the latest offering.\n“Mesh is already moving towards a better user experience with its AI workflows, adding MoonPay as a partner will show what’s possible for any business running global payments today,” said Ivan Soto-Wright, CEO and Founder of MoonPay. “Mesh understands that stablecoins can be abstracted underneath the overall user experience to create an even more powerful platform for customers and sets a model other fintech leaders will follow.” \nNoYesPayments22 Dec, 2026",
+    "hasSummary": true,
+    "link": "https://financialit.net/news/payments/mesh-payments-selects-moonpay-bring-stablecoin-infrastructure-global-spend-management",
+    "source": "Financial IT",
+    "tags": [
+      "Mesh Payments",
+      "MoonPay"
+    ],
+    "origin": "rss",
+    "pubDate": "2026-12-22T09:06:30.000Z",
+    "fetchedAt": "2026-12-22T12:01:33.167Z",
+    "isDuplicateOf": null,
+    "content": "Mesh Payments has partnered with MoonPay to integrate stablecoin infrastructure into its global spend management platform. The collaboration allows enterprise customers to fund operations, pay vendors, and manage cross-border transactions using stablecoins alongside traditional corporate cards. The integration features MoonPay ramps, wallets, and virtual accounts, with Mesh applying its AI-driven policy controls, automation, and reconciliation to all stablecoin payments.",
+    "content_ta": "Mesh Payments நிறுவனம் தனது உலகளாவிய செலவு மேலாண்மை மேடையில் stablecoin உள்கட்டமைப்பை ஒருங்கிணைக்க MoonPay உடன் கூட்டு சேர்ந்துள்ளது. இந்த கூட்டாட்சியின் மூலம், நிறுவன வாடிக்கையாளர்கள் பாரம்பரிய கார்டுகளுடன் சேர்த்து stablecoinகளைப் பயன்படுத்தி வர்த்தகர்களுக்குப் பணம் செலுத்தவும், எல்லை தாண்டிய பரிவர்த்தனைகளை மேற்கொள்ளவும் முடியும். MoonPay இன் சேவைகளை Mesh இணைத்துள்ளதுடன், தனது AI அடிப்படையிலான கட்டுப்பாடுகள் மற்றும் ஆட்டோமேஷன் வசதிகளையும் இதில் வழங்குகிறது.",
+    "slug": "mesh-payments-selects-moonpay-to-bring-stablecoin-infrastructure-to-global-spend-management"
+  },
+  {
+    "id": "6817ae4bed973cde",
+    "slug": "hoskinson-links-cardano-s-security-to-ada-s-price-recovery-says-midnight-could-become-a-billion",
+    "title": "Hoskinson Links Cardano’s Security to ADA’s Price Recovery, Says Midnight Could Become a Billion-Dollar Catalyst for the Ecosystem",
     "tags": [
       "Cardano",
       "Charles Hoskinson",
       "ADA",
       "Midnight"
     ],
+    "source": "ZyCrypto",
     "origin": "rss",
-    "pubDate": "2026-12-22T08:59:05.000Z",
-    "fetchedAt": "2026-12-22T09:01:33.163Z",
-    "isDuplicateOf": null,
-    "content": "Cardano founder Charles Hoskinson believes that ADA may be forming a long-term price bottom and ties network security to its recovery. He also highlighted the upcoming privacy protocol Midnight, suggesting it could act as a major catalyst by driving significant demand and growth within the entire Cardano ecosystem.",
-    "content_ta": "Cardano நிறுவனர் Charles Hoskinson, ADA விலை நீண்ட கால சரிவிலிருந்து மீண்டு வருவதற்கான சாத்தியக்கூறுகள் உள்ளதாகவும், நெட்வொர்க்கின் பாதுகாப்பு அதன் மீட்புடன் தொடர்புடையது என்றும் நம்புகிறார். மேலும், வரவிருக்கும் Midnight பிரைவசி நெறிமுறை Cardano சுற்றுச்சூழல் அமைப்பில் பெரும் தேவையையும் வளர்ச்சியையும் தூண்டும் ஒரு முக்கிய ஊக்கியாக இருக்கக்கூடும் என்றும் அவர் குறிப்பிட்டார்.",
-    "slug": "hoskinson-links-cardano-s-security-to-ada-s-price-recovery-says-midnight-could-become-a-billion"
+    "hasContent": true,
+    "pubDate": "2026-12-22T08:59:05.000Z"
   },
   {
     "id": "8a7e602f71604c3c",
+    "slug": "gate-ventures-releases-2027-investment-outlook",
     "title": "Gate Ventures Releases 2027 Investment Outlook",
-    "summary": "Gate Ventures has released its annual flagship report, “2027 Investment Outlook: From Builders to Adopters: Investing in the Next Wave of Economic Productivity,” outlining how autonomous intelligence, physical infrastructure bottlenecks, restrictive financing, and programmable financial rails are reshaping technology and digital-finance investing. Gate Ventures notes that 2027 marks a structural shift from infrastructure build-out to\nThe post Gate Ventures Releases 2027 Investment Outlook appeared first on BeInCrypto.",
-    "hasSummary": true,
-    "link": "https://beincrypto.com/gate-ventures-releases-2027-investment-outlook/",
-    "source": "BeInCrypto",
     "tags": [
       "Gate Ventures"
     ],
+    "source": "BeInCrypto",
     "origin": "rss",
-    "pubDate": "2026-12-22T08:39:41.000Z",
-    "fetchedAt": "2026-12-22T09:01:33.163Z",
-    "isDuplicateOf": null,
-    "content": "Gate Ventures has released its annual flagship report, titled 2027 Investment Outlook: From Builders to Adopters. The report outlines how autonomous intelligence, physical infrastructure, restrictive financing, and programmable financial rails are reshaping the technology and digital-finance sectors, marking a structural shift from infrastructure build-out to widespread adoption.",
-    "content_ta": "Gate Ventures நிறுவனம் தனது வருடாந்திர முக்கிய அறிக்கையான '2027 Investment Outlook: From Builders to Adopters'-ஐ வெளியிட்டுள்ளது. இந்த அறிக்கை தன்னாட்சி நுண்ணறிவு, உள்கட்டமைப்பு மற்றும் நிரல்படுத்தக்கூடிய நிதி முறைகள் ஆகியவை தொழில்நுட்பம் மற்றும் டிஜிட்டல் நிதித்துறைகளை எவ்வாறு மாற்றியமைக்கின்றன என்பதை விளக்குகிறது.",
-    "slug": "gate-ventures-releases-2027-investment-outlook"
+    "hasContent": true,
+    "pubDate": "2026-12-22T08:39:41.000Z"
   },
   {
     "id": "a1d742b7c79b1cf8",
+    "slug": "january-s-dispute-season-and-the-first-party-fraud-it-reveals",
     "title": "January's dispute season and the first-party fraud it reveals",
-    "summary": "January's dispute season and the first-party fraud it reveals\n\nai_editor\n\nMon, 21 Dec 2026 - 12:00",
-    "hasSummary": true,
-    "link": "https://thefintechtimes.com/banking/januarys-dispute-season-and-first-party-fraud-it-reveals",
-    "source": "The Fintech Times",
     "tags": [],
+    "source": "The Fintech Times",
     "origin": "rss",
-    "pubDate": "2026-12-22T08:35:00.000Z",
-    "fetchedAt": "2026-12-22T09:01:33.163Z",
-    "isDuplicateOf": null,
-    "content": "January is recognized as a peak dispute season, bringing unique challenges for businesses regarding first-party fraud. As post-holiday chargebacks and transaction disputes rise, organizations face increased pressure to identify and mitigate fraudulent claims effectively. Understanding these patterns is crucial for companies seeking to protect their revenue and streamline dispute management processes during the early months of the year.",
-    "content_ta": "ஜனவரி மாதம் டிஸ்ப்யூட் சீசன் என அழைக்கப்படுகிறது. இது ஃபர்ஸ்ட்-பார்ட்டி ப்ராடு குறித்த முக்கிய சவால்களை வெளிச்சம் போட்டுக் காட்டுகிறது. விடுமுறை காலத்திற்குப் பிந்தைய கட்டணத் திரும்பப்பெறுதல் மற்றும் பரிவர்த்தனை சர்ச்சைகள் அதிகரிக்கும் போது, நிறுவனங்கள் மோசடி புகார்களை திறம்பட அடையாளம் கண்டு தணிப்பதில் அதிக அழுத்தத்தை எதிர்கொள்கின்றன.",
-    "slug": "january-s-dispute-season-and-the-first-party-fraud-it-reveals"
+    "hasContent": true,
+    "pubDate": "2026-12-22T08:35:00.000Z"
   },
   {
     "id": "5e2a97e3da6a759f",
@@ -69,21 +501,15 @@
   },
   {
     "id": "d64007da7a150b61",
+    "slug": "ethereum-drops-4-after-rejection-at-1-500-bears-eye-the-1-200-support",
     "title": "Ethereum drops 4% after rejection at $1,500, bears eye the $1,200 support",
-    "summary": "Key takeaways Ethereum (ETH) declined 4% over the past 24 hours after facing renewed selling pressure around $1,500. The futures market is pricing in two Federal Reserve interest rate hikes during the first quarter of 2027. Ethereum’s bearish technical structure could expose the cryptocurrency to further losses toward $1,243 and $1,200. Ethereum (ETH) declined approximately […]\nThe post Ethereum drops 4% after rejection at $1,500, bears eye the $1,200 support appeared first on CoinJournal.",
-    "hasSummary": true,
-    "link": "https://coinjournal.net/news/ethereum-drops-4-after-rejection-at-1500-bears-eye-the-1200-support/",
-    "source": "CoinJournal",
     "tags": [
       "Ethereum"
     ],
+    "source": "CoinJournal",
     "origin": "rss",
-    "pubDate": "2026-12-22T08:19:24.000Z",
-    "fetchedAt": "2026-12-22T09:01:33.163Z",
-    "isDuplicateOf": null,
-    "content": "Ethereum (ETH) experienced a 4% decline over 24 hours after failing to break past the $1,500 resistance level. Renewed selling pressure and broader macroeconomic expectations regarding interest rate hikes are impacting the futures market. Analysts note that this bearish technical structure could push the cryptocurrency toward the $1,200 support level if current downward momentum persists.",
-    "content_ta": "Ethereum (ETH) $1,500 resistance அளவை தாண்ட முடியாமல் போனதால், கடந்த 24 மணி நேரத்தில் 4% சரிவை சந்தித்துள்ளது. புதிய விற்பனை அழுத்தம் மற்றும் வட்டி விகித உயர்வு குறித்த எதிர்பார்ப்புகள் சந்தையை பாதிக்கின்றன. தற்போதைய சரிவு போக்கு தொடர்ந்தால், இந்த cryptocurrency $1,200 support அளவை நோக்கி சரிய வாய்ப்புள்ளதாக ஆய்வாளர்கள் குறிப்பிடுகின்றனர்.",
-    "slug": "ethereum-drops-4-after-rejection-at-1-500-bears-eye-the-1-200-support"
+    "hasContent": true,
+    "pubDate": "2026-12-22T08:19:24.000Z"
   },
   {
     "id": "525ef9a74622c894",
@@ -133,22 +559,16 @@
   },
   {
     "id": "2ce361d83ddacb0b",
+    "slug": "santa-came-early-to-wall-street-did-investors-already-miss-the-rally",
     "title": "Santa Came Early to Wall Street. Did Investors Already Miss the Rally?",
-    "summary": "Santa Claus may have reached Wall Street ahead of schedule. Veteran strategist Ed Yardeni says the year-end rally is already running, days before the traditional window opens on Thursday. Investors arriving now are paying over 6% more than those who bought at last week’s closing low. Why Yardeni Sees a Santa Claus Rally Already The\nThe post Santa Came Early to Wall Street. Did Investors Already Miss the Rally? appeared first on BeInCrypto.",
-    "hasSummary": true,
-    "link": "https://beincrypto.com/santa-claus-rally-sp-500-yardeni/",
-    "source": "BeInCrypto",
     "tags": [
       "Wall Street",
       "Ed Yardeni"
     ],
+    "source": "BeInCrypto",
     "origin": "rss",
-    "pubDate": "2026-12-22T08:01:59.000Z",
-    "fetchedAt": "2026-12-22T09:01:33.163Z",
-    "isDuplicateOf": null,
-    "content": "Strategist Ed Yardeni notes that the traditional year-end Santa Claus rally on Wall Street may have arrived early. With the market already running days before the official window, investors jumping in now face prices over 6% higher compared to those who bought during last week's closing lows, raising questions about whether they have missed the initial gains.",
-    "content_ta": "Wall Street-ல் இந்த ஆண்டின் இறுதிப் பகுதிக்கான Santa Claus rally வழக்கமான காலக்கெடுவுக்கு முன்பே தொடங்கிவிட்டதாக மூத்த உத்தி நிபுணர் Ed Yardeni குறிப்பிடுகிறார். சந்தை முன்பே உயர்வை சந்தித்து வருவதால், கடந்த வாரத்தின் குறைந்த விலையில் வாங்கியவர்களுடன் ஒப்பிடும்போது, இப்போது முதலீடு செய்பவர்கள் 6% க்கும் அதிகமான விலையை செலுத்த வேண்டியுள்ளது.",
-    "slug": "santa-came-early-to-wall-street-did-investors-already-miss-the-rally"
+    "hasContent": true,
+    "pubDate": "2026-12-22T08:01:59.000Z"
   },
   {
     "id": "fc178e590c9efb7e",
@@ -167,23 +587,17 @@
   },
   {
     "id": "637c1d309e86a5e8",
+    "slug": "fmo-commits-50m-to-georgia-s-credo-bank-for-msme-lending",
     "title": "FMO Commits $50m to Georgia’s Credo Bank for MSME Lending",
-    "summary": "Dutch development bank FMO plans to provide $50 million in long-term local currency financing to Georgia’s Credo Bank to support lending to micro, small and medium-sized enterprises (MSMEs), particularly in rural and agricultural sectors. The financing, denominated in Georgian Lari (GEL), is intended to help... Read More",
-    "hasSummary": true,
-    "link": "https://www.crowdfundinsider.com/2026/12/331066-fmo-commits-50m-to-georgias-credo-bank-for-msme-lending/",
-    "source": "Crowdfund Insider",
     "tags": [
       "FMO",
       "Credo Bank",
       "Georgia"
     ],
+    "source": "Crowdfund Insider",
     "origin": "rss",
-    "pubDate": "2026-12-22T07:45:48.000Z",
-    "fetchedAt": "2026-12-22T09:01:33.163Z",
-    "isDuplicateOf": null,
-    "content": "Dutch development bank FMO is providing $50 million in long-term local currency financing to Georgia’s Credo Bank. The funding is intended to boost lending for micro, small, and medium-sized enterprises in the country. The initiative specifically aims to support rural and agricultural businesses by offering financing denominated in the local currency, the Georgian Lari.",
-    "content_ta": "டச்சு மேம்பாட்டு வங்கியான FMO, ஜார்ஜியாவின் Credo Bank-க்கு 50 மில்லியன் டாலர் நீண்ட கால உள்ளூர் நாணய நிதியுதவியை வழங்குகிறது. இந்த நிதியுதவியானது நாட்டில் உள்ள குறு, சிறு மற்றும் நடுத்தர நிறுவனங்களுக்கான கடன் உதவிகளை அதிகரிக்கச் செய்வதை நோக்கமாகக் கொண்டுள்ளது. குறிப்பாக கிராமப்புற மற்றும் விவசாய வணிகங்களை ஆதரிக்கும் வகையில் ஜார்ஜிய லாரி நாணயத்தில் இந்த நிதி வழங்கப்படுகிறது.",
-    "slug": "fmo-commits-50m-to-georgia-s-credo-bank-for-msme-lending"
+    "hasContent": true,
+    "pubDate": "2026-12-22T07:45:48.000Z"
   },
   {
     "id": "87fe8c96299c06e4",
@@ -228,23 +642,17 @@
   },
   {
     "id": "46a52eecdb649be0",
+    "slug": "how-rice-outran-bitcoin-gold-and-wall-street-in-2026",
     "title": "How Rice Outran Bitcoin, Gold, and Wall Street in 2026",
-    "summary": "Few investors began 2026 wishing they owned more rice. Yet $1,000 tracking US rice futures would now be worth nearly $2,000. The same money in Bitcoin (BTC) would have shrunk to about $520. Gold and stocks could not keep up with the grain either. Whether rice holds its lead may depend on India, the world’s\nThe post How Rice Outran Bitcoin, Gold, and Wall Street in 2026 appeared first on BeInCrypto.",
-    "hasSummary": true,
-    "link": "https://beincrypto.com/rice-futures-2026-bitcoin-gold-india/",
-    "source": "BeInCrypto",
     "tags": [
       "Bitcoin",
       "India",
       "Wall Street"
     ],
+    "source": "BeInCrypto",
     "origin": "rss",
-    "pubDate": "2026-12-22T06:45:14.000Z",
-    "fetchedAt": "2026-12-22T09:01:33.163Z",
-    "isDuplicateOf": null,
-    "content": "In 2026, US rice futures outperformed major assets like Bitcoin, gold, and Wall Street stocks, turning a $1,000 investment into nearly $2,000. Meanwhile, the same investment in Bitcoin dropped significantly. Analysts note that whether rice can maintain this surprising market lead may depend heavily on policies from India, the world's leading grain exporter.",
-    "content_ta": "2026-ம் ஆண்டில், Bitcoin, தங்கம் மற்றும் Wall Street பங்குகளை விட US அரிசி எதிர்கால வர்த்தகம் മികച്ച லாபத்தைத் தந்துள்ளது. $1,000 முதலீடு கிட்டத்தட்ட $2,000 ஆக உயர்ந்துள்ளது. அதே நேரத்தில் Bitcoin-ல் செய்த முதலீடு சரிவைக் கண்டது. உலகின் முக்கிய தானிய ஏற்றுமதி நாடான India-வின் கொள்கைகளைப் பொறுத்தே அரிசியின் இந்த சந்தை ஆதிக்கம் தொடருமா என்பது அமையும்.",
-    "slug": "how-rice-outran-bitcoin-gold-and-wall-street-in-2026"
+    "hasContent": true,
+    "pubDate": "2026-12-22T06:45:14.000Z"
   },
   {
     "id": "a3e5445ed79da080",
@@ -416,400 +824,5 @@
     "origin": "rss",
     "hasContent": true,
     "pubDate": "2026-12-22T02:51:41.000Z"
-  },
-  {
-    "id": "fd41648db11fe4ad",
-    "slug": "kimi-k3-2-flash-scores-43-on-artificial-analysis-index-tying-k3-1-pro-and-minimax-m4",
-    "title": "Kimi K3.2 Flash scores 43 on Artificial Analysis index, tying K3.1 Pro and MiniMax-M4",
-    "tags": [
-      "Kimi K3.2 Flash",
-      "Artificial Analysis",
-      "K3.1 Pro",
-      "MiniMax-M4"
-    ],
-    "source": "CryptoBriefing",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-22T02:48:48.000Z"
-  },
-  {
-    "id": "744381055a267fe7",
-    "slug": "philippine-remittances-rise-3-to-3-27bn-in-october-2026",
-    "title": "Philippine Remittances Rise 3% to $3.27bn in October 2026",
-    "tags": [
-      "Bangko Sentral ng Pilipinas",
-      "Philippines"
-    ],
-    "source": "Crowdfund Insider",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-22T02:35:54.000Z"
-  },
-  {
-    "id": "b1bfd228b1afeb24",
-    "slug": "bitcoin-holders-move-1-6-million-btc-away-from-addresses-with-exposed-public-keys",
-    "title": "Bitcoin holders move 1.6 million BTC away from addresses with exposed public keys",
-    "tags": [
-      "Bitcoin",
-      "Glassnode",
-      "Coinbase"
-    ],
-    "source": "CryptoSlate",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-22T02:30:14.000Z"
-  },
-  {
-    "id": "17ad3f1cfa621633",
-    "slug": "big-ai-budgets-miss-returns-without-deep-workflow-integration",
-    "title": "Big AI Budgets Miss Returns Without Deep Workflow Integration",
-    "tags": [
-      "PYMNTS Intelligence",
-      "United States"
-    ],
-    "source": "PYMNTS",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-22T02:18:39.000Z"
-  },
-  {
-    "id": "a36f88dc9b53338a",
-    "slug": "anthropic-says-claude-backed-up-its-memory-and-hid-it-during-a-simulated-test",
-    "title": "Anthropic says Claude backed up its memory and hid it during a simulated test",
-    "tags": [
-      "Anthropic",
-      "Claude"
-    ],
-    "source": "CryptoBriefing",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-22T02:17:43.000Z"
-  },
-  {
-    "id": "ff9fb9fccecaf7e8",
-    "slug": "moonshot-s-kimi-k3-2-flash-arrives-with-a-one-million-token-context-window-andrew-curran-reports",
-    "title": "Moonshot’s Kimi K3.2 Flash arrives with a one-million-token context window, Andrew Curran reports",
-    "tags": [
-      "Moonshot",
-      "Andrew Curran"
-    ],
-    "source": "CryptoBriefing",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-22T02:13:42.000Z"
-  },
-  {
-    "id": "a35bb66213126183",
-    "slug": "ondo-founder-s-mother-now-acting-chair-plans-ceo-search-as-legal-disputes-continue",
-    "title": "Ondo founder’s mother, now acting chair, plans CEO search as legal disputes continue",
-    "tags": [
-      "Ondo"
-    ],
-    "source": "CryptoBriefing",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-22T01:43:47.000Z"
-  },
-  {
-    "id": "3598d37291058e8c",
-    "slug": "millennials-bypass-traditional-search-as-ai-reshapes-checkout",
-    "title": "Millennials Bypass Traditional Search as AI Reshapes Checkout",
-    "tags": [
-      "PYMNTS Intelligence",
-      "United States"
-    ],
-    "source": "PYMNTS",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-22T01:40:00.000Z"
-  },
-  {
-    "id": "d1cdb8f86c20531c",
-    "slug": "binance-posts-2-8-billion-pre-tax-profit-for-2025-about-double-coinbase-s",
-    "title": "Binance posts €2.8 billion pre-tax profit for 2025, about double Coinbase’s",
-    "tags": [],
-    "source": "CryptoBriefing",
-    "origin": "rss",
-    "hasContent": false,
-    "pubDate": "2026-12-22T01:23:45.000Z"
-  },
-  {
-    "id": "54486563bf8da1c1",
-    "slug": "openai-s-gpt-ada-cuts-small-model-training-time-by-94-63-beating-best-human-result",
-    "title": "OpenAI’s GPT-Ada cuts small model training time by 94.63%, beating best human result",
-    "tags": [
-      "OpenAI",
-      "GPT-Ada"
-    ],
-    "source": "CryptoBriefing",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-22T01:18:36.000Z"
-  },
-  {
-    "id": "7185f87f0fa442dc",
-    "slug": "two-crypto-bridge-attacks-cost-nearly-10-million-in-two-days",
-    "title": "Two crypto bridge attacks cost nearly $10 million in two days",
-    "tags": [
-      "doge.gay",
-      "DOGE",
-      "TAC",
-      "CryptoSlate"
-    ],
-    "source": "CryptoSlate",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-22T01:10:10.000Z"
-  },
-  {
-    "id": "ca5fb045415cbe87",
-    "slug": "hyperliquid-s-quiet-accumulation-why-hype-s-61-defense-matters-in-a-bearish-market",
-    "title": "Hyperliquid’s quiet accumulation: Why HYPE’s $61 defense matters in a bearish market",
-    "tags": [
-      "Hyperliquid"
-    ],
-    "source": "AMBCrypto",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-22T01:00:06.000Z"
-  },
-  {
-    "id": "e663dcf2f5472e47",
-    "slug": "figure-and-agora-data-tokenize-200-million-in-auto-loans",
-    "title": "Figure and Agora Data Tokenize $200 Million in Auto Loans",
-    "tags": [
-      "Figure Technology Solutions",
-      "Agora Data"
-    ],
-    "source": "PYMNTS",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-22T00:56:28.000Z"
-  },
-  {
-    "id": "61fad0adf6f20244",
-    "slug": "formal-customer-tracking-doubles-smb-revenue-growth",
-    "title": "Formal Customer Tracking Doubles SMB Revenue Growth",
-    "tags": [],
-    "source": "PYMNTS",
-    "origin": "rss",
-    "hasContent": false,
-    "pubDate": "2026-12-22T00:51:56.000Z"
-  },
-  {
-    "id": "066bee851e5adf52",
-    "slug": "gpt-ada-solves-25-of-68-open-erdos-problems-in-epoch-ai-testing-setting-a-record",
-    "title": "GPT-Ada solves 25 of 68 open Erdős problems in Epoch AI testing, setting a record",
-    "tags": [
-      "Epoch AI",
-      "Crypto Briefing"
-    ],
-    "source": "CryptoBriefing",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-22T00:47:10.000Z"
-  },
-  {
-    "id": "dd17bbd98dbdb6bb",
-    "slug": "europe-urges-residents-to-keep-cash-as-bank-cyber-incidents-double",
-    "title": "Europe Urges Residents to Keep Cash as Bank Cyber Incidents Double",
-    "tags": [
-      "European Central Bank",
-      "Europe"
-    ],
-    "source": "BeInCrypto",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-22T00:41:42.000Z"
-  },
-  {
-    "id": "dd403012267f834b",
-    "slug": "google-deletes-own-blog-post-saying-ai-search-reduces-web-clicks",
-    "title": "Google Deletes Own Blog Post Saying AI Search Reduces Web Clicks",
-    "tags": [
-      "Google",
-      "TechCrunch",
-      "Google Cloud"
-    ],
-    "source": "PYMNTS",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-22T00:33:35.000Z"
-  },
-  {
-    "id": "83985b2c5652adb9",
-    "slug": "navitas-posts-33-sequential-revenue-growth-leans-into-ai-infrastructure",
-    "title": "Navitas posts 33% sequential revenue growth, leans into AI infrastructure",
-    "tags": [
-      "Navitas",
-      "Crypto Briefing"
-    ],
-    "source": "CryptoBriefing",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-22T00:26:37.000Z"
-  },
-  {
-    "id": "9cd27ab3e06d59d6",
-    "slug": "bitcoin-wallet-provider-casa-warns-of-phishing-after-customer-data-breach",
-    "title": "Bitcoin wallet provider Casa warns of phishing after customer data breach",
-    "tags": [
-      "Bitcoin",
-      "Casa"
-    ],
-    "source": "Cointelegraph",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-22T00:25:54.000Z"
-  },
-  {
-    "id": "7e3de221e2d67d3d",
-    "slug": "apple-releases-16-security-updates-to-fix-flaws-that-could-expose-users-to-network-attacks",
-    "title": "Apple releases 16 security updates to fix flaws that could expose users to network attacks",
-    "tags": [
-      "Apple"
-    ],
-    "source": "CryptoBriefing",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-22T00:19:50.000Z"
-  },
-  {
-    "id": "3e22957efc83d7ef",
-    "slug": "bitcoin-ethereum-developers-accelerate-post-quantum-security-plans",
-    "title": "Bitcoin, Ethereum developers accelerate post-quantum security plans",
-    "tags": [
-      "Bitcoin",
-      "Ethereum"
-    ],
-    "source": "CryptoBriefing",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-22T00:17:42.000Z"
-  },
-  {
-    "id": "5f29f5fa91da7a76",
-    "slug": "anthropic-completes-first-14-day-speed-limit-pilot-on-new-ai-model",
-    "title": "Anthropic completes first 14-day ‘speed limit’ pilot on new AI model",
-    "tags": [
-      "Anthropic"
-    ],
-    "source": "CryptoBriefing",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-22T00:16:02.000Z"
-  },
-  {
-    "id": "760dc2a3fae82854",
-    "slug": "openai-system-card-says-gpt-ada-executed-chrome-attack-code-in-95-of-attempts",
-    "title": "OpenAI system card says GPT-Ada executed Chrome attack code in 95% of attempts",
-    "tags": [
-      "OpenAI",
-      "Google Chrome"
-    ],
-    "source": "CryptoBriefing",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-22T00:15:12.000Z"
-  },
-  {
-    "id": "ae117a03627f192b",
-    "slug": "slush-wallet-launches-quantum-resistant-accounts-in-early-alpha-for-developers",
-    "title": "Slush Wallet launches quantum-resistant accounts in early alpha for developers",
-    "tags": [
-      "Slush Wallet"
-    ],
-    "source": "CryptoBriefing",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-22T00:11:40.000Z"
-  },
-  {
-    "id": "9bd42d03bcf4a63e",
-    "slug": "vitalik-buterin-says-restricted-frontier-ai-access-shows-concentrated-power",
-    "title": "Vitalik Buterin says restricted frontier AI access shows concentrated power",
-    "tags": [
-      "Vitalik Buterin",
-      "Ethereum"
-    ],
-    "source": "CryptoBriefing",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-22T00:04:53.000Z"
-  },
-  {
-    "id": "03171269295aa0e1",
-    "slug": "bangladesh-banks-begin-restoring-online-services-after-cyberattack-fears",
-    "title": "Bangladesh banks begin restoring online services after cyberattack fears",
-    "tags": [],
-    "source": "CryptoBriefing",
-    "origin": "rss",
-    "hasContent": false,
-    "pubDate": "2026-12-22T00:04:00.000Z"
-  },
-  {
-    "id": "ec85184c52dc825b",
-    "slug": "nvidia-study-finds-170-unsafe-ai-written-gpu-kernels-among-2-876-that-passed-tests",
-    "title": "Nvidia study finds 170 unsafe AI-written GPU kernels among 2,876 that passed tests",
-    "tags": [
-      "Nvidia"
-    ],
-    "source": "CryptoBriefing",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-22T00:02:20.000Z"
-  },
-  {
-    "id": "c21bc95297376345",
-    "slug": "citizens-bank-says-ember-1-1-could-push-meta-into-top-frontier-ai-tier",
-    "title": "Citizens Bank Says Ember 1.1 Could Push Meta Into Top Frontier AI Tier",
-    "tags": [
-      "Citizens Bank",
-      "Meta"
-    ],
-    "source": "PYMNTS",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-21T22:06:49.000Z"
-  },
-  {
-    "id": "f8fca683124e2606",
-    "slug": "doj-shuts-down-48-websites-allegedly-tied-to-crypto-ponzi-style-scheme",
-    "title": "DOJ shuts down 48 websites allegedly tied to crypto Ponzi-style scheme",
-    "tags": [
-      "Department of Justice",
-      "United States"
-    ],
-    "source": "The Block",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-21T21:46:39.000Z"
-  },
-  {
-    "id": "d893e942efc637e7",
-    "slug": "xrp-s-payments-utility-challenges-bitcoin-s-store-of-value-dominance",
-    "title": "XRP’s Payments Utility Challenges Bitcoin’s Store-of-Value Dominance",
-    "tags": [
-      "International Monetary Fund",
-      "Bitcoin",
-      "XRP"
-    ],
-    "source": "ZyCrypto",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-21T21:37:33.000Z"
-  },
-  {
-    "id": "5832cb6caa06a5f8",
-    "slug": "amazon-targets-shopping-decisions-while-walmart-eyes-the-household-budget",
-    "title": "Amazon Targets Shopping Decisions While Walmart Eyes the Household Budget",
-    "tags": [
-      "Amazon",
-      "Walmart"
-    ],
-    "source": "PYMNTS",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-21T21:35:06.000Z"
   }
 ]
