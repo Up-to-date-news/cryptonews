@@ -1,61 +1,178 @@
 [
   {
-    "id": "c0b782d217087f41",
-    "title": "Will Sui Network’s post-quantum tech be enough to hold $0.498 price level?",
-    "summary": "Both the CMF and the Awesome Oscillator confirmed bearish short-term strength.",
+    "id": "b88b3f063d4a4f77",
+    "title": "Bitcoin jumps to $48,000 as Anthropic's Claude has good things to say on cryptography upgrades",
+    "summary": "The notes examine a proposed Bitcoin upgrade and the future of private payments on Zcash, weeks after Anthropic and OpenAI warned that AI had uncovered weaknesses in some of the cryptography protecting the internet.",
     "hasSummary": true,
-    "link": "https://ambcrypto.com/will-sui-networks-post-quantum-tech-be-enough-to-hold-0-498-price-level/",
-    "source": "AMBCrypto",
+    "link": "https://www.coindesk.com/markets/2026/12/22/bitcoin-jumps-to-usd48-000-as-anthropic-s-claude-has-good-things-to-say-on-cryptography-upgrades",
+    "source": "CoinDesk",
+    "tags": [
+      "Bitcoin",
+      "Anthropic",
+      "Claude",
+      "Zcash",
+      "OpenAI"
+    ],
+    "origin": "rss",
+    "pubDate": "2026-12-22T22:04:29.000Z",
+    "fetchedAt": "2026-12-22T22:17:44.969Z",
+    "isDuplicateOf": null,
+    "content": "Bitcoin's price rose to $48,000 following positive commentary from Anthropic's Claude regarding cryptography upgrades. The discussion focused on proposed Bitcoin improvements and private payments on Zcash. This comes shortly after Anthropic and OpenAI issued warnings that artificial intelligence had exposed vulnerabilities in certain internet security systems.",
+    "content_ta": "Anthropic-ன் Claude கிரிப்டோகிராஃபி மேம்பாடுகள் குறித்து சாதகமான கருத்துக்களைத் தெரிவித்ததை அடுத்து, Bitcoin விலை $48,000 ஆக உயர்ந்தது. இந்த விவாதம் முன்மொழியப்பட்ட Bitcoin மேம்பாடுகள் மற்றும் Zcash-ல் தனிப்பட்ட கட்டணங்கள் மீது கவனம் செலுத்தியது. சில இணைய பாதுகாப்பு அமைப்புகளில் AI பலவீனங்களை வெளிப்படுத்தியுள்ளதாக Anthropic மற்றும் OpenAI எச்சரித்த சில வாரங்களுக்குப் பிறகு இது வந்துள்ளது.",
+    "slug": "bitcoin-jumps-to-48-000-as-anthropic-s-claude-has-good-things-to-say-on-cryptography-upgrades"
+  },
+  {
+    "id": "12e26593465d0792",
+    "title": "Alloc Init Releases EPOQUE Witness Encryption for Post-Quantum Bitcoin Privacy",
+    "summary": "Bitcoin Magazine\n\nAlloc Init Releases EPOQUE Witness Encryption for Post-Quantum Bitcoin Privacy\nAlloc Init released EPOQUE, a witness encryption scheme that cuts estimated ciphertext size from 338 terabytes to 0.80 terabytes and targets post-quantum private transfers on Bitcoin.\nThis post Alloc Init Releases EPOQUE Witness Encryption for Post-Quantum Bitcoin Privacy first appeared on Bitcoin Magazine and is written by Micah Zimmerman.",
+    "hasSummary": true,
+    "link": "https://bitcoinmagazine.com/news/alloc-init-releases-epoque-witness",
+    "source": "Bitcoin Magazine",
+    "tags": [
+      "Alloc Init",
+      "Bitcoin"
+    ],
+    "origin": "rss",
+    "pubDate": "2026-12-22T21:45:00.000Z",
+    "fetchedAt": "2026-12-22T22:17:44.969Z",
+    "isDuplicateOf": null,
+    "content": "Alloc Init has released EPOQUE, a new witness encryption scheme designed to enhance post-quantum privacy for Bitcoin. The technology significantly reduces estimated ciphertext size, aiming to facilitate secure and private transfers on the Bitcoin network as the industry prepares for future quantum computing threats.",
+    "content_ta": "Bitcoin-இstul post-quantum privacy-ai மேம்படுத்தும் நோக்கில் EPOQUE என்ற புதிய witness encryption முறையை Alloc Init வெளியிட்டுள்ளது. எதிர்கால quantum computing அச்சுறுத்தல்களை எதிர்கொள்ளும் வகையில், இந்த தொழில்நுட்பம் ciphertext அளவை பெருமளவு குறைத்து பாதுகாப்பான பரிமாற்றங்களை இலக்காகக் கொண்டுள்ளது.",
+    "slug": "alloc-init-releases-epoque-witness-encryption-for-post-quantum-bitcoin-privacy"
+  },
+  {
+    "id": "2e3f648a732330f6",
+    "title": "Ethereum’s layer-2 shakeout deepens as Eclipse becomes the latest blockchain to shut down",
+    "summary": "Eclipse Labs disclosed $65 million in funding, and users must start ETH withdrawals through the official bridge by Feb. 15.\nRead the full story on CryptoSlate\nUnderstand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
+    "hasSummary": true,
+    "link": "https://cryptoslate.com/ethereums-layer-2-shakeout-deepens-as-eclipse-becomes-the-latest-blockchain-to-shut-down/",
+    "source": "CryptoSlate",
+    "tags": [
+      "Ethereum",
+      "Eclipse",
+      "Eclipse Labs"
+    ],
+    "origin": "rss",
+    "pubDate": "2026-12-22T21:30:07.000Z",
+    "fetchedAt": "2026-12-22T22:17:44.969Z",
+    "isDuplicateOf": null,
+    "content": "Ethereum's layer-2 sector faces further contraction as Eclipse announces its shutdown. Users holding funds must initiate ETH withdrawals through the official bridge by February 15. The project previously raised significant backing, highlighting ongoing consolidation and challenges among scaling networks within the broader blockchain ecosystem.",
+    "content_ta": "Ethereum-ன் layer-2 துறையில் மேலும் ஒரு சரிவு ஏற்பட்டுள்ளது, ஏனெனில் Eclipse தனது சேவையை நிறுத்துவதாக அறிவித்துள்ளது. பயனர்கள் பிப்ரவரி 15-க்குள் அதிகாரப்பூர்வ பிரிட்ஜ் மூலம் தங்கள் ETH இருப்பை திரும்பப் பெற வேண்டும். இந்த திட்டம் முன்பு குறிப்பிடத்தக்க முதலீட்டைப் பெற்றிருந்தது, இது பிளாக்செயின் சுற்றுச்சூழல் அமைப்பில் தொடர்ச்சியான சவால்களை எடுத்துக்காட்டுகிறது.",
+    "slug": "ethereum-s-layer-2-shakeout-deepens-as-eclipse-becomes-the-latest-blockchain-to-shut-down"
+  },
+  {
+    "id": "47e6b90701d47099",
+    "title": "Prelim Integrates with Wolters Kluwer for Automated Deposit Disclosures",
+    "summary": "Omnichannel account opening solution provider Prelim announced an integration with Wolters Kluwer, an international information solutions, software, and services firm. The integration will combine Wolters Kluwer Expere, a compliance document generation solution, with Prelim’s account opening platform, giving banks and credit unions the ability to deliver personalized deposit account disclosures within digital and in-branch onboarding Read more...\nThe post Prelim Integrates with Wolters Kluwer for Automated Deposit Disclosures appeared first on Finovate.",
+    "hasSummary": true,
+    "link": "https://finovate.com/prelim-integrates-with-wolters-kluwer-for-automated-deposit-disclosures/",
+    "source": "Finovate",
+    "tags": [
+      "Prelim",
+      "Wolters Kluwer"
+    ],
+    "origin": "rss",
+    "pubDate": "2026-12-22T21:17:47.000Z",
+    "fetchedAt": "2026-12-22T22:17:44.969Z",
+    "isDuplicateOf": null,
+    "content": "Omnichannel account opening solution provider Prelim has announced a new integration with Wolters Kluwer. The partnership combines Wolters Kluwer Expere with Prelim’s account opening platform. This integration enables banks and credit unions to provide automated and personalized deposit account disclosures for their customers across both digital channels and in-branch onboarding experiences.",
+    "content_ta": "Omnichannel account opening solution provider ஆன Prelim, Wolters Kluwer உடன் புதிய integration-ஐ அறிவித்துள்ளது. இந்த partnership ஆனது Wolters Kluwer Expere-ஐ Prelim-ன் account opening platform-டன் இணைக்கிறது. இந்த integration மூலம் banks மற்றும் credit unions தங்கள் customer-களுக்கு digital மற்றும் in-branch onboarding முறைகளில் automated மற்றும் personalized deposit account disclosures வழங்குவதை உறுதி செய்கிறது.",
+    "slug": "prelim-integrates-with-wolters-kluwer-for-automated-deposit-disclosures"
+  },
+  {
+    "id": "10b2885a615a567e",
+    "title": "S&P 500 Faces Worst Losing Streak in 85 Years",
+    "summary": "The S&P 500 risks its first September-through-December losing streak since 1941, as volatile trading leaves investors watching the final sessions of 2026 across global financial markets. History offers mixed lessons, while a powerful four-day rebound has revived hopes for a stronger start to 2027. Why Is the S&P 500 Facing a Rare Losing Streak? The\nThe post S&P 500 Faces Worst Losing Streak in 85 Years appeared first on BeInCrypto.",
+    "hasSummary": true,
+    "link": "https://beincrypto.com/sp-500-four-month-losing-streak/",
+    "source": "BeInCrypto",
+    "tags": [
+      "S&P 500"
+    ],
+    "origin": "rss",
+    "pubDate": "2026-12-22T21:13:26.000Z",
+    "fetchedAt": "2026-12-22T22:17:44.969Z",
+    "isDuplicateOf": null,
+    "content": "The S&P 500 faces the risk of its worst September-through-December losing streak since 1941, impacting global financial markets amid volatile trading. While historical precedents offer mixed signals, a recent four-day market rebound has renewed investor optimism for a potentially stronger start to the upcoming year.",
+    "content_ta": "S&P 500 குறியீடு 1941-க்குப் பிறகு மிக மோசமான செப்டம்பர் முதல் டிசம்பர் வரையிலான வீழ்ச்சியை எதிர்கொள்ளும் அபாயத்தில் உள்ளது. உலகளாவிய நிதிச் சந்தைகளில் ஏற்ற இறக்கமான வர்த்தகம் நிலவி வரும் நிலையில், சமீபத்திய நான்கு நாள் சந்தை மீள்எழுச்சி அடுத்த ஆண்டின் தொடக்கம் குறித்த முதலீட்டாளர்களின் நம்பிக்கையை மீண்டும் புதுப்பித்துள்ளது.",
+    "slug": "s-p-500-faces-worst-losing-streak-in-85-years"
+  },
+  {
+    "id": "5645b382f5ba89da",
+    "title": "Lyn Alden & Nic Carter Debate the Future of Satoshi’s Coins, Bitcoin’s Post-Quantum Roadmap",
+    "summary": "▶\n\nBitcoin Magazine\n\nLyn Alden & Nic Carter Debate the Future of Satoshi’s Coins, Bitcoin’s Post-Quantum Roadmap\nLyn Alden, founder of Lyn Alden Investment Strategy, and Nic Carter, founding partner of Castle Island Ventures, discuss what Bitcoin should do with Satoshi's coins in a post-quantum world.\nThis post Lyn Alden & Nic Carter Debate the Future of Satoshi’s Coins, Bitcoin’s Post-Quantum Roadmap first appeared on Bitcoin Magazine and is written by Patrick Green.",
+    "hasSummary": true,
+    "link": "https://bitcoinmagazine.com/videos/lyn-alden-nic-carter-debate-the-future-of-satoshis-coins-bitcoins-post-quantum-roadmap",
+    "source": "Bitcoin Magazine",
+    "tags": [
+      "Bitcoin",
+      "Lyn Alden",
+      "Nic Carter",
+      "Bitcoin Magazine",
+      "Castle Island Ventures"
+    ],
+    "origin": "rss",
+    "pubDate": "2026-12-22T21:11:02.000Z",
+    "fetchedAt": "2026-12-22T22:17:44.969Z",
+    "isDuplicateOf": null,
+    "content": "Lyn Alden and Nic Carter recently debated critical topics regarding the future of Bitcoin. In a detailed discussion, the prominent financial experts explored what steps the Bitcoin network should take concerning Satoshi's coins. They also evaluated Bitcoin's post-quantum roadmap to ensure the cryptocurrency remains secure and resilient against future technological advancements in quantum computing.",
+    "content_ta": "Bitcoin-யின் எதிர்காலம் குறித்து Lyn Alden மற்றும் Nic Carter ஆகியோர் அண்மையில் விவாதித்தனர். Satoshi-யின் coins விவகாரத்தில் Bitcoin நெட்வொர்க் என்ன மாதிரியான நடவடிக்கைகளை எடுக்க வேண்டும் என்பது குறித்து இந்த முன்னணி நிபுணர்கள் விவாதித்தனர். மேலும், குவாண்டம் கம்ப்யூட்டிங் தொழில்நுட்ப வளர்ச்சியிலிருந்து பாதுகாப்பாக இருக்க Bitcoin-இன் post-quantum roadmap குறித்தும் அவர்கள் ஆராய்ந்தனர்.",
+    "slug": "lyn-alden-nic-carter-debate-the-future-of-satoshi-s-coins-bitcoin-s-post-quantum-roadmap"
+  },
+  {
+    "id": "1afa6ce9b77a1070",
+    "title": "South Korean Bitcoin Holder Bitmax Prepares Full BTC Exit",
+    "summary": "The company will use prevailing BTC/USDT exchange prices rather than setting a fixed Bitcoin sale price before executing the transactions.",
+    "hasSummary": true,
+    "link": "https://cryptopotato.com/south-korean-bitcoin-holder-bitmax-prepares-full-btc-exit/",
+    "source": "CryptoPotato",
+    "tags": [],
+    "origin": "rss",
+    "pubDate": "2026-12-22T21:09:05.000Z",
+    "fetchedAt": "2026-12-22T22:17:44.969Z",
+    "isDuplicateOf": null,
+    "content": null,
+    "slug": "south-korean-bitcoin-holder-bitmax-prepares-full-btc-exit"
+  },
+  {
+    "id": "c0b782d217087f41",
+    "slug": "will-sui-network-s-post-quantum-tech-be-enough-to-hold-0-498-price-level",
+    "title": "Will Sui Network’s post-quantum tech be enough to hold $0.498 price level?",
     "tags": [
       "Sui Network"
     ],
+    "source": "AMBCrypto",
     "origin": "rss",
-    "pubDate": "2026-12-22T21:00:35.000Z",
-    "fetchedAt": "2026-12-22T21:01:29.491Z",
-    "isDuplicateOf": null,
-    "content": "The Sui Network faces critical market testing as its price hovers near the $0.498 support level. Analysts are watching closely to see if the network's post-quantum cryptographic technology can help sustain its value. Meanwhile, technical indicators present a challenging picture for investors. Both the CMF and the Awesome Oscillator have confirmed persistent bearish short-term strength, signaling ongoing downward pressure on the asset's price in the immediate future.",
-    "content_ta": "Sui Network-ன் விலை $0.498 ஆதரவு நிலைக்கு அருகில் உள்ளதால், அது முக்கியமான சந்தைச் சோதனையை எதிர்கொள்கிறது. நெட்வொர்க்கின் போஸ்ட்-குவாண்டம் தொழில்நுட்பம் அதன் மதிப்பைத் தக்கவைக்க உதவுமா என்பதை ஆய்வாளர்கள் கவனித்து வருகின்றனர். இதற்கிடையில், தொழில்நுட்பக் குறிகாட்டிகள் முதலீட்டாளர்களுக்கு சவாலான சூழ்நிலையைக் காட்டுகின்றன. CMF மற்றும் Awesome Oscillator இரண்டும் தொடர்ச்சியான கரடிச் சந்தை குறுகிய கால பலத்தை உறுதிப்படுத்தியுள்ளன.",
-    "slug": "will-sui-network-s-post-quantum-tech-be-enough-to-hold-0-498-price-level"
+    "hasContent": true,
+    "pubDate": "2026-12-22T21:00:35.000Z"
   },
   {
     "id": "85abe6ff53dab4e0",
+    "slug": "zcash-price-rallies-17-after-anthropic-praises-its-cryptographic-design",
     "title": "Zcash Price Rallies 17% After Anthropic Praises Its Cryptographic Design",
-    "summary": "Zcash surged above $720 on Tuesday after technical notes published by Anthropic praised the privacy network’s cryptographic architecture. The remarks, generated through its Claude AI model, attracted attention across crypto markets. ZEC gained as much as 17% in roughly 30 minutes during some trading windows, while volume also increased. Claude Highlights Zcash’s Cryptographic Design Anthropic\nThe post Zcash Price Rallies 17% After Anthropic Praises Its Cryptographic Design appeared first on BeInCrypto.",
-    "hasSummary": true,
-    "link": "https://beincrypto.com/zcash-anthropic-cryptography-zec-rally/",
-    "source": "BeInCrypto",
     "tags": [
       "Zcash",
       "Anthropic"
     ],
+    "source": "BeInCrypto",
     "origin": "rss",
-    "pubDate": "2026-12-22T20:57:30.000Z",
-    "fetchedAt": "2026-12-22T21:01:29.491Z",
-    "isDuplicateOf": null,
-    "content": "Zcash saw its price rally by 17 percent after technical notes published by Anthropic praised the privacy network's cryptographic architecture. The remarks, generated through the Claude AI model, attracted significant attention across crypto markets. ZEC surged above $720 during trading windows as volume increased following the praise.",
-    "content_ta": "Anthropic வெளியிட்ட தொழில்நுட்பக் குறிப்புகளில் Zcash-ன் கிரிப்டோகிராஃபிக் கட்டமைப்பு பாராட்டப்பட்டதைத் தொடர்ந்து, ZEC-ன் விலை 17 சதவீதம் வரை உயர்ந்தது. Claude AI மாதிரி மூலம் உருவாக்கப்பட்ட இந்த கருத்துகள் கிரிப்டோ சந்தையில் பெரும் கவனத்தை ஈர்த்தன. வர்த்தகத்தின் போது ZEC இன் விலை $720-ஐத் தாண்டியது.",
-    "slug": "zcash-price-rallies-17-after-anthropic-praises-its-cryptographic-design"
+    "hasContent": true,
+    "pubDate": "2026-12-22T20:57:30.000Z"
   },
   {
     "id": "7f2e2c89b4713545",
+    "slug": "cftc-highlights-2026-accomplishments",
     "title": "CFTC Highlights 2026 Accomplishments",
-    "summary": "WASHINGTON — After one year under Chairman Michael S. Selig’s leadership, the Commodity Futures Trading Commission is proud to highlight all the important work that Chairman Selig and the Commission’s hardworking, talented staff accomplished together in 2026.When Chairman Selig was nominated by President Donald J. Trump and sworn in as",
-    "hasSummary": true,
-    "link": "https://www.crowdfundinsider.com/2026/12/331862-cftc-highlights-2026-accomplishments/",
-    "source": "Crowdfund Insider",
     "tags": [
       "Commodity Futures Trading Commission",
       "Michael S. Selig",
       "Donald J. Trump",
       "United States"
     ],
+    "source": "Crowdfund Insider",
     "origin": "rss",
-    "pubDate": "2026-12-22T20:42:53.000Z",
-    "fetchedAt": "2026-12-22T21:01:29.491Z",
-    "isDuplicateOf": null,
-    "content": "The Commodity Futures Trading Commission has highlighted its major accomplishments following one year of leadership under Chairman Michael S. Selig. Working alongside dedicated staff, the agency achieved significant progress throughout 2026 following his appointment by President Donald J. Trump.",
-    "content_ta": "Commodity Futures Trading Commission-ன் தலைவர் Michael S. Selig-ன் ஓராண்டு தலைமையை அடுத்து, அந்த அமைப்பு தனது முக்கிய சாதனைகளை எடுத்துரைத்துள்ளது. President Donald J. Trump-ஆல் நியமிக்கப்பட்ட இவரது தலைமையில், அர்ப்பணிப்புடன் கூடிய ஊழியர்களுடன் இணைந்து 2026-ம் ஆண்டில் குறிப்பிடத்தக்க முன்னேற்றங்கள் எட்டப்பட்டுள்ளன.",
-    "slug": "cftc-highlights-2026-accomplishments"
+    "hasContent": true,
+    "pubDate": "2026-12-22T20:42:53.000Z"
   },
   {
     "id": "9861acc5b1e6c443",
@@ -735,91 +852,5 @@
     "origin": "rss",
     "hasContent": true,
     "pubDate": "2026-12-22T13:42:49.000Z"
-  },
-  {
-    "id": "7c4be109c929510f",
-    "slug": "largest-crypto-market-maker-cautious-on-bitcoin-below-48-000-as-ethereum-takes-the-lead",
-    "title": "Largest Crypto Market Maker Cautious on Bitcoin Below $48,000 as Ethereum Takes the Lead",
-    "tags": [
-      "Wintermute",
-      "Bitcoin",
-      "Ethereum",
-      "SEC"
-    ],
-    "source": "U.Today",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-22T13:38:20.000Z"
-  },
-  {
-    "id": "305010fe2774c7a3",
-    "slug": "bitcoin-s-lending-market-faces-a-319-million-liquidation-cliff",
-    "title": "Bitcoin’s lending market faces a $319 million liquidation cliff",
-    "tags": [
-      "Bitcoin",
-      "Bitcoin Credit Stack"
-    ],
-    "source": "CryptoSlate",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-22T13:30:34.000Z"
-  },
-  {
-    "id": "175621a1d669012e",
-    "slug": "spot-price-vs-what-you-actually-pay-for-silver-know-the-difference",
-    "title": "Spot Price vs. What You Actually Pay for Silver: Know the difference",
-    "tags": [],
-    "source": "AMBCrypto",
-    "origin": "rss",
-    "hasContent": false,
-    "pubDate": "2026-12-22T13:30:25.000Z"
-  },
-  {
-    "id": "87e72fb025aee9a1",
-    "slug": "zoomex-users-and-partners-share-their-stories-as-platform-turns-five",
-    "title": "Zoomex Users And Partners Share Their Stories As Platform Turns Five",
-    "tags": [
-      "Zoomex"
-    ],
-    "source": "BeInCrypto",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-22T13:24:23.000Z"
-  },
-  {
-    "id": "53623cc8198f4dce",
-    "slug": "can-pepe-erase-shiba-inu-s-230m-lead-among-the-top-3-meme-coins",
-    "title": "Can PEPE Erase Shiba Inu’s $230M Lead Among the Top 3 Meme Coins?",
-    "tags": [
-      "PEPE",
-      "Shiba Inu",
-      "Binance"
-    ],
-    "source": "NewsBTC",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-22T13:21:49.000Z"
-  },
-  {
-    "id": "8d6d950148b9ca2b",
-    "slug": "what-is-a-trump-account-for-kids",
-    "title": "What Is a Trump Account for Kids?",
-    "tags": [
-      "United States"
-    ],
-    "source": "Coinpedia",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-22T13:16:12.000Z"
-  },
-  {
-    "id": "4c5bbdb22b9662f9",
-    "slug": "1inch-wallet-perps-on-ios-how-a-100-bet-can-cost-more",
-    "title": "1inch Wallet Perps on iOS? How a $100 Bet Can Cost More",
-    "tags": [],
-    "source": "Bitcoinist",
-    "origin": "rss",
-    "hasContent": false,
-    "pubDate": "2026-12-22T13:08:28.000Z"
   }
 ]
