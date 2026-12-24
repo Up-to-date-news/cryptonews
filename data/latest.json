@@ -1,190 +1,375 @@
 [
   {
-    "id": "c2c84d3ca1bfe9de",
-    "title": "Bitcoin miners earn 2,600x more than quantum safety funding – What’s missing?",
-    "summary": "Nearly $13 billion for miners, $5 million a year for one consortium.",
-    "hasSummary": true,
-    "link": "https://ambcrypto.com/bitcoin-miners-earn-2600x-more-than-quantum-safety-funding-whats-missing/",
-    "source": "AMBCrypto",
+    "id": "d0ef819ab477b57a",
+    "slug": "why-altcoins-face-a-new-rival-as-tradfi-perps-capture-24-of-volume",
+    "title": "Why altcoins face a new rival as TradFi perps capture 24% of volume",
     "tags": [
       "Bitcoin"
     ],
+    "source": "AMBCrypto",
     "origin": "rss",
-    "pubDate": "2026-12-24T06:00:40.000Z",
-    "fetchedAt": "2026-12-24T06:01:31.635Z",
+    "hasContent": true,
+    "pubDate": "2026-12-24T09:00:26.000Z"
+  },
+  {
+    "id": "b590743208ca2ac9",
+    "title": "What 2026 Taught CFD Brokers About Execution Quality",
+    "summary": "Two CFD liquidity providers quote the same bid and offer. One can fill a broker’s entire hedge at the offer, while the other can fill only half there. The hedge cost now depends on where the desk buys the rest.\nFor brokers reviewing providers for 2027, XTB Institutional recommends evaluating 2026 execution records by order size and trading session. How much could each provider fill at the quoted price, how long did it take to complete the order and how far did the final price slip? Break those results down by order size and time of day.\nMarch 11: How much could trade at the best price?\nDepth at the best bid and offer for E-mini S&P 500 futures nearly halved between 2 and 11 March, falling from 34.7 to 17.7 contracts, according to Figure 1.13 of the Federal Reserve’s May Financial Stability Report. The measure averages the quantities available on the two sides of the book.\nTo see why size matters, consider a hypothetical index CFD hedge. A provider offers 10 contracts at 6,000 and another 10 at 6,001. A broker buying five contracts pays 6,000. A broker buying 20 pays a volume-weighted average of 6,000.5.\nBoth orders fill in full, yet only the smaller one fills entirely at the quoted price. At £1 per point per contract, the larger hedge costs £10 more than the initial offer implied.\nA desk reviewing March the 11th can run the same calculation on its US index CFD fills. Group orders by size and compare how often each group traded through the best price that day with how often it did so on routine days.\nJune 5: Two minutes after US payrolls\nAt 8.30 am New York time on June 5th, the US Bureau of Labor Statistics reported that non-farm payrolls had risen by 172,000 in May. Economists had expected 85,000, according to Reuters. By 8.32 am, E-mini S&P 500 futures had extended their losses to 0.63% on the day.\nLet’s consider a hypothetical hedge during a fast-moving market. A broker tries to sell 50 index CFD contracts at a bid of 6,000. The provider rejects the order. By the time the desk resubmits it, the bid has fallen to 5,998. The provider fills all 50 contracts at that price.\nAt £1 per point per contract, the broker receives £100 less than the original bid implied, while the second order shows zero slippage against the new quote.\nTo assess execution on June 5th, compare US index CFD orders sent just before 8.30 am, in the first two minutes after the release and in the minutes that followed. Check execution times, slippage, full-fill rates and rejections against the same time windows on routine trading days.\nWhat a monthly average can hide\nWhere would that £100 appear in a monthly execution report? If slippage is measured only against the quote at resubmission, the report may miss both the initial rejection and the price movement while the broker remained exposed.\nTo see what the hedge cost, link the original request to the eventual fill. The timestamps on the quotes, rejection and resubmitted order show how long the exposure remained open and when the price changed.\nEven when every order fills, a monthly average can give a small trade as much weight as a large hedge. A handful of larger orders can account for much of the month’s hedging cost while barely moving the average slippage per order.\nWhich provider fits the broker’s flow?\nPicture this: two brokers using the same provider. One sends small, frequent orders during the London/New York overlap. The other accumulates exposure and sends larger hedges before London opens. If the provider consistently fills small orders at the best price but offers little depth in the quieter hours, it may suit the first broker well. The second may pay less overall with a provider quoting a wider spread for the full size.\nTo compare providers, match CFD orders by instrument, side, size and order type within each session. For each size band, look at both the share of orders filled in full at the quote and the cash cost of slippage across the volume traded.\nA broker can get the quoted price on thousands of small orders each month. Yet a handful of larger hedges placed when liquidity is scarce or prices are moving quickly can account for a disproportionate share of that month’s hedging costs. \nWhen comparing liquidity providers, brokers may also consider how efficiently they use the capital held in their hedge accounts. XTB Institutional offers interest on eligible hedge account funds, with rates of up to 3.35% for USD, 1.8% for EUR and 2.8% for PLN. Interest is calculated daily and paid monthly, subject to eligibility and individually agreed commercial terms.\nLooking ahead to 2027, here are a few liquidity aspects worth considering.\nThe three questions worth asking your liquidity provider in 2027\n1.      How often can you fill a typical order in full at the quoted price during the busiest market hours?\n2.      How do slippage, full-fill rates and execution times change when prices move quickly or depth shrinks?\n3.      Which order records can you share to investigate factors like price discrepancies?\nNoYesTrading Systems24 Dec, 2026",
+    "hasSummary": true,
+    "link": "https://financialit.net/news/trading-systems/what-2026-taught-cfd-brokers-about-execution-quality",
+    "source": "Financial IT",
+    "tags": [
+      "XTB Institutional"
+    ],
+    "origin": "rss",
+    "pubDate": "2026-12-24T08:59:11.000Z",
+    "fetchedAt": "2026-12-24T09:01:31.297Z",
     "isDuplicateOf": null,
-    "content": "Bitcoin miners have generated nearly $13 billion, highlighting a stark contrast with quantum safety funding. A prominent research consortium focused on quantum security receives just $5 million annually. This massive disparity raises urgent questions about the resources allocated to protect the blockchain ecosystem against future quantum computing threats, as current funding remains a tiny fraction of miner revenues.",
-    "content_ta": "Bitcoin மைனர்கள் கிட்டத்தட்ட 13 பில்லியன் டாலர்களை ஈட்டியுள்ளனர், இது குவாண்டம் பாதுகாப்பு நிதியுதவியுடன் ஒரு பெரிய முரண்பாட்டைக் காட்டுகிறது. குவாண்டம் பாதுகாப்பில் கவனம் செலுத்தும் ஒரு முக்கிய ஆராய்ச்சி கூட்டமைப்பு ஆண்டுதோறும் வெறும் 5 மில்லியன் டாலர்களை மட்டுமே பெறுகிறது. இந்த பரந்த இடைவெளியானது எதிர்கால குவாண்டம் கணினி அச்சுறுத்தல்களிலிருந்து பிளாக்சைன் சுற்றுச்சூழல் அமைப்பைப் பாதுகாக்க ஒதுக்கப்படும் வளங்கள் குறித்த முக்கியமான கேள்விகளை எழுப்புகிறது.",
-    "slug": "bitcoin-miners-earn-2-600x-more-than-quantum-safety-funding-what-s-missing"
+    "content": "As CFD brokers review liquidity providers for 2027, XTB Institutional recommends evaluating 2026 execution records by order size, trading session, and fill depth. Monthly averages often hide costs from large hedges or volatile periods, such as US payrolls releases. Brokers should analyze fill rates, slippage, and execution times during busy and quiet hours to select the most suitable liquidity partner.",
+    "content_ta": "2027-ம் ஆண்டிற்கான லிக்யூடிட்டி பிரைவைடர்களை CFD ப்ரோக்கர்கள் மதிப்பிட்டு வரும் நிலையில், ஆர்டர் அளவு, டிரேடிங் செஷன் மற்றும் ஃபில் டெப்த் ஆகியவற்றின் அடிப்படையில் 2026-ன் எக்ஸிகியூஷன் பதிவுகளை மதிப்பீடு செய்ய XTB Institutional பரிந்துரைக்கிறது. மாதாந்திர சராசரிகள் பெரிய ஹெட்ஜ்கள் அல்லது நிலையற்ற காலங்களின் செலவுகளை மறைக்கக்கூடும். எனவே ப்ரோக்கர்கள் ஃபில் விகிதங்கள், ஸ்லிப்பேஜ் மற்றும் எக்ஸிகியூஷன் நேரங்களை பகுப்பாய்வு செய்ய வேண்டும்.",
+    "slug": "what-2026-taught-cfd-brokers-about-execution-quality"
+  },
+  {
+    "id": "d7f3f9a990fb02d2",
+    "slug": "ripple-s-rlusd-issuer-could-qualify-for-a-one-year-genius-act-stablecoin-exemption",
+    "title": "Ripple’s RLUSD issuer could qualify for a one-year GENIUS Act stablecoin exemption",
+    "tags": [
+      "Ripple",
+      "RLUSD"
+    ],
+    "source": "CryptoSlate",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-24T08:50:50.000Z"
+  },
+  {
+    "id": "a077d209f47d1948",
+    "slug": "ondo-finance-and-mizuho-affiliate-to-explore-tokenization-of-japanese-etfs",
+    "title": "Ondo Finance and Mizuho affiliate to explore tokenization of Japanese ETFs",
+    "tags": [
+      "Ondo Finance",
+      "Mizuho",
+      "SBI Holdings",
+      "Ondo Global Markets",
+      "Japan"
+    ],
+    "source": "The Block",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-24T08:25:11.000Z"
+  },
+  {
+    "id": "06ce090d8b90d151",
+    "slug": "sui-group-gets-nasdaq-notice-as-suig-shares-sit-below-1-minimum",
+    "title": "Sui Group gets Nasdaq notice as SUIG shares sit below $1 minimum",
+    "tags": [
+      "Sui Group",
+      "Nasdaq",
+      "SUI"
+    ],
+    "source": "CryptoNews",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-24T08:15:37.000Z"
+  },
+  {
+    "id": "45fa02d2140039f9",
+    "slug": "is-your-altcoin-on-the-list-binance-tags-8-tokens-coinbase-lines-up-5-for-a-january-exit",
+    "title": "Is Your Altcoin on the List? Binance Tags 8 Tokens, Coinbase Lines Up 5 for a January Exit",
+    "tags": [
+      "Binance",
+      "Coinbase"
+    ],
+    "source": "CryptoPotato",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-24T08:11:52.000Z"
+  },
+  {
+    "id": "d135859ddc2cf0f3",
+    "title": "TrueLayer connects UK bank accounts to Claude via open banking",
+    "summary": "TrueLayer connects UK bank accounts to Claude via open banking\n\nai_editor\n\nFri, 11 Dec 2026 - 05:37",
+    "hasSummary": true,
+    "link": "https://thefintechtimes.com/ai-ml/truelayer-connects-uk-bank-accounts-claude-open-banking",
+    "source": "The Fintech Times",
+    "tags": [
+      "TrueLayer",
+      "Claude",
+      "United Kingdom"
+    ],
+    "origin": "rss",
+    "pubDate": "2026-12-24T08:02:10.000Z",
+    "fetchedAt": "2026-12-24T09:01:31.297Z",
+    "isDuplicateOf": null,
+    "content": "TrueLayer has integrated UK bank accounts with the AI assistant Claude using open banking technology. This development allows users to securely connect their financial data from United Kingdom banks directly to Claude, streamlining how financial information is accessed and processed through artificial intelligence.",
+    "content_ta": "Open banking தொழில்நுட்பத்தைப் பயன்படுத்தி UK bank accounts-ஐ Claude-டன் TrueLayer இணைத்துள்ளது. இந்த புதிய வசதியின் மூலம் பயனர்கள் தங்கள் financial data-வை பாதுகாப்பாக Claude-டன் இணைக்க முடியும்.",
+    "slug": "truelayer-connects-uk-bank-accounts-to-claude-via-open-banking"
+  },
+  {
+    "id": "d0cd3a6e1856cfff",
+    "slug": "coinbase-just-erased-720-billion-from-its-stablecoin-forecast-can-bitcoin-cope",
+    "title": "Coinbase Just Erased $720 Billion From Its Stablecoin Forecast. Can Bitcoin Cope?",
+    "tags": [
+      "Coinbase",
+      "Bitcoin"
+    ],
+    "source": "BeInCrypto",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-24T08:00:00.000Z"
+  },
+  {
+    "id": "8414f54d731b99c3",
+    "slug": "can-buybacks-lift-near-price-to-2-50-after-fees-fell-31",
+    "title": "Can Buybacks Lift NEAR Price to $2.50 After Fees Fell 31%?",
+    "tags": [
+      "NEAR"
+    ],
+    "source": "NewsBTC",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-24T07:55:10.000Z"
+  },
+  {
+    "id": "0d7b59e2fd21de2d",
+    "slug": "bitcoin-coils-in-a-tight-triangle-after-its-plunge-from-60-000-here-s-what-happens-next",
+    "title": "Bitcoin coils in a 'tight triangle' after its plunge from $60,000. Here's what happens next",
+    "tags": [
+      "Bitcoin"
+    ],
+    "source": "CoinDesk",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-24T07:41:12.000Z"
+  },
+  {
+    "id": "3e9bc1ad488cf458",
+    "slug": "is-a-mystery-whale-rotating-from-bitcoin-into-ethereum-4-408-btc-swapped-in-a-month",
+    "title": "Is a Mystery Whale Rotating From Bitcoin Into Ethereum? 4,408 BTC Swapped in a Month",
+    "tags": [
+      "Bitcoin",
+      "Ethereum",
+      "Solana"
+    ],
+    "source": "CryptoPotato",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-24T07:14:21.000Z"
+  },
+  {
+    "id": "ba1a7d45a82c5709",
+    "title": "SK Hynix Commits $10 Billion to New AI and Chip Fund",
+    "summary": "The post SK Hynix Commits $10 Billion to New AI and Chip Fund appeared first on Coinpedia Fintech News\nSK hynix has committed $10 billion to a new external fund targeting artificial intelligence and semiconductor investments, with payments scheduled quarterly throughout 2027. However, the company has not disclosed the fund manager, investment targets, or whether the commitment is linked to its existing $10 billion U.S. investment vehicle, HYAICO Corp. The move comes as SK …",
+    "hasSummary": true,
+    "link": "https://coinpedia.org/crypto-live-news/sk-hynix-commits-10-billion-to-new-ai-and-chip-fund/",
+    "source": "Coinpedia",
+    "tags": [
+      "SK Hynix",
+      "HYAICO Corp",
+      "United States"
+    ],
+    "origin": "rss",
+    "pubDate": "2026-12-24T06:40:53.000Z",
+    "fetchedAt": "2026-12-24T09:01:31.297Z",
+    "isDuplicateOf": null,
+    "content": "SK Hynix has committed $10 billion to a new external fund focused on artificial intelligence and semiconductor investments. Payments are scheduled quarterly through 2027. The company has not yet disclosed specific investment targets, the fund manager, or whether this funding is connected to its existing United States investment vehicle, HYAICO Corp.",
+    "content_ta": "செயற்கை நுண்ணறிவு மற்றும் செமி கண்டக்டர் முதலீடுகளை இலக்காகக் கொண்ட புதிய வெளிநாட்டு நிதித் திட்டத்திற்காக SK Hynix நிறுவனம் 10 பில்லியன் அமெரிக்க டாலர்களை ஒதுக்கியுள்ளது. இதற்கான தொகையானது 2027 ஆம் ஆண்டு வரை காலாண்டு அடிப்படையில் செலுத்தப்பட உள்ளது. குறிப்பிட்ட முதலீட்டு இலக்குகள் அல்லது நிதி மேலாளர் குறித்த விவரங்களை இந்நிறுவனம் இதுவரை வெளியிடவில்லை.",
+    "slug": "sk-hynix-commits-10-billion-to-new-ai-and-chip-fund"
+  },
+  {
+    "id": "aa698d01678c5fd7",
+    "slug": "bitcoin-faces-volatility-risk-ahead-of-nearly-10b-christmas-expiry",
+    "title": "Bitcoin Faces Volatility Risk Ahead of Nearly $10B Christmas Expiry",
+    "tags": [
+      "Bitcoin"
+    ],
+    "source": "CryptoPotato",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-24T06:32:59.000Z"
+  },
+  {
+    "id": "dbd1a1a3e5618b52",
+    "slug": "starknet-beats-bitcoin-by-6-to-1-in-a-week-is-there-more-to-come",
+    "title": "Starknet Beats Bitcoin by 6 to 1 in a Week. Is There More to Come?",
+    "tags": [
+      "Starknet",
+      "Bitcoin",
+      "STRK"
+    ],
+    "source": "Bitcoinist",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-24T06:20:30.000Z"
+  },
+  {
+    "id": "d3c3544a4c5ddb62",
+    "slug": "xrp-takes-center-stage-at-the-wall-street-journal-amid-brutal-crypto-winter",
+    "title": "XRP Takes Center Stage at The Wall Street Journal Amid Brutal Crypto Winter",
+    "tags": [],
+    "source": "U.Today",
+    "origin": "rss",
+    "hasContent": false,
+    "pubDate": "2026-12-24T06:14:47.000Z"
+  },
+  {
+    "id": "e3148d983183e741",
+    "title": "US Treasury Finalizes GENIUS Act Rules Ahead of January 18, 2027",
+    "summary": "The post US Treasury Finalizes GENIUS Act Rules Ahead of January 18, 2027 appeared first on Coinpedia Fintech News\nThe U.S. Treasury finalized its GENIUS Act rule on December 23, 2026, setting standards for state-regulated stablecoin issuers to qualify under the federal framework. The rule also gives eligible existing issuers up to 12 months to transition without disrupting operations. With the law’s general effective date is set for January 18, 2027. What Has Treasury …",
+    "hasSummary": true,
+    "link": "https://coinpedia.org/news/us-treasury-finalizes-genius-act-rules-ahead-of-january-18-2027/",
+    "source": "Coinpedia",
+    "tags": [
+      "United States"
+    ],
+    "origin": "rss",
+    "pubDate": "2026-12-24T06:12:40.000Z",
+    "fetchedAt": "2026-12-24T09:01:31.297Z",
+    "isDuplicateOf": null,
+    "content": "The U.S. Treasury finalized its GENIUS Act rule, establishing federal framework standards for state-regulated stablecoin issuers. The rule grants eligible existing issuers up to 12 months for a smooth transition, as the law approaches its general effective date of January 18, 2027. This development marks a major step in the regulatory oversight of stablecoins within the country.",
+    "content_ta": "U.S. Treasury தங்களது GENIUS Act விதிகளுக்கு இறுதி வடிவம் கொடுத்துள்ளது. இது state-regulated stablecoin issuers-களுக்கான ஃபெடரல் கட்டமைப்பு தரநிலைகளை நிறுவுகிறது. இந்த விதி தகுதியான தற்போதைய issuers-களுக்கு எந்தவித இடையூறும் இன்றி மாற 12 மாதங்கள் அவகாசம் அளிக்கிறது. ஜனவரி 18, 2027 அன்று இந்த சட்டம் நடைமுறைக்கு வரவுள்ளது குறிப்பிடத்தக்கது.",
+    "slug": "us-treasury-finalizes-genius-act-rules-ahead-of-january-18-2027"
+  },
+  {
+    "id": "3b89fe554a9cfe5f",
+    "slug": "experimental-crypto-projects-are-ditching-decimals-to-let-miners-train-ai",
+    "title": "Experimental crypto projects are ditching decimals to let miners train AI",
+    "tags": [
+      "Bitcointalk",
+      "Shbeeb Coin",
+      "NeuralBlock"
+    ],
+    "source": "CoinDesk",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-24T06:12:18.000Z"
+  },
+  {
+    "id": "c2c84d3ca1bfe9de",
+    "slug": "bitcoin-miners-earn-2-600x-more-than-quantum-safety-funding-what-s-missing",
+    "title": "Bitcoin miners earn 2,600x more than quantum safety funding – What’s missing?",
+    "tags": [
+      "Bitcoin"
+    ],
+    "source": "AMBCrypto",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-24T06:00:40.000Z"
   },
   {
     "id": "c5d25b3afadc3a34",
+    "slug": "a-proposed-bitcoin-quantum-fix-could-take-more-than-1-of-small-balances-in-fees",
     "title": "A proposed bitcoin quantum fix could take more than 1% of small balances in fees",
-    "summary": "One proposed signing method would cost about $1.40 to spend each separate chunk of bitcoin under the analysis’s assumptions, disproportionately affecting smaller amounts.",
-    "hasSummary": true,
-    "link": "https://www.coindesk.com/tech/2026/12/24/a-proposed-bitcoin-quantum-fix-could-take-more-than-1-of-small-balances-in-fees",
-    "source": "CoinDesk",
     "tags": [
       "Bitcoin"
     ],
+    "source": "CoinDesk",
     "origin": "rss",
-    "pubDate": "2026-12-24T05:59:43.000Z",
-    "fetchedAt": "2026-12-24T06:01:31.635Z",
-    "isDuplicateOf": null,
-    "content": "A proposed fix to protect Bitcoin from potential quantum computing threats could result in significant transaction fees for smaller balances. According to analysis of one proposed signing method, users might have to pay around $1.40 in fees to spend separate chunks of bitcoin. This approach would disproportionately affect accounts with smaller amounts, potentially taking more than 1% of those small balances just in fees.",
-    "content_ta": "Bitcoin-ஐ குவாண்டம் கம்ப்யூட்டிங் அச்சுறுத்தல்களிலிருந்து பாதுகாக்கproposed செய்யப்பட்டுள்ள ஒரு முறை, சிறிய அளவிலான இருப்பு வைத்துள்ள பயனர்களுக்கு அதிக கட்டணச் சுமையை ஏற்படுத்தலாம். ஒரு முறையின் பகுப்பாய்வின்படி, தனித்தனி பிட்காயின்களைச் செலவிட சுமார் $1.40 கட்டணமாகச் செலுத்த வேண்டியிருக்கும். இது சிறிய தொகைகளைக் கொண்டுள்ள கணக்குகளைப் பெரிதும் பாதிக்கும்.",
-    "slug": "a-proposed-bitcoin-quantum-fix-could-take-more-than-1-of-small-balances-in-fees"
+    "hasContent": true,
+    "pubDate": "2026-12-24T05:59:43.000Z"
   },
   {
     "id": "b4c2b43c850e2d50",
+    "slug": "pump-price-jumps-9-but-why-are-weekend-buyers-still-in-the-red",
     "title": "PUMP Price Jumps 9% but Why Are Weekend Buyers Still in the Red?",
-    "summary": "PUMP gained more in four hours than it kept by midnight. A second bounce near $0.00246 gave buyers another chance to take back $0.0029.",
-    "hasSummary": true,
-    "link": "https://www.newsbtc.com/altcoin-news/pump-price-rally-weekend-high/",
-    "source": "NewsBTC",
     "tags": [
       "PUMP"
     ],
+    "source": "NewsBTC",
     "origin": "rss",
-    "pubDate": "2026-12-24T05:42:22.000Z",
-    "fetchedAt": "2026-12-24T06:01:31.635Z",
-    "isDuplicateOf": null,
-    "content": "PUMP experienced a 9% price jump, but weekend buyers remain in a losing position. The cryptocurrency gained more value within a four-hour window than it managed to retain by midnight. A secondary price bounce near $0.00246 offered market participants another opportunity to attempt reclaiming the $0.0029 level, though overall profitability for recent purchasers remains challenged amid ongoing market volatility.",
-    "content_ta": "PUMP விலையில் 9% உயர்வு ஏற்பட்ட போதிலும், வார இறுதி வாங்குபவர்கள் நஷ்டத்திலேயே உள்ளனர். இந்த கிரிப்டோகரன்சி நள்ளிரவுக்குள் தக்கவைத்ததை விட நான்கு மணி நேரத்திற்குள் அதிக லாபத்தைப் பெற்றது. $0.00246 அருகில் ஏற்பட்ட இரண்டாவது விலை உயர்வு வாங்குபவர்களுக்கு $0.0029 மதிப்பை மீட்டெடுக்க மற்றொரு வாய்ப்பை வழங்கியது.",
-    "slug": "pump-price-jumps-9-but-why-are-weekend-buyers-still-in-the-red"
+    "hasContent": true,
+    "pubDate": "2026-12-24T05:42:22.000Z"
   },
   {
     "id": "66b017e652c8e8fb",
+    "slug": "did-2-56-billion-in-bitcoin-really-leave-gemini-s-control",
     "title": "Did $2.56 Billion in Bitcoin Really Leave Gemini’s Control?",
-    "summary": "Binance holds more Bitcoin than at any point on a chart going back to March 2024. At Gemini, a wallet change may explain part of a $2.56 billion outflow.",
-    "hasSummary": true,
-    "link": "https://bitcoinist.com/gemini-bitcoin-outflows-binance-reserves/",
-    "source": "Bitcoinist",
     "tags": [
       "Binance",
       "Gemini",
       "Bitcoin"
     ],
+    "source": "Bitcoinist",
     "origin": "rss",
-    "pubDate": "2026-12-24T05:32:06.000Z",
-    "fetchedAt": "2026-12-24T06:01:31.635Z",
-    "isDuplicateOf": null,
-    "content": "Binance now holds more Bitcoin than at any point since March 2024. Meanwhile, a massive outflow of $2.56 billion from Gemini has raised questions about whether the funds truly left the platform's control. Analysts suggest that a routine wallet change may explain a significant portion of this movement, bringing clarity to the recent blockchain activity involving these major exchanges.",
-    "content_ta": "மார்ச் 2024-க்குப் பிறகு எந்தக் காலக்கட்டத்தையும் விட தற்போது Binance-ல் அதிகமான Bitcoin இருப்பு உள்ளது. இதற்கிடையில், Gemini-விலிருந்து வெளியேறிய 2.56 பில்லியன் டாலர் மதிப்புள்ள கிரிப்டோகரன்சி, நிறுவனத்தின் கட்டுப்பாட்டை விட்டு வெளியேறியதா என்ற சந்தேகத்தை எழுப்பியுள்ளது. இந்த நடவடிக்கைக்கு ஒரு வழக்கமான வாலட் மாற்றம் காரணமாக இருக்கலாம் என்று ஆய்வாளர்கள் கருதுகின்றனர்.",
-    "slug": "did-2-56-billion-in-bitcoin-really-leave-gemini-s-control"
+    "hasContent": true,
+    "pubDate": "2026-12-24T05:32:06.000Z"
   },
   {
     "id": "157ab21bb0d4899e",
+    "slug": "google-search-can-now-see-your-crypto-if-you-link-coinbase",
     "title": "Google Search Can Now See Your Crypto If You Link Coinbase",
-    "summary": "Google Search can now use a linked Coinbase account to answer crypto questions. A second wallet can turn a 41% Bitcoin allocation into 61%.",
-    "hasSummary": true,
-    "link": "https://www.newsbtc.com/news/coinbase-google-ai-mode/",
-    "source": "NewsBTC",
     "tags": [
       "Google",
       "Coinbase",
       "Bitcoin"
     ],
+    "source": "NewsBTC",
     "origin": "rss",
-    "pubDate": "2026-12-24T05:25:53.000Z",
-    "fetchedAt": "2026-12-24T06:01:31.635Z",
-    "isDuplicateOf": null,
-    "content": "Google Search has introduced a feature allowing users to link their Coinbase accounts. This integration enables the search engine to pull data from the linked account to provide direct answers to cryptocurrency-related queries. The update aims to make digital asset information more accessible by connecting personal portfolio data with search results.",
-    "content_ta": "Google Search-ல் பயனர்கள் தங்கள் Coinbase கணக்குகளை இணைக்கும் புதிய வசதி அறிமுகப்படுத்தப்பட்டுள்ளது. இந்த இணைப்பின் மூலம், cryptocurrency தொடர்பான கேள்விகளுக்கு பயனரின் கணக்கிலிருந்து தரவுகளைப் பெற்று கூகுள் நேரடியாகப் பதிலளிக்கும். தனிப்பட்ட போர்ட்ஃபோலியோ தரவுகளை தேடல் முடிவுகளுடன் இணைப்பதன் மூலம் டிஜிட்டல் சொத்துத் தகவல்களை எளிதாக அணுகுவதை இந்த அப்டேட் நோக்கமாகக் கொண்டுள்ளது.",
-    "slug": "google-search-can-now-see-your-crypto-if-you-link-coinbase"
+    "hasContent": true,
+    "pubDate": "2026-12-24T05:25:53.000Z"
   },
   {
     "id": "532b702be97a74e2",
+    "slug": "xbto-gains-fsra-asset-management-approval-for-adgm-entity",
     "title": "XBTO gains FSRA asset-management approval for ADGM entity",
-    "summary": "XBTO gains FSRA asset-management approval for ADGM entity\n\nai_editor\n\nSun, 20 Dec 2026 - 05:18",
-    "hasSummary": true,
-    "link": "https://thefintechtimes.com/crypto-digital-assets/xbto-gains-fsra-asset-management-approval-adgm-entity",
-    "source": "The Fintech Times",
     "tags": [
       "XBTO",
       "FSRA",
       "ADGM",
       "Abu Dhabi"
     ],
+    "source": "The Fintech Times",
     "origin": "rss",
-    "pubDate": "2026-12-24T05:02:02.000Z",
-    "fetchedAt": "2026-12-24T06:01:31.635Z",
-    "isDuplicateOf": null,
-    "content": "XBTO has successfully obtained asset-management approval from the Financial Services Regulatory Authority for its entity based in the Abu Dhabi Global Market. This regulatory milestone allows the firm to expand its financial and asset management operations within the strategic regional jurisdiction, strengthening its presence in the Middle Eastern market.",
-    "content_ta": "ADGM-ல் உள்ள தனது நிறுவனத்திற்காக FSRA-விடமிருந்து asset-management அனுமதியை XBTO வெற்றிகரமாக பெற்றுள்ளது. இந்த ஒழுங்குமுறை மைல்கல் நிறுவனம் தனது நிதி மற்றும் சொத்து மேலாண்மை நடவடிக்கைகளை அந்த பிராந்தியத்தில் விரிவுபடுத்த உதவுகிறது.",
-    "slug": "xbto-gains-fsra-asset-management-approval-for-adgm-entity"
+    "hasContent": true,
+    "pubDate": "2026-12-24T05:02:02.000Z"
   },
   {
     "id": "77107ff750d6e9f2",
+    "slug": "8-altcoins-slide-within-minutes-of-binance-s-christmas-eve-warning",
     "title": "8 Altcoins Slide Within Minutes of Binance's Christmas Eve Warning",
-    "summary": "Binance placed eight altcoins under its Monitoring Tag on December 24, and all eight fell within minutes. The label does not remove a token from the exchange. However, several tokens that carried it this year later lost their listings. For holders, that makes Binance’s future reviews worth watching. Which Tokens Landed on Binance’s Watchlist? The\nThe post 8 Altcoins Slide Within Minutes of Binance's Christmas Eve Warning appeared first on BeInCrypto.",
-    "hasSummary": true,
-    "link": "https://beincrypto.com/binance-monitoring-tag-eight-altcoins-delisting/",
-    "source": "BeInCrypto",
     "tags": [
       "Binance"
     ],
+    "source": "BeInCrypto",
     "origin": "rss",
-    "pubDate": "2026-12-24T04:28:13.000Z",
-    "fetchedAt": "2026-12-24T06:01:31.635Z",
-    "isDuplicateOf": null,
-    "content": "Binance placed eight altcoins under its Monitoring Tag on Christmas Eve, causing their prices to slide within minutes. While the label does not immediately remove a token from the exchange, past instances show that several tokens with this tag eventually lost their listings. This has left holders closely monitoring future reviews from Binance regarding these digital assets.",
-    "content_ta": "கிறிஸ்துமஸ் தினத்தன்று Binance தனது Monitoring Tag கீழ் எட்டு altcoins-ஐ சேர்த்தது, இதனால் அவற்றின் விலைகள் சில நிமிடங்களில் சரிந்தன. இந்த லேபிள் உடனடியாக எக்ஸ்சேஞ்சிலிருந்து ஒரு டோக்கனை நீக்காது என்றாலும், கடந்த காலங்களில் இந்த டேப்பைப் பெற்ற பல டோக்கன்கள் இறுதியில் தங்கள் பட்டியலிடலை இழந்தன. இதனால் ஹோல்டர்கள் எதிர்கால மதிப்பீடுகளை உன்னிப்பாக கவனித்து வருகின்றனர்.",
-    "slug": "8-altcoins-slide-within-minutes-of-binance-s-christmas-eve-warning"
+    "hasContent": true,
+    "pubDate": "2026-12-24T04:28:13.000Z"
   },
   {
     "id": "c08f317c895dd4e6",
+    "slug": "over-70-of-surveyed-korean-banks-brokers-eye-stablecoin-deals",
     "title": "Over 70% of surveyed Korean banks, brokers eye stablecoin deals",
-    "summary": "A Bank of Korea survey also found that around 40% of respondents planned to increase their equity investments in crypto exchanges.",
-    "hasSummary": true,
-    "link": "https://cointelegraph.com/news/over-70-of-surveyed-korean-banks-brokers-eye-stablecoin-deals?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "source": "Cointelegraph",
     "tags": [
       "Bank of Korea",
       "South Korea"
     ],
+    "source": "Cointelegraph",
     "origin": "rss",
-    "pubDate": "2026-12-24T04:27:05.000Z",
-    "fetchedAt": "2026-12-24T06:01:31.635Z",
-    "isDuplicateOf": null,
-    "content": "A recent Bank of Korea survey reveals that over 70 percent of surveyed South Korean banks and brokerage firms are exploring potential stablecoin deals. Additionally, the survey indicates that roughly 40 percent of these financial institutions plan to increase their equity investments in cryptocurrency exchanges, highlighting a growing institutional interest in digital assets within the region.",
-    "content_ta": "Bank of Korea நடத்திய சமீபத்திய ஆய்வின்படி, கணக்கெடுப்பில் பங்கேற்ற தென்கொரிய வங்கிகள் மற்றும் தரகு நிறுவனங்களில் 70 சதவீதத்திற்கும் அதிகமானவை stablecoin ஒப்பந்தங்களை ஆராய்ந்து வருகின்றன. மேலும், இந்த நிதி நிறுவனங்களில் சுமார் 40 சதவீதத்தினர் cryptocurrency பரிமாற்றங்களில் தங்களது பங்கீட்டு முதலீடுகளை அதிகரிக்க திட்டமிட்டுள்ளதாக அந்த ஆய்வு சுட்டிக்காட்டுகிறது.",
-    "slug": "over-70-of-surveyed-korean-banks-brokers-eye-stablecoin-deals"
+    "hasContent": true,
+    "pubDate": "2026-12-24T04:27:05.000Z"
   },
   {
     "id": "461690dc60f2e30f",
+    "slug": "worldcoin-identifying-wld-s-short-term-price-targets-after-structural-shift",
     "title": "Worldcoin — Identifying WLD’s short-term price targets after structural shift",
-    "summary": "WLD volatility led to the highest 1-day volume of long liquidations since the sell-off in early December.",
-    "hasSummary": true,
-    "link": "https://ambcrypto.com/worldcoin-identifying-wlds-short-term-price-targets-after-structural-shift/",
-    "source": "AMBCrypto",
     "tags": [
       "Worldcoin",
       "WLD"
     ],
+    "source": "AMBCrypto",
     "origin": "rss",
-    "pubDate": "2026-12-24T04:00:51.000Z",
-    "fetchedAt": "2026-12-24T06:01:31.635Z",
-    "isDuplicateOf": null,
-    "content": "Worldcoin recently experienced a significant structural shift in its market. WLD price volatility triggered the highest one-day volume of long liquidations since the heavy sell-off in early December. Analysts are now closely monitoring these developments to identify short-term price targets for the token as market activity remains high.",
-    "content_ta": "Worldcoin-ன் சந்தையில் சமீபத்தில் ஒரு முக்கியமான கட்டமைப்பு மாற்றம் ஏற்பட்டுள்ளது. WLD விலை ஏற்றத்தாழ்வு காரணமாக, கடந்த டிசம்பர் மாத தொடக்கத்திற்குப் பிறகு இல்லாத அளவுக்கு ஒரே நாளில் அதிக அளவிலான லாங் லிக்யிடேஷன் பதிவாகியுள்ளது. சந்தை செயல்பாடு அதிகமாக இருப்பதால், டோக்கனின் குறுகிய கால விலை இலக்குகளைக் கண்டறிய ஆய்வாளர்கள் இதனை உன்னிப்பாக கவனித்து வருகின்றனர்.",
-    "slug": "worldcoin-identifying-wld-s-short-term-price-targets-after-structural-shift"
+    "hasContent": true,
+    "pubDate": "2026-12-24T04:00:51.000Z"
   },
   {
     "id": "4c4e8278597c2a47",
+    "slug": "tokenized-stock-listings-grew-24x-in-2026-but-trading-crowds-into-15-names",
     "title": "Tokenized Stock Listings Grew 24x in 2026, but Trading Crowds Into 15 Names",
-    "summary": "Crypto platforms filled their shelves with tokenized stocks in 2026, but traders kept reaching for familiar names. Just 15 tickers drew about 70% of spot trading volume. The remaining 30% is spread across a far longer list of less-traded stocks and funds. Holders of those tokens may find fewer buyers when they want to sell.\nThe post Tokenized Stock Listings Grew 24x in 2026, but Trading Crowds Into 15 Names appeared first on BeInCrypto.",
-    "hasSummary": true,
-    "link": "https://beincrypto.com/tokenized-stock-trading-15-tickers/",
-    "source": "BeInCrypto",
     "tags": [],
+    "source": "BeInCrypto",
     "origin": "rss",
-    "pubDate": "2026-12-24T04:00:00.000Z",
-    "fetchedAt": "2026-12-24T06:01:31.635Z",
-    "isDuplicateOf": null,
-    "content": "In 2026, crypto platforms significantly expanded their tokenized stock listings, experiencing substantial growth. However, trading activity remained heavily concentrated, with about 70 percent of spot trading volume flowing into just 15 familiar ticker names. The remaining volume was distributed across numerous less-traded stocks and funds, potentially leaving holders of those lesser-known tokens with fewer buyers when trying to sell.",
-    "content_ta": "2026-ல் கிரிப்டோ தளங்கள் tokenized stock listings-ஐ கணிசமாக விரிவுபடுத்தின. இருப்பினும், வர்த்தக நடவடிக்கைகள் ஒரு சில பெயர்களில் மட்டுமே அதிக அளவில் குவிந்தன. மொத்த spot trading volume-ல் சுமார் 70 சதவீதம் வெறும் 15 நன்கு அறியப்பட்ட tickers-க்கே சென்றது. மீதமுள்ள வர்த்தகம் குறைந்த அளவில் வர்த்தகம் செய்யப்படும் மற்ற பங்குகள் மற்றும் fondos மீது பரவியிருந்தது.",
-    "slug": "tokenized-stock-listings-grew-24x-in-2026-but-trading-crowds-into-15-names"
+    "hasContent": true,
+    "pubDate": "2026-12-24T04:00:00.000Z"
   },
   {
     "id": "3fb832c7e29e0aa4",
@@ -612,225 +797,5 @@
     "origin": "rss",
     "hasContent": true,
     "pubDate": "2026-12-23T17:27:00.000Z"
-  },
-  {
-    "id": "dc1f7a81cb5905ad",
-    "slug": "morgan-stanley-strategist-says-bitcoin-is-somewhat-behind-on-quantum-prep-but-ai-and-quantum-risks",
-    "title": "Morgan Stanley Strategist Says Bitcoin Is ‘Somewhat Behind’ on Quantum Prep, but AI and Quantum Risks Don’t Invalidate Digital Assets",
-    "tags": [
-      "Morgan Stanley",
-      "Bitcoin",
-      "Ethereum",
-      "Solana",
-      "Felix Stratmann"
-    ],
-    "source": "Bitcoin Magazine",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-23T17:15:00.000Z"
-  },
-  {
-    "id": "3fe0039314949909",
-    "slug": "wisconsin-bank-lays-out-4-year-succession-plan",
-    "title": "Wisconsin bank lays out 4-year succession plan",
-    "tags": [
-      "Bank First",
-      "Wisconsin"
-    ],
-    "source": "Banking Dive",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-23T17:14:35.000Z"
-  },
-  {
-    "id": "3a7eaa046c5c558c",
-    "slug": "simply-reading-news-can-get-your-crypto-wallet-drained-on-iphone",
-    "title": "Simply Reading News Can Get Your Crypto Wallet Drained on iPhone",
-    "tags": [
-      "iVerify",
-      "iPhone"
-    ],
-    "source": "U.Today",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-23T17:14:29.000Z"
-  },
-  {
-    "id": "58f2edc559503b7a",
-    "slug": "france-offers-bitcoin-holders-lower-tax-penalties-but-wants-their-wallet-histories",
-    "title": "France offers Bitcoin holders lower tax penalties but wants their wallet histories",
-    "tags": [
-      "France",
-      "Bitcoin"
-    ],
-    "source": "CryptoSlate",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-23T17:00:31.000Z"
-  },
-  {
-    "id": "3f7f37876cd5c971",
-    "slug": "china-moves-to-extend-bitcoin-mining-ban-across-hardware-supply-chain",
-    "title": "China Moves to Extend Bitcoin Mining Ban Across Hardware Supply Chain",
-    "tags": [
-      "China",
-      "Bitcoin",
-      "National Development and Reform Commission"
-    ],
-    "source": "BeInCrypto",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-23T16:50:24.000Z"
-  },
-  {
-    "id": "c6beb1521a1a2cf4",
-    "slug": "bitcoin-price-surrenders-part-of-tuesday-s-rally-past-48-000-after-hot-november-pce-report",
-    "title": "Bitcoin Price Surrenders Part of Tuesday’s Rally Past $48,000 After Hot November PCE Report",
-    "tags": [
-      "Bitcoin"
-    ],
-    "source": "Bitcoin Magazine",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-23T16:46:36.000Z"
-  },
-  {
-    "id": "63728481c8bd0593",
-    "slug": "cryptographer-adam-back-fuels-debate-over-dormant-satoshi-nakamoto-bitcoin-wallets-and-private-key",
-    "title": "Cryptographer Adam Back Fuels Debate Over Dormant Satoshi Nakamoto Bitcoin Wallets and Private Key Access",
-    "tags": [
-      "Adam Back",
-      "Satoshi Nakamoto",
-      "Bitcoin"
-    ],
-    "source": "Crowdfund Insider",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-23T16:36:28.000Z"
-  },
-  {
-    "id": "b30fe44da9701f64",
-    "slug": "moneygram-fined-5m-over-cyberattack",
-    "title": "MoneyGram fined $5M over cyberattack",
-    "tags": [
-      "MoneyGram",
-      "New York"
-    ],
-    "source": "Banking Dive",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-23T16:25:46.000Z"
-  },
-  {
-    "id": "3e9175ea0ad0cc4c",
-    "slug": "china-proposes-wider-definition-of-crypto-mining-that-covers-rig-production-sales-and-repairs",
-    "title": "China Proposes Wider Definition of Crypto Mining That Covers Rig Production, Sales and Repairs",
-    "tags": [
-      "China",
-      "Bitcoin"
-    ],
-    "source": "Bitcoin Magazine",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-23T16:00:00.000Z"
-  },
-  {
-    "id": "082cf20e9b627d3b",
-    "slug": "ten-wallets-held-97-2-of-solana-s-tokenized-treasuries-as-the-market-nearly-tripled",
-    "title": "Ten wallets held 97.2% of Solana’s tokenized Treasuries as the market nearly tripled",
-    "tags": [
-      "Solana",
-      "Birdeye",
-      "JPMorgan"
-    ],
-    "source": "CryptoSlate",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-23T15:50:25.000Z"
-  },
-  {
-    "id": "38804e21afad2f28",
-    "slug": "zelenskyy-signs-ukraine-crypto-legalization-law-with-changes-agreed-with-the-imf-due-by-march-2027",
-    "title": "Zelenskyy Signs Ukraine Crypto Legalization Law, With Changes Agreed With the IMF Due by March 2027",
-    "tags": [
-      "Volodymyr Zelenskyy",
-      "Ukraine",
-      "IMF",
-      "Bitcoin"
-    ],
-    "source": "Bitcoin Magazine",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-23T15:38:56.000Z"
-  },
-  {
-    "id": "a696d3aaf86b762e",
-    "slug": "independent-evaluator-says-anthropic-s-ai-agents-lied-and-cheated-more-than-the-company-knew",
-    "title": "Independent Evaluator Says Anthropic’s AI Agents Lied and Cheated More Than the Company Knew",
-    "tags": [
-      "Anthropic",
-      "Bitcoin Magazine",
-      "METR"
-    ],
-    "source": "Bitcoin Magazine",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-23T15:16:58.000Z"
-  },
-  {
-    "id": "7c103cd8725c814d",
-    "slug": "a16z-invests-millions-into-sexually-explicit-ai-nudify-apps-report",
-    "title": "a16z invests millions into sexually explicit AI ‘nudify’ apps, report",
-    "tags": [
-      "Andreessen Horowitz",
-      "Protos"
-    ],
-    "source": "Protos",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-23T15:16:39.000Z"
-  },
-  {
-    "id": "153906533efc68e4",
-    "slug": "whales-moved-1-06t-pepe-in-a-month-but-the-price-barely-budged-why",
-    "title": "Whales moved 1.06T PEPE in a month, but the price barely budged — Why?",
-    "tags": [],
-    "source": "AMBCrypto",
-    "origin": "rss",
-    "hasContent": false,
-    "pubDate": "2026-12-23T15:00:54.000Z"
-  },
-  {
-    "id": "cdbad1332f5747ac",
-    "slug": "ethereum-foundation-tests-whether-ai-can-handle-the-network-s-future-upgrades",
-    "title": "Ethereum Foundation tests whether AI can handle the network’s future upgrades",
-    "tags": [],
-    "source": "The Block",
-    "origin": "rss",
-    "hasContent": false,
-    "pubDate": "2026-12-23T14:55:49.000Z"
-  },
-  {
-    "id": "f526ed73b3cdb903",
-    "slug": "bitcoin-s-january-futures-premium-was-just-71-before-borrowing-costs",
-    "title": "Bitcoin’s January futures premium was just $71 before borrowing costs",
-    "tags": [],
-    "source": "CryptoSlate",
-    "origin": "rss",
-    "hasContent": false,
-    "pubDate": "2026-12-23T14:50:39.000Z"
-  },
-  {
-    "id": "38c06eed6c167e13",
-    "slug": "ethereum-foundation-launches-ethbench-to-test-whether-ai-models-actually-understand-eth",
-    "title": "Ethereum Foundation Launches EthBench to Test Whether AI Models Actually Understand ETH",
-    "tags": [
-      "Ethereum Foundation",
-      "Ethereum"
-    ],
-    "source": "U.Today",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-23T14:39:35.000Z"
   }
 ]
