@@ -1,76 +1,204 @@
 [
   {
-    "id": "267a96c957a67e4b",
-    "title": "Israeli officer indicted for Iran strike Polymarket bets also wagered on Yemen strike 23 minutes before public warning",
-    "summary": "The Yemen bets have gone apparently unreported by Israeli media covering the soldier's indictment by Israeli prosecutors.",
+    "id": "0fd3d3a3f8475aa3",
+    "slug": "kyobo-life-verifies-stablecoin-insurance-payout-framework-using-solana-and-ethereum",
+    "title": "Kyobo Life verifies stablecoin insurance payout framework using Solana and Ethereum",
+    "tags": [
+      "Kyobo Life",
+      "Solana",
+      "Ethereum"
+    ],
+    "source": "CryptoBriefing",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-28T05:48:21.000Z"
+  },
+  {
+    "id": "11c71b1770b2baa7",
+    "slug": "mt-gox-moves-34-358-bitcoin-worth-1-66-billion-after-six-months-of-silence",
+    "title": "Mt. Gox moves 34,358 Bitcoin worth $1.66 billion after six months of silence",
+    "tags": [
+      "Mt. Gox",
+      "Bitcoin"
+    ],
+    "source": "CryptoBriefing",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-28T05:37:47.000Z"
+  },
+  {
+    "id": "751e13feadab13bb",
+    "slug": "it-s-almost-2027-and-xrp-bulls-still-haven-t-solved-the-2017-problem",
+    "title": "It's almost 2027, and XRP bulls still haven't solved the 2017 problem",
+    "tags": [
+      "XRP"
+    ],
+    "source": "CoinDesk",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-28T05:31:28.000Z"
+  },
+  {
+    "id": "f5a710f298a7a12e",
+    "slug": "donald-trump-named-america-s-most-dangerous-enemy-it-isn-t-a-country",
+    "title": "Donald Trump Named America's Most Dangerous Enemy. It Isn't a Country",
+    "tags": [
+      "Donald Trump",
+      "Federal Reserve",
+      "China",
+      "Russia",
+      "United States"
+    ],
+    "source": "BeInCrypto",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-28T05:27:19.000Z"
+  },
+  {
+    "id": "0b01c4ddd29dac65",
+    "slug": "mistral-ai-says-intruder-accessed-vibe-sandboxes-scope-of-customer-data-exposure-unclear",
+    "title": "Mistral AI says intruder accessed Vibe sandboxes, scope of customer data exposure unclear",
+    "tags": [
+      "Mistral AI"
+    ],
+    "source": "CryptoBriefing",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-28T05:06:21.000Z"
+  },
+  {
+    "id": "592f9c09e1a02ad9",
+    "slug": "openai-revenue-growth-slows-misses-q4-targets-ft",
+    "title": "OpenAI revenue growth slows, misses Q4 targets: FT",
+    "tags": [
+      "OpenAI",
+      "Financial Times"
+    ],
+    "source": "CryptoBriefing",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-28T05:05:55.000Z"
+  },
+  {
+    "id": "a3f6f584a3db16d8",
+    "slug": "no-merry-christmas-for-crypto-as-holiday-hacks-hit-record-high",
+    "title": "No ‘Merry Christmas’ for crypto as holiday hacks hit record high",
+    "tags": [
+      "Asia"
+    ],
+    "source": "Cointelegraph",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-28T04:50:19.000Z"
+  },
+  {
+    "id": "4c8c820310cdf921",
+    "slug": "openai-ranks-second-in-pre-ipo-perpetual-futures-volume-coingecko-data-shows",
+    "title": "OpenAI ranks second in pre-IPO perpetual futures volume, CoinGecko data shows",
+    "tags": [
+      "OpenAI",
+      "CoinGecko"
+    ],
+    "source": "CryptoBriefing",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-28T04:09:09.000Z"
+  },
+  {
+    "id": "66136239a0a05621",
+    "slug": "is-satoshi-s-name-hidden-in-the-bitcoin-whitepaper-a-coinbase-director-checked",
+    "title": "Is Satoshi's Name Hidden in the Bitcoin Whitepaper? A Coinbase Director Checked",
+    "tags": [
+      "Coinbase",
+      "Conor Grogan",
+      "Satoshi Nakamoto",
+      "Bitcoin"
+    ],
+    "source": "BeInCrypto",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-28T04:06:01.000Z"
+  },
+  {
+    "id": "8cb210abf0cdab0c",
+    "slug": "anthropic-shuts-off-claude-desktop-s-umber-finch-module-after-employee-calls-it-a-test",
+    "title": "Anthropic shuts off Claude Desktop’s Umber Finch module after employee calls it a test",
+    "tags": [
+      "Anthropic",
+      "Claude Desktop"
+    ],
+    "source": "CryptoBriefing",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-28T04:03:51.000Z"
+  },
+  {
+    "id": "946caee031e4a596",
+    "title": "Bank of Korea survey finds 78.3% of financial firms have digital asset teams",
+    "summary": "Read this story on Crypto Briefing.\nSummaries, ticker tags and the full news feed are in the Crypto Briefing News API, with a free key: cryptobriefing.com/api",
     "hasSummary": true,
-    "link": "https://www.theblock.co/news/regulation/2026-12-27-israeli-officer-polymarket-bets-457888",
-    "source": "The Block",
+    "link": "https://cryptobriefing.com/bank-of-korea-survey-digital-asset-teams/",
+    "source": "CryptoBriefing",
+    "tags": [
+      "Bank of Korea"
+    ],
+    "origin": "rss",
+    "pubDate": "2026-12-28T03:59:19.000Z",
+    "fetchedAt": "2026-12-28T06:01:33.866Z",
+    "isDuplicateOf": null,
+    "content": "A survey conducted by the Bank of Korea has found that 78.3 percent of financial firms have established dedicated digital asset teams. This highlights a significant and growing institutional interest in the digital asset sector among traditional financial institutions within the region.",
+    "content_ta": "Bank of Korea நடத்திய ஆய்வில், 78.3 சதவீத நிதி நிறுவனங்கள் பிரத்யேக டிஜிட்டல் சொத்து குழுக்களை அமைத்துள்ளதாக தெரியவந்துள்ளது. இது பாரம்பரிய நிதி நிறுவனங்கள் மத்தியில் டிஜிட்டல் சொத்து துறையில் அதிகரித்து வரும் நிறுவன முதலீட்டாளர் ஆர்வத்தை வெளிப்படுத்துகிறது.",
+    "slug": "bank-of-korea-survey-finds-78-3-of-financial-firms-have-digital-asset-teams"
+  },
+  {
+    "id": "267a96c957a67e4b",
+    "slug": "israeli-officer-indicted-for-iran-strike-polymarket-bets-also-wagered-on-yemen-strike-23-minutes",
+    "title": "Israeli officer indicted for Iran strike Polymarket bets also wagered on Yemen strike 23 minutes before public warning",
     "tags": [
       "Israel",
       "Yemen",
       "Polymarket"
     ],
+    "source": "The Block",
     "origin": "rss",
-    "pubDate": "2026-12-28T02:09:09.000Z",
-    "fetchedAt": "2026-12-28T02:17:23.165Z",
-    "isDuplicateOf": null,
-    "content": "An Israeli military officer was indicted for allegedly making illegal trades using classified information on Polymarket. The wagers included bets on a Yemen strike placed just minutes before public warnings were issued. This detail remained unreported by local Israeli media covering the official indictment by prosecutors.",
-    "content_ta": "இsraeli ராணுவ அதிகாரி ஒருவர் Polymarket-ல் இரகசியத் தகவல்களைப் பயன்படுத்தி சட்டவிரோத வர்த்தகம் செய்ததாகக் குற்றம் சாட்டப்பட்டுள்ளார். பொது எச்சரிக்கை விடுக்கப்படுவதற்கு சில நிமிடங்களுக்கு முன்பு Yemen தாக்குதல் குறித்த பந்தயங்களும் இதில் அடங்கும். இந்த விவரம் Isarel ஊடகங்களால் வெளியிடப்படவில்லை.",
-    "slug": "israeli-officer-indicted-for-iran-strike-polymarket-bets-also-wagered-on-yemen-strike-23-minutes"
+    "hasContent": true,
+    "pubDate": "2026-12-28T02:09:09.000Z"
   },
   {
     "id": "32df85a9cd37feb9",
+    "slug": "neema-s-moshe-kimhi-three-payment-trends-to-watch-in-2027",
     "title": "Neema's Moshe Kimhi: three payment trends to watch in 2027",
-    "summary": "Neema's Moshe Kimhi: three payment trends to watch in 2027\n\nai_editor\n\nTue, 22 Dec 2026 - 16:25",
-    "hasSummary": true,
-    "link": "https://thefintechtimes.com/payments/neemas-moshe-kimhi-three-payment-trends-watch-2027",
-    "source": "The Fintech Times",
     "tags": [],
+    "source": "The Fintech Times",
     "origin": "rss",
-    "pubDate": "2026-12-28T02:02:02.000Z",
-    "fetchedAt": "2026-12-28T02:17:23.165Z",
-    "isDuplicateOf": null,
-    "content": null,
-    "slug": "neema-s-moshe-kimhi-three-payment-trends-to-watch-in-2027"
+    "hasContent": false,
+    "pubDate": "2026-12-28T02:02:02.000Z"
   },
   {
     "id": "0d48a64aeaae23b7",
+    "slug": "coinbase-s-christmas-exploit-bitcoin-s-santa-rally-hodler-s-digest",
     "title": "Coinbase’s Christmas exploit, Bitcoin’s Santa rally: Hodler’s Digest",
-    "summary": "Crypto hackers didn’t take Christmas off, with Coinbase among the firms hit over the holiday. Meanwhile, Bitcoin briefly reclaimed $50,000 and Ethereum developers advanced plans to tackle quantum threats.",
-    "hasSummary": true,
-    "link": "https://cointelegraph.com/magazine/coinbases-christmas-exploit-bitcoins-santa-rally-hodlers-digest?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "source": "Cointelegraph",
     "tags": [
       "Coinbase",
       "Bitcoin",
       "Ethereum"
     ],
+    "source": "Cointelegraph",
     "origin": "rss",
-    "pubDate": "2026-12-28T01:41:23.000Z",
-    "fetchedAt": "2026-12-28T02:17:23.165Z",
-    "isDuplicateOf": null,
-    "content": "Over the Christmas holiday, cryptocurrency firms including Coinbase faced exploits by hackers who did not take a break. Meanwhile, the broader crypto market saw positive momentum as Bitcoin briefly reclaimed the $50,000 price level. In technology developments, Ethereum developers also progressed with strategic plans to address potential future quantum threats.",
-    "content_ta": "கிறிஸ்துமஸ் விடுமுறை நாட்களில், Coinbase உள்ளிட்ட cryptocurrency நிறுவனங்கள் ஹேக்கர்களின் தாக்குதல்களுக்கு உள்ளாகின. இதற்கிடையில், Bitcoin தனது விலையை மீண்டும் $50,000 அளவுக்கு உயர்த்தியது. தொழில்நுட்ப வளர்ச்சியின் ஒரு பகுதியாக, எதிர்கால குவாண்டம் அச்சுறுத்தல்களை சமாளிக்க Ethereum டெவலப்பர்கள் தங்கள் திட்டங்களை முன்னெடுத்தனர்.",
-    "slug": "coinbase-s-christmas-exploit-bitcoin-s-santa-rally-hodler-s-digest"
+    "hasContent": true,
+    "pubDate": "2026-12-28T01:41:23.000Z"
   },
   {
     "id": "23842c47af07ca7e",
+    "slug": "no-signal-is-a-signal-too-before-you-buy-bitcoin-above-50k-know-which-game-you-re-playing",
     "title": "‘No signal is a signal too’ – Before you buy Bitcoin above $50K, know which game you’re playing",
-    "summary": "A mechanical strategy that is both simple and gives clear signals to buy, sell, or stay out, is absolutely necessary for both long and short-term Bitcoin holders.",
-    "hasSummary": true,
-    "link": "https://ambcrypto.com/no-signal-is-a-signal-too-before-you-buy-bitcoin-above-50k-know-which-game-youre-playing/",
-    "source": "AMBCrypto",
     "tags": [
       "Bitcoin"
     ],
+    "source": "AMBCrypto",
     "origin": "rss",
-    "pubDate": "2026-12-28T01:00:58.000Z",
-    "fetchedAt": "2026-12-28T02:17:23.165Z",
-    "isDuplicateOf": null,
-    "content": "Before buying Bitcoin above $50K, investors need to understand the strategy behind their actions. Financial experts emphasize that having a mechanical strategy is essential. This approach should offer clear signals for buying, selling, or staying out of the market. Such disciplined planning is crucial for both long-term and short-term Bitcoin holders navigating high price levels.",
-    "content_ta": "$50K-க்கு மேல் Bitcoin வாங்குவதற்கு முன்பு, முதலீட்டாளர்கள் தாங்கள் விளையாடும் விளையாட்டைப் புரிந்துகொள்ள வேண்டும். நீண்ட மற்றும் குறுகிய கால Bitcoin வைத்திருப்பவர்களுக்கு வாங்குவது, விற்பது அல்லது விலகி இருப்பது குறித்த தெளிவான சமிக்ஞைகளை வழங்கும் ஒரு முறையான உத்தி மிகவும் அவசியமானது என்று நிபுணர்கள் வலியுறுத்துகிறார்கள்.",
-    "slug": "no-signal-is-a-signal-too-before-you-buy-bitcoin-above-50k-know-which-game-you-re-playing"
+    "hasContent": true,
+    "pubDate": "2026-12-28T01:00:58.000Z"
   },
   {
     "id": "659f820919238750",
@@ -652,147 +780,5 @@
     "origin": "rss",
     "hasContent": true,
     "pubDate": "2026-12-27T12:22:07.000Z"
-  },
-  {
-    "id": "2f5262527b627041",
-    "slug": "xrp-price-closes-above-0-80-again-on-72-less-spot-volume",
-    "title": "XRP Price Closes Above $0.80 Again on 72% Less Spot Volume",
-    "tags": [
-      "XRP"
-    ],
-    "source": "NewsBTC",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-27T12:09:29.000Z"
-  },
-  {
-    "id": "b1d0135f8981f9b7",
-    "slug": "leo-token-outranks-dogecoin-by-505-million-on-just-763k-in-trades",
-    "title": "LEO Token Outranks Dogecoin by $505 Million on Just $763K in Trades",
-    "tags": [
-      "LEO Token",
-      "Dogecoin"
-    ],
-    "source": "Bitcoinist",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-27T12:06:50.000Z"
-  },
-  {
-    "id": "541300c3a85c4c6f",
-    "slug": "lido-is-moving-259-596-eth-after-a-security-incident-who-covers-missed-rewards",
-    "title": "Lido is moving 259,596 ETH after a security incident. Who covers missed rewards?",
-    "tags": [
-      "Lido",
-      "Launchnodes"
-    ],
-    "source": "CryptoSlate",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-27T12:04:40.000Z"
-  },
-  {
-    "id": "2ba1105ac217d105",
-    "slug": "second-straight-cut-bitcoin-difficulty-falls-5-94-down-14-6-from-its-october-high",
-    "title": "Second Straight Cut: Bitcoin Difficulty Falls 5.94%, Down 14.6% From Its October High",
-    "tags": [
-      "Bitcoin"
-    ],
-    "source": "CryptoPotato",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-27T11:21:22.000Z"
-  },
-  {
-    "id": "db2cb82227ac72c8",
-    "slug": "how-bitcoin-etf-holders-can-realize-a-taxable-gain-without-selling-a-share",
-    "title": "How Bitcoin ETF holders can realize a taxable gain without selling a share",
-    "tags": [
-      "Bitcoin",
-      "IBIT",
-      "CryptoSlate"
-    ],
-    "source": "CryptoSlate",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-27T11:04:18.000Z"
-  },
-  {
-    "id": "d83e1c26c31817a0",
-    "slug": "xrp-active-user-count-crosses-240-000-accounts",
-    "title": "XRP Active User Count Crosses 240,000 Accounts",
-    "tags": [
-      "XRP",
-      "XRP Ledger"
-    ],
-    "source": "U.Today",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-27T11:00:00.000Z"
-  },
-  {
-    "id": "fb2dba110c8d9b9c",
-    "slug": "solana-co-founder-shares-2027-predictions-no-fed-rate-cuts-and-1-trillion-for-stablecoins",
-    "title": "Solana Co-Founder Shares 2027 Predictions: No Fed Rate Cuts and $1 Trillion for Stablecoins",
-    "tags": [
-      "Solana",
-      "Anatoly Yakovenko",
-      "Federal Reserve"
-    ],
-    "source": "U.Today",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-27T10:37:15.000Z"
-  },
-  {
-    "id": "75c10133a8ab7907",
-    "slug": "fairmint-s-nft-standard-for-equity-wins-canton-network-approval",
-    "title": "Fairmint's NFT standard for equity wins Canton Network approval",
-    "tags": [
-      "Fairmint",
-      "Canton Network"
-    ],
-    "source": "The Fintech Times",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-27T10:17:02.000Z"
-  },
-  {
-    "id": "e7fb4763e1fc3342",
-    "slug": "one-platform-holds-98-of-hyperliquid-s-4-68-billion-in-hip-3-bets",
-    "title": "One Platform Holds 98% of Hyperliquid’s $4.68 Billion in HIP-3 Bets",
-    "tags": [
-      "Hyperliquid"
-    ],
-    "source": "Bitcoinist",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-27T09:32:38.000Z"
-  },
-  {
-    "id": "a7d56d673c8a2078",
-    "slug": "coinbase-director-discovers-hidden-clues-in-satoshi-s-whitepaper-pdfs",
-    "title": "Coinbase Director Discovers Hidden Clues in Satoshi’s Whitepaper PDFs",
-    "tags": [
-      "Coinbase",
-      "Bitcoin",
-      "Satoshi Nakamoto"
-    ],
-    "source": "U.Today",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-27T09:30:47.000Z"
-  },
-  {
-    "id": "4b782365297883c6",
-    "slug": "analyst-highlights-irony-in-choosing-centralized-banking-systems-over-crypto",
-    "title": "Analyst Highlights Irony in Choosing Centralized Banking Systems Over Crypto",
-    "tags": [
-      "Bitcoin"
-    ],
-    "source": "ZyCrypto",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-27T09:25:43.000Z"
   }
 ]
