@@ -717,5 +717,54 @@
     "content": "Middle-market companies experiencing growth are testing their cash flow visibility. According to insights from PYMNTS.com, finance teams are increasingly turning to automation and connected data systems to manage financial demands during expansion. Utilizing existing technology infrastructure effectively helps growing organizations keep their scaling processes manageable and maintain better financial oversight.",
     "content_ta": "வளர்ந்து வரும் மிடில்-மார்க்கெட் நிறுவனங்கள் தங்கள் பணப் புழக்கத்தைக் கண்காணிக்க புதிய சவால்களை எதிர்கொண்டு வருகின்றன. PYMNTS.com வெளியிட்ட தகவலின்படி, நிதிச் சுமையை சமாளிக்க ஆட்டோமேஷன் மற்றும் இணைக்கப்பட்ட தரவு அமைப்புகளை நிதித்துறை குழுக்கள் பயன்படுத்தி வருவதாகத் தெரிகிறது.",
     "slug": "middle-market-growth-puts-cash-flow-visibility-to-the-test"
+  },
+  {
+    "id": "7a18b70078bfc4a5",
+    "title": "South Korea unveils post-quantum cryptography plans for financial and crypto sectors",
+    "summary": "The FSC plans to form a public-private consultative body in January 2027 and begin work on an industry-wide roadmap and guidelines.",
+    "hasSummary": true,
+    "link": "https://www.theblock.co/news/regulation/2026-12-28-south-korea-post-quantum-cryptography-plans-457910",
+    "source": "The Block",
+    "tags": [
+      "South Korea",
+      "FSC"
+    ],
+    "origin": "rss",
+    "pubDate": "2026-12-28T09:51:23.000Z",
+    "fetchedAt": "2026-12-28T10:08:07.204Z",
+    "isDuplicateOf": null,
+    "content": "South Korea has announced plans to introduce post-quantum cryptography to the financial and cryptocurrency sectors. To prepare for future technological changes, the FSC plans to establish a public-private consultative body by January 2027. This initiative will focus on developing a comprehensive industry-wide roadmap and guidelines to secure digital assets and financial systems against quantum computing threats.",
+    "content_ta": "நிதி மற்றும் கிரிப்டோ துறைகளுக்காக போஸ்ட்-குவாண்டம் கிரிப்டோகிராபி திட்டங்களை South Korea அறிவித்துள்ளது. எதிர்கால தொழில்நுட்ப மாற்றங்களுக்கு தயாராகும் வகையில், January 2027-க்குள் ஒரு பொது-தனியார் ஆலோசனைக் குழுவை FSC உருவாக்க திட்டமிட்டுள்ளது. குவாண்டம் கியூமிடின் அச்சுறுத்தல்களிலிருந்து டிஜிட்டல் சொத்துக்கள் மற்றும் நிதி அமைப்புகளைப் பாதுகாக்க, ஒரு விரிவான தொழில்துறை அளவிலான வரைபடம் மற்றும் வழிகாட்டுதல்களை உருவாக்குவதில் இந்தத் திட்டம் கவனம் செலுத்தும்.",
+    "slug": "south-korea-unveils-post-quantum-cryptography-plans-for-financial-and-crypto-sectors"
+  },
+  {
+    "id": "841433a3d11e181b",
+    "title": "Glamsterdam Is Coming: High Staking Rewards on ETH and 3 Other Cryptos",
+    "summary": "Glamsterdam is coming, and Bitrue Earn is offering high staking rewards on ETH and 3 other cryptos. Ahead of Ethereum’s upgrade, targeted for mainnet on Jan. 26, 2027, new users can receive up to 6.5% APY on ETH, SOL and HYPE for 60 days, and up to 18% APY on USDC for 45 days. The\nThe post Glamsterdam Is Coming: High Staking Rewards on ETH and 3 Other Cryptos appeared first on BeInCrypto.",
+    "hasSummary": true,
+    "link": "https://beincrypto.com/glamsterdam-coming-high-staking-rewards-eth-3-other-cryptos/",
+    "source": "BeInCrypto",
+    "tags": [],
+    "origin": "rss",
+    "pubDate": "2026-12-28T09:35:32.000Z",
+    "fetchedAt": "2026-12-28T10:08:07.204Z",
+    "isDuplicateOf": null,
+    "content": null,
+    "slug": "glamsterdam-is-coming-high-staking-rewards-on-eth-and-3-other-cryptos"
+  },
+  {
+    "id": "f0e4df76a9ee80cf",
+    "title": "Ant Group Open-Sources Ling-3.3-Flash With Major Agentic Gains and Up to 2.75x Throughput at the Same Model Scale",
+    "summary": "Ant Group today announced the open-source release of Ling-3.3-flash, its latest native multimodal Mixture-of-Experts (MoE) model, released under the MIT license. Built at the same 560B-parameter scale—25B active per token and a 1M-token context window supporting text, image and video—Ling-3.3-flash delivers substantial gains in intelligence, complex agentic execution and inference efficiency.\nOn the Artificial Analysis Intelligence Index (v5.1.1), Ling-3.3-flash scored 41, up 11 points from 30 for Ling-3.2-flash, ranking first among open-weight Flash models and second among all open-weight models. API pricing is RMB 2.2 per million input tokens and RMB 8.8 per million output tokens, with cached input at RMB 0.22 per million tokens.\nBreakthroughs in Complex Agentic and Multimodal Workflows\nDesigned for multi-step, real-world automation, Ling-3.3-flash delivers results competitive with leading frontier models on several agentic benchmarks:\n- Cross-application tasks: Average goal-completion rate rose from 54.5% (Ling-3.2) to 78.7%. In real-world workflows, this enables end-to-end tasks such as selecting photos and verifying photographer metadata in PhotoPrism to compile a credits page in SiYuan, passing 15/15 checks. In another example, the model reviews a UK cashback offer against company licences and UK regulatory guidance, flagging seven compliance issues with the relevant provisions and quotes.\n- Real-world code modification and terminal-based tasks: On FrontierCode-AA 2.0, which tests code modification on real-world open-source projects, Ling-3.3-flash's score rose from 17.4% to 23.9%. Its pass rate of 61.1% on Terminal-Bench 4.1 slightly surpassed GPT 6.2 Sol (max effort, 60.1%) and Claude Opus 5.5 (max effort, 59.1%).\nBeyond text and code, Ling-3.3-flash applies its native multimodal capabilities to interactive design and creative work, including converting static posters into interactive websites, building 3D scenes from reference images, generating editable festival poster mockups, and producing animated typography demos.\nUp to 2.75x Higher Inference Efficiency\nBy combining architecture-level improvements with inference-engine optimization, Ling-3.3-flash boosts throughput and responsiveness while maintaining the same parameter scale:\n- Long-context throughput: On the same hardware and under the same latency constraints (8× H20-3E GPUs, DSpark speculative decoding), maximum request throughput in code-generation tests with 128K–256K input tokens reached 2.75 times that of Ling-3.2-flash; at 20K–128K tokens, throughput rose by 51.9% to 63.6%.\n- Multimodal latency: Using visual token compression, average time to first token (TTFT) on inputs containing 32 images fell from 25.11 seconds to 12.34 seconds, a 50.9% reduction.\nAs AI agents become increasingly integrated into real business workflows, task completion quality, response speed, and inference costs determine whether they can be deployed at scale. \nIn recent months, Ant Group has continued to advance its Ling series, improving the balance between model intelligence, inference speed and serving costs. From Ling-3.1-flash to Ling-3.3-flash, the series has raised complex task performance and inference efficiency at the same parameter scale.\nNoYesArtificial Intelligence28 Dec, 2026",
+    "hasSummary": true,
+    "link": "https://financialit.net/news/artificial-intelligence/ant-group-open-sources-ling-33-flash-major-agentic-gains-and-275x",
+    "source": "Financial IT",
+    "tags": [],
+    "origin": "rss",
+    "pubDate": "2026-12-28T09:09:46.000Z",
+    "fetchedAt": "2026-12-28T10:08:07.204Z",
+    "isDuplicateOf": null,
+    "content": null,
+    "slug": "ant-group-open-sources-ling-3-3-flash-with-major-agentic-gains-and-up-to-2-75x-throughput-at-the"
   }
 ]
