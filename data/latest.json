@@ -1,103 +1,223 @@
 [
   {
-    "id": "ffdf4d703deb450f",
-    "title": "Lido plans January governance vote for post-quantum staking transition",
-    "summary": "Lido’s proposed migration would require node operators to register quantum-resistant keys or risk losing about 73 days of staking rewards.",
-    "hasSummary": true,
-    "link": "https://cointelegraph.com/news/lido-january-vote-post-quantum-staking-transition?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "id": "e7cb5588daad28ce",
+    "slug": "bitcoin-buyers-returned-over-christmas-but-one-crucial-warning-signal-got-worse",
+    "title": "Bitcoin buyers returned over Christmas but one crucial warning signal got worse",
+    "tags": [
+      "Bitcoin",
+      "CryptoSlate"
+    ],
+    "source": "CryptoSlate",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-29T11:30:16.000Z"
+  },
+  {
+    "id": "57e738c74c05aa53",
+    "slug": "usdt-s-share-of-the-crypto-market-hits-a-record-streak-and-that-s-a-bad-sign-for-bitcoin",
+    "title": "USDT's share of the crypto market hits a record streak and that's a bad sign for bitcoin",
+    "tags": [],
+    "source": "CoinDesk",
+    "origin": "rss",
+    "hasContent": false,
+    "pubDate": "2026-12-29T11:15:28.000Z"
+  },
+  {
+    "id": "833ea3d615a92c9a",
+    "slug": "crypto-payment-ban-azerbaijan-joins-russia-in-restricting-digital-asset-payments",
+    "title": "Crypto payment ban: Azerbaijan joins Russia in restricting digital asset payments",
+    "tags": [
+      "Azerbaijan",
+      "Russia"
+    ],
+    "source": "AMBCrypto",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-29T11:00:29.000Z"
+  },
+  {
+    "id": "74da0c39345df13c",
+    "slug": "bitcoin-capital-outflows-hit-record-pace-as-realized-cap-falls-6-6",
+    "title": "Bitcoin capital outflows hit ‘record’ pace as realized cap falls 6.6%",
+    "tags": [
+      "Bitcoin"
+    ],
     "source": "Cointelegraph",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-29T11:00:20.000Z"
+  },
+  {
+    "id": "f46f955e797d5ee6",
+    "slug": "vitalik-wants-ethereum-to-move-faster-small-stakers-could-pay-the-price",
+    "title": "Vitalik Wants Ethereum to Move Faster. Small Stakers Could Pay the Price",
+    "tags": [
+      "Ethereum",
+      "Vitalik Buterin"
+    ],
+    "source": "Bitcoinist",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-29T10:54:12.000Z"
+  },
+  {
+    "id": "c7e01d8f0911e9b2",
+    "slug": "ripple-national-trust-bank-listed-as-active-by-us-banking-regulator",
+    "title": "Ripple National Trust Bank Listed as Active by US Banking Regulator",
+    "tags": [
+      "Ripple",
+      "United States"
+    ],
+    "source": "CryptoPotato",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-29T10:49:20.000Z"
+  },
+  {
+    "id": "fccc2af56af474ed",
+    "slug": "google-docs-scam-promises-a-30-second-fix-your-crypto-is-the-target",
+    "title": "Google Docs Scam Promises a 30-Second Fix. Your Crypto Is the Target",
+    "tags": [
+      "Google"
+    ],
+    "source": "NewsBTC",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-29T10:48:37.000Z"
+  },
+  {
+    "id": "ea0552e80cda8f22",
+    "slug": "xrp-community-divided-as-popular-validator-vet-faces-dunl-removal-calls",
+    "title": "XRP Community Divided as Popular Validator Vet Faces dUNL Removal Calls",
+    "tags": [],
+    "source": "U.Today",
+    "origin": "rss",
+    "hasContent": false,
+    "pubDate": "2026-12-29T10:35:44.000Z"
+  },
+  {
+    "id": "d59263a84c9d56c6",
+    "slug": "sam-altman-s-chatgpt-predicts-a-wild-0-15-reversal-for-dogecoin-could-it-happen",
+    "title": "Sam Altman’s ChatGPT Predicts a Wild $0.15 Reversal for Dogecoin: Could It Happen?",
+    "tags": [
+      "Sam Altman",
+      "ChatGPT",
+      "Dogecoin"
+    ],
+    "source": "CryptoNews",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-29T10:32:37.000Z"
+  },
+  {
+    "id": "283f5130db2c4f8c",
+    "slug": "only-5-cryptos-saw-supply-shrink-in-2026-hype-gained-146-while-others-fell",
+    "title": "Only 5 Cryptos Saw Supply Shrink in 2026, HYPE Gained 146% While Others Fell",
+    "tags": [],
+    "source": "Coinpedia",
+    "origin": "rss",
+    "hasContent": false,
+    "pubDate": "2026-12-29T10:17:50.000Z"
+  },
+  {
+    "id": "a272d101de73f477",
+    "title": "Go.AI and Microsoft partner to deploy private AI in Azure for banks",
+    "summary": "Go.AI and Microsoft partner to deploy private AI in Azure for banks\n\nai_editor\n\nWed, 16 Dec 2026 - 05:30",
+    "hasSummary": true,
+    "link": "https://thefintechtimes.com/banking/goai-and-microsoft-partner-deploy-private-ai-azure-banks",
+    "source": "The Fintech Times",
+    "tags": [
+      "Go.AI",
+      "Microsoft",
+      "Azure"
+    ],
+    "origin": "rss",
+    "pubDate": "2026-12-29T10:17:02.000Z",
+    "fetchedAt": "2026-12-29T12:01:26.379Z",
+    "isDuplicateOf": null,
+    "content": "Go.AI has announced a partnership with Microsoft to deploy private artificial intelligence solutions within Azure, specifically targeting the banking sector. This collaboration aims to provide financial institutions with secure and scalable AI capabilities to enhance their digital infrastructure while maintaining strict data privacy and compliance standards.",
+    "content_ta": "வங்கிகளுக்கு உதவும் வகையில் Azure-ல் பிரைவேட் AI-ஐ despley செய்ய Go.AI மற்றும் Microsoft நிறுவனங்கள் கூட்டாண்மையை அறிவித்துள்ளன. இந்த ஒத்துழைப்பு நிதி நிறுவனங்களுக்கு பாதுகாப்பான மற்றும் அளவிடக்கூடிய AI திறன்களை வழங்குவதை நோக்கமாகக் கொண்டுள்ளது.",
+    "slug": "go-ai-and-microsoft-partner-to-deploy-private-ai-in-azure-for-banks"
+  },
+  {
+    "id": "b11e698dd6d03a2f",
+    "slug": "bitcoin-news-today-bears-eye-35-000-while-bulls-need-one-big-move",
+    "title": "Bitcoin News Today: Bears Eye $35,000 While Bulls Need One Big Move",
+    "tags": [
+      "Bitcoin"
+    ],
+    "source": "Coinpedia",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-29T10:13:32.000Z"
+  },
+  {
+    "id": "ffdf4d703deb450f",
+    "slug": "lido-plans-january-governance-vote-for-post-quantum-staking-transition",
+    "title": "Lido plans January governance vote for post-quantum staking transition",
     "tags": [
       "Lido"
     ],
+    "source": "Cointelegraph",
     "origin": "rss",
-    "pubDate": "2026-12-29T09:42:18.000Z",
-    "fetchedAt": "2026-12-29T09:52:39.696Z",
-    "isDuplicateOf": null,
-    "content": "Lido is planning a governance vote in January regarding a transition to post-quantum staking. The proposed migration would require node operators to register quantum-resistant keys. Operators who fail to comply risk losing approximately 73 days of staking rewards as part of the security upgrade.",
-    "content_ta": "Lido போஸ்ட்-குவாண்டம் ஸ்டேக்கிங் மாற்றத்திற்கான ஆளுகை வாக்கெடுப்பை ஜனவரியில் நடத்த திட்டமிட்டுள்ளது. இந்த முன்மொழியப்பட்ட இடம்பெயர்வுக்கு நோடு ஆபரேட்டர்கள் குவாண்டம்-எதிர்ப்பு விசைகளைப் பதிவு செய்ய வேண்டும். இணங்கத் தவறும் ஆபரேட்டர்கள் சுமார் 73 நாட்கள் ஸ்டேக்கிங் பலன்களை இழக்க நேரிடும் அபாயம் உள்ளது.",
-    "slug": "lido-plans-january-governance-vote-for-post-quantum-staking-transition"
+    "hasContent": true,
+    "pubDate": "2026-12-29T09:42:18.000Z"
   },
   {
     "id": "48914b718b6523b0",
+    "slug": "shiba-inu-shib-founder-ryoshi-s-four-letters-locked-onto-shibarium-forever",
     "title": "Shiba Inu (SHIB) Founder Ryoshi's Four Letters Locked Onto Shibarium Forever",
-    "summary": "Four years after Ryoshi erased his blog, all four of the Shiba Inu founder’s letters now live on Shibarium, typos and a pixel-art website included.",
-    "hasSummary": true,
-    "link": "https://u.today/shiba-inu-shib-founder-ryoshis-four-letters-locked-onto-shibarium-forever",
-    "source": "U.Today",
     "tags": [],
+    "source": "U.Today",
     "origin": "rss",
-    "pubDate": "2026-12-29T09:35:05.000Z",
-    "fetchedAt": "2026-12-29T09:52:39.696Z",
-    "isDuplicateOf": null,
-    "content": null,
-    "slug": "shiba-inu-shib-founder-ryoshi-s-four-letters-locked-onto-shibarium-forever"
+    "hasContent": false,
+    "pubDate": "2026-12-29T09:35:05.000Z"
   },
   {
     "id": "5d2e2da2eecaf2a0",
+    "slug": "kazakhstan-starts-sending-mined-bitcoin-to-its-state-crypto-reserve",
     "title": "Kazakhstan Starts Sending Mined Bitcoin to Its State Crypto Reserve",
-    "summary": "Kazakhstan has launched its first strategic Bitcoin (BTC) mining project, and part of the output feeds the state crypto reserve. Deputy Prime Minister Zhaslan Madiyev confirmed the launch at a government meeting on Dec. 29. The minister gave no figures. The volume of BTC transferred, the operator behind the project, and the reserve’s current size\nThe post Kazakhstan Starts Sending Mined Bitcoin to Its State Crypto Reserve appeared first on BeInCrypto.",
-    "hasSummary": true,
-    "link": "https://beincrypto.com/kazakhstan-starts-sending-mined-bitcoin-crypto-reserve/",
-    "source": "BeInCrypto",
     "tags": [
       "Kazakhstan",
       "Bitcoin"
     ],
+    "source": "BeInCrypto",
     "origin": "rss",
-    "pubDate": "2026-12-29T09:19:09.000Z",
-    "fetchedAt": "2026-12-29T09:52:39.696Z",
-    "isDuplicateOf": null,
-    "content": "Kazakhstan has launched its first strategic Bitcoin mining project, with a portion of the output being directed into a state crypto reserve. Deputy Prime Minister Zhaslan Madiyev confirmed the initiative during a government meeting. Specific details regarding the total volume of Bitcoin transferred, the identity of the project operator, and the overall size of the reserve were not publicly disclosed.",
-    "content_ta": "கஜகஸ்தான் தனது முதல் மூலோபாய Bitcoin மைனிங் திட்டத்தைத் தொடங்கியுள்ளது, மேலும் அதன் உற்பத்தியின் ஒரு பகுதி மாநில கிரிப்டோ கையிருப்பிற்கு அனுப்பப்படுகிறது. அரசாங்கக் கூட்டத்தில் துணைப் பிரதமர் Zhaslan Madiyev இந்தத் திட்டத்தை உறுதிப்படுத்தினார். மாற்றப்பட்ட Bitcoin அளவு, திட்டத்தை இயக்கும் நிறுவனம் மற்றும் கையிருப்பின் தற்போதைய அளவு பற்றிய குறிப்பிட்ட விவரங்கள் வெளியிடப்படவில்லை.",
-    "slug": "kazakhstan-starts-sending-mined-bitcoin-to-its-state-crypto-reserve"
+    "hasContent": true,
+    "pubDate": "2026-12-29T09:19:09.000Z"
   },
   {
     "id": "9bb4259a9f369217",
+    "slug": "artemis-shuts-down-crypto-business-following-acquisition-by-token-terminal",
     "title": "Artemis shuts down crypto business following acquisition by Token Terminal",
-    "summary": "Artemis co-founder Jon Ma said the company discontinued its crypto services, including Classic Terminal and Artemis Sheets Plugin.",
-    "hasSummary": true,
-    "link": "https://www.theblock.co/news/business/2026-12-29-artemis-shuts-down-crypto-business-457964",
-    "source": "The Block",
     "tags": [
       "Artemis",
       "Token Terminal",
       "Jon Ma"
     ],
+    "source": "The Block",
     "origin": "rss",
-    "pubDate": "2026-12-29T09:17:57.000Z",
-    "fetchedAt": "2026-12-29T09:52:39.696Z",
-    "isDuplicateOf": null,
-    "content": "Artemis has officially shut down its crypto business operations following its recent acquisition by Token Terminal. Co-founder Jon Ma announced that the company has discontinued all of its related crypto services, which include the Classic Terminal and the Artemis Sheets Plugin, marking a significant shift for the platform.",
-    "content_ta": "Token Terminal நிறுவனத்தால் வாங்கப்பட்டதைத் தொடர்ந்து, Artemis தனது கிரிப்டோ வணிக செயல்பாடுகளை அதிகாரப்பூர்வமாக முடிவுக்கு கொண்டுவந்துள்ளது. Classic Terminal மற்றும் Artemis Sheets Plugin உள்ளிட்ட அனைத்து கிரிப்டோ சேவைகளும் நிறுத்தப்பட்டுள்ளதாக அதன் இணை நிறுவனர் Jon Ma அறிவித்துள்ளார்.",
-    "slug": "artemis-shuts-down-crypto-business-following-acquisition-by-token-terminal"
+    "hasContent": true,
+    "pubDate": "2026-12-29T09:17:57.000Z"
   },
   {
     "id": "9b3f9f8d36812171",
+    "slug": "vvv-and-pump-chart-double-digit-gains-btc-extends-post-attack-recovery-market-watch",
     "title": "VVV and PUMP Chart Double-Digit Gains, BTC Extends Post-Attack Recovery: Market Watch",
-    "summary": "VVV, in fact, saw a new all-time high today.",
-    "hasSummary": true,
-    "link": "https://cryptopotato.com/vvv-and-pump-chart-double-digit-gains-btc-extends-post-attack-recovery-market-watch/",
-    "source": "CryptoPotato",
     "tags": [
       "Bitcoin",
       "VVV",
       "PUMP"
     ],
+    "source": "CryptoPotato",
     "origin": "rss",
-    "pubDate": "2026-12-29T09:09:26.000Z",
-    "fetchedAt": "2026-12-29T09:52:39.696Z",
-    "isDuplicateOf": null,
-    "content": "The cryptocurrency market shows continued recovery following recent events, with Bitcoin extending its post-attack recovery. Meanwhile, altcoins like VVV and PUMP recorded double-digit gains. Notably, VVV reached a new all-time high in today's trading session, reflecting strong market momentum as digital assets regain stability.",
-    "content_ta": "கிரிப்டோகரன்சி சந்தையானது சமீபத்திய நிகழ்வுகளுக்குப் பிறகு தொடர்ந்து மீண்டு வருகிறது, இதில் BTC அதன் தாக்குதலுக்குப் பிந்தைய மீட்சியை நீட்டித்துள்ளது. இதற்கிடையில், VVV மற்றும் PUMP போன்ற altcoin-கள் இரட்டை இலக்க லாபத்தைப் பதிவு செய்துள்ளன. குறிப்பாக்க, இன்றைய வர்த்தக அமர்வில் VVV புதிய சாதனை எல்லையை எட்டியது, இது டிஜிட்டல் சொத்துக்கள் ஸ்திரத்தன்மையை மீட்டெடுப்பதைக் காட்டுகிறது.",
-    "slug": "vvv-and-pump-chart-double-digit-gains-btc-extends-post-attack-recovery-market-watch"
+    "hasContent": true,
+    "pubDate": "2026-12-29T09:09:26.000Z"
   },
   {
     "id": "0b789ba06f5aaf8c",
+    "slug": "card-payments-for-online-entertainment-platforms-why-the-choice-of-provider-matters",
     "title": "Card Payments for Online Entertainment Platforms: Why the Choice of Provider Matters",
-    "summary": "Consumers will spend $213.9 billion on games in 2026, according to Newzoo, 6.1% more than a year earlier. Europe accounts for $38.5 billion of that total. Every one of those purchases passes through a checkout.\nFor platforms that sell digital entertainment to customers in several countries, the checkout decides how much of that demand turns into revenue. The choice of payment provider sits right at that point.\nA Growing Market With Less Room for Error\nGrowth at the top of the funnel is slowing. Newzoo expects the global player base to reach 3.7 billion in 2026, with growth easing to 3.2% a year through 2029. Its analysts say future revenue will depend more on retaining and monetising existing audiences than on finding new ones.\nAcquisition is getting more expensive at the same time. In the first half of 2026, mobile downloads fell 25% year on year while cost per install rose 30%, according to Newzoo data reported by PocketGamer.biz.\nThis changes the value of a single declined payment. A returning customer whose card fails at checkout may not try again. Replacing that customer costs more every year.\nWhere Revenue Leaks: The Checkout\nMerchants already treat payment success as a core business metric. In the Merchant Risk Council's 2026 Global eCommerce Payments & Fraud Report, payment success rate and revenue ranked as the top two KPIs out of 14 that merchants track.\nThe arithmetic explains why. Take a platform processing €50 million a year in card payments. If it lifts its approval rate by one percentage point, it keeps €500,000 in sales it would otherwise lose. No extra marketing spend is involved.\nDigital entertainment platforms feel this sharply. Delivery takes seconds, the card never meets a terminal, and the buyer is often abroad. Each of these can make the buyer's bank more cautious. Network tokenisation is one of the strongest levers here. It replaces the card number with a token that the card scheme keeps up to date. Visa reports a 4.8% increase in authorisation rates for tokenised card-not-present transactions compared with raw card numbers.\nPayment habits are shifting too. Digital wallets now account for 56% of global e-commerce value, according to the Worldpay Global Payments Report 2026. A checkout that handles cards, tokens and wallets well is now the baseline.\nThe CASEWAY Case: From a Euro Account to Card Acceptance\nCASEWAY, an online gaming and entertainment platform, opened a euro business account with PayDo in March 2026. In July, it started accepting Visa and Mastercard payments through the same provider.\nBefore choosing a card acquirer, CASEWAY compared several providers. The team had two priorities: reliable processing across the markets it served and fast access to technical support. By then it had several months of first-hand experience with how PayDo handled onboarding and everyday questions. The deciding factor was commercial: PayDo agreed fees and a payout schedule that matched how CASEWAY earns.\nThe results after launch are measurable. According to CASEWAY's own data, nearly nine in ten card payment attempts through PayDo were successful. The team reports consistent processing in the markets where card acceptance is live so far, along with reliable performance from tokenised payments at checkout.\n\"Whenever we had a question, PayDo's onboarding and technical teams gave us a clear answer quickly. We had the same experience after card payments went live, and that continuity has been valuable to us\", – says the CASEWAY team.\nWhat to Look for in a Payment Provider\nThe CASEWAY case points to questions any digital entertainment business can put to a prospective provider.\nApproval rates by market. A blended average can hide weak corridors. Ask for success rates in each country where your customers pay, and for how the provider handles tokenised and wallet payments.\nA direct link to the card schemes. Principal members of Visa and Mastercard connect to the schemes directly. PayDo is a Principal Member of Visa and Mastercard. Since May 2026 buyers can also pay with Apple Pay and Google Pay, which PayDo accepts directly.\nCommercial terms that fit the business. Fees, and the date card revenue reaches your account, shape cash flow as much as approval rates shape revenue. Pricing designed for a typical online store rarely matches a platform that delivers in seconds to buyers in many countries.\nSupport that lasts past go-live. Integration questions do not stop when the first payment clears. The real test is how fast a technical answer arrives in month six.\nFewer handovers between providers. When the business account and card acquiring sit with one provider, the finance team works with one contract and one support team. PayDo has worked this way for 9+ years: one contract covers the business account and card acceptance, which is what we mean by a train with no transfers.\nSerhii Zakharov, Founder and CEO, PayDo\n\"Most teams compare providers on the headline rate. The number that decides revenue is the approval rate in the five markets your buyers actually come from, and a blended average will hide a weak one every time. Ask for it country by country before you integrate. If nobody can produce it, you have your answer\".\nAnastasiia Khoma, COO, PayDo EU Ltd\n\"The question I would add is who answers in month six. Integration support is easy to promise and easy to staff for the first two weeks. What matters is how quickly a technical answer arrives once the launch is long finished and the question comes from your own developer. Keeping the account and card acceptance under one contract is what keeps that answer in one place\".\nChoosing for 2027\nThe games market will keep growing, though more slowly, and margins will depend more on keeping existing customers paying. For platforms reviewing their payment setup ahead of 2027, one question is worth putting to every provider on the shortlist. What share of our card attempts in each market will you approve, and how quickly will your team respond when that number moves?\nNoYesPayments29 Dec, 2026",
-    "hasSummary": true,
-    "link": "https://financialit.net/news/payments/card-payments-online-entertainment-platforms-why-choice-provider-matters",
-    "source": "Financial IT",
     "tags": [
       "CASEWAY",
       "PayDo",
@@ -107,13 +227,10 @@
       "Google Pay",
       "Newzoo"
     ],
+    "source": "Financial IT",
     "origin": "rss",
-    "pubDate": "2026-12-29T09:09:09.000Z",
-    "fetchedAt": "2026-12-29T09:52:39.696Z",
-    "isDuplicateOf": null,
-    "content": "Choosing the right payment provider is crucial for online entertainment and gaming platforms as acquisition costs rise and market growth slows. Payment success rates directly impact revenue, with features like tokenisation and digital wallets boosting approvals. Platforms like CASEWAY have successfully integrated card processing with providers such as PayDo to streamline transactions, improve approval rates, and maintain reliable technical support across international markets.",
-    "content_ta": "ஆன்லைன் என்டர்டெயின்மென்ட் மற்றும் கேமிங் தளங்களுக்கு சரியான பேமெண்ட் வழங்குநரைத் தேர்ந்தெடுப்பது மிகவும் முக்கியமானது. PayDo மற்றும் CASEWAY போன்ற நிறுவனங்கள் சர்வதேச சந்தைகளில் பரிவர்த்தனைகளை நெறிப்படுத்தவும், அப்ரூவல் விகிதங்களை மேம்படுத்தவும் கார்டு பிராசசிங்கை வெற்றிகரமாக ஒருங்கிணைத்துள்ளன.",
-    "slug": "card-payments-for-online-entertainment-platforms-why-the-choice-of-provider-matters"
+    "hasContent": true,
+    "pubDate": "2026-12-29T09:09:09.000Z"
   },
   {
     "id": "1760d4f02765b38a",
@@ -651,159 +768,5 @@
     "origin": "rss",
     "hasContent": true,
     "pubDate": "2026-12-28T20:34:24.000Z"
-  },
-  {
-    "id": "064995b9d112151f",
-    "slug": "how-losses-on-less-than-half-of-bitcoin-can-erase-gains-across-the-rest",
-    "title": "How losses on less than half of Bitcoin can erase gains across the rest",
-    "tags": [
-      "Glassnode",
-      "Bitcoin"
-    ],
-    "source": "CryptoSlate",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-28T20:30:22.000Z"
-  },
-  {
-    "id": "6f49f6f71c4deddc",
-    "slug": "china-takes-first-step-toward-sweeping-ai-law-with-new-safety-and-liability-rules",
-    "title": "China Takes First Step Toward Sweeping AI Law With New Safety and Liability Rules",
-    "tags": [
-      "China",
-      "DeepSeek"
-    ],
-    "source": "Decrypt",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-28T20:29:52.000Z"
-  },
-  {
-    "id": "ba3423de4e79fa11",
-    "slug": "fake-bitget-wallet-tools-could-steal-your-keys-before-you-send-a-cent",
-    "title": "Fake Bitget Wallet Tools Could Steal Your Keys Before You Send a Cent",
-    "tags": [
-      "Bitget Wallet"
-    ],
-    "source": "NewsBTC",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-28T20:05:33.000Z"
-  },
-  {
-    "id": "e3a52e797ef1ffac",
-    "slug": "satoshi-s-bitcoin-could-be-at-risk-but-coinbase-exec-opposes-a-freeze",
-    "title": "Satoshi’s Bitcoin Could Be at Risk, but Coinbase Exec Opposes a Freeze",
-    "tags": [
-      "Bitcoin",
-      "Coinbase"
-    ],
-    "source": "CryptoPotato",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-28T19:55:26.000Z"
-  },
-  {
-    "id": "9a01b0f1e572d02d",
-    "slug": "peter-schiff-sees-a-disaster-brewing-at-microstrategy-after-latest-bitcoin-move",
-    "title": "Peter Schiff Sees a Disaster Brewing at MicroStrategy After Latest Bitcoin Move",
-    "tags": [
-      "Peter Schiff",
-      "MicroStrategy",
-      "Bitcoin"
-    ],
-    "source": "BeInCrypto",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-28T19:51:53.000Z"
-  },
-  {
-    "id": "fcb1aa288c38df5a",
-    "slug": "ethereum-l2-hpp-to-shut-down-mainnet-migrate-to-base",
-    "title": "Ethereum L2 HPP to shut down mainnet, migrate to Base",
-    "tags": [
-      "Ethereum",
-      "HPP",
-      "Base"
-    ],
-    "source": "Cointelegraph",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-28T19:40:06.000Z"
-  },
-  {
-    "id": "33ee883ac60e1049",
-    "slug": "compliance-has-to-happen-before-the-money-moves",
-    "title": "Compliance has to happen before the money moves",
-    "tags": [],
-    "source": "The Fintech Times",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-28T19:02:02.000Z"
-  },
-  {
-    "id": "ab8f6fe82eb5ffee",
-    "slug": "bitcoin-mining-difficulty-ends-the-year-lower-for-the-first-time-as-miners-struggle-to-cover-power",
-    "title": "Bitcoin mining difficulty ends the year lower for the first time as miners struggle to cover power costs",
-    "tags": [
-      "Bitcoin"
-    ],
-    "source": "CryptoSlate",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-28T19:00:49.000Z"
-  },
-  {
-    "id": "f3813e29800485cb",
-    "slug": "bitcoin-nupl-edges-above-0-amid-extreme-fear-is-a-60k-breakout-possible-next-month",
-    "title": "Bitcoin NUPL edges above 0 amid ‘Extreme Fear’ – Is a $60k breakout possible next month?",
-    "tags": [
-      "Bitcoin"
-    ],
-    "source": "AMBCrypto",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-28T19:00:29.000Z"
-  },
-  {
-    "id": "94b1b31fcdbb4607",
-    "slug": "users-find-spyware-in-claude-desktop-anthropic-calls-it-a-test",
-    "title": "Users Find 'Spyware' in Claude Desktop. Anthropic Calls It a Test",
-    "tags": [
-      "Anthropic",
-      "Claude Desktop"
-    ],
-    "source": "Decrypt",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-28T18:56:30.000Z"
-  },
-  {
-    "id": "3eefeca9fc967ca8",
-    "slug": "bitmine-spends-27m-on-stock-buybacks-but-halts-ethereum-purchases",
-    "title": "BitMine Spends $27M on Stock Buybacks but Halts Ethereum Purchases",
-    "tags": [
-      "BitMine",
-      "Ethereum"
-    ],
-    "source": "CryptoPotato",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-28T18:48:00.000Z"
-  },
-  {
-    "id": "2e87a1665ce929bb",
-    "slug": "btc-price-analysis-these-are-the-levels-to-watch-if-the-sell-off-deepens",
-    "title": "BTC Price Analysis: These Are the Levels to Watch If the Sell-Off Deepens",
-    "tags": [
-      "Bitcoin",
-      "Donald Trump",
-      "United States",
-      "Cuba"
-    ],
-    "source": "CryptoPotato",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-28T18:29:00.000Z"
   }
 ]
