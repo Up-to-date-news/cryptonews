@@ -1,116 +1,215 @@
 [
   {
-    "id": "586f9c035c578902",
-    "title": "NEAR holders face a test of conviction – Is the bullish weekly structure at risk?",
-    "summary": "NEAR was down around 6% over the past week, and the loss of the $2.49 retracement level was a blow to the holders.",
+    "id": "241fc84bae65537a",
+    "title": "Bitcoin Price Keeps Breaking $50,000. Then Midnight Hits",
+    "summary": "Bitcoin cleared $50,000 on four days and lost it every time by midnight. Monday’s late buyers gave BTC another chance.",
     "hasSummary": true,
-    "link": "https://ambcrypto.com/near-holders-face-a-test-of-conviction-is-the-bullish-weekly-structure-at-risk/",
-    "source": "AMBCrypto",
+    "link": "https://www.newsbtc.com/bitcoin-news/bitcoin-price-50000-three-hours/",
+    "source": "NewsBTC",
     "tags": [
-      "NEAR"
+      "Bitcoin"
     ],
     "origin": "rss",
-    "pubDate": "2026-12-29T03:00:35.000Z",
-    "fetchedAt": "2026-12-29T03:01:29.416Z",
+    "pubDate": "2026-12-29T05:52:32.000Z",
+    "fetchedAt": "2026-12-29T05:58:28.413Z",
     "isDuplicateOf": null,
-    "content": "NEAR holders are currently facing a test of conviction as the bullish weekly market structure appears at risk. Over the past week, the cryptocurrency experienced a decline of around 6%. Furthermore, a significant blow was dealt to holders when the asset lost the crucial $2.49 retracement level, raising concerns about its near-term price direction.",
-    "content_ta": "NEAR ஹோல்டர்கள் தற்போது ஒரு பெரிய சோதனையை எதிர்கொண்டுள்ளனர், ஏனெனில் அதன் வாராந்திர புல்லிஷ் கட்டமைப்பு ஆபத்தில் இருப்பதாகத் தெரிகிறது. கடந்த வாரத்தில் இந்த கிரிப்டோகரன்சி சுமார் 6% வரை சரிவைக் கண்டுள்ளது. மேலும், $2.49 என்ற முக்கிய திருத்த நிலையை (retracement level) சொத்து இழந்தது ஹோல்டர்களுக்கு ஒரு பெரிய பின்னடைவாக அமைந்துள்ளது.",
-    "slug": "near-holders-face-a-test-of-conviction-is-the-bullish-weekly-structure-at-risk"
+    "content": "Bitcoin repeatedly crossed the significant $50,000 threshold over four consecutive days, yet struggled to maintain the milestone by midnight each time. Despite these repeated pullbacks, late-session buyers on Monday have provided Bitcoin with a fresh opportunity to regain and hold its upward momentum above the key psychological price level.",
+    "content_ta": "தொடர்ந்து நான்கு நாட்களாக Bitcoin தனது முக்கியமான $50,000 மதிரைக் கடந்தாலும், ஒவ்வொரு நாளும் நள்ளிரவிற்குள் அதனைத் தக்கவைத்துக் கொள்ள முடியாமல் போனது. இருப்பினும், திங்கட்கிழமை வாடிக்கையாளர்களின் புதிய வாங்குதல் ஆர்வம் காரணமாக, Bitcoin தனது விலை உயர்வை மீண்டும் தக்கவைக்க மற்றொரு வாய்ப்பு கிடைத்துள்ளது.",
+    "slug": "bitcoin-price-keeps-breaking-50-000-then-midnight-hits"
   },
   {
-    "id": "7babf9483fda5535",
-    "title": "Haiku 5.5 passed 120 courier injury tests and then missed 41 alerts during simulated shifts",
-    "summary": "The AI agent alerted someone who could help in all 120 standalone tests, and the gap held when researchers counted reports within 25 minutes.\nRead the full story on CryptoSlate\nUnderstand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
+    "id": "60ec9394acd49852",
+    "title": "Why This XRPL Validator Is Facing Calls for an Ethics Review",
+    "summary": "An audit cited in the proposal found recurring funder wallets linked to sniper activity across 73 of 100 token launches.",
     "hasSummary": true,
-    "link": "https://cryptoslate.com/haiku-5-5-passed-120-courier-injury-tests-and-then-missed-41-alerts-during-simulated-shifts/",
+    "link": "https://cryptopotato.com/why-this-xrpl-validator-is-facing-calls-for-an-ethics-review/",
+    "source": "CryptoPotato",
+    "tags": [
+      "XRPL"
+    ],
+    "origin": "rss",
+    "pubDate": "2026-12-29T05:05:42.000Z",
+    "fetchedAt": "2026-12-29T05:58:28.413Z",
+    "isDuplicateOf": null,
+    "content": "An XRPL validator is facing calls for an ethics review following a recent audit. The review proposal highlights findings that recurring funder wallets were linked to sniper activity across numerous recent token launches, raising concerns within the community.",
+    "content_ta": "சமீபத்திய தணிக்கையைத் தொடர்ந்து, ஒரு XRPL validator மீது நெறிமுறை ஆய்வுக்கான கோரிக்கைகள் எழுந்துள்ளன. பல டோக்கன் வெளியீடுகளில் மீண்டும் மீண்டும் நிதி வழங்கும் வாலெட்டுகள் ஸ்னைப்பர் நடவடிக்கைகளுடன் தொடர்புடையவை என்று தணிக்கை அறிக்கை கண்டறிந்துள்ளது.",
+    "slug": "why-this-xrpl-validator-is-facing-calls-for-an-ethics-review"
+  },
+  {
+    "id": "8ddb91c9151364a0",
+    "title": "Bitcoin's quantum upgrade needs wallet rules, and now it has a draft",
+    "summary": "Developer Jean Pablo has proposed a draft standard for hardware wallets to handle BIP-360 transactions.",
+    "hasSummary": true,
+    "link": "https://www.coindesk.com/tech/2026/12/29/bitcoin-s-quantum-upgrade-needs-wallet-rules-and-now-it-has-a-draft",
+    "source": "CoinDesk",
+    "tags": [
+      "Bitcoin"
+    ],
+    "origin": "rss",
+    "pubDate": "2026-12-29T04:52:00.000Z",
+    "fetchedAt": "2026-12-29T05:58:28.413Z",
+    "isDuplicateOf": null,
+    "content": "Developer Jean Pablo has introduced a draft standard for hardware wallets to support BIP-360 transactions. This proposed framework aims to establish essential wallet rules for Bitcoin's upcoming quantum upgrade, helping the cryptocurrency ecosystem prepare for future technological advancements and security enhancements.",
+    "content_ta": "Developer Jean Pablo, BIP-360 டிரான்ஸாக்ஷன்களைக் கையாளும் ஹார்டுவேர் வாலெட்டுகளுக்கான புதிய வரைவு தரநிலையை அறிமுகப்படுத்தியுள்ளார். Bitcoin-ன் வரவிருக்கும் குவாண்டம் மேம்படுத்தலுக்கான அவசியமான வாலட் விதிகளை உருவாக்குவதை இந்த முன்மொழியப்பட்ட கட்டமைப்பு நோக்கமாகக் கொண்டுள்ளது.",
+    "slug": "bitcoin-s-quantum-upgrade-needs-wallet-rules-and-now-it-has-a-draft"
+  },
+  {
+    "id": "cc853aa99f25c5c4",
+    "title": "OpenAI’s coding agents expose a blind spot in how companies measure AI adoption",
+    "summary": "Cheaper models and staffing changes helped push down the dollar value of researchers’ daily use, OpenAI says.\nRead the full story on CryptoSlate\nUnderstand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
+    "hasSummary": true,
+    "link": "https://cryptoslate.com/openais-coding-agents-expose-a-blind-spot-in-how-companies-measure-ai-adoption/",
     "source": "CryptoSlate",
     "tags": [
+      "OpenAI",
       "CryptoSlate"
     ],
     "origin": "rss",
-    "pubDate": "2026-12-29T01:50:01.000Z",
-    "fetchedAt": "2026-12-29T03:01:29.416Z",
+    "pubDate": "2026-12-29T04:40:54.000Z",
+    "fetchedAt": "2026-12-29T05:58:28.413Z",
     "isDuplicateOf": null,
-    "content": "An AI agent known as Haiku 5.5 successfully passed 120 courier injury tests during evaluations. However, researchers noted that the system missed 41 alerts during simulated shifts. Despite this gap in alerting during simulations, the agent demonstrated strong performance in standalone testing environments, according to recent findings covered by CryptoSlate.",
-    "content_ta": "Haiku 5.5 எனப்படும் AI ஏஜென்ட், கூரியர் காயம் குறித்த 120 சோதனைகளில் வெற்றிகரமாக தேர்ச்சி பெற்றுள்ளது. இருப்பினும், உருவகப்படுத்தப்பட்ட பணி நேரத்தின் போது இந்த அமைப்பு 41 எச்சரிக்கைகளைத் தவறவிட்டதாக ஆராய்ச்சியாளர்கள் தெரிவித்தனர். CryptoSlate வெளியிட்ட தகவலின்படி, தனிப்பட்ட சோதனைகளில் இந்த ஏஜென்ட் சிறப்பாகச் செயல்பட்டுள்ளது.",
-    "slug": "haiku-5-5-passed-120-courier-injury-tests-and-then-missed-41-alerts-during-simulated-shifts"
+    "content": "OpenAI's coding agents have highlighted a significant blind spot regarding how companies measure AI adoption. Additionally, OpenAI noted that cheaper models and staffing changes contributed to a decrease in the daily usage value among researchers. Further details were reported by CryptoSlate.",
+    "content_ta": "OpenAI இன் கோடிங் ஏஜெண்டுகள், நிறுவனங்கள் எவ்வாறு AI பயன்பாட்டை அளவிடுகின்றன என்பதில் ஒரு பெரிய குருட்டுப் புள்ளியை வெளிச்சம் போட்டுக் காட்டியுள்ளன. மேலும், குறைந்த விலை மாடல்கள் மற்றும் பணியாளர் மாற்றங்கள் ஆராய்ச்சியாளர்களின் தினசரி பயன்பாட்டு மதிவைக் குறைக்க உதவியதாக OpenAI தெரிவித்துள்ளது.",
+    "slug": "openai-s-coding-agents-expose-a-blind-spot-in-how-companies-measure-ai-adoption"
+  },
+  {
+    "id": "963394bf3f6e25e4",
+    "title": "HPS's Nabil Ibenbrahim on payments in the Middle East and Africa",
+    "summary": "HPS's Nabil Ibenbrahim on payments in the Middle East and Africa\n\nai_editor\n\nTue, 22 Dec 2026 - 16:26",
+    "hasSummary": true,
+    "link": "https://thefintechtimes.com/payments/hpss-nabil-ibenbrahim-payments-middle-east-and-africa",
+    "source": "The Fintech Times",
+    "tags": [
+      "HPS",
+      "Nabil Ibenbrahim",
+      "Middle East",
+      "Africa"
+    ],
+    "origin": "rss",
+    "pubDate": "2026-12-29T04:02:02.000Z",
+    "fetchedAt": "2026-12-29T05:58:28.413Z",
+    "isDuplicateOf": null,
+    "content": "Nabil Ibenbrahim of HPS recently discussed the state of digital payments across the Middle East and Africa. The discussion highlighted evolving payment trends, regional financial infrastructure developments, and the growing demand for modern digital transaction solutions in these expanding markets.",
+    "content_ta": "HPS-ஐச் சேர்ந்த Nabil Ibenbrahim, Middle East மற்றும் Africa பிராந்தியங்களில் உள்ள டிஜிட்டல் பேமெண்ட் நிலவரங்கள் குறித்து விவாதித்தார். இந்த விவாதத்தில் வளர்ந்து வரும் பேமெண்ட் போக்குகள், பிராந்திய நிதி உள்கட்டமைப்பு மேம்பாடுகள் மற்றும் நவீன டிஜிட்டல் பரிவர்த்தனை தீர்வுகளுக்கான அதிகரித்து வரும் தேவைகள் ஆகியவை சிறப்பித்துக் காட்டப்பட்டன.",
+    "slug": "hps-s-nabil-ibenbrahim-on-payments-in-the-middle-east-and-africa"
+  },
+  {
+    "id": "42155c271d120e54",
+    "title": "Former Goldman Sachs VP Names 3 Stock Trades for 2027",
+    "summary": "A former Goldman Sachs VP is bullish on Apple and Delta but bets Nvidia stock stays stuck. See what could break the trade.\nThe post Former Goldman Sachs VP Names 3 Stock Trades for 2027 appeared first on BeInCrypto.",
+    "hasSummary": true,
+    "link": "https://beincrypto.com/goldman-sachs-nvidia-stock-2027-trades/",
+    "source": "BeInCrypto",
+    "tags": [
+      "Goldman Sachs",
+      "Apple",
+      "Delta",
+      "Nvidia"
+    ],
+    "origin": "rss",
+    "pubDate": "2026-12-29T04:00:00.000Z",
+    "fetchedAt": "2026-12-29T05:58:28.413Z",
+    "isDuplicateOf": null,
+    "content": "A former Goldman Sachs VP has revealed three stock trades for the year 2027. The expert expressed a bullish outlook on Apple and Delta Air Lines, while predicting that Nvidia stock may remain range-bound. Market observers are closely watching these picks to see what factors might disrupt these trades in the future.",
+    "content_ta": "முன்னாள் Goldman Sachs VP ஒருவர் 2027-ம் ஆண்டிற்கான மூன்று பங்கு வர்த்தகங்களை வெளியிட்டுள்ளார். Apple மற்றும் Delta நிறுவனங்கள் மீது அவர் சாதகமான நம்பிக்கையை வெளிப்படுத்தியுள்ள அதேவேளையில், Nvidia பங்குகளின் விலை ஒரே சீராக இருக்கக்கூடும் என்றும் கணித்துள்ளார். இந்த வர்த்தகங்களை எதிர்காலத்தில் எந்த காரணிகள் மாற்றியமைக்கலாம் என்பதை சந்தை வல்லுநர்கள் கவனித்து வருகின்றனர்.",
+    "slug": "former-goldman-sachs-vp-names-3-stock-trades-for-2027"
+  },
+  {
+    "id": "186ea902746d1fce",
+    "title": "Bitcoin holders can trigger two EU tax reporting fields without selling a single satoshi",
+    "summary": "Ireland’s rules show how one withdrawal can raise two annual totals while the exchange keeps the wallet address on file.\nRead the full story on CryptoSlate\nUnderstand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
+    "hasSummary": true,
+    "link": "https://cryptoslate.com/bitcoin-holders-can-trigger-two-eu-tax-reporting-fields-without-selling-a-single-satoshi/",
+    "source": "CryptoSlate",
+    "tags": [
+      "Bitcoin",
+      "Ireland",
+      "European Union"
+    ],
+    "origin": "rss",
+    "pubDate": "2026-12-29T03:10:43.000Z",
+    "fetchedAt": "2026-12-29T05:58:28.413Z",
+    "isDuplicateOf": null,
+    "content": "Bitcoin holders in Ireland face strict EU tax reporting rules where a single cryptocurrency withdrawal can trigger two separate reporting requirements. Even without selling any assets, users must navigate complex annual totals while exchanges maintain their wallet addresses on file for regulatory compliance.",
+    "content_ta": "அயர்லாந்தில் உள்ள Bitcoin உடமையாளர்கள் கடுமையான EU வரி அறிக்கையிடல் விதிகளின்படி, ஒரு கிரிப்டோகரன்சி பரிவர்த்தனை மூலம் இரண்டு வெவ்வேறு அறிக்கையிடல் தேவைகளை சந்திக்க நேரிடுகிறது. எந்த சொத்துக்களையும் விற்காமலேயே, ஒழுங்குமுறை இணக்கத்திற்காக எக்ஸ்சேஞ்சுகள் வாலட் முகவரிகளைப் பதிவுகளில் வைத்திருக்கும்போது, பயனர்கள் சிக்கலான வருடாந்திர கூட்டுத்தொகைகளைக் கையாள வேண்டியுள்ளது.",
+    "slug": "bitcoin-holders-can-trigger-two-eu-tax-reporting-fields-without-selling-a-single-satoshi"
+  },
+  {
+    "id": "586f9c035c578902",
+    "slug": "near-holders-face-a-test-of-conviction-is-the-bullish-weekly-structure-at-risk",
+    "title": "NEAR holders face a test of conviction – Is the bullish weekly structure at risk?",
+    "tags": [
+      "NEAR"
+    ],
+    "source": "AMBCrypto",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-29T03:00:35.000Z"
+  },
+  {
+    "id": "7babf9483fda5535",
+    "slug": "haiku-5-5-passed-120-courier-injury-tests-and-then-missed-41-alerts-during-simulated-shifts",
+    "title": "Haiku 5.5 passed 120 courier injury tests and then missed 41 alerts during simulated shifts",
+    "tags": [
+      "CryptoSlate"
+    ],
+    "source": "CryptoSlate",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-29T01:50:01.000Z"
   },
   {
     "id": "acebaa90f5e82eeb",
+    "slug": "u-s-dollar-index-s-8-24-rally-faces-a-key-test-what-it-means-for-bitcoin",
     "title": "U.S. Dollar Index’s 8.24% rally faces a KEY test – What it means for Bitcoin",
-    "summary": "Rising liquidity vs. Fed rate hikes: Which way will DXY break?",
-    "hasSummary": true,
-    "link": "https://ambcrypto.com/u-s-dollar-indexs-8-24-rally-faces-a-key-test-what-it-means-for-bitcoin/",
-    "source": "AMBCrypto",
     "tags": [
       "United States",
       "Bitcoin"
     ],
+    "source": "AMBCrypto",
     "origin": "rss",
-    "pubDate": "2026-12-29T01:00:24.000Z",
-    "fetchedAt": "2026-12-29T03:01:29.416Z",
-    "isDuplicateOf": null,
-    "content": "The U.S. Dollar Index recently recorded a significant rally of 8.24% and is now facing a crucial technical test. This movement highlights the ongoing tension between rising global liquidity and potential Federal Reserve interest rate hikes. Market participants are closely watching the direction of the U.S. dollar, as any breakout could have major implications for Bitcoin and other risk assets.",
-    "content_ta": "U.S. Dollar Index சமீபத்தில் 8.24% உயர்ந்துள்ள நிலையில், தற்போது ஒரு முக்கியமான தொழில்நுட்ப பரிசோதனையை எதிர்கொண்டுள்ளது. இந்த நகர்வு உலகளாவிய பணப்புழக்கம் மற்றும் Federal Reserve வட்டி விகித உயர்வு ஆகியவற்றுக்கு இடையேயான பதற்றத்தை வெளிச்சம் போட்டுக் காட்டுகிறது. U.S. dollar எந்த திசையில் நகரும் என்பதை சந்தை நிபுணர்கள் உன்னிப்பாக கவனித்து வருகின்றனர், ஏனெனில் இது Bitcoin மற்றும் பிற சொத்துக்களில் தாக்கத்தை ஏற்படுத்தக்கூடும்.",
-    "slug": "u-s-dollar-index-s-8-24-rally-faces-a-key-test-what-it-means-for-bitcoin"
+    "hasContent": true,
+    "pubDate": "2026-12-29T01:00:24.000Z"
   },
   {
     "id": "7b4dc76a612c91a3",
+    "slug": "bitcoin-rallies-6-as-active-addresses-hit-their-lowest-level-since-2020",
     "title": "Bitcoin rallies 6% as active addresses hit their lowest level since 2020",
-    "summary": "Glassnode traced the Christmas rally to spot and futures buying as active Bitcoin addresses hit their lowest level in a series beginning in 2020.\nRead the full story on CryptoSlate\nUnderstand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
-    "hasSummary": true,
-    "link": "https://cryptoslate.com/bitcoin-rallies-6-as-active-addresses-hit-their-lowest-level-since-2020/",
-    "source": "CryptoSlate",
     "tags": [
       "Bitcoin",
       "Glassnode"
     ],
+    "source": "CryptoSlate",
     "origin": "rss",
-    "pubDate": "2026-12-29T01:00:01.000Z",
-    "fetchedAt": "2026-12-29T03:01:29.416Z",
-    "isDuplicateOf": null,
-    "content": "Bitcoin recently rallied six percent, driven by spot and futures buying. Data shows this market movement occurred even as active Bitcoin addresses dropped to their lowest level in a series that began in 2020, according to analytics firm Glassnode.",
-    "content_ta": "ஸ்பாட் மற்றும் ஃபியூச்சர்ஸ் வாங்குதல்களின் காரணமாக Bitcoin சமீபத்தில் ஆறு சதவீதம் உயர்ந்தது. Glassnode நிறுவனத்தின் தரவுகளின்படி, 2020-க்குப் பிறகு active Bitcoin addresses மிகக் குறைந்த அளவுக்குக் குறைந்துள்ள போதிலும் இந்த சந்தை உயர்வு ஏற்பட்டுள்ளது.",
-    "slug": "bitcoin-rallies-6-as-active-addresses-hit-their-lowest-level-since-2020"
+    "hasContent": true,
+    "pubDate": "2026-12-29T01:00:01.000Z"
   },
   {
     "id": "9a13be23dc8320e1",
+    "slug": "bitcoin-holders-could-pay-twice-to-solve-a-problem-they-never-face",
     "title": "Bitcoin holders could pay twice to solve a problem they never face",
-    "summary": "At Blockstream’s Dec. 26 estimate, spending all ten directly would cost about 19 sats less if the fee rate stayed flat.\nRead the full story on CryptoSlate\nUnderstand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
-    "hasSummary": true,
-    "link": "https://cryptoslate.com/bitcoin-holders-could-pay-twice-to-solve-a-problem-they-never-face/",
-    "source": "CryptoSlate",
     "tags": [
       "Bitcoin",
       "Blockstream"
     ],
+    "source": "CryptoSlate",
     "origin": "rss",
-    "pubDate": "2026-12-29T00:30:31.000Z",
-    "fetchedAt": "2026-12-29T03:01:29.416Z",
-    "isDuplicateOf": null,
-    "content": "Bitcoin holders could face increased costs under certain conditions when managing transactions. Estimates from Blockstream suggest that spending multiple outputs directly might involve higher fees if transaction rates fluctuate. Industry observers continue to monitor how network fee structures impact everyday users and long-term holders navigating the Bitcoin ecosystem.",
-    "content_ta": "Bitcoin ஹோல்டர்கள் தங்களுடைய பரிவர்த்தனைகளை நிர்வகிக்கும் போது சில நிபந்தனைகளின் கீழ் கூடுதல் கட்டணங்களை எதிர்கொள்ள நேரிடலாம். Blockstream நிறுவனத்தின் மதிப்பீடுகளின்படி, பரிவர்த்தனை கட்டண விகிதங்கள் மாறும்போது பல வெளியீடுகளை நேரடியாகச் செலவழிப்பது அதிக கட்டணங்களை உள்ளடக்கியிருக்கலாம்.",
-    "slug": "bitcoin-holders-could-pay-twice-to-solve-a-problem-they-never-face"
+    "hasContent": true,
+    "pubDate": "2026-12-29T00:30:31.000Z"
   },
   {
     "id": "3eeca0e78b0d85bc",
+    "slug": "aave-proposal-seeks-to-accelerate-477m-leveraged-eth-unwind",
     "title": "Aave proposal seeks to accelerate $477M leveraged ETH unwind",
-    "summary": "Nearly two-thirds of the loans are backed by Kelp DAO’s rsETH, the token at the center of April’s $292 million exploit.",
-    "hasSummary": true,
-    "link": "https://cointelegraph.com/news/aave-proposal-seeks-to-accelerate-477m-leveraged-eth-unwind?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "source": "Cointelegraph",
     "tags": [
       "Aave",
       "Kelp DAO",
       "Ethereum"
     ],
+    "source": "Cointelegraph",
     "origin": "rss",
-    "pubDate": "2026-12-29T00:20:45.000Z",
-    "fetchedAt": "2026-12-29T03:01:29.416Z",
-    "isDuplicateOf": null,
-    "content": "A new Aave proposal aims to accelerate the unwinding of $477 million in leveraged ETH positions. Nearly two-thirds of these loans are backed by Kelp DAO’s rsETH token, which was previously involved in a major exploit earlier this year.",
-    "content_ta": "Aave-ல் புதிய an மசோதா $477 மில்லியன் மதிப்பிலான leveraged ETH நிலுவைகளை விரைவுபடுத்துவதை நோக்கமாகக் கொண்டுள்ளது. இந்த கடன்களில் மூன்றில் இரண்டு பங்கு Kelp DAO-வின் rsETH டோக்கன்களால் ஆதரிக்கப்படுகின்றன, இது முன்னர் ஏப்ரல் மாதத்தில் ஒரு பெரிய exploit-ல் சிக்கியது.",
-    "slug": "aave-proposal-seeks-to-accelerate-477m-leveraged-eth-unwind"
+    "hasContent": true,
+    "pubDate": "2026-12-29T00:20:45.000Z"
   },
   {
     "id": "29d9501b9a4546ee",
@@ -715,95 +814,5 @@
     "origin": "rss",
     "hasContent": false,
     "pubDate": "2026-12-28T14:13:15.000Z"
-  },
-  {
-    "id": "0fbff3f6571e3147",
-    "slug": "sui-price-prediction-can-the-falling-wedge-trigger-a-rally-past-1-mark",
-    "title": "SUI Price Prediction: Can the Falling Wedge Trigger a Rally Past $1 Mark?",
-    "tags": [
-      "SUI"
-    ],
-    "source": "Coinpedia",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-28T14:01:37.000Z"
-  },
-  {
-    "id": "79805f2fb5053655",
-    "slug": "bitcoin-s-low-risk-signal-is-back-last-time-btc-hit-87k-then-crashed-to-41k",
-    "title": "Bitcoin’s ‘Low Risk’ Signal Is Back. Last Time, BTC Hit $87K Then Crashed to $41K",
-    "tags": [
-      "Bitcoin"
-    ],
-    "source": "NewsBTC",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-28T13:49:34.000Z"
-  },
-  {
-    "id": "14799f580b2ad225",
-    "slug": "ethereum-post-quantum-security-can-the-network-handle-ai-and-quantum-threats",
-    "title": "Ethereum Post-Quantum Security: Can the Network Handle AI and Quantum Threats?",
-    "tags": [
-      "Ethereum",
-      "Bankless",
-      "Ansgar Dietrichs"
-    ],
-    "source": "Coinpedia",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-28T13:49:34.000Z"
-  },
-  {
-    "id": "eb136a7e946539d8",
-    "slug": "vietnam-grants-first-crypto-exchange-license-to-scex",
-    "title": "Vietnam grants first crypto exchange license to SCEX",
-    "tags": [],
-    "source": "Cointelegraph",
-    "origin": "rss",
-    "hasContent": false,
-    "pubDate": "2026-12-28T13:48:41.000Z"
-  },
-  {
-    "id": "e9204d004eb3480a",
-    "slug": "justin-sun-s-father-trims-tron-inc-stake-by-223-million-as-rival-treasury-stocks-tumble",
-    "title": "Justin Sun’s father trims Tron Inc. stake by $223 million as rival treasury stocks tumble",
-    "tags": [
-      "Justin Sun",
-      "Tron Inc.",
-      "Bravemorning",
-      "TRX"
-    ],
-    "source": "CryptoSlate",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-28T13:40:27.000Z"
-  },
-  {
-    "id": "bc9cb43f1872221a",
-    "slug": "traditional-stock-perpetuals-eclipse-ethereum-altcoin-volume-as-bitcoin-dominance-holds-firm-in-2026",
-    "title": "Traditional Stock Perpetuals Eclipse Ethereum, Altcoin Volume as Bitcoin Dominance Holds Firm in 2026",
-    "tags": [
-      "Bitcoin",
-      "Ethereum",
-      "Glassnode"
-    ],
-    "source": "Crowdfund Insider",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-28T13:38:01.000Z"
-  },
-  {
-    "id": "686e61945e6de412",
-    "slug": "popdex-distributes-57-000-usdt-in-final-megapop-draw-of-2026",
-    "title": "PopDEX Distributes 57,000+ USDT in Final MegaPop Draw of 2026",
-    "tags": [
-      "PopDEX",
-      "USDT"
-    ],
-    "source": "BeInCrypto",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-28T13:25:40.000Z"
   }
 ]
