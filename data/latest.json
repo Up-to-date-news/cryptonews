@@ -1,61 +1,79 @@
 [
   {
-    "id": "c0838a648ff3d9af",
-    "title": "Pump.fun’s weekly volume hits $231M as PUMP rallied to $0.0035 – Bulls eye $0.0037",
-    "summary": "Can PUMP keep its rally going?",
+    "id": "7d79fc9aef3a4948",
+    "title": "Card Issuers Rank Real-Time Wallet Issuance as Top Factor in Choosing Processor",
+    "summary": "Card issuers are putting processors on notice as real-time digital wallet issuance shifts from a differentiator to a baseline requirement for winning and keeping cardholder spend, according to a PYMNTS Intelligence report. Sixty-seven percent of surveyed U.S. card issuer executives ranked real-time digital wallet issuance as the top factor shaping their processor preference, ahead of […]\nThe post Card Issuers Rank Real-Time Wallet Issuance as Top Factor in Choosing Processor appeared first on PYMNTS.com.",
     "hasSummary": true,
-    "link": "https://ambcrypto.com/pump-funs-weekly-volume-hits-231m-as-pump-rallied-to-0-0035-bulls-eye-0-0037/",
-    "source": "AMBCrypto",
+    "link": "https://www.pymnts.com/news/payment-methods/mobile-payments/2026/card-issuers-rank-real-time-wallet-issuance-as-top-factor-in-choosing-processor/",
+    "source": "PYMNTS",
+    "tags": [],
+    "origin": "rss",
+    "pubDate": "2026-12-30T00:22:56.000Z",
+    "fetchedAt": "2026-12-30T00:59:36.583Z",
+    "isDuplicateOf": null,
+    "content": null,
+    "slug": "card-issuers-rank-real-time-wallet-issuance-as-top-factor-in-choosing-processor"
+  },
+  {
+    "id": "0022ed3944142f21",
+    "title": "Aave proposal could expose $139.6 million Ethereum staking strategy to premature liquidations",
+    "summary": "LlamaRisk’s plan would lower the liquidation threshold for affected Ethereum loans to 93.5%, below StakeWise’s documented 94.5% exit trigger.\nRead the full story on CryptoSlate\nUnderstand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
+    "hasSummary": true,
+    "link": "https://cryptoslate.com/aave-proposal-could-expose-139-6-million-ethereum-staking-strategy-to-premature-liquidations/",
+    "source": "CryptoSlate",
+    "tags": [
+      "Aave",
+      "Ethereum",
+      "LlamaRisk",
+      "StakeWise"
+    ],
+    "origin": "rss",
+    "pubDate": "2026-12-30T00:10:12.000Z",
+    "fetchedAt": "2026-12-30T00:59:36.583Z",
+    "isDuplicateOf": null,
+    "content": "A new LlamaRisk proposal for Aave could expose a $139.6 million Ethereum staking strategy to premature liquidations. The plan seeks to lower the liquidation threshold for affected Ethereum loans to 93.5%. This is below StakeWise's documented 94.5% exit trigger, raising potential risks for the lending protocol.",
+    "content_ta": "Aave-க்கான புதிய LlamaRisk முன்மொழிவு $139.6 மில்லியன் மதிப்பிலான Ethereum ஸ்டேக்கிங் உத்தியை முன்கூட்டியே லிக்விடேஷன் செய்ய வழிவகுக்கலாம். பாதிக்கப்படும் Ethereum கடன்களுக்கான லிக்விடேஷன் வரம்பை 93.5% ஆகக் குறைக்க இந்தத் திட்டம் முயல்கிறது. இது StakeWise-ன் 94.5% வெளியேறும் வரம்பிற்குக் கீழே உள்ளது.",
+    "slug": "aave-proposal-could-expose-139-6-million-ethereum-staking-strategy-to-premature-liquidations"
+  },
+  {
+    "id": "c0838a648ff3d9af",
+    "slug": "pump-fun-s-weekly-volume-hits-231m-as-pump-rallied-to-0-0035-bulls-eye-0-0037",
+    "title": "Pump.fun’s weekly volume hits $231M as PUMP rallied to $0.0035 – Bulls eye $0.0037",
     "tags": [
       "Pump.fun",
       "PUMP"
     ],
+    "source": "AMBCrypto",
     "origin": "rss",
-    "pubDate": "2026-12-29T21:00:58.000Z",
-    "fetchedAt": "2026-12-29T21:01:33.586Z",
-    "isDuplicateOf": null,
-    "content": "Pump.fun recorded a weekly volume of $231 million as its native token PUMP rallied to $0.0035. Market analysts and bulls are now eyeing a potential price target of $0.0037 as the strong upward momentum continues to attract attention across the digital asset space.",
-    "content_ta": "Pump.fun தளத்தின் வாராந்திர வர்த்தக அளவு $231 மில்லியனை எட்டியுள்ளது. மேலும், அதன் PUMP டோக்கன் $0.0035 ஆக உயர்ந்துள்ளது. இதன் தொடர் விலை உயர்வு காரணமாக, காளைகள் (Bulls) அடுத்த இலக்காக $0.0037 ஐ எதிர்நோக்கியுள்ளனர்.",
-    "slug": "pump-fun-s-weekly-volume-hits-231m-as-pump-rallied-to-0-0035-bulls-eye-0-0037"
+    "hasContent": true,
+    "pubDate": "2026-12-29T21:00:58.000Z"
   },
   {
     "id": "609cebb46ac5f0e0",
+    "slug": "fbi-investigates-hack-that-stole-code-from-google-s-most-powerful-ai-model",
     "title": "FBI Investigates Hack That Stole Code From Google’s Most Powerful AI Model",
-    "summary": "Google confirmed a hacker stole code from two Gemini models over Christmas but hasn't disclosed whether the attacker also obtained the weights that could allow someone to recreate them independently.",
-    "hasSummary": true,
-    "link": "https://decrypt.co/385781/fbi-investigates-hack-stole-code-google-most-powerful-ai-model",
-    "source": "Decrypt",
     "tags": [
       "Google",
       "FBI",
       "Gemini"
     ],
+    "source": "Decrypt",
     "origin": "rss",
-    "pubDate": "2026-12-29T20:34:57.000Z",
-    "fetchedAt": "2026-12-29T21:01:33.586Z",
-    "isDuplicateOf": null,
-    "content": "The FBI is investigating a security breach after a hacker stole source code from two of Google's advanced Gemini AI models over the Christmas holiday. Google confirmed the incident occurred, though the company has not yet clarified whether the attacker gained access to critical model weights that could potentially enable the unauthorized recreation of the powerful technology.",
-    "content_ta": "கிறிஸ்துமஸ் பண்டிகையின் போது Google நிறுவனத்தின் இரண்டு மேம்பட்ட Gemini AI மாடல்களின் சோர்ஸ் கோட் ஹேக்கர் ஒருவரால் திருடப்பட்டுள்ளது. இது தொடர்பான சைபர் தாக்குதல் குறித்து FBI விசாரணை நடத்தி வருகிறது. இந்தத் தாக்குதலில் சக்திவாய்ந்த இந்தத் தொழில்நுட்பத்தை சுயாதீனமாக உருவாக்க உதவும் முக்கியமான மாடல் வெயிட்ஸ் திருடப்பட்டதா என்பது குறித்து Google இன்னும் அதிகாரப்பூர்வமாகத் தெரிவிக்கவில்லை.",
-    "slug": "fbi-investigates-hack-that-stole-code-from-google-s-most-powerful-ai-model"
+    "hasContent": true,
+    "pubDate": "2026-12-29T20:34:57.000Z"
   },
   {
     "id": "78a52ab659436938",
+    "slug": "google-traces-gemini-4-code-theft-to-an-employee-credential-vulnerability",
     "title": "Google traces Gemini 4 code theft to an employee credential vulnerability",
-    "summary": "Google found no signs of unauthorized access to customer data but has yet to say how much code the attacker copied.\nRead the full story on CryptoSlate\nUnderstand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
-    "hasSummary": true,
-    "link": "https://cryptoslate.com/google-traces-gemini-4-code-theft-to-an-employee-credential-vulnerability/",
-    "source": "CryptoSlate",
     "tags": [
       "Google",
       "Gemini"
     ],
+    "source": "CryptoSlate",
     "origin": "rss",
-    "pubDate": "2026-12-29T20:30:31.000Z",
-    "fetchedAt": "2026-12-29T21:01:33.586Z",
-    "isDuplicateOf": null,
-    "content": "Google has traced the theft of Gemini 4 code to a vulnerability involving employee credentials. While the tech giant found no evidence that customer data was accessed without authorization, it has not yet disclosed the exact amount of code that was copied by the attacker. Further investigations into the security breach are currently ongoing.",
-    "content_ta": "Employee credential-ல் ஏற்பட்ட ஒரு vulnerability காரணமாகவே Gemini 4 code theft நடந்துள்ளதாக Google கண்டறிந்துள்ளது. Customer data-வுக்கு எந்தவொரு unauthorized access-ம் கிடைக்கவில்லை என்று Google உறுதிப்படுத்தியுள்ளது. இருப்பினும், attacker எவ்வளவு code-ஐ copied செய்தார் என்பது பற்றிய விவரங்களை நிறுவனம் இன்னும் வெளியிடவில்லை.",
-    "slug": "google-traces-gemini-4-code-theft-to-an-employee-credential-vulnerability"
+    "hasContent": true,
+    "pubDate": "2026-12-29T20:30:31.000Z"
   },
   {
     "id": "38ca4a9e260cb04c",
@@ -764,27 +782,5 @@
     "origin": "rss",
     "hasContent": false,
     "pubDate": "2026-12-29T13:27:18.000Z"
-  },
-  {
-    "id": "a2ae96f03d8a9f60",
-    "slug": "bitcoin-price-tests-historic-100-month-moving-average-amid-btc-mining-stress-quantum-risks-and",
-    "title": "Bitcoin Price Tests Historic 100-Month Moving Average Amid BTC Mining Stress, Quantum Risks, and Global Market Turmoil",
-    "tags": [],
-    "source": "Crowdfund Insider",
-    "origin": "rss",
-    "hasContent": false,
-    "pubDate": "2026-12-29T13:04:57.000Z"
-  },
-  {
-    "id": "db948e60738ccb50",
-    "slug": "death-cross-looms-but-is-bitcoin-ready-for-a-comeback",
-    "title": "Death Cross Looms, But Is Bitcoin Ready For A Comeback?",
-    "tags": [
-      "Bitcoin"
-    ],
-    "source": "CryptoPotato",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-29T13:01:21.000Z"
   }
 ]
