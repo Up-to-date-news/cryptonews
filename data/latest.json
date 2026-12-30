@@ -1,5 +1,24 @@
 [
   {
+    "id": "80f8922822e11db6",
+    "title": "Coinbase says Solana deposit bug behind $87.5 million hack of corporate funds",
+    "summary": "The exchange said customer assets were untouched, and the attacker rehearsed the exploit for months.",
+    "hasSummary": true,
+    "link": "https://www.coindesk.com/business/2026/12/30/coinbase-says-solana-deposit-bug-behind-usd87-5-million-hack-of-corporate-funds",
+    "source": "CoinDesk",
+    "tags": [
+      "Coinbase",
+      "Solana"
+    ],
+    "origin": "rss",
+    "pubDate": "2026-12-30T15:11:40.000Z",
+    "fetchedAt": "2026-12-30T15:25:51.906Z",
+    "isDuplicateOf": null,
+    "content": "Cryptocurrency exchange Coinbase revealed that a Solana deposit bug was behind a major hack that resulted in the loss of $87.5 million in corporate funds. The company assured the public that customer assets remained completely untouched during the security breach. Investigations further revealed that the attacker had spent months rehearsing the exploit before executing the theft.",
+    "content_ta": "Solana டெபாசிட் பிழை காரணமாக கோடீஸ்வர நிறுவனத்தின் நிதி ஹேக் செய்யப்பட்டு 87.5 மில்லியன் டாலர் திருடப்பட்டதாக cryptocurrency exchange நிறுவனமான Coinbase தெரிவித்துள்ளது. வாடிக்கையாளர்களின் சொத்துக்கள் முற்றிலும் பாதுகாப்பாக இருப்பதாகவும், இந்தத் தாக்குதலுக்கு பல மாதங்களாக ஹேக்கர் ஒத்திகை பார்த்ததாகவும் நிறுவனம் உறுதிப்படுத்தியது.",
+    "slug": "coinbase-says-solana-deposit-bug-behind-87-5-million-hack-of-corporate-funds"
+  },
+  {
     "id": "f7797844d5c2d449",
     "slug": "cftc-chairman-michael-selig-vows-to-appeal-stock-perpetuals-halt-as-agency-faces-jan-5-deadline",
     "title": "CFTC Chairman Michael Selig Vows to Appeal Stock Perpetuals Halt as Agency Faces Jan. 5 Deadline",
@@ -11,21 +30,15 @@
   },
   {
     "id": "390a24513b4914ed",
+    "slug": "onyze-wins-mica-authorisation-to-supply-digital-asset-infrastructure",
     "title": "ONYZE wins MiCA authorisation to supply digital asset infrastructure",
-    "summary": "ONYZE wins MiCA authorisation to supply digital asset infrastructure\n\nai_editor\n\nThu, 17 Dec 2026 - 05:30",
-    "hasSummary": true,
-    "link": "https://thefintechtimes.com/crypto-digital-assets/onyze-wins-mica-authorisation-supply-digital-asset-infrastructure",
-    "source": "The Fintech Times",
     "tags": [
       "ONYZE"
     ],
+    "source": "The Fintech Times",
     "origin": "rss",
-    "pubDate": "2026-12-30T14:47:03.000Z",
-    "fetchedAt": "2026-12-30T15:01:42.598Z",
-    "isDuplicateOf": null,
-    "content": "ONYZE has officially secured MiCA authorization to provide digital asset infrastructure. This regulatory milestone allows the company to expand its services within the compliant digital asset ecosystem, marking a significant step forward in its operations and adherence to European regulatory standards.",
-    "content_ta": "Digital asset infrastructure வழங்குவதற்காக ONYZE நிறுவனம் MiCA அனுமதியை அதிகாரப்பூர்வமாக பெற்றுள்ளது. இந்த ஒழுங்குமுறை மைல்கல், ஐரோப்பிய ஒழுங்குமுறை தரங்களுக்கு இணங்க நிறுவனம் தனது சேவைகளை விரிவுபடுத்த உதவுகிறது.",
-    "slug": "onyze-wins-mica-authorisation-to-supply-digital-asset-infrastructure"
+    "hasContent": true,
+    "pubDate": "2026-12-30T14:47:03.000Z"
   },
   {
     "id": "677a7f2199185b66",
@@ -52,18 +65,13 @@
   },
   {
     "id": "1d5e8cf5e493e2d1",
+    "slug": "usa-s-circulation-shows-dramatic-growth",
     "title": "USA₮’s Circulation Shows Dramatic Growth",
-    "summary": "Anchorage Digital says that USA₮ circulation has grown by almost 900% since last January. The stablecoin went from 17.5 million to 174.6 million in circulation, according to its November 2026 reserve report. This represents an increase of approximately $157 million to  $175,340,157. Deloitte & Touche... Read More",
-    "hasSummary": true,
-    "link": "https://www.crowdfundinsider.com/2026/12/333210-usa%e2%82%aes-circulation-shows-dramatic-growth/",
-    "source": "Crowdfund Insider",
     "tags": [],
+    "source": "Crowdfund Insider",
     "origin": "rss",
-    "pubDate": "2026-12-30T14:25:55.000Z",
-    "fetchedAt": "2026-12-30T15:01:42.598Z",
-    "isDuplicateOf": null,
-    "content": null,
-    "slug": "usa-s-circulation-shows-dramatic-growth"
+    "hasContent": false,
+    "pubDate": "2026-12-30T14:25:55.000Z"
   },
   {
     "id": "f0f98381eb4e0b25",
@@ -93,11 +101,8 @@
   },
   {
     "id": "c8bab6d474e0a4b6",
+    "slug": "tech-giants-2027-capital-spending-could-hit-1-2-trillion",
     "title": "Tech Giants’ 2027 Capital Spending Could Hit $1.2 Trillion",
-    "summary": "Five American tech giants are expected to make $1.2 trillion in capital expenditures in 2027. That’s according to a report Wednesday (Dec. 30) by the Financial Times, citing an estimate from Visible Alpha. It shows that spending by the five companies — Amazon, Google, Meta, Microsoft and Oracle — will exceed total spending by the rest of the S&P 500. The five companies already accounted for […]\nThe post Tech Giants’ 2027 Capital Spending Could Hit $1.2 Trillion appeared first on PYMNTS.com.",
-    "hasSummary": true,
-    "link": "https://www.pymnts.com/big-tech/2026/tech-giants-2027-capital-spending-could-hit-1-2-trillion/",
-    "source": "PYMNTS",
     "tags": [
       "Amazon",
       "Google",
@@ -107,13 +112,10 @@
       "Financial Times",
       "Visible Alpha"
     ],
+    "source": "PYMNTS",
     "origin": "rss",
-    "pubDate": "2026-12-30T14:24:44.000Z",
-    "fetchedAt": "2026-12-30T15:01:42.598Z",
-    "isDuplicateOf": null,
-    "content": "A new report from Financial Times and Visible Alpha estimates that five major American tech companies could reach $1.2 trillion in capital expenditures by 2027. This projected spending by Amazon, Google, Meta, Microsoft, and Oracle is expected to surpass the combined total spending of all other companies in the S&P 500 index.",
-    "content_ta": "Financial Times மற்றும் Visible Alpha வெளியிட்ட புதிய அறிக்கையின்படி, 2027-க்குள் ஐந்து முக்கிய அமெரிக்க டெக் நிறுவனங்களின் மூலதனச் செலவினம் 1.2 டிரில்லியன் டாலரை எட்டக்கூடும் என மதிப்பிடப்பட்டுள்ளது. Amazon, Google, Meta, Microsoft மற்றும் Oracle ஆகிய ஐந்து நிறுவனங்களின் இந்த எதிர்பார்க்கப்படும் செலவு, S&P 500 குறியீட்டில் உள்ள மற்ற அனைத்து நிறுவனங்களின் மொத்த செலவீனத்தை விட அதிகமாக இருக்கும் என எதிர்பார்க்கப்படுகிறது.",
-    "slug": "tech-giants-2027-capital-spending-could-hit-1-2-trillion"
+    "hasContent": true,
+    "pubDate": "2026-12-30T14:24:44.000Z"
   },
   {
     "id": "ae155c9fb847480a",
@@ -146,59 +148,41 @@
   },
   {
     "id": "8a9c707ffc9e564b",
+    "slug": "churchill-downs-sells-two-regional-casinos-to-clairvest-for-940m",
     "title": "Churchill Downs sells two regional casinos to Clairvest for $940m",
-    "summary": "Churchill Downs sells two regional casinos to Clairvest for $940m\n\nai_editor\n\nWed, 30 Dec 2026 - 05:24",
-    "hasSummary": true,
-    "link": "https://thefintechtimes.com/fintech/churchill-downs-sells-two-regional-casinos-clairvest-940m",
-    "source": "The Fintech Times",
     "tags": [
       "Churchill Downs",
       "Clairvest"
     ],
+    "source": "The Fintech Times",
     "origin": "rss",
-    "pubDate": "2026-12-30T14:02:03.000Z",
-    "fetchedAt": "2026-12-30T15:01:42.598Z",
-    "isDuplicateOf": null,
-    "content": "Churchill Downs has announced the sale of two of its regional casinos to Clairvest for a total transaction value of 940 million dollars. The agreement marks a significant portfolio adjustment for Churchill Downs as it divests these regional gaming assets to the investment firm.",
-    "content_ta": "Churchill Downs நிறுவனம் தங்களது இரண்டு regional casinos-ஐ Clairvest-க்கு $940m மதிப்பில் விற்பனை செய்துள்ளதாக அறிவித்துள்ளது. இந்த ஒப்பந்தத்தின் மூலம் Churchill Downs தனது கேமிங் சொத்துகளில் குறிப்பிடத்தக்க மாற்றங்களைச் செய்துள்ளது.",
-    "slug": "churchill-downs-sells-two-regional-casinos-to-clairvest-for-940m"
+    "hasContent": true,
+    "pubDate": "2026-12-30T14:02:03.000Z"
   },
   {
     "id": "9f7c7992eebc4d5a",
+    "slug": "credit-constraints-push-shoppers-toward-bnpl-first",
     "title": "Credit Constraints Push Shoppers Toward BNPL First",
-    "summary": "Concern about potential credit card declines is reshaping how shoppers rank payment methods when their checking balances fall short, putting buy now, pay later (BNPL) squarely in contention for mid-sized and big-ticket bills, according to a recent PYMNTS Intelligence report. Among BNPL-eligible consumers who ranked at least two options, 38% said they would try BNPL […]\nThe post Credit Constraints Push Shoppers Toward BNPL First appeared first on PYMNTS.com.",
-    "hasSummary": true,
-    "link": "https://www.pymnts.com/bnpl/2026/credit-constraints-push-shoppers-toward-bnpl-first/",
-    "source": "PYMNTS",
     "tags": [
       "PYMNTS Intelligence"
     ],
+    "source": "PYMNTS",
     "origin": "rss",
-    "pubDate": "2026-12-30T14:00:44.000Z",
-    "fetchedAt": "2026-12-30T15:01:42.598Z",
-    "isDuplicateOf": null,
-    "content": "Rising credit constraints and fears of card declines are changing how shoppers handle lower checking balances, according to a PYMNTS Intelligence report. When facing mid-sized and big-ticket purchases, a growing number of eligible consumers now rank buy now, pay later options among their top payment choices, reshaping traditional checkout habits.",
-    "content_ta": "கிரெடிட் கட்டுப்பாடுகள் மற்றும் கார்டு நிராகரிப்பு பற்றிய அச்சங்கள் காரணமாக ஷாப்பிங் செய்பவர்கள் வாங்கும் முறைகளை மாற்றிக் கொண்டுள்ளதாக PYMNTS Intelligence அறிக்கை தெரிவிக்கிறது. நடுத்தர மற்றும் பெரிய தொகையான பில்களை செலுத்தும்போது, தகுதியான நுகர்வோர் மத்தியில் BNPL எனப்படும் 'இப்போது வாங்குங்கள், பின்னர் செலுத்துங்கள்' முறைக்கு முன்னுரிமை அளிப்பது அதிகரித்து வருவதாக அந்த அறிக்கை கூறுகிறது.",
-    "slug": "credit-constraints-push-shoppers-toward-bnpl-first"
+    "hasContent": true,
+    "pubDate": "2026-12-30T14:00:44.000Z"
   },
   {
     "id": "077892766aa886ca",
+    "slug": "american-fintech-council-praises-oregon-s-participation-in-emerging-domains-and-web-intelligence",
     "title": "American Fintech Council Praises Oregon’s Participation in Emerging Domains and Web Intelligence Navigator Project",
-    "summary": "The American Fintech Council (AFC) has issued a statement lauding Oregon’s participation in the Emerging Domains and Web Intelligence Navigator (EDWIN) project. The Oregon Department and its Division of Financial Regulation (DFR) have removed 30 fraudulent investment websites in Oregon. Overall, the initiative is said to... Read More",
-    "hasSummary": true,
-    "link": "https://www.crowdfundinsider.com/2026/12/333209-american-fintech-council-praises-oregons-participation-in-emerging-domains-and-web-intelligence-navigator-project/",
-    "source": "Crowdfund Insider",
     "tags": [
       "American Fintech Council",
       "Oregon"
     ],
+    "source": "Crowdfund Insider",
     "origin": "rss",
-    "pubDate": "2026-12-30T13:57:34.000Z",
-    "fetchedAt": "2026-12-30T15:01:42.598Z",
-    "isDuplicateOf": null,
-    "content": "The American Fintech Council has praised Oregon's involvement in the Emerging Domains and Web Intelligence Navigator project. Through this initiative, the Oregon Department and its Division of Financial Regulation successfully removed numerous fraudulent investment websites, helping to protect consumers from online scams and financial fraud within the state.",
-    "content_ta": "Emerging Domains and Web Intelligence Navigator ப்ராஜெக்ட்டில் ஒரிகான் கலந்துகொண்டதை American Fintech Council பாராட்டியுள்ளது. இந்த முயற்சியின் மூலம், Oregon Department மற்றும் அதன் Division of Financial Regulation ஆகியவை பல மோசடியான முதலீட்டு வலைத்தளங்களை வெற்றிகரமாக நீக்கியுள்ளன.",
-    "slug": "american-fintech-council-praises-oregon-s-participation-in-emerging-domains-and-web-intelligence"
+    "hasContent": true,
+    "pubDate": "2026-12-30T13:57:34.000Z"
   },
   {
     "id": "3d0f9fce70c88e61",
@@ -222,22 +206,16 @@
   },
   {
     "id": "a6e149feecb1d0ea",
+    "slug": "bittensor-tao-token-price-falls-after-suspected-hacker-wallet-offloads-55-000-tokens-for-7-9-million",
     "title": "Bittensor TAO Token Price Falls After Suspected Hacker Wallet Offloads 55,000 Tokens for $7.9 Million",
-    "summary": "A wallet flagged as potentially belonging to a malicious actor rapidly converted tens of thousands of Bittensor’s native tokens into ether in a short window on December 30, generating immediate downward pressure on the asset’s price. On-chain observers tracked the address beginning with 0xbace as... Read More",
-    "hasSummary": true,
-    "link": "https://www.crowdfundinsider.com/2026/12/333167-bittensor-tao-token-price-falls-after-suspected-hacker-wallet-offloads-55000-tokens-for-7-9-million/",
-    "source": "Crowdfund Insider",
     "tags": [
       "Bittensor",
       "TAO"
     ],
+    "source": "Crowdfund Insider",
     "origin": "rss",
-    "pubDate": "2026-12-30T13:27:31.000Z",
-    "fetchedAt": "2026-12-30T15:01:42.598Z",
-    "isDuplicateOf": null,
-    "content": "The Bittensor TAO token price experienced a decline following an incident where a wallet suspected to belong to a hacker offloaded 55,000 tokens. The address rapidly converted the assets into ether within a short timeframe, creating immediate downward pressure on the cryptocurrency's market value as on-chain observers tracked the movement.",
-    "content_ta": "Bittensor TAO டோக்கன் விலை, ஹேக்கர் ஒருவருக்கு சொந்தமானது என்று சந்தேகிக்கப்படும் வாலட் மூலம் 55,000 டோக்கன்கள் விற்கப்பட்டதை அடுத்து சரிவை சந்தித்தது. இந்த விலாசம் குறுகிய காலத்திற்குள் சொத்துக்களை ether ஆக மாற்றியது, இதனால் ஆன்-சயின் கண்காணிப்பாளர்கள் இந்த நடவடிக்கையைக் கண்காணித்தபோது கிரிப்டோகரன்சியின் சந்தை மதிப்பில் உடனடியாக கீழ்நோக்கிய அழுத்தம் ஏற்பட்டது.",
-    "slug": "bittensor-tao-token-price-falls-after-suspected-hacker-wallet-offloads-55-000-tokens-for-7-9-million"
+    "hasContent": true,
+    "pubDate": "2026-12-30T13:27:31.000Z"
   },
   {
     "id": "1a700e55aff929d6",
@@ -342,18 +320,13 @@
   },
   {
     "id": "8d91d1e6428c5149",
+    "slug": "changenow-brings-payments-and-trading-together-in-its-crypto-super-app",
     "title": "ChangeNOW Brings Payments and Trading Together in Its Crypto Super App",
-    "summary": "The post ChangeNOW Brings Payments and Trading Together in Its Crypto Super App appeared first on Coinpedia Fintech News\nKINGSTOWN, Saint Vincent and the Grenadines, December 29, 2026 — ChangeNOW has redesigned ChangeNOW Account, its custodial wallet, as the company expands beyond one-time crypto swaps. Previously organized around individual transactions, the account now opens with a portfolio overview and includes dedicated Payments and Trade sections. Swaps, payments, and transfers draw on the same account …",
-    "hasSummary": true,
-    "link": "https://coinpedia.org/press-release/changenow-brings-payments-and-trading-together-in-its-crypto-super-app/",
-    "source": "Coinpedia",
     "tags": [],
+    "source": "Coinpedia",
     "origin": "rss",
-    "pubDate": "2026-12-30T12:42:25.000Z",
-    "fetchedAt": "2026-12-30T15:01:42.598Z",
-    "isDuplicateOf": null,
-    "content": null,
-    "slug": "changenow-brings-payments-and-trading-together-in-its-crypto-super-app"
+    "hasContent": false,
+    "pubDate": "2026-12-30T12:42:25.000Z"
   },
   {
     "id": "8a5cf9957c66c845",
@@ -380,21 +353,15 @@
   },
   {
     "id": "456c88ea5bb511f7",
+    "slug": "m4markets-reports-70-4-revenue-rise-as-trading-volume-quadruples",
     "title": "M4Markets reports 70.4% revenue rise as trading volume quadruples",
-    "summary": "M4Markets reports 70.4% revenue rise as trading volume quadruples\n\nai_editor\n\nThu, 17 Dec 2026 - 05:30",
-    "hasSummary": true,
-    "link": "https://thefintechtimes.com/fintech/m4markets-reports-704-revenue-rise-trading-volume-quadruples",
-    "source": "The Fintech Times",
     "tags": [
       "M4Markets"
     ],
+    "source": "The Fintech Times",
     "origin": "rss",
-    "pubDate": "2026-12-30T12:32:02.000Z",
-    "fetchedAt": "2026-12-30T15:01:42.598Z",
-    "isDuplicateOf": null,
-    "content": "M4Markets has announced a significant 70.4% increase in its revenue for the period. According to the company's latest financial reports, this impressive growth was largely driven by a massive surge in client activity, which caused its overall trading volume to quadruple.",
-    "content_ta": "M4Markets நிறுவனம் தனது வருவாயில் 70.4 சதவீத குறிப்பிடத்தக்க வளர்ச்சியைப் பதிவு செய்துள்ளது. நிறுவனத்தின் சமீபத்திய நிதி அறிக்கைகளின்படி, வாடிக்கையாளர் வர்த்தக நடவடிக்கை பெருமளவு அதிகரித்ததன் காரணமாகவே ஒட்டுமொத்த வர்த்தக அளவு நான்கு மடங்காக உயர்ந்ததாகத் தெரிவிக்கப்பட்டுள்ளது.",
-    "slug": "m4markets-reports-70-4-revenue-rise-as-trading-volume-quadruples"
+    "hasContent": true,
+    "pubDate": "2026-12-30T12:32:02.000Z"
   },
   {
     "id": "0ba2186f95338c2d",
@@ -408,22 +375,16 @@
   },
   {
     "id": "f7f907c9e5df8901",
+    "slug": "bitcoin-101-everything-you-need-to-know-about-the-future-of-money",
     "title": "Bitcoin 101: Everything You Need to Know About the Future of Money",
-    "summary": "The post Bitcoin 101: Everything You Need to Know About the Future of Money appeared first on Coinpedia Fintech News\nBitcoin (BTC) is a decentralised digital currency that allows people to send and receive value over a peer-to-peer network without relying on a central bank or payment intermediary to process transactions. Introduced in 2009 by an individual or group using the name Satoshi Nakamoto, Bitcoin uses blockchain technology to maintain a public record of transactions. …",
-    "hasSummary": true,
-    "link": "https://coinpedia.org/beginners-guide/what-is-bitcoin/",
-    "source": "Coinpedia",
     "tags": [
       "Bitcoin",
       "Satoshi Nakamoto"
     ],
+    "source": "Coinpedia",
     "origin": "rss",
-    "pubDate": "2026-12-30T12:27:22.000Z",
-    "fetchedAt": "2026-12-30T15:01:42.598Z",
-    "isDuplicateOf": null,
-    "content": "Bitcoin is a decentralized digital currency introduced in 2009 by Satoshi Nakamoto. It enables peer-to-peer transactions over a network without relying on central banks or intermediaries. Utilizing blockchain technology, Bitcoin maintains a secure, public record of all transactions, making it a foundational asset in the evolving landscape of digital money.",
-    "content_ta": "Bitcoin என்பது 2009 ஆம் ஆண்டில் Satoshi Nakamoto என்பவரால் அறிமுகப்படுத்தப்பட்ட ஒரு பரவலாக்கப்பட்ட டிஜிட்டல் நாணயம் ஆகும். இது மத்திய வங்கிகள் அல்லது இடைத்தரகர்களை நம்பியிருக்காமல், பியர்-டு-பியர் பிணையம் மூலம் பரிவர்த்தனைகளை மேற்கொள்ள அனுமதிக்கிறது. பிளாக்சைன் தொழில்நுட்பத்தைப் பயன்படுத்தி அனைத்து பரிவர்த்தனைகளின் பொதுவான பதிவை இது பராமரிக்கிறது.",
-    "slug": "bitcoin-101-everything-you-need-to-know-about-the-future-of-money"
+    "hasContent": true,
+    "pubDate": "2026-12-30T12:27:22.000Z"
   },
   {
     "id": "eb47183dd1565db4",
@@ -801,19 +762,5 @@
     "origin": "rss",
     "hasContent": true,
     "pubDate": "2026-12-30T08:09:35.000Z"
-  },
-  {
-    "id": "22f3bfe4c57b28a3",
-    "slug": "guidewire-acquires-london-insurtech-hyperexponential-for-2-1bn",
-    "title": "Guidewire acquires London insurtech hyperexponential for $2.1bn",
-    "tags": [
-      "Guidewire",
-      "hyperexponential",
-      "London"
-    ],
-    "source": "The Fintech Times",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-30T08:02:02.000Z"
   }
 ]

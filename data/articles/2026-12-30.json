@@ -1510,5 +1510,24 @@
     "content": "The Bittensor TAO token price experienced a decline following an incident where a wallet suspected to belong to a hacker offloaded 55,000 tokens. The address rapidly converted the assets into ether within a short timeframe, creating immediate downward pressure on the cryptocurrency's market value as on-chain observers tracked the movement.",
     "content_ta": "Bittensor TAO டோக்கன் விலை, ஹேக்கர் ஒருவருக்கு சொந்தமானது என்று சந்தேகிக்கப்படும் வாலட் மூலம் 55,000 டோக்கன்கள் விற்கப்பட்டதை அடுத்து சரிவை சந்தித்தது. இந்த விலாசம் குறுகிய காலத்திற்குள் சொத்துக்களை ether ஆக மாற்றியது, இதனால் ஆன்-சயின் கண்காணிப்பாளர்கள் இந்த நடவடிக்கையைக் கண்காணித்தபோது கிரிப்டோகரன்சியின் சந்தை மதிப்பில் உடனடியாக கீழ்நோக்கிய அழுத்தம் ஏற்பட்டது.",
     "slug": "bittensor-tao-token-price-falls-after-suspected-hacker-wallet-offloads-55-000-tokens-for-7-9-million"
+  },
+  {
+    "id": "80f8922822e11db6",
+    "title": "Coinbase says Solana deposit bug behind $87.5 million hack of corporate funds",
+    "summary": "The exchange said customer assets were untouched, and the attacker rehearsed the exploit for months.",
+    "hasSummary": true,
+    "link": "https://www.coindesk.com/business/2026/12/30/coinbase-says-solana-deposit-bug-behind-usd87-5-million-hack-of-corporate-funds",
+    "source": "CoinDesk",
+    "tags": [
+      "Coinbase",
+      "Solana"
+    ],
+    "origin": "rss",
+    "pubDate": "2026-12-30T15:11:40.000Z",
+    "fetchedAt": "2026-12-30T15:25:51.906Z",
+    "isDuplicateOf": null,
+    "content": "Cryptocurrency exchange Coinbase revealed that a Solana deposit bug was behind a major hack that resulted in the loss of $87.5 million in corporate funds. The company assured the public that customer assets remained completely untouched during the security breach. Investigations further revealed that the attacker had spent months rehearsing the exploit before executing the theft.",
+    "content_ta": "Solana டெபாசிட் பிழை காரணமாக கோடீஸ்வர நிறுவனத்தின் நிதி ஹேக் செய்யப்பட்டு 87.5 மில்லியன் டாலர் திருடப்பட்டதாக cryptocurrency exchange நிறுவனமான Coinbase தெரிவித்துள்ளது. வாடிக்கையாளர்களின் சொத்துக்கள் முற்றிலும் பாதுகாப்பாக இருப்பதாகவும், இந்தத் தாக்குதலுக்கு பல மாதங்களாக ஹேக்கர் ஒத்திகை பார்த்ததாகவும் நிறுவனம் உறுதிப்படுத்தியது.",
+    "slug": "coinbase-says-solana-deposit-bug-behind-87-5-million-hack-of-corporate-funds"
   }
 ]
