@@ -1,156 +1,297 @@
 [
   {
-    "id": "f9b7249dfd9cf35a",
-    "title": "How High Can Bitcoin Price Go After Its 6% New Year’s Eve Rally?",
-    "summary": "The post How High Can Bitcoin Price Go After Its 6% New Year’s Eve Rally? appeared first on Coinpedia Fintech News\nBitcoin jumped about 6% on December 31, climbing back above $50,000 and breaking past the swing highs it set in late December. No clear news triggered the move. The most likely driver was short sellers being forced out of bearish bets as the price broke through key levels. On the last day of the year, …",
+    "id": "9783cb3931aafa43",
+    "title": "Afreximbank names winners of inaugural Edordu Research Competition",
+    "summary": "Afreximbank names winners of inaugural Edordu Research Competition\n\nai_editor\n\nThu, 31 Dec 2026 - 05:24",
     "hasSummary": true,
-    "link": "https://coinpedia.org/news/how-high-can-bitcoin-price-go-after-its-6-new-years-eve-rally/",
+    "link": "https://thefintechtimes.com/banking/afreximbank-names-winners-inaugural-edordu-research-competition",
+    "source": "The Fintech Times",
+    "tags": [
+      "Afreximbank"
+    ],
+    "origin": "rss",
+    "pubDate": "2026-12-31T08:57:01.000Z",
+    "fetchedAt": "2026-12-31T09:01:35.075Z",
+    "isDuplicateOf": null,
+    "content": "Afreximbank has officially announced the winners of its inaugural Edordu Research Competition. The competition highlights innovative research initiatives supported by the institution, marking a significant milestone for the bank's academic and analytical engagement efforts as it continues to foster intellectual contributions across the region.",
+    "content_ta": "Afreximbank தனது முதலாவது Edordu Research Competition வெற்றியாளர்களை அதிகாரப்பூர்வமாக அறிவித்துள்ளது. இந்தப் போட்டி இந்த அமைப்பால் ஆதரிக்கப்படும் புதுமையான ஆராய்ச்சி முயற்சிகளை எடுத்துக்காட்டுகிறது.",
+    "slug": "afreximbank-names-winners-of-inaugural-edordu-research-competition"
+  },
+  {
+    "id": "19daf0fc0fe390ab",
+    "title": "Latvijas Banka sets cyber, AI and crypto supervision plan for 2027",
+    "summary": "Latvijas Banka sets cyber, AI and crypto supervision plan for 2027\n\nai_editor\n\nSat, 19 Dec 2026 - 05:24",
+    "hasSummary": true,
+    "link": "https://thefintechtimes.com/regulation/latvijas-banka-sets-cyber-ai-and-crypto-supervision-plan-2027",
+    "source": "The Fintech Times",
+    "tags": [
+      "Latvijas Banka"
+    ],
+    "origin": "rss",
+    "pubDate": "2026-12-31T08:02:02.000Z",
+    "fetchedAt": "2026-12-31T09:01:35.075Z",
+    "isDuplicateOf": null,
+    "content": "Latvijas Banka has announced its strategic supervision plan for 2027, focusing on key areas including cybersecurity, artificial intelligence, and cryptocurrency. The central bank aims to strengthen oversight and address emerging technological risks within the financial sector as these digital innovations continue to evolve rapidly.",
+    "content_ta": "2027 ஆம் ஆண்டுக்கான சைபர் பாதுகாப்பு, AI மற்றும் கிரிப்டோ தொடர்பான மேற்பார்வை திட்டத்தை Latvijas Banka அறிவித்துள்ளது. நிதித்துறையில் வளர்ந்து வரும் தொழில்நுட்ப அபாயங்களை எதிர்கொள்ளும் வகையில் இந்த மேற்பார்வை பலப்படுத்தப்படவுள்ளது.",
+    "slug": "latvijas-banka-sets-cyber-ai-and-crypto-supervision-plan-for-2027"
+  },
+  {
+    "id": "9ce90ba800296162",
+    "slug": "is-bitcoin-s-hike-to-51-5k-after-waystone-compromise-a-relief-rally-or-a-bull-trap",
+    "title": "Is Bitcoin’s hike to $51.5K after Waystone compromise a relief rally or a bull trap?",
+    "tags": [
+      "Bitcoin",
+      "Waystone"
+    ],
+    "source": "AMBCrypto",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-31T08:00:03.000Z"
+  },
+  {
+    "id": "1c06008a6b652f07",
+    "slug": "nsa-issues-follow-up-notice-flagging-elliptic-curve-algorithms-for-urgent-post-quantum-migration",
+    "title": "NSA issues follow-up notice flagging elliptic-curve algorithms for urgent post-quantum migration",
+    "tags": [
+      "NSA"
+    ],
+    "source": "The Block",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-31T07:42:59.000Z"
+  },
+  {
+    "id": "58e04d62c4a650d2",
+    "slug": "u-s-agencies-led-by-nsa-call-for-urgent-post-quantum-upgrade-as-older-encryption-faces-faster-phase",
+    "title": "U.S. agencies, led by NSA, call for urgent post-quantum upgrade as older encryption faces faster phase-out",
+    "tags": [
+      "United States",
+      "NSA"
+    ],
+    "source": "CoinDesk",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-31T07:29:15.000Z"
+  },
+  {
+    "id": "0fe7f15a23758318",
+    "slug": "meet-2026-s-3-biggest-crypto-winners-and-the-3-that-crashed-hardest",
+    "title": "Meet 2026's 3 Biggest Crypto Winners and the 3 That Crashed Hardest",
+    "tags": [
+      "Bitcoin",
+      "BeInCrypto"
+    ],
+    "source": "BeInCrypto",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-31T07:21:40.000Z"
+  },
+  {
+    "id": "bdbbb0fbd20c2604",
+    "slug": "bittensor-hack-drains-five-wallets-developers-secure-70-000-tao",
+    "title": "Bittensor Hack Drains Five Wallets, Developers Secure 70,000 TAO",
+    "tags": [
+      "Bittensor",
+      "TAO"
+    ],
+    "source": "Bitcoinist",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-31T07:17:40.000Z"
+  },
+  {
+    "id": "60a8f6b34a0a9d6e",
+    "slug": "aave-expands-a-lending-market-where-its-20-largest-suppliers-all-carry-debt",
+    "title": "Aave expands a lending market where its 20 largest suppliers all carry debt",
+    "tags": [
+      "Aave",
+      "LlamaRisk"
+    ],
+    "source": "CryptoSlate",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-31T07:10:27.000Z"
+  },
+  {
+    "id": "2529cd426326a2f5",
+    "title": "PI eyes $0.0685 as buyers test key 50-Day EMA",
+    "summary": "Key takeaways Pi Network (PI) trades around $0.05650, extending its rebound for a third consecutive day. PI is testing the 50-day EMA at $0.0571, a key level for confirming a stronger recovery. A sustained breakout above $0.0571 could open the way toward $0.0685, while $0.0531 and $0.0424 remain key downside supports. PI rebounds as crypto […]\nThe post PI eyes $0.0685 as buyers test key 50-Day EMA appeared first on CoinJournal.",
+    "hasSummary": true,
+    "link": "https://coinjournal.net/news/pi-eyes-0-0685-as-buyers-test-key-50-day-ema/",
+    "source": "CoinJournal",
+    "tags": [
+      "Pi Network",
+      "PI"
+    ],
+    "origin": "rss",
+    "pubDate": "2026-12-31T07:05:59.000Z",
+    "fetchedAt": "2026-12-31T09:01:35.075Z",
+    "isDuplicateOf": null,
+    "content": "Pi Network (PI) has extended its market rebound for a third consecutive day, trading around $0.05650. Buyers are currently testing the 50-day EMA at $0.0571, which serves as a crucial level for a potential stronger recovery. A successful breakout could pave the way toward $0.0685, while downside supports are established at $0.0531 and $0.0424.",
+    "content_ta": "Pi Network (PI) தனது சந்தை மீட்சியை தொடர்ந்து மூன்றாவது நாளாக நீட்டித்துள்ளது, தற்போது $0.05650 அளவில் வர்த்தகமாகிறது. வாங்குவோர் தற்போது $0.0571-ல் உள்ள 50-நாள் EMA-வை சோதித்து வருகின்றனர், இது ஒரு வலுவான மீட்சியை உறுதிப்படுத்துவதற்கான முக்கிய நிலையாகும். இதிலிருந்து மேலே முறியடித்தால் $0.0685 வரை உயர வாய்ப்புள்ளது, அதேசமயம் $0.0531 மற்றும் $0.0424 ஆகியன முக்கிய ஆதரவு நிலைகளாக உள்ளன.",
+    "slug": "pi-eyes-0-0685-as-buyers-test-key-50-day-ema"
+  },
+  {
+    "id": "a6c05e4d773805f3",
+    "slug": "bitcoin-reclaims-51k-after-waystone-compromise-but-is-the-security-threat-really-over",
+    "title": "Bitcoin Reclaims $51K After Waystone Compromise: But Is the Security Threat Really Over?",
+    "tags": [
+      "Bitcoin",
+      "Waystone"
+    ],
+    "source": "CryptoPotato",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-31T07:02:05.000Z"
+  },
+  {
+    "id": "6a80a0d3958179a2",
+    "slug": "arbitrum-is-bouncing-but-3-on-chain-signals-look-weak",
+    "title": "Arbitrum Is Bouncing, but 3 On-Chain Signals Look Weak",
+    "tags": [
+      "Arbitrum",
+      "Bitcoin"
+    ],
+    "source": "BeInCrypto",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-31T06:29:47.000Z"
+  },
+  {
+    "id": "7738ba85c30c68bd",
+    "title": "Iran Puts Crypto Exchanges Under Central Bank Control, Orders Licensing",
+    "summary": "The post Iran Puts Crypto Exchanges Under Central Bank Control, Orders Licensing appeared first on Coinpedia Fintech News\nIran has placed cryptocurrency trading under the Central Bank of Iran (CBI), requiring new and existing exchanges to obtain operating licenses. The cabinet approved the change on December 30, giving the bank authority over major crypto markets, including Bitcoin, stablecoins and gold-backed tokens. Iran Centralizes Crypto Exchange Regulation Under CBI According to the report, Iran’s …",
+    "hasSummary": true,
+    "link": "https://coinpedia.org/news/iran-puts-crypto-exchanges-under-central-bank-control-orders-licensing/",
     "source": "Coinpedia",
     "tags": [
+      "Iran",
+      "Central Bank of Iran",
       "Bitcoin"
     ],
     "origin": "rss",
-    "pubDate": "2026-12-31T05:22:01.000Z",
-    "fetchedAt": "2026-12-31T06:01:32.886Z",
+    "pubDate": "2026-12-31T06:27:15.000Z",
+    "fetchedAt": "2026-12-31T09:01:35.075Z",
     "isDuplicateOf": null,
-    "content": "Bitcoin experienced a notable 6% price rally on New Year's Eve, climbing back above the $50,000 threshold and surpassing recent swing highs set in late December. Although no specific catalyst drove the sudden market movement, analysts suggest the surge was likely fueled by short sellers being forced to liquidate their bearish positions as the cryptocurrency broke through key technical resistance levels.",
-    "content_ta": "நியூ இயர் ஈவ் அன்று Bitcoin விலையானது குறிப்பிடத்தக்க வகையில் 6% உயர்ந்துள்ளது. கடந்த டிசம்பர் மாத இறுதியில் இருந்த உயர்வுகளைக் கடந்து, மீண்டும் $50,000-க்கு மேல் ஏறியுள்ளது. இந்த திடீர் சந்தை உயர்வுக்கு குறிப்பிட்ட எந்தக் காரணமும் இல்லை என்றாலும், முக்கிய தொழில்நுட்பத் தடைகளைக் கடந்து Bitcoin முன்னேறியபோது, கரடிச் சந்தை முதலீட்டாளர்கள் தங்கள் நிலைகளை விற்று வெளியேற வேண்டிய கட்டாயம் ஏற்பட்டதே இந்த எழுச்சிக்குக் காரணம் என ஆய்வாளர்கள் கருதுகின்றனர்.",
-    "slug": "how-high-can-bitcoin-price-go-after-its-6-new-year-s-eve-rally"
+    "content": "Iran has placed cryptocurrency exchanges under the direct control of the Central Bank of Iran. A new cabinet approval requires both new and existing platforms to obtain official operating licenses. The regulatory shift gives the bank authority over major digital asset markets, including Bitcoin, stablecoins, and gold-backed tokens, as the government moves to tighten oversight of the country's cryptocurrency sector.",
+    "content_ta": "ஈரான் நாட்டில் கிரிப்டோகரன்சி பரிவர்த்தனைகள் அனைத்தும் Central Bank of Iran-ன் நேரடிக் கட்டுப்பாட்டின் கீழ் கொண்டுவரப்பட்டுள்ளன. புதிய மற்றும் ஏற்கனவே இயங்கி வரும் எக்ஸ்சேஞ்சுகள் அனைத்தும் உரிய உரிமம் பெற வேண்டும் என்று புதிய அமைச்சரவை உத்தரவு பிறப்பித்துள்ளது. இதன் மூலம் Bitcoin, ஸ்டேபிள்காயின்கள் மற்றும் தங்கம் சார்ந்த டோக்கன்கள் போன்ற முக்கிய டிஜிட்டல் சொத்து சந்தைகளின் மீது மத்திய வங்கி முழு அதிகாரத்தைப் பெறுகிறது.",
+    "slug": "iran-puts-crypto-exchanges-under-central-bank-control-orders-licensing"
+  },
+  {
+    "id": "57a6482df3ea7dea",
+    "slug": "bitcoin-gets-double-boost-from-nsa-and-developers",
+    "title": "Bitcoin Gets Double Boost From NSA and Developers",
+    "tags": [],
+    "source": "U.Today",
+    "origin": "rss",
+    "hasContent": false,
+    "pubDate": "2026-12-31T06:22:06.000Z"
+  },
+  {
+    "id": "f9b7249dfd9cf35a",
+    "slug": "how-high-can-bitcoin-price-go-after-its-6-new-year-s-eve-rally",
+    "title": "How High Can Bitcoin Price Go After Its 6% New Year’s Eve Rally?",
+    "tags": [
+      "Bitcoin"
+    ],
+    "source": "Coinpedia",
+    "origin": "rss",
+    "hasContent": true,
+    "pubDate": "2026-12-31T05:22:01.000Z"
   },
   {
     "id": "7c8af7ab5a8df7e1",
+    "slug": "bitcoin-dev-stands-by-waystone-compromise-despite-nsa-warning",
     "title": "Bitcoin dev stands by Waystone compromise despite NSA warning",
-    "summary": "Matt Corallo says new Bitcoin wallets should avoid relying solely on secp256k1, even as the revised Waystone proposal allows it as a standalone option.",
-    "hasSummary": true,
-    "link": "https://cointelegraph.com/news/bitcoin-dev-stands-by-waystone-compromise-despite-nsa-warning?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "source": "Cointelegraph",
     "tags": [
       "Bitcoin",
       "Waystone",
       "Matt Corallo",
       "NSA"
     ],
+    "source": "Cointelegraph",
     "origin": "rss",
-    "pubDate": "2026-12-31T05:09:07.000Z",
-    "fetchedAt": "2026-12-31T06:01:32.886Z",
-    "isDuplicateOf": null,
-    "content": "Bitcoin developer Matt Corallo is standing by a security compromise regarding the Waystone proposal, despite warnings from the NSA. Corallo stated that new Bitcoin wallets should avoid relying solely on the secp256k1 curve, even though the revised proposal continues to permit it as a standalone option for users.",
-    "content_ta": "NSA-வின் எச்சரிக்கைக்குப் பிறகും, Waystone முன்மொழிவு தொடர்பான பாதுகாப்பு சமரச நிலைப்பாட்டில் உறுதியாக இருப்பதாக Bitcoin டெவலப்பர் Matt Corallo தெரிவித்துள்ளார். புதிய Bitcoin வாலெட்டுகள் secp256k1-ஐ மட்டுமே முழுமையாக நம்பியிருப்பதைத் தவிர்க்க வேண்டும் என்று அவர் குறிப்பிட்டுள்ளார், இருப்பினும் திருத்தப்பட்ட முன்மொழிவு அதனை ஒரு தனி விருப்பமாக அனுமதிக்கிறது.",
-    "slug": "bitcoin-dev-stands-by-waystone-compromise-despite-nsa-warning"
+    "hasContent": true,
+    "pubDate": "2026-12-31T05:09:07.000Z"
   },
   {
     "id": "80aeaffdb67de1c3",
+    "slug": "upbit-lists-2-meme-coins-and-one-jumps-25-in-minutes",
     "title": "Upbit Lists 2 Meme Coins, and One Jumps 25% in Minutes",
-    "summary": "Upbit gave two meme coins the same news at the same moment, and traders treated them very differently. Popcat (POPCAT) jumped as much as 25% within minutes, while Turbo (TURBO) posted a much smaller gain. South Korea’s largest crypto exchange opens trading in both later on December 31. That is when early buyers learn whether\nThe post Upbit Lists 2 Meme Coins, and One Jumps 25% in Minutes appeared first on BeInCrypto.",
-    "hasSummary": true,
-    "link": "https://beincrypto.com/upbit-listing-popcat-turbo-meme-coins/",
-    "source": "BeInCrypto",
     "tags": [
       "Upbit",
       "Popcat",
       "Turbo",
       "South Korea"
     ],
+    "source": "BeInCrypto",
     "origin": "rss",
-    "pubDate": "2026-12-31T05:02:40.000Z",
-    "fetchedAt": "2026-12-31T06:01:32.886Z",
-    "isDuplicateOf": null,
-    "content": "South Korea’s largest cryptocurrency exchange, Upbit, announced the listing of two meme coins, Popcat (POPCAT) and Turbo (TURBO). Following the announcement, POPCAT experienced a sharp price increase of up to 25% within minutes, while TURBO saw a more modest gain. Official trading for both tokens is scheduled to open later on December 31.",
-    "content_ta": "தென் கொரியாவின் மிகப்பெரிய கிரிப்டோகரன்சி பரிவர்த்தனையான Upbit, இரண்டு மீம் காயின்களான POPCAT மற்றும் TURBO ஆகியவற்றை பட்டியலிடுவதாக அறிவித்துள்ளது. இந்த அறிவிப்பைத் தொடர்ந்து, POPCAT சில நிமிடங்களில் 25% வரை விலை உயர்ந்தது, அதே நேரத்தில் TURBO குறைந்த அளவிலான லாபத்தைப் பெற்றது. இரண்டு டோக்கன்களுக்கான அதிகாரப்பூர்வ வர்த்தகம் டிசம்பர் 31 அன்று திறக்கப்பட உள்ளது.",
-    "slug": "upbit-lists-2-meme-coins-and-one-jumps-25-in-minutes"
+    "hasContent": true,
+    "pubDate": "2026-12-31T05:02:40.000Z"
   },
   {
     "id": "edbd8c89fba53829",
+    "slug": "nahda-capital-backs-blackrock-call-for-gulf-swfs-to-seed-local-pe",
     "title": "Nahda Capital backs BlackRock call for Gulf SWFs to seed local PE",
-    "summary": "Nahda Capital backs BlackRock call for Gulf SWFs to seed local PE\n\nai_editor\n\nWed, 30 Dec 2026 - 05:20",
-    "hasSummary": true,
-    "link": "https://thefintechtimes.com/wealth-management/nahda-capital-backs-blackrock-call-gulf-swfs-seed-local-pe",
-    "source": "The Fintech Times",
     "tags": [
       "Nahda Capital",
       "BlackRock"
     ],
+    "source": "The Fintech Times",
     "origin": "rss",
-    "pubDate": "2026-12-31T05:02:02.000Z",
-    "fetchedAt": "2026-12-31T06:01:32.886Z",
-    "isDuplicateOf": null,
-    "content": "Nahda Capital has expressed support for BlackRock's recent call encouraging Gulf sovereign wealth funds to direct more capital toward seeding local private equity initiatives. This move highlights growing regional efforts to bolster domestic investment ecosystems and empower local fund managers within the Gulf region.",
-    "content_ta": "குULF sovereign wealth fund-களை உள்ளூர் PE முயற்சிகளுக்கு நிதியளிக்க அழைப்பு விடுத்த BlackRock-ன் கோரிக்கைக்கு Nahda Capital ஆதரவு தெரிவித்துள்ளது. உள்நாட்டு முதலீட்டு சுற்றுச்சூழல் அமைப்புகளை வலுப்படுத்த இந்த நடவடிக்கை உதவுகிறது.",
-    "slug": "nahda-capital-backs-blackrock-call-for-gulf-swfs-to-seed-local-pe"
+    "hasContent": true,
+    "pubDate": "2026-12-31T05:02:02.000Z"
   },
   {
     "id": "9ca159731bdae427",
+    "slug": "vaneck-reveals-6-stocks-to-watch-for-2027",
     "title": "VanEck Reveals 6 Stocks To Watch For 2027",
-    "summary": "6 stocks to watch as VanEck names power AI’s biggest bottleneck in 2027, with debt costs deciding who gains.\nThe post VanEck Reveals 6 Stocks To Watch For 2027 appeared first on BeInCrypto.",
-    "hasSummary": true,
-    "link": "https://beincrypto.com/6-stocks-vaneck-ai-bottleneck-2027/",
-    "source": "BeInCrypto",
     "tags": [],
+    "source": "BeInCrypto",
     "origin": "rss",
-    "pubDate": "2026-12-31T05:00:00.000Z",
-    "fetchedAt": "2026-12-31T06:01:32.886Z",
-    "isDuplicateOf": null,
-    "content": null,
-    "slug": "vaneck-reveals-6-stocks-to-watch-for-2027"
+    "hasContent": false,
+    "pubDate": "2026-12-31T05:00:00.000Z"
   },
   {
     "id": "2307730deef00608",
+    "slug": "this-is-what-s-happening-inside-the-push-for-faster-xrpl-transactions",
     "title": "This Is What’s Happening Inside the Push for Faster XRPL Transactions",
-    "summary": "Direct-to-validator testing exposed a timing problem, with the slowest 5% of ledgers taking at least 5.73 seconds to close.",
-    "hasSummary": true,
-    "link": "https://cryptopotato.com/this-is-whats-happening-inside-the-push-for-faster-xrpl-transactions/",
-    "source": "CryptoPotato",
     "tags": [
       "XRPL",
       "XRP Ledger"
     ],
+    "source": "CryptoPotato",
     "origin": "rss",
-    "pubDate": "2026-12-31T04:56:21.000Z",
-    "fetchedAt": "2026-12-31T06:01:32.886Z",
-    "isDuplicateOf": null,
-    "content": "Recent direct-to-validator testing on the XRP Ledger has revealed a notable timing issue regarding transaction speeds. The evaluation showed that the slowest 5% of ledgers take at least 5.73 seconds to close, highlighting ongoing efforts and technical challenges within the push for faster XRPL transactions.",
-    "content_ta": "XRP Ledger-ல் நடத்தப்பட்ட நேரடி-வேலிடேட்டர் சோதனையானது பரிவர்த்தனை வேகத்தில் ஒரு குறிப்பிடத்தக்க நேர சிக்கலை வெளிப்படுத்தியுள்ளது. மெதுவான 5% ledgers மூடப்படுவதற்கு குறைந்தது 5.73 வினாடிகள் எடுப்பதாக மதிப்பீடு காட்டுகிறது, இது வேகமான XRPL பரிவர்த்தனை முயற்சிகளில் நடந்து வரும் சவால்களை எடுத்துக்காட்டுகிறது.",
-    "slug": "this-is-what-s-happening-inside-the-push-for-faster-xrpl-transactions"
+    "hasContent": true,
+    "pubDate": "2026-12-31T04:56:21.000Z"
   },
   {
     "id": "fe907164acdd296f",
+    "slug": "ethereum-could-go-quantum-resistant-while-your-wallet-keeps-accepting-vulnerable-signatures",
     "title": "Ethereum could go quantum-resistant while your wallet keeps accepting vulnerable signatures",
-    "summary": "Under an Ethereum proposal, a game could keep making purchases if the wallet still honors its session key.\nRead the full story on CryptoSlate\nUnderstand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
-    "hasSummary": true,
-    "link": "https://cryptoslate.com/ethereum-could-go-quantum-resistant-while-your-wallet-keeps-accepting-vulnerable-signatures/",
-    "source": "CryptoSlate",
     "tags": [
       "Ethereum",
       "CryptoSlate"
     ],
+    "source": "CryptoSlate",
     "origin": "rss",
-    "pubDate": "2026-12-31T04:50:47.000Z",
-    "fetchedAt": "2026-12-31T06:01:32.886Z",
-    "isDuplicateOf": null,
-    "content": "A new Ethereum proposal explores making the blockchain quantum-resistant. Under this potential system, applications like games could continue processing transactions if user wallets continue to honor existing session keys, even as the broader network upgrades its security measures against future quantum computing threats.",
-    "content_ta": "Ethereum-ல் குவாண்டம்-எதிர்ப்பு பாதுகாப்பைக் கொண்டுவருவது தொடர்பான புதிய முன்மொழிவு ஒன்று ஆராயப்பட்டு வருகிறது. இந்த முறையின் கீழ், எதிர்கால குவாண்டம் கணினி அச்சுறுத்தல்களுக்கு எதிராக பிளாக்செயின் நெட்வொர்க் தனது பாதுகாப்பை மேம்படுத்தினாலும், பயனர்களின் வாலட்கள் தங்களின் செஷன் கீ-களை ஏற்றுக்கொள்வதன் மூலம் கேம்கள் போன்ற செயலிகள் தொடர்ந்து செயல்பட முடியும்.",
-    "slug": "ethereum-could-go-quantum-resistant-while-your-wallet-keeps-accepting-vulnerable-signatures"
+    "hasContent": true,
+    "pubDate": "2026-12-31T04:50:47.000Z"
   },
   {
     "id": "f1e53edfb6347b38",
+    "slug": "bitcoin-jumps-above-51-000-and-zec-and-dash-steal-the-show",
     "title": "Bitcoin jumps above $51,000, and ZEC and DASH steal the show",
-    "summary": "Zcash and DASH lead the gains, even as hawkish Fed minutes lift the dollar.",
-    "hasSummary": true,
-    "link": "https://www.coindesk.com/markets/2026/12/31/bitcoin-jumps-above-usd51-000-and-zec-and-dash-steal-the-show",
-    "source": "CoinDesk",
     "tags": [
       "Bitcoin",
       "ZEC",
       "DASH",
       "Federal Reserve"
     ],
+    "source": "CoinDesk",
     "origin": "rss",
-    "pubDate": "2026-12-31T04:39:51.000Z",
-    "fetchedAt": "2026-12-31T06:01:32.886Z",
-    "isDuplicateOf": null,
-    "content": "Bitcoin recently surged past the $51,000 threshold, marking a notable milestone in the cryptocurrency market. Meanwhile, alternative digital assets ZEC and DASH stole the spotlight by leading broader market gains. This positive momentum occurred despite the release of hawkish Federal Reserve minutes, which initially strengthened the US dollar.",
-    "content_ta": "Bitcoin விலை $51,000-ஐ தாண்டி உயர்ந்துள்ளது. இதற்கிடையில், ZEC மற்றும் DASH போன்ற பிற கிரிப்டோகரன்சிகள் சந்தையில் மிகப்பெரிய லாபத்தைப் பெற்று கவனத்தை ஈர்த்துள்ளன. அமெரிக்க பெடரல் ரிசர்வ் வங்கியின் வட்டி விகிதம் குறித்த தீவிரமான குறிப்புகள் டாலரின் மதிப்பை உயர்த்தியபோதிலும், இந்த சந்தை உயர்வு ஏற்பட்டுள்ளது.",
-    "slug": "bitcoin-jumps-above-51-000-and-zec-and-dash-steal-the-show"
+    "hasContent": true,
+    "pubDate": "2026-12-31T04:39:51.000Z"
   },
   {
     "id": "d1948477c367c092",
@@ -659,170 +800,5 @@
     "origin": "rss",
     "hasContent": true,
     "pubDate": "2026-12-30T16:58:30.000Z"
-  },
-  {
-    "id": "68ac51dd5a8406f5",
-    "slug": "car-dealers-learn-ai-agents-drive-hard-bargains",
-    "title": "Car Dealers Learn AI Agents Drive Hard Bargains",
-    "tags": [
-      "United States",
-      "The Wall Street Journal"
-    ],
-    "source": "PYMNTS",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-30T16:57:29.000Z"
-  },
-  {
-    "id": "0fd493729289a87d",
-    "slug": "marriott-lets-ai-assign-the-rooms-next-it-wants-to-sell-the-view",
-    "title": "Marriott Lets AI Assign the Rooms. Next, It Wants to Sell the View",
-    "tags": [
-      "Marriott International"
-    ],
-    "source": "PYMNTS",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-30T16:53:08.000Z"
-  },
-  {
-    "id": "4898dfbeb57d043a",
-    "slug": "new-york-says-new-stablecoin-regime-meets-genius-act-standards",
-    "title": "New York says new stablecoin regime meets GENIUS Act standards",
-    "tags": [
-      "New York",
-      "GENIUS Act"
-    ],
-    "source": "CoinDesk",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-30T16:47:55.000Z"
-  },
-  {
-    "id": "d2e85327d694d7a7",
-    "slug": "spacex-stock-falls-3-after-embarrassing-grok-scandal",
-    "title": "SpaceX Stock Falls 3% After Embarrassing Grok Scandal",
-    "tags": [
-      "SpaceX",
-      "Grok",
-      "Anthropic"
-    ],
-    "source": "BeInCrypto",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-30T16:47:07.000Z"
-  },
-  {
-    "id": "9af5ad8433856761",
-    "slug": "why-coinbase-may-need-a-new-clearinghouse-for-bitcoin-perpetuals",
-    "title": "Why Coinbase may need a new clearinghouse for Bitcoin perpetuals",
-    "tags": [
-      "Coinbase",
-      "Bitcoin",
-      "CME",
-      "United States"
-    ],
-    "source": "Cointelegraph",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-30T16:21:32.000Z"
-  },
-  {
-    "id": "07433bec89cedc20",
-    "slug": "open-source-forensics-attributes-1-12-million-bitcoin-btc-to-satoshi-nakamoto-via-updated-patoshi",
-    "title": "Open-Source Forensics Attributes 1.12 Million Bitcoin (BTC) to Satoshi Nakamoto via Updated Patoshi Mining Patterns",
-    "tags": [
-      "Coinbase",
-      "Bitcoin",
-      "Satoshi Nakamoto",
-      "Conor Grogan"
-    ],
-    "source": "Crowdfund Insider",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-30T16:19:07.000Z"
-  },
-  {
-    "id": "52c1a5e299e933fc",
-    "slug": "bitcoin-price-tests-49k-as-markets-brace-for-fed-minutes",
-    "title": "Bitcoin price tests $49K as markets brace for Fed minutes",
-    "tags": [
-      "Bitcoin",
-      "Federal Reserve"
-    ],
-    "source": "Cointelegraph",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-30T15:59:01.000Z"
-  },
-  {
-    "id": "10154df5b01a362d",
-    "slug": "ethereum-researcher-says-ai-assisted-method-beats-standard-attack-on-two-elliptic-curves-withholds",
-    "title": "Ethereum researcher says AI-assisted method beats standard attack on two elliptic curves, withholds details",
-    "tags": [
-      "Ethereum"
-    ],
-    "source": "The Block",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-30T15:40:48.000Z"
-  },
-  {
-    "id": "80f8922822e11db6",
-    "slug": "coinbase-says-solana-deposit-bug-behind-87-5-million-hack-of-corporate-funds",
-    "title": "Coinbase says Solana deposit bug behind $87.5 million hack of corporate funds",
-    "tags": [
-      "Coinbase",
-      "Solana"
-    ],
-    "source": "CoinDesk",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-30T15:11:40.000Z"
-  },
-  {
-    "id": "f7797844d5c2d449",
-    "slug": "cftc-chairman-michael-selig-vows-to-appeal-stock-perpetuals-halt-as-agency-faces-jan-5-deadline",
-    "title": "CFTC Chairman Michael Selig Vows to Appeal Stock Perpetuals Halt as Agency Faces Jan. 5 Deadline",
-    "tags": [],
-    "source": "Bitcoin Magazine",
-    "origin": "rss",
-    "hasContent": false,
-    "pubDate": "2026-12-30T15:00:00.000Z"
-  },
-  {
-    "id": "390a24513b4914ed",
-    "slug": "onyze-wins-mica-authorisation-to-supply-digital-asset-infrastructure",
-    "title": "ONYZE wins MiCA authorisation to supply digital asset infrastructure",
-    "tags": [
-      "ONYZE"
-    ],
-    "source": "The Fintech Times",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-30T14:47:03.000Z"
-  },
-  {
-    "id": "677a7f2199185b66",
-    "slug": "satoshi-s-estimated-bitcoin-fortune-exceeds-public-trackers-by-1-billion-coinbase-director-says",
-    "title": "Satoshi’s estimated Bitcoin fortune exceeds public trackers by $1 billion, Coinbase director says",
-    "tags": [
-      "Coinbase",
-      "Bitcoin"
-    ],
-    "source": "The Block",
-    "origin": "rss",
-    "hasContent": true,
-    "pubDate": "2026-12-30T14:46:11.000Z"
-  },
-  {
-    "id": "179eca69054052f7",
-    "slug": "qnt-quadrupled-in-a-week-a-return-to-155-may-hang-on-how-banks-pay",
-    "title": "QNT Quadrupled in a Week. A Return to $155 May Hang on How Banks Pay",
-    "tags": [],
-    "source": "Bitcoinist",
-    "origin": "rss",
-    "hasContent": false,
-    "pubDate": "2026-12-30T14:45:33.000Z"
   }
 ]
